@@ -4,6 +4,14 @@ Task […] · Feature ID […] · Commit […] · Mức [thấp/vừa/cao] vì [
 
 Mục tiêu đã xác nhận […] · Thay đổi chính […] · Ngoài phạm vi […]
 
+## Quy trình branch và review
+
+- Branch nguồn: `feature/T-xxx-mo-ta`, `fix/T-xxx-mo-ta` hoặc `docs/T-xxx-mo-ta`.
+- [ ] PR chức năng mở vào `dev` (không mở trực tiếp vào `main`) và chỉ chứa một task hoặc một mốc đã ghi rõ.
+- [ ] Người viết đã tự review diff, test và security theo mức rủi ro.
+- [ ] Người review độc lập: `@username` · quyết định: [approve/request changes] · ngày: […]
+- [ ] Reviewer không phải người viết thay đổi và đã đọc diff sau commit cuối.
+
 ## Bằng chứng theo tiêu chí
 
 | Tiêu chí | Lệnh và môi trường | Kỳ vọng | Thực tế và mã thoát | Log hoặc hình đã che dữ liệu |
@@ -21,6 +29,7 @@ Mục tiêu đã xác nhận […] · Thay đổi chính […] · Ngoài phạm 
 ## Trước khi merge
 
 - [ ] Đã xác nhận phạm vi và phân loại đúng mức rủi ro.
+- [ ] PR chức năng đã được merge vào `dev`; PR phát hành `dev` → `main` có checklist riêng.
 - [ ] Verify và CI thành công trên đúng commit.
 - [ ] Chạy app thật, bằng chứng đủ theo feature map và mức rủi ro.
 - [ ] Không né lint, nới cấu hình hoặc dùng workaround chưa duyệt.

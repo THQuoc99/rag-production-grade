@@ -1,0 +1,3 @@
+# CODEOWNERS chỉ có hiệu lực khi GitHub branch protection yêu cầu approval.
+# Thay owner này bằng nhóm review doanh nghiệp nếu repository đổi chủ quản.
+* @THQuoc99

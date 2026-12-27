@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**Quy trình GitHub · 28/12/2026:** `dev` là nhánh tích hợp cho các branch chức năng; PR phát hành mới đi từ `dev` vào `main`. Đã cập nhật PR template và tài liệu CLI. `gh` 2.106.1 có sẵn nhưng credential của `THQuoc99` hết hạn (HTTP 401), nên chưa thể push/tạo PR tự động; cần chạy lại `gh auth login`. Branch protection/ruleset vẫn cần bật thủ công trên GitHub cho cả `dev` và `main`.
+
 **T-012/T-013 · 27/12/2026:** Picture profile DOCX v6 nay giữ thứ tự chữ–ảnh–chữ trong ô bảng, ID duy nhất qua nhiều đoạn và không bỏ ảnh ở ô tiếp nối gộp dọc. Ca API/worker OCR thật và hồi quy PDF hybrid qua review/citation đạt 40/40; T-013 không đổi reader trong lượt này. [Bằng chứng](../artifacts/T-012/docx-table-order/verification.md). T-012/T-013 vẫn Đang làm; full converter/corpus/production còn thiếu, Q-027/Q-031/Q-032 vẫn mở.
 
 **Q-034 · 27/12/2026:** Người dùng đã nghiệm thu riêng checkpoint kỹ thuật T-006 (UI doanh nghiệp) và T-007 (backend upload cơ bản). Hai task chuyển Hoàn tất; [quyết định](questions.md) và [bằng chứng T-006](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md), [T-007](../artifacts/T-007/api.documents.formats/verification.md). Không cấp quyền deploy hoặc xác nhận production-ready; T-012/T-013/Master tiếp tục mở. Các đoạn “chờ duyệt” ở checkpoint lịch sử bên dưới phản ánh thời điểm trước Q-034.
