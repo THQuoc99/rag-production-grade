@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**CI run52159562730:** Frontend và PostgreSQL xanh; unit test/evaluation Python3.12/3.13 đều qua. Check_repo lỗi liên kết tới sổ Starter ngoài repository ở skill-audit; đã đổi thành tham chiếu vị trí local rõ ràng, giữ nguyên verifier. Check_repo local đạt; chờ lượt CI của commit sửa liên kết để kết luận toàn pipeline xanh. Chưa phê duyệt/merge PR hoặc nới ngân sách Q-035.
+
 **CI Linux sửa tiếp:** Đọc log run52159175320: thiếu Pillow/PDFium ở test tùy chọn và CREATE_NO_WINDOW không có trên Linux. Test phụ thuộc renderer/ảnh nay skip rõ khi thiếu extra; harness dùng creationflags0 ngoài Windows cho bookkeeping, không mở rộng quyền chạy executable. Local54test đạt; mô phỏng thiếu optional dependency và hằng số Windows:61test/32pass/29skip,exit0. Chưa kết luận CI thật xanh cho commit này; Q-035 vẫn chờ.
 
 **CI optional OCR:** Hai module test mới nay nạp được khi thiếu NumPy/Pillow/RapidOCR/PDFium, báo skip rõ thay vì lỗi import; khi có đủ model,6/6test thật đạt. Mô phỏng thiếu dependency thu thập đủ6test và skip6đúng lý do; không gọi đó là proof OCR trên CI. Thêm font DejaVu Sans thay thế Arial cho mẫu test khi có font. Các job GitHub ở lần kiểm đang pending, chưa có kết quả CI xanh. Q-035 chưa có trả lời, giữ trần VLM2GiB.
