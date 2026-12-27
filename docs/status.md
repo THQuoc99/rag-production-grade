@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**Q-035 đã duyệt / VLM có output thật:** Người dùng cho phép thử và kill. Trần3GiB riêng invocation: lượt đầu kill khi host RAM còn163MiB; sau hồi phục, lượt no-host hoàn tất19,078s, peak job commit~2,62GiB/minimum physical~267MiB, JSON title/unit đúng nhưng A=10 sai đáp án40, B65/C25đúng. Benchmark exit1 đúng vì số sai/uncertainties. Không process model sót, không đưa output vào index. Không còn chặn quyền Q-035; chất lượng và tài nguyên chưa đủ nghiệm thu T-014. [Báo cáo](document-intelligence/T-014-runtime-budget.md).
+
 **Bàn giao chờ quyết định:** Mục tiêu toàn bộ chưa đạt. Đã rà không có tiến trình inference/kiểm thử đang chờ trong phiên; CI code e10872c đã xanh. Điểm chặn Q-035 lặp qua nhiều lượt: cần quyết định thử ngân sách mới hoặc môi trường/model được duyệt; không diễn giải continuation tự động thành đồng ý. T-012 có worktree riêng, T-015–018 còn phụ thuộc; Q-032 bộ thật/ngưỡng nghiệm thu vẫn mở, bộ PDF giả không thay thế quyền dữ liệu thật. Giữ phần chưa hoàn tất đúng trạng thái, dừng các lượt inference lặp cùng cấu hình.
 
 **CI đã xác nhận:** Commit `e10872cac11afb834cc6bf73816cb3f1e0890517`, hai run52159775591/52159781342 đều xanh toàn bộ frontend/postgres/sqlite3.12/sqlite3.13. PR1 vẫn draft, chưa review độc lập/merge. Xác nhận này ghi sau CI, chưa có thay đổi logic mới; không coi base-CI có skip là chứng minh model OCR/VLM production. Q-035 vẫn chờ trả lời để thử VLM ngoài trần2GiB hiện tại, mục tiêu Master chưa đạt.

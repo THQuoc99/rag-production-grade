@@ -1,5 +1,14 @@
 # T-014 · Lượt thử model thật trong ngân sách hiện tại
 
+## Sau khi duyệt Q-035
+
+Người dùng cho phép chạy thử và kill nếu không được. Chỉ override trần Job cho lần gọi, không sửa mặc định2GiB hoặc parser1GiB.
+
+- Run `chart-smoke-1798400125359623800`: trần3GiB, sau5,343s host physical xuống171.417.600byte (~163,5MiB), harness đóng Job với stop_reason host_memory_floor. Không JSON hợp lệ; không còn process llama-mtmd-cli sau chạy.
+- Sau khi RAM hồi phục, run `chart-smoke-1798400149480462400`: trần3GiB + no-host. CLI exit0 sau19,078s, không stop_reason; peak job commit2.812.497.920byte (~2,62GiB), minimum physical279.941.120byte (~267MiB). Có JSON thật: title/unit đúng, A=10 (sai, đáp án40), B=65/C=25 đúng. Uncertainties không rỗng; benchmark exit1 đúng vì không đạt tiêu chí số liệu. Không có process model còn chạy sau lượt này.
+
+Kết luận: model đã inference được trên một hình giả khi có đủ RAM đầu vào và Job3GiB; không suy từ một cold sample thành ổn định tài nguyên hoặc chất lượng. Không gửi kết quả sai vào RAG, chưa hoàn tất T-014. Log chi tiết local theo từng run; chỉ báo cáo tổng hợp được xuất GitHub theo yêu cầu.
+
 Model/runtime Q-029 hiện có, không thêm artifact. Ba lượt sau đã qua admission và chạy executable thật với biểu đồ giả; cả ba không có JSON trả lời và exit4294967295, không đạt acceptance:
 
 | Run | Cấu hình | Peak job commit | Kết quả |
