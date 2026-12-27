@@ -49,3 +49,7 @@ P25/Q-033: shutdown máy là bước sau khi hoàn tất và kiểm đủ toàn 
 ## Cách cập nhật
 
 Mỗi dòng có một [phiếu](tasks/README.md). Đồng bộ trạng thái và bằng chứng trong bảng và phiếu, giữ ID khi chỉnh phạm vi. Chạy `python tools/plan.py check` để kiểm tra phụ thuộc. Lệnh `python tools/plan.py next` chỉ xét việc sẵn sàng hoặc đang làm.
+
+## Checkpoint tiếp nhận ngày 28/12/2026
+
+T-013 đã có detector-reuse, helper tự lấy vùng ảnh PDF và pending_visual qua canonical/review; backend315test (309pass/6skip), CI tại e10872c xanh. Chưa hoàn tất ảnh thuần không chữ, lựa chọn visual, durable queue hay VLM thật. T-014 model thật đã chạy3lượt nhưng lỗi cấp phát; Q-035 chờ quyền thử trần commit3GiB, giữ trần2GiB khi chưa chốt. T-012 đang có worktree riêng `D:\cun\rag-fastapi-t012`; phiên này không sửa phần việc bên đó. T-015–018 giữ phụ thuộc đã ghi, không tự coi sẵn sàng. DOC converter đã bỏ khỏi yêu cầu hiện hành; các hàng/checkpoint converter và “chưa inference” cũ là lịch sử.
