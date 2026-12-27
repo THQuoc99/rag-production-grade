@@ -40,6 +40,17 @@ gh pr create --base dev --head (git branch --show-current) --fill
 
 PR phát hành dùng `gh pr create --base main --head dev`. Không lưu token trong repo; `gh auth` giữ credential trong kho bảo mật của máy.
 
+Repo có sẵn `tools/github-workflow.ps1` để tránh gõ sai đích:
+
+```powershell
+gh auth login -h github.com -p https -w
+.\tools\github-workflow.ps1 -Action new-branch -Task T-xxx -Description "mo ta ngan"
+# sửa code, chạy test, git add/commit
+.\tools\github-workflow.ps1 -Action open-pr -Task T-xxx
+```
+
+Script chỉ tạo branch, push commit hiện có và mở PR; không tự commit file chưa kiểm tra.
+
 ## CI hiện hành
 
 `.github/workflows/checks.yml` chạy trên `push` và `pull_request`:
