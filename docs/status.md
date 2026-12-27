@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**T-013 dataset · 28/12/2026:** Bộ giả `D:\cun\OCR_Gate_Testset_27` đã chạy detector trên 29 vùng: 22 TP, 5 TN, 2 FP, 0 FN theo nhãn vùng. PDF dùng bbox đáp án để cắt, chưa chứng minh tự định vị; chưa OCR, đo chữ/số hoặc so OCR-all. [Phạm vi và kết quả](document-intelligence/T-013-detector-probe.md). T-013 vẫn mở, chưa áp dụng gate.
+
 **T-013 detector · 28/12/2026:** RapidOCR hiện có hỗ trợ chạy detector riêng, không tải recognizer/classifier. Thử bốn mẫu giả: chữ rõ, chữ nhỏ và PDF scan có phát hiện; ảnh hình học không chữ bị phát hiện nhầm 2 vùng. RAM trống thấp nhất lấy mẫu 478 MiB, working set Python tổng cao nhất 317 MiB. Chưa tích hợp, chưa suy ra độ chính xác trên tài liệu thật; [kết quả và giới hạn](document-intelligence/T-013-detector-probe.md). T-013 vẫn mở.
 
 **Đổi yêu cầu 28/12/2026:** Người dùng bỏ tiếp nhận/chuyển đổi `.doc` cũ; yêu cầu người dùng lưu thành `.docx` rồi tải lại. API Documents đã từ chối `.doc`, UI bổ sung thông báo cụ thể. Không còn yêu cầu chạy full converter cho T-012/T-013; OCR/PDF, DOCX, corpus và nghiệm thu còn mở. Giữ code, dữ liệu và bằng chứng converter lịch sử, không tự xóa. Xem override trong Master SPEC.
