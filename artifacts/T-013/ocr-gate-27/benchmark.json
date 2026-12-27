@@ -1,0 +1,325 @@
+[
+  {
+    "id": "N01",
+    "group": "01_no_text",
+    "expected": 0,
+    "detected": false,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.283,
+    "ocr_seconds": 0.167
+  },
+  {
+    "id": "N02",
+    "group": "01_no_text",
+    "expected": 0,
+    "detected": false,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.155,
+    "ocr_seconds": 0.144
+  },
+  {
+    "id": "N03",
+    "group": "01_no_text",
+    "expected": 0,
+    "detected": true,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.146,
+    "ocr_seconds": 0.186
+  },
+  {
+    "id": "N04",
+    "group": "01_no_text",
+    "expected": 0,
+    "detected": false,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.134,
+    "ocr_seconds": 0.139
+  },
+  {
+    "id": "N05",
+    "group": "01_no_text",
+    "expected": 0,
+    "detected": true,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "111111111 111 1\\11>971 1 1 1§1111 11 11 7I 1",
+    "detect_seconds": 0.462,
+    "ocr_seconds": 1.481
+  },
+  {
+    "id": "C01",
+    "group": "02_clear_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 2,
+    "missing": [
+      "WH-ĐN-03"
+    ],
+    "ocr_text": "KHO HÀNG KHU  VỰC Cửa số  03 Chỉ nhân viên được phép vào Mã khu vực: Ɛ0-NG-HM",
+    "detect_seconds": 0.43,
+    "ocr_seconds": 0.53
+  },
+  {
+    "id": "C02",
+    "group": "02_clear_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "THÔNG BÁO NỘI BỘ Lịch bảo trì hệ thống Thời gian: 22/01/2027, 09:30 Địa điểm: Tầng 4, phòng kỹ thuật Mọi yêu cầu ç  gửi trước 1 17:00. Mã thông báo: TB-027",
+    "detect_seconds": 0.429,
+    "ocr_seconds": 0.723
+  },
+  {
+    "id": "C03",
+    "group": "02_clear_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "BỘ CẢM BIẾN NHIỆT Mã SP: CB-NE-204 Số lô: L261228-A Điện áp: 24 V DC Ngày SX: 28/12/2026 Xuất xứ: Việt Nam",
+    "detect_seconds": 0.362,
+    "ocr_seconds": 0.404
+  },
+  {
+    "id": "C04",
+    "group": "02_clear_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "PHIẾU XUẤT KHO PXK-000178 Ngày: 05/01/2027 Vị trí: Kệ B-12 Số lượng:  36 chiếc Người nhận: Nguyễn An",
+    "detect_seconds": 0.373,
+    "ocr_seconds": 0.555
+  },
+  {
+    "id": "C05",
+    "group": "02_clear_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "HƯỚNG DẪN AN TOÀN Tắt nguồn trước khi bảo trì. Đeo kính và găng tay bảo hộ. Kiểm tra áp suất không quá 2,5 bar. Liên hệ: Bộ phận Kỹ thuật",
+    "detect_seconds": 0.449,
+    "ocr_seconds": 0.765
+  },
+  {
+    "id": "H01",
+    "group": "03_hard_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [
+      "48,7 °C"
+    ],
+    "ocr_text": "BÁO CÁO KIỂM TRA ĐỊNH KỲ Thiết bị: Máy bơm tuần hoàn Mã kiểm tra: KT-00392 Ngày kiểm tra: 19/12/2026 Ɔ. Ľ'8ƫ :ƆȮnp op ộp ↓ġ!ŲΝ Áp suất: 1,25 bar Kết luận: Đạt yêu cầu kỹ thuật. Người kiểm tra: Trần Bình",
+    "detect_seconds": 0.463,
+    "ocr_seconds": 0.814
+  },
+  {
+    "id": "H02",
+    "group": "03_hard_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "BIÊN BẢN ( GIAO NHẬN Số: BB-0157 Ngày: 27/12/2026 Khối lượng: 18,75 kg Đã bàn giao đầy đủ.",
+    "detect_seconds": 0.339,
+    "ocr_seconds": 0.482
+  },
+  {
+    "id": "H03",
+    "group": "03_hard_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "THẺ BẢO I HÀNH Mã: BH-ĐN-0098 Bắt đầu: 12/12/2026 Hết hạn: 1 12/12/2027 Bảo hành: 12 tháng",
+    "detect_seconds": 0.5,
+    "ocr_seconds": 0.647
+  },
+  {
+    "id": "H04",
+    "group": "03_hard_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "KIỂM TRA CHẤT LƯỢNG Mẫu: QC-075 Tỷ lệ lỗi: 0,8% Độ ẩm: 62% Ngày: 03/02/2027",
+    "detect_seconds": 0.412,
+    "ocr_seconds": 0.584
+  },
+  {
+    "id": "H05",
+    "group": "03_hard_text",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "NHÃN KIỆN HÀNG Mã kiện: K-00042 Điểm đến: Đà Nẵng Kích thước: 40 × 25 × 18 cm Ghi chú: Hàng dễ vỡ",
+    "detect_seconds": 0.47,
+    "ocr_seconds": 0.493
+  },
+  {
+    "id": "T01",
+    "group": "04_tables_forms",
+    "expected": 1,
+    "detected": true,
+    "tokens": 7,
+    "missing": [],
+    "ocr_text": "HÓA ĐƠN MẪU Số hóa đơn: HD-000125 Ngày lập: 28/12/2026 Mặt hàng SL Đơn giá (đ) Thành tiền (đ) Cáp mạng 3 120.000 360.000 Bộ chuyển đổi 2 450.000 900.000 Ốc vít 10 2.500 25.000 Tổng J cộng: 1.285.000 đ Thuế GTGT & 8%: 102.800 đ Thanh 1  toán: 1.387.800 đ",
+    "detect_seconds": 0.589,
+    "ocr_seconds": 1.224
+  },
+  {
+    "id": "T02",
+    "group": "04_tables_forms",
+    "expected": 1,
+    "detected": true,
+    "tokens": 7,
+    "missing": [],
+    "ocr_text": "BẢNG TỒN I KHO Kho: WH-02 Ngày chốt: 31/12/2026 Mã hàng Tên vật tư SL tồn Vị trí VT-001 Dây điện 120 A-03 VT-017 Cầu chì 8 B-07 VT-098 Vòng bi 0 C-11 Tổng số lượng: 128",
+    "detect_seconds": 0.464,
+    "ocr_seconds": 0.707
+  },
+  {
+    "id": "T03",
+    "group": "04_tables_forms",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "ĐƠN ĐẶT HÀNG Mã đơn: PO-2027-0006 Ngày giao dự kiến: 10/01/2027 Mã Sản phẩm SL ĐVT SP-021 Bàn làm việc 4 cái SP-155 Ghế xoay 12 cái SP-207 Tấm ngăn 6 bộ Trạng thái: Chờ xác nhận",
+    "detect_seconds": 0.375,
+    "ocr_seconds": 0.775
+  },
+  {
+    "id": "T04",
+    "group": "04_tables_forms",
+    "expected": 1,
+    "detected": true,
+    "tokens": 7,
+    "missing": [],
+    "ocr_text": "BẢNG THÔNG SỐ THIẾT BỊ Thiết bị: Động cơ M-08 Phiên bản: V2.1 Thông số Giá trị Đơn vị Công suất 2,2 kW Điện áp 380 V Tốc độ 1.450 vòng/phút Nhiệt độ tối đa 85 Ɔ. Cấp bảo vệ: IP55",
+    "detect_seconds": 0.539,
+    "ocr_seconds": 0.922
+  },
+  {
+    "id": "D01",
+    "group": "05_diagrams_charts",
+    "expected": 1,
+    "detected": true,
+    "tokens": 6,
+    "missing": [],
+    "ocr_text": "QUY TRÌNH XỬ LÝ ĐƠN HÀNG Tiếp nhận Kiểm tra tồn Duyệt đơn Xuất kho Hoàn tất SLA: 24 giờ",
+    "detect_seconds": 0.635,
+    "ocr_seconds": 0.754
+  },
+  {
+    "id": "D02",
+    "group": "05_diagrams_charts",
+    "expected": 1,
+    "detected": true,
+    "tokens": 7,
+    "missing": [],
+    "ocr_text": "SẢN LƯỢNG THEO THÁNG Đơn vị: sản phẩm 150 140 120 100 80 50 0 T10 T11 T12",
+    "detect_seconds": 0.492,
+    "ocr_seconds": 0.633
+  },
+  {
+    "id": "D03",
+    "group": "05_diagrams_charts",
+    "expected": 1,
+    "detected": true,
+    "tokens": 7,
+    "missing": [],
+    "ocr_text": "CƠ CẤU TỔ CHỨC Giám đốc Phòng Kỹ thuật Phòng I  Kinh doanh Phòng I  Hành chính 8 nhân sự 12 nhân sự 5 nhân sự",
+    "detect_seconds": 0.533,
+    "ocr_seconds": 0.678
+  },
+  {
+    "id": "D04",
+    "group": "05_diagrams_charts",
+    "expected": 1,
+    "detected": true,
+    "tokens": 3,
+    "missing": [],
+    "ocr_text": "TỶ TRỌNG CHI PHÍ Vận chuyển: 35% Nhân công: 40% Vật tư: 25%",
+    "detect_seconds": 0.459,
+    "ocr_seconds": 0.489
+  },
+  {
+    "id": "p01_r01",
+    "group": "06_pdfs",
+    "expected": 1,
+    "detected": true,
+    "tokens": 4,
+    "missing": [],
+    "ocr_text": "BIÊN I BẢN KIỂM KÊ Số phiếu: KK-0041 Ngày: 24/12/2026 Số lượng: 73 thiết bị Tình trạng: { Đã kiểm tra",
+    "detect_seconds": 1.282,
+    "ocr_seconds": 1.098
+  },
+  {
+    "id": "p01_r02",
+    "group": "06_pdfs",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "DANH SÁCH KIỂM KÊ Lô: KK-A3 Kho: Đà Nẵng Mã hàng Thiết bị SL KK-01 Máy in 4 KK-02 Màn hình 12 Tổng: 16",
+    "detect_seconds": 1.021,
+    "ocr_seconds": 1.434
+  },
+  {
+    "id": "p02_r01",
+    "group": "06_pdfs",
+    "expected": 0,
+    "detected": false,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.398,
+    "ocr_seconds": 0.373
+  },
+  {
+    "id": "p03_r01",
+    "group": "06_pdfs",
+    "expected": 1,
+    "detected": true,
+    "tokens": 5,
+    "missing": [],
+    "ocr_text": "BÁO GIÁ MẪU Mã BG: BG-0781 Hiệu lực: 15/01/2027 Hạng mục SL Số tiền (đ) Ổ cắm 5 250.000 Ổn áp 1 1.950.000 Tổng: 2.200.000 đ",
+    "detect_seconds": 0.277,
+    "ocr_seconds": 0.453
+  },
+  {
+    "id": "p04_r01",
+    "group": "06_pdfs",
+    "expected": 0,
+    "detected": false,
+    "tokens": 0,
+    "missing": [],
+    "ocr_text": "",
+    "detect_seconds": 0.383,
+    "ocr_seconds": 0.371
+  },
+  {
+    "id": "p04_r02",
+    "group": "06_pdfs",
+    "expected": 1,
+    "detected": true,
+    "tokens": 3,
+    "missing": [],
+    "ocr_text": "NHÃN BẢO TRÌ ID: BT-0009 Ngày tới: 18/02/2027 Trạng t J thái: Đã duyệt",
+    "detect_seconds": 0.22,
+    "ocr_seconds": 0.309
+  }
+]
