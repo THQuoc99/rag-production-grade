@@ -46,7 +46,7 @@ class VlmBenchmarkBookkeepingTests(unittest.TestCase):
                 self.assertFalse(admission["admitted"])
                 self.assertEqual(admission["run_id"], f"chart-smoke-{run_id}")
 
-    def run_scoring_fixture(self, observed):
+    def run_scoring_fixture(self, observed, **settings):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             (output / "devices-stdout.txt").write_text(
@@ -70,6 +70,9 @@ class VlmBenchmarkBookkeepingTests(unittest.TestCase):
             def fake_run(_args, actual_label, timeout):
                 self.assertEqual(actual_label, label)
                 self.assertEqual(timeout, 120)
+                if settings.get("image_tokens") == 1024:
+                    self.assertEqual(_args[_args.index("--image-min-tokens") + 1], "1024")
+                    self.assertEqual(_args[_args.index("--image-max-tokens") + 1], "1024")
                 (output / (actual_label + "-stdout.txt")).write_text(
                     json.dumps(observed),
                     encoding="utf-8",
@@ -105,7 +108,7 @@ class VlmBenchmarkBookkeepingTests(unittest.TestCase):
                 patch.object(benchmark.time, "time_ns", return_value=12345),
             ):
                 try:
-                    benchmark.main()
+                    benchmark.main(**settings)
                     exit_code = 0
                 except SystemExit as error:
                     exit_code = error.code
@@ -133,6 +136,15 @@ class VlmBenchmarkBookkeepingTests(unittest.TestCase):
         self.assertTrue(report["title_exact"])
         self.assertTrue(report["unit_exact"])
         self.assertEqual(report["label"], "chart-smoke-12345")
+
+    def test_1024_budget_is_forwarded_to_both_image_flags(self):
+        code, report = self.run_scoring_fixture({
+            "title": "Sales by team", "unit": "Units",
+            "bars": [{"label": key, "value": value} for key, value in (("A", 40), ("B", 65), ("C", 25))],
+            "uncertainties": [],
+        }, image_tokens=1024)
+        self.assertEqual(code, 0)
+        self.assertEqual(report["admission"]["image_tokens"], 1024)
 
     def test_wrong_title_unit_or_uncertainty_does_not_pass_grounding(self):
         correct = {

@@ -95,7 +95,9 @@ def make_fixture():
     return target, schema_file, expected
 
 
-def main(*, no_host=False, projector_cpu=False):
+def main(*, no_host=False, projector_cpu=False, image_tokens=1024):
+    if image_tokens not in (256, 1024):
+        raise ValueError("unsupported diagnostic image token budget")
     for name, (size, checksum, _) in APPROVED.items():
         verify(ROOT / "models/vlm-q029" / name, size, checksum)
     headers = {}
@@ -202,9 +204,13 @@ def main(*, no_host=False, projector_cpu=False):
         args.append("--no-host")
     if projector_cpu:
         args[args.index("--mmproj-device") + 1] = "none"
+    if image_tokens == 1024:
+        args[args.index("--image-min-tokens") + 1] = "1024"
+        args[args.index("--image-max-tokens") + 1] = "1024"
     admission["selected_device"] = candidates[0]
     admission["no_host_buffer"] = no_host
     admission["projector_cpu"] = projector_cpu
+    admission["image_tokens"] = image_tokens
     admission_file.write_text(json.dumps(admission, indent=2) + "\n", encoding="utf-8")
     report = run(args, label, timeout=120)
     report.update(
@@ -260,5 +266,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-host-buffer", action="store_true")
     parser.add_argument("--projector-cpu", action="store_true")
+    parser.add_argument("--image-tokens", type=int, choices=(256, 1024), default=1024)
     options = parser.parse_args()
-    main(no_host=options.no_host_buffer, projector_cpu=options.projector_cpu)
+    main(no_host=options.no_host_buffer, projector_cpu=options.projector_cpu,
+         image_tokens=options.image_tokens)

@@ -1,5 +1,9 @@
 # Trạng thái để tiếp tục phiên sau
 
+**VLM1024token:** Runtime cảnh báo budget256token không phù hợp grounding; harness đổi mặc định min/max1024, vẫn cho256đối chứng. Người dùng đã đồng ý thử. Run1798400511391030100 Job3GiB/no-host bị kill2,812s khi host RAM~224MiB trước JSON, chưa so được độ chính xác. Không có model process sót. Unit harness kiểm flags/report4/4đạt; không suy ảnh token là nguyên nhân duy nhất hoặc đã sửa lỗiA10. Chi tiết trong T-014-runtime-budget.md.
+
+**Sau dọn RAM:** Docker/WSL/Zalo/Edge đã không chạy; đóng Settings thông thường, giữ VS Code. RAM trước VLM~1872MiB. Lượt3GiB/no-host `chart-smoke-1798400258462704300` chạy xong17,687s, peak job commit~2,62GiB, RAM trống thấp nhất~370MiB; có JSON nhưng A10 sai40, B65/C25đúng. Không kill do RAM, không model process sót; RAM sau~2103MiB. Có thể chạy mẫu nhỏ trong cấu hình này, chưa đạt numeric quality hoặc ổn định production.
+
 **Q-035 đã duyệt / VLM có output thật:** Người dùng cho phép thử và kill. Trần3GiB riêng invocation: lượt đầu kill khi host RAM còn163MiB; sau hồi phục, lượt no-host hoàn tất19,078s, peak job commit~2,62GiB/minimum physical~267MiB, JSON title/unit đúng nhưng A=10 sai đáp án40, B65/C25đúng. Benchmark exit1 đúng vì số sai/uncertainties. Không process model sót, không đưa output vào index. Không còn chặn quyền Q-035; chất lượng và tài nguyên chưa đủ nghiệm thu T-014. [Báo cáo](document-intelligence/T-014-runtime-budget.md).
 
 **Bàn giao chờ quyết định:** Mục tiêu toàn bộ chưa đạt. Đã rà không có tiến trình inference/kiểm thử đang chờ trong phiên; CI code e10872c đã xanh. Điểm chặn Q-035 lặp qua nhiều lượt: cần quyết định thử ngân sách mới hoặc môi trường/model được duyệt; không diễn giải continuation tự động thành đồng ý. T-012 có worktree riêng, T-015–018 còn phụ thuộc; Q-032 bộ thật/ngưỡng nghiệm thu vẫn mở, bộ PDF giả không thay thế quyền dữ liệu thật. Giữ phần chưa hoàn tất đúng trạng thái, dừng các lượt inference lặp cùng cấu hình.

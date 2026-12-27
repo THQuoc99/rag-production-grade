@@ -1,5 +1,11 @@
 # T-014 · Lượt thử model thật trong ngân sách hiện tại
 
+## Cấu hình ảnh 1024 token
+
+Log của lượt256token có cảnh báo runtime: Qwen-VL cần tối thiểu1024image tokens cho grounding, đề nghị tăng min khi độ chính xác có vấn đề. Đây là yếu tố cấu hình cần sửa, chưa chứng minh là nguyên nhân duy nhất của A10/sai40. Harness nay mặc định1024min/max và cho chọn256chỉ để đối chứng; model và các giới hạn khác giữ nguyên.
+
+Sau khi người dùng đồng ý thử: run `chart-smoke-1798400511391030100` dùng1024min/max, Job3GiB/no-host. Admission RAM1.802.297.344byte, nhưng dừng ở2,812s vì host physical234.385.408byte (~224MiB), trước khi có JSON; peak job commit1.295.675.392byte. Không có process model còn chạy. Chưa có kết quả1024token để so độ chính xác hoặc quy lỗi tài nguyên cho số token; lượt này dừng trong giai đoạn tải. Unit test kiểm cả hai flag nhận1024và ghi report, không dùng fake output làm chứng minh chất lượng model.
+
 ## Sau khi duyệt Q-035
 
 Người dùng cho phép chạy thử và kill nếu không được. Chỉ override trần Job cho lần gọi, không sửa mặc định2GiB hoặc parser1GiB.
