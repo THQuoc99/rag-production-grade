@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "HTTPS + real S3 immutable original; restricted worker waits for review",
+    "Restricted API approval + worker activation + approved search over PostgreSQL",
+    "RLS denies anonymous SQL inspection",
+    "15 role-restricted PostgreSQL HTTP/worker regressions"
+  ],
+  "passed": 4
+}

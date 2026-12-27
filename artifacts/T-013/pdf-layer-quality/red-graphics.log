@@ -1,0 +1,21 @@
+test_transfer_function_and_blend_array_fall_back_without_hashing_objects (tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) ... 
+  test_transfer_function_and_blend_array_fall_back_without_hashing_objects (tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) (risk='nondefault_transfer_function') ... ERROR
+
+======================================================================
+ERROR: test_transfer_function_and_blend_array_fall_back_without_hashing_objects (tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) (risk='nondefault_transfer_function')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 132, in test_transfer_function_and_blend_array_fall_back_without_hashing_objects
+    sources, page = inspect(document(b"/G0 gs", state=state))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 64, in inspect
+    sources = _pdf_sources(raw, allow_ocr=True, inspection=pages)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 355, in _pdf_sources
+    raise Problem(422, "invalid_pdf") from None
+app.core.errors.Problem: invalid_pdf
+
+----------------------------------------------------------------------
+Ran 1 test in 0.017s
+
+FAILED (errors=1)

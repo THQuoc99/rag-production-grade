@@ -1,0 +1,29 @@
+.venv\Scripts\python.exe : test_bounded_communication_roundtrips_child_output 
+(tests.unit.test_doc_converter.DocConverter.test_bounded_communication_roundtrips_child_output) ... ok
+At line:2 char:132
++ ... -files=all; .venv\Scripts\python.exe -m unittest tests.unit.test_doc_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_bounded_co..._output) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_container_command_has_no_network_mounts_or_published_ports 
+(tests.unit.test_doc_converter.DocConverter.test_container_command_has_no_network_mounts_or_published_ports) ... ok
+test_converter_output_limit_kills_child_before_unbounded_buffering 
+(tests.unit.test_doc_converter.DocConverter.test_converter_output_limit_kills_child_before_unbounded_buffering) ... ok
+test_converter_timeout_kills_child_and_reaps_process 
+(tests.unit.test_doc_converter.DocConverter.test_converter_timeout_kills_child_and_reaps_process) ... ok
+test_legacy_doc_extension_is_internal_only 
+(tests.unit.test_doc_converter.DocConverter.test_legacy_doc_extension_is_internal_only) ... ok
+test_parser_parent_cleans_named_container_after_lease_loss 
+(tests.unit.test_doc_converter.DocConverter.test_parser_parent_cleans_named_container_after_lease_loss) ... ok
+test_parser_records_conversion_provenance_and_original_format 
+(tests.unit.test_doc_converter.DocConverter.test_parser_records_conversion_provenance_and_original_format) ... ok
+test_rejects_invalid_input_before_runtime_lookup 
+(tests.unit.test_doc_converter.DocConverter.test_rejects_invalid_input_before_runtime_lookup) ... ok
+test_requires_a_pinned_image_before_running_docker 
+(tests.unit.test_doc_converter.DocConverter.test_requires_a_pinned_image_before_running_docker) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.615s
+
+OK

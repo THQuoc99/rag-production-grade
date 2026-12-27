@@ -1,0 +1,152 @@
+{
+  "reader": "documents-pdf-hybrid-v1",
+  "format": "pdf",
+  "provenance": {
+    "method": "native",
+    "engine": "pypdf",
+    "engine_version": "6.21.4",
+    "reader_version": "documents-pdf-hybrid-v1"
+  },
+  "sources": [
+    {
+      "source_id": "page_1",
+      "text": "NATIVE-777 retained text.\n",
+      "locator": {
+        "kind": "page",
+        "page": 1
+      },
+      "path": [],
+      "kind": "page",
+      "structure": null,
+      "provenance": {
+        "method": "native",
+        "engine": "pypdf",
+        "engine_version": "6.21.4",
+        "reader_version": "documents-pdf-hybrid-v1"
+      }
+    },
+    {
+      "source_id": "page-1-frame-1-region-1",
+      "text": "Invoice INV-125. Payment 48 hours.",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "width": 1224,
+        "height": 1584,
+        "coordinate_space": "pdf_render_pixels",
+        "alpha_background": "white",
+        "kind": "pdf_region",
+        "polygon": [
+          [
+            61.0,
+            622.0
+          ],
+          [
+            647.0,
+            625.0
+          ],
+          [
+            647.0,
+            667.0
+          ],
+          [
+            60.0,
+            664.0
+          ]
+        ],
+        "page": 1,
+        "pdf_transform": [
+          [
+            0.0,
+            792.0
+          ],
+          [
+            612.0,
+            792.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "engine_score": 0.99928,
+      "provenance": {
+        "method": "ocr",
+        "engine": "RapidOCR",
+        "engine_version": "3.10.1",
+        "reader_version": "documents-pdf-hybrid-v1",
+        "model_hashes": {
+          "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+          "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+          "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+        }
+      }
+    },
+    {
+      "source_id": "page-1-frame-1-region-2",
+      "text": "Tài liu doanh nghip 125 triu dng.",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "width": 1224,
+        "height": 1584,
+        "coordinate_space": "pdf_render_pixels",
+        "alpha_background": "white",
+        "kind": "pdf_region",
+        "polygon": [
+          [
+            58.0,
+            692.0
+          ],
+          [
+            662.0,
+            692.0
+          ],
+          [
+            662.0,
+            741.0
+          ],
+          [
+            58.0,
+            741.0
+          ]
+        ],
+        "page": 1,
+        "pdf_transform": [
+          [
+            0.0,
+            792.0
+          ],
+          [
+            612.0,
+            792.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "engine_score": 0.99767,
+      "provenance": {
+        "method": "ocr",
+        "engine": "RapidOCR",
+        "engine_version": "3.10.1",
+        "reader_version": "documents-pdf-hybrid-v1",
+        "model_hashes": {
+          "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+          "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+          "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+        }
+      }
+    }
+  ],
+  "routing": [
+    {
+      "page": 1,
+      "route": "native+ocr",
+      "masked_regions": 1
+    }
+  ]
+}

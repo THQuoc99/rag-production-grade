@@ -1,0 +1,9 @@
+{
+  "title": "Sales by team",
+  "unit": "Units",
+  "bars": {
+    "A": 40,
+    "B": 65,
+    "C": 25
+  }
+}

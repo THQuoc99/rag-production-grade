@@ -1,0 +1,53 @@
+.venv\Scripts\python.exe : test_lease_loss_during_quarantine_delete_stops_before_original 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original) 
+... Executing <Task pending name='Task-1' coro=<AssetLifecycle.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:54> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.343 seconds
+At line:2 char:1
++ .venv\Scripts\python.exe -m unittest tests.integration.test_asset_lif ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_lease_loss...k 0.343 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:242> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.500 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:242> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+FAIL
+
+======================================================================
+FAIL: test_lease_loss_during_quarantine_delete_stops_before_original 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 260, in 
+test_lease_loss_during_quarantine_delete_stops_before_original
+    self.assertIn((version['bucket'], version['object_key']), set(self.store.data))
+AssertionError: ('originals', 'test/b0ff1d47fcd4466094a4fae7e4b6e766/tenants/a7f3e846f51e47a393c79eef7f4da437/kb/shared
+/documents/doc_57c7429cb6b04c3da5763f6e5b301973/revisions/1/1798267588_a7cdb6b66fad488f8eea6601def13931.docx') not 
+found in {('originals', 'test/b0ff1d47fcd4466094a4fae7e4b6e766/tenants/a7f3e846f51e47a393c79eef7f4da437/kb/shared/docum
+ents/doc_57c7429cb6b04c3da5763f6e5b301973/revisions/2/1798267588_d851f9ed57384d3385e6b3f7379f6547.docx')}
+
+----------------------------------------------------------------------
+Ran 1 test in 1.221s
+
+FAILED (failures=1)

@@ -1,0 +1,24 @@
+{
+  "node_id": "TA_kwDOANXyoNoAKDgwYjEzMTcwZmJlMjlkMTllZTBhN2I4ZjU2Y2M0Y2I3ZmU4YmZjYjI",
+  "sha": "80b13170fbe29d19ee0a7b8f56cc4cb7fe8bfcb2",
+  "url": "https://api.github.com/repos/LibreOffice/core/git/tags/80b13170fbe29d19ee0a7b8f56cc4cb7fe8bfcb2",
+  "tagger": {
+    "name": "Christian Lohmaier",
+    "email": "lohmaier+LibreOffice@googlemail.com",
+    "date": "2026-11-09T22:45:40Z"
+  },
+  "object": {
+    "sha": "861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "type": "commit",
+    "url": "https://api.github.com/repos/LibreOffice/core/git/commits/861effc5289d539f15c4c18d1ba8579ffd78728b"
+  },
+  "tag": "libreoffice-26.8.3.1",
+  "message": "Tag libreoffice-26.8.3.1\n-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCAAdFiEEwoOeytlAj76VMcPp9DSh76/urqMFAmryTRQACgkQ9DSh76/u\nrqPTlw//Y3ZGcANBFUVPK0dxufXvSqvWQWPSQ/Zw98tu6Bs4S769KX5YcfzzaIK1\npzp8ltl38JWKmq8f1+3cwn8QsMK4hkx2kRV7YgGd8W16aDR5W2lHPU/y+q99cYMi\ncwu+aSoYSLs/0FzeDAe+M+8b88UVvzQzkndJikSEwgu5b+bBejHArFfd5teO4tTi\n+sfEZGpk1kZbm5xBcmQsNnZEla8ogLlGWtozeL+11zkQoUzeQl9HbZ9YBigoaV2h\nZDLzUDiGSoTccPpZJzLAOH3MECbsFpXtYOo0gGy6wr8EcxPU/Wk0az8EWWAatA3Q\nOeFPZBeVt4Zg7D1i371Uzy5ScWpVaf7+53lCY3MG/mNypAyt//ofJm5vaBefpvWJ\nAB/a1HiIZ1QvMIsk1HMozjajpxYIcwrP+Y6EXOmSivwBk3/gCajDyeaakxf+GOe1\nGlNoqUchklQD5pOXweZVgZU+YLZXfO500tIN+YIhW8Rq+FGC1WMRgfEpz90ltf/o\n8Ddvk9V1Vea4S7G3Bp+Daq9+xZcANbA0/ICv7z5Zyf7My3xurQf21Qn3kXZsaHS6\nmzyVSXYDFfjPz4n5SU5B+4KXzsIlt+godCEn1Q8RaybYkn+XUzeyjmek0pDU5iOe\nWP4umgYxaCF1SZPLZOC2UAjyYEhjiIvvBkHjGfhKGeDIvBn5JrE=\n=x8d5\n-----END PGP SIGNATURE-----\n",
+  "verification": {
+    "verified": false,
+    "reason": "unknown_key",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCAAdFiEEwoOeytlAj76VMcPp9DSh76/urqMFAmryTRQACgkQ9DSh76/u\nrqPTlw//Y3ZGcANBFUVPK0dxufXvSqvWQWPSQ/Zw98tu6Bs4S769KX5YcfzzaIK1\npzp8ltl38JWKmq8f1+3cwn8QsMK4hkx2kRV7YgGd8W16aDR5W2lHPU/y+q99cYMi\ncwu+aSoYSLs/0FzeDAe+M+8b88UVvzQzkndJikSEwgu5b+bBejHArFfd5teO4tTi\n+sfEZGpk1kZbm5xBcmQsNnZEla8ogLlGWtozeL+11zkQoUzeQl9HbZ9YBigoaV2h\nZDLzUDiGSoTccPpZJzLAOH3MECbsFpXtYOo0gGy6wr8EcxPU/Wk0az8EWWAatA3Q\nOeFPZBeVt4Zg7D1i371Uzy5ScWpVaf7+53lCY3MG/mNypAyt//ofJm5vaBefpvWJ\nAB/a1HiIZ1QvMIsk1HMozjajpxYIcwrP+Y6EXOmSivwBk3/gCajDyeaakxf+GOe1\nGlNoqUchklQD5pOXweZVgZU+YLZXfO500tIN+YIhW8Rq+FGC1WMRgfEpz90ltf/o\n8Ddvk9V1Vea4S7G3Bp+Daq9+xZcANbA0/ICv7z5Zyf7My3xurQf21Qn3kXZsaHS6\nmzyVSXYDFfjPz4n5SU5B+4KXzsIlt+godCEn1Q8RaybYkn+XUzeyjmek0pDU5iOe\nWP4umgYxaCF1SZPLZOC2UAjyYEhjiIvvBkHjGfhKGeDIvBn5JrE=\n=x8d5\n-----END PGP SIGNATURE-----\n",
+    "payload": "object 861effc5289d539f15c4c18d1ba8579ffd78728b\ntype commit\ntag libreoffice-26.8.3.1\ntagger Christian Lohmaier <lohmaier+LibreOffice@googlemail.com> 1794264340 +0100\n\nTag libreoffice-26.8.3.1\n",
+    "verified_at": null
+  }
+}

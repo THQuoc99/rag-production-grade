@@ -1,0 +1,57 @@
+﻿.venv\Scripts\python.exe : test_rejected_admissions_keep_each_run_evidence 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_rejected_admissions_keep_each_run_evidence) ... ok
+At line:2 char:22
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_vlm_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_rejected_a...vidence) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": true}
+test_scores_only_output_from_current_labeled_run 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_scores_only_output_from_current_labeled_run) ... ok
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": false, "unit_exact": true}
+test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTest
+s.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) ... 
+  test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTe
+sts.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='title') ... FAIL
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": false}
+  test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTe
+sts.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='unit') ... FAIL
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": true}
+  test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTe
+sts.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='uncertainties') ... FAIL
+
+======================================================================
+FAIL: test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepi
+ngTests.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='title')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_vlm_benchmark.py", line 158, in 
+test_wrong_title_unit_or_uncertainty_does_not_pass_grounding
+    self.assertEqual(exit_code, 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepi
+ngTests.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='unit')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_vlm_benchmark.py", line 158, in 
+test_wrong_title_unit_or_uncertainty_does_not_pass_grounding
+    self.assertEqual(exit_code, 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepi
+ngTests.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) (field='uncertainties')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_vlm_benchmark.py", line 158, in 
+test_wrong_title_unit_or_uncertainty_does_not_pass_grounding
+    self.assertEqual(exit_code, 1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.203s
+
+FAILED (failures=3)

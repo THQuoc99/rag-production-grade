@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 102.922,
+  "python": "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+  "image_id": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+  "synthetic_only": true,
+  "tests": 201,
+  "passed": 200,
+  "skipped": 1,
+  "unittest_seconds": 99.615
+}

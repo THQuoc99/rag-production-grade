@@ -1,0 +1,64 @@
+{
+  "kernel_guards": {
+    "uid": 65532,
+    "no_new_privs": 1,
+    "effective_caps": 0
+  },
+  "cases": [
+    {
+      "hidden": true,
+      "macro_mode": 0,
+      "auto_macro_ran": false,
+      "allow_macro_execution": false,
+      "library_present": true,
+      "loader_arguments": {
+        "UpdateDocMode": 0,
+        "Hidden": true,
+        "ReadOnly": true,
+        "MacroExecutionMode": 0
+      }
+    },
+    {
+      "hidden": true,
+      "macro_mode": 4,
+      "auto_macro_ran": false,
+      "allow_macro_execution": true,
+      "library_present": true,
+      "loader_arguments": {
+        "UpdateDocMode": 0,
+        "Hidden": true,
+        "ReadOnly": true,
+        "MacroExecutionMode": 4
+      }
+    },
+    {
+      "hidden": false,
+      "macro_mode": 0,
+      "auto_macro_ran": false,
+      "allow_macro_execution": false,
+      "library_present": true,
+      "loader_arguments": {
+        "UpdateDocMode": 0,
+        "ReadOnly": true,
+        "MacroExecutionMode": 0
+      }
+    },
+    {
+      "hidden": false,
+      "macro_mode": 4,
+      "auto_macro_ran": true,
+      "allow_macro_execution": true,
+      "library_present": true,
+      "loader_arguments": {
+        "UpdateDocMode": 0,
+        "ReadOnly": true,
+        "MacroExecutionMode": 4
+      }
+    }
+  ],
+  "source_sha256": "764984269b9dee0f4209037d6fc2953cbf1d12b85aea5e7e3111ebd03ef54c1d",
+  "doc_vba_execution_tested": false,
+  "fixture_script_sha256": "c2acb6e55928d62d067d2bd49688f99518f64251a0a9330e00e697ea54d6c382",
+  "synthetic_only": true,
+  "observation_only": true
+}

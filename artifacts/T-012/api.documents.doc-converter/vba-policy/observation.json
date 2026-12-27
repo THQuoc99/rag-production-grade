@@ -1,0 +1,46 @@
+{
+  "kernel_guards": {
+    "uid": 65532,
+    "no_new_privs": 1,
+    "effective_caps": 0
+  },
+  "cases": [
+    {
+      "hidden": true,
+      "mode": 0,
+      "auto_macro_ran": false,
+      "marker": null,
+      "allow_macro_execution": false,
+      "modules": {
+        "Project.Module1": "Rem Attribute VBA_ModuleType=VBAModule\nOption VBASupport 1\nSub AutoOpen()\nOpen \"/work/m.txt\" For Output As #1\nPrint #1, \"VBA_RAN\"\nClose #1\nEnd Sub\n\n",
+        "Project.ThisDocument": "Rem Attribute VBA_ModuleType=VBADocumentModule\nOption VBASupport 1\n\n"
+      }
+    },
+    {
+      "hidden": false,
+      "mode": 0,
+      "auto_macro_ran": false,
+      "marker": null,
+      "allow_macro_execution": false,
+      "modules": {
+        "Project.Module1": "Rem Attribute VBA_ModuleType=VBAModule\nOption VBASupport 1\nSub AutoOpen()\nOpen \"/work/m.txt\" For Output As #1\nPrint #1, \"VBA_RAN\"\nClose #1\nEnd Sub\n\n",
+        "Project.ThisDocument": "Rem Attribute VBA_ModuleType=VBADocumentModule\nOption VBASupport 1\n\n"
+      }
+    },
+    {
+      "hidden": false,
+      "mode": 4,
+      "auto_macro_ran": true,
+      "marker": "VBA_RAN",
+      "allow_macro_execution": true,
+      "modules": {
+        "Project.Module1": "Rem Attribute VBA_ModuleType=VBAModule\nOption VBASupport 1\nSub AutoOpen()\nOpen \"/work/m.txt\" For Output As #1\nPrint #1, \"VBA_RAN\"\nClose #1\nEnd Sub\n\n",
+        "Project.ThisDocument": "Rem Attribute VBA_ModuleType=VBADocumentModule\nOption VBASupport 1\n\n"
+      }
+    }
+  ],
+  "status": "PASS_DOC_VBA_SOURCE_IMPORT_ONLY",
+  "source_sha256": "2d2be057a8a9e9db1c89545bdd8e672f4cc9907f199597d3577ba412c1101fbe",
+  "runtime_sha256": "beed7ed75b3dc9f351f656e8eec7858aa56feb7d5e1f45e7f26f52d6e372a747",
+  "synthetic_only": true
+}

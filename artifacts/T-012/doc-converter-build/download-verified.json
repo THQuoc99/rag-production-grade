@@ -1,0 +1,1208 @@
+[
+  {
+    "package": "gcc-14-base",
+    "version": "14.2.0-19",
+    "sha256": "5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6",
+    "bytes": 49432
+  },
+  {
+    "package": "libc6",
+    "version": "2.41-12+deb13u6",
+    "sha256": "e9bb3497fa0def62266ef6300d07ce830ef52d52922352723417d3719ef87f0e",
+    "bytes": 2852508
+  },
+  {
+    "package": "libgcc-s1",
+    "version": "14.2.0-19",
+    "sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150",
+    "bytes": 72772
+  },
+  {
+    "package": "libbz2-1.0",
+    "version": "1.0.8-6",
+    "sha256": "cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310",
+    "bytes": 37912
+  },
+  {
+    "package": "liblzma5",
+    "version": "5.8.1-1+deb13u2",
+    "sha256": "b38acab30f295bf1066a6632e31cbd0a1980f2924b38040cda131d5dea5384ec",
+    "bytes": 309696
+  },
+  {
+    "package": "libmd0",
+    "version": "1.1.0-2+b1",
+    "sha256": "7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44",
+    "bytes": 36272
+  },
+  {
+    "package": "libpcre2-8-0",
+    "version": "10.46-1~deb13u3",
+    "sha256": "e226f661d918f04daf38cdbc4806b7ed7d6ef95c7eb0ade692fc350e31970040",
+    "bytes": 299148
+  },
+  {
+    "package": "libselinux1",
+    "version": "3.8.1-1",
+    "sha256": "68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5",
+    "bytes": 84680
+  },
+  {
+    "package": "libzstd1",
+    "version": "1.5.7+dfsg-1+deb13u1",
+    "sha256": "23a6f8a774d5dceda5f759b4ecdcdd652dfbefbf8271912e6a7ab0ee3250dc75",
+    "bytes": 304140
+  },
+  {
+    "package": "zlib1g",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "sha256": "8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb",
+    "bytes": 88720
+  },
+  {
+    "package": "libacl1",
+    "version": "2.3.2-2+b1",
+    "sha256": "08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d",
+    "bytes": 32860
+  },
+  {
+    "package": "tar",
+    "version": "1.35+dfsg-3.1",
+    "sha256": "214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de",
+    "bytes": 814968
+  },
+  {
+    "package": "dpkg",
+    "version": "1.22.22",
+    "sha256": "3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3",
+    "bytes": 1537216
+  },
+  {
+    "package": "libcrypt1",
+    "version": "1:4.4.38-1",
+    "sha256": "0ebc144d662e3197982d1bf3a7b8b35ca845e54c68811de0328b1f0d7c67585c",
+    "bytes": 90072
+  },
+  {
+    "package": "perl-base",
+    "version": "5.40.1-6+deb13u1",
+    "sha256": "b795464137a0f4d443fc9284f4b93e883fb83883cb533adf300ac660807a352a",
+    "bytes": 1666320
+  },
+  {
+    "package": "libdebconfclient0",
+    "version": "0.280",
+    "sha256": "25acadc8b394bc86d05df16e70975e523f8f839a7d8d6d5e22c1cafdcef741aa",
+    "bytes": 10632
+  },
+  {
+    "package": "base-passwd",
+    "version": "3.6.7",
+    "sha256": "cf31c6956ab5f65815d9d9ea1615c4f78ecd2893c31119658248a4756cee83e7",
+    "bytes": 53712
+  },
+  {
+    "package": "init-system-helpers",
+    "version": "1.69~deb13u1",
+    "sha256": "addf78073e1cbc5a5508937e11d2571055e29835e00ee8fab52a66775649378f",
+    "bytes": 39360
+  },
+  {
+    "package": "libaudit-common",
+    "version": "1:4.0.2-2+deb13u1",
+    "sha256": "b9d32e5ff04fd747aacb7d6b3ebbbbf734ddefb2f1695f0b1b2a4b5e51b1052e",
+    "bytes": 12812
+  },
+  {
+    "package": "libcap-ng0",
+    "version": "0.8.5-4+b1",
+    "sha256": "20a9e4b0619a3eb2566338223bed135dde5a601eaa2f8fdd5f20b94506addcac",
+    "bytes": 17584
+  },
+  {
+    "package": "libaudit1",
+    "version": "1:4.0.2-2+deb13u1",
+    "sha256": "3d1dd3f031a56f01b747e2acc0e14575212580e6fa63d800c44cb0a31f1edfd7",
+    "bytes": 57680
+  },
+  {
+    "package": "libdb5.3t64",
+    "version": "5.3.28+dfsg2-9",
+    "sha256": "18d02510ee78b67e4504ba050176797a200ff24214a7cd318082ab60ad7bf3fc",
+    "bytes": 703676
+  },
+  {
+    "package": "debconf",
+    "version": "1.5.91",
+    "sha256": "1ddc7e6c5925f748eefb7ca811d98e049f18c158bb21fbc7e122262ce6011e49",
+    "bytes": 121088
+  },
+  {
+    "package": "libpam0g",
+    "version": "1.7.0-5",
+    "sha256": "4f5bde27d8df2de6ea8990319b42d9974f56a3ba9907ce7296fd0f8964fc9fb1",
+    "bytes": 69880
+  },
+  {
+    "package": "libcap2",
+    "version": "1:2.75-10+deb13u1+b3",
+    "sha256": "89fc4d34fc7a28ad6f0fcd0c561ab253b9dedf6f77f5a000b47c276c8295bf67",
+    "bytes": 28988
+  },
+  {
+    "package": "libsystemd0",
+    "version": "257.13-1~deb13u1",
+    "sha256": "ab0d4127b5e46e6f8c015a1db15a62ba9ae274cdefa150083adf90ada0600ea1",
+    "bytes": 454648
+  },
+  {
+    "package": "libpam-modules-bin",
+    "version": "1.7.0-5",
+    "sha256": "cc72066d008444317738e8e931d6131b301466b4e2dd5ef5baa75fb1a45d61a7",
+    "bytes": 49116
+  },
+  {
+    "package": "libpam-modules",
+    "version": "1.7.0-5",
+    "sha256": "9679ade117f8775ac0471f48a92652ab8e8dcda4e2ff06de75158cded9cfd83c",
+    "bytes": 178696
+  },
+  {
+    "package": "libexpat1",
+    "version": "2.9.0-1~deb13u1",
+    "sha256": "feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832",
+    "bytes": 125744
+  },
+  {
+    "package": "openssl-provider-legacy",
+    "version": "3.5.10-1~deb13u1",
+    "sha256": "15c713d20c7a6793d71cd1fc701410d4dd263ca4dd993361387dce1d48bb0bda",
+    "bytes": 325656
+  },
+  {
+    "package": "libssl3t64",
+    "version": "3.5.10-1~deb13u1",
+    "sha256": "0637cf06d62cb22ef7b285b2e9b43a2ad6c27efcd6cc477e4b17115ded573031",
+    "bytes": 2472404
+  },
+  {
+    "package": "libpython3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "sha256": "a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49",
+    "bytes": 863168
+  },
+  {
+    "package": "python3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "sha256": "c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073",
+    "bytes": 2224552
+  },
+  {
+    "package": "python3-minimal",
+    "version": "3.13.5-1",
+    "sha256": "a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615",
+    "bytes": 27248
+  },
+  {
+    "package": "media-types",
+    "version": "13.0.0",
+    "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
+    "bytes": 29336
+  },
+  {
+    "package": "netbase",
+    "version": "6.5",
+    "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
+    "bytes": 12436
+  },
+  {
+    "package": "tzdata",
+    "version": "2026f-0+deb13u1",
+    "sha256": "2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11",
+    "bytes": 267528
+  },
+  {
+    "package": "libffi8",
+    "version": "3.4.8-2",
+    "sha256": "0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68",
+    "bytes": 24144
+  },
+  {
+    "package": "libtinfo6",
+    "version": "6.5+20250216-2",
+    "sha256": "8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10",
+    "bytes": 348380
+  },
+  {
+    "package": "libncursesw6",
+    "version": "6.5+20250216-2",
+    "sha256": "47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7",
+    "bytes": 135484
+  },
+  {
+    "package": "readline-common",
+    "version": "8.2-6",
+    "sha256": "f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9",
+    "bytes": 69360
+  },
+  {
+    "package": "libreadline8t64",
+    "version": "8.2-6",
+    "sha256": "eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967",
+    "bytes": 168832
+  },
+  {
+    "package": "libsqlite3-0",
+    "version": "3.46.1-7+deb13u2",
+    "sha256": "0a459adaffd901109f7811ab65f58e7a957b4907d05539cf3d1184efdcde0468",
+    "bytes": 914584
+  },
+  {
+    "package": "libuuid1",
+    "version": "2.41.5-0+deb13u1",
+    "sha256": "c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e",
+    "bytes": 37848
+  },
+  {
+    "package": "libpython3.13-stdlib",
+    "version": "3.13.5-2+deb13u5",
+    "sha256": "db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84",
+    "bytes": 1958624
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "sha256": "460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d",
+    "bytes": 757492
+  },
+  {
+    "package": "libpython3-stdlib",
+    "version": "3.13.5-1",
+    "sha256": "7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f",
+    "bytes": 10180
+  },
+  {
+    "package": "python3",
+    "version": "3.13.5-1",
+    "sha256": "c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0",
+    "bytes": 28244
+  },
+  {
+    "package": "login.defs",
+    "version": "1:4.17.5-0+deb13u1",
+    "sha256": "3fb067d6e9491eb88024ed12f2356394c1ae60e6da50291830ec9bccb28bd798",
+    "bytes": 186252
+  },
+  {
+    "package": "libattr1",
+    "version": "1:2.5.2-3",
+    "sha256": "606b5ee12ea2786be607a17f40c1fb5e65c76ceaff66665bdf8f8c6c1b71d1fb",
+    "bytes": 22876
+  },
+  {
+    "package": "libbsd0",
+    "version": "0.12.2-2",
+    "sha256": "e5a85986fa6bec3307ab1bc860736b478b331882bc45e17675a7bdf88eecb43a",
+    "bytes": 130968
+  },
+  {
+    "package": "libsemanage-common",
+    "version": "3.8.1-1",
+    "sha256": "65375d886749c236bd1da4d9990b7c2469d2fe66019a28e5614f6814376d3dcb",
+    "bytes": 7812
+  },
+  {
+    "package": "libsepol2",
+    "version": "3.8.1-1",
+    "sha256": "3595d2d3a6d24695e7953f4f00cdfe6974c9242d9a8dfee8998e77fbf7b2ba09",
+    "bytes": 295588
+  },
+  {
+    "package": "libsemanage2",
+    "version": "3.8.1-1",
+    "sha256": "f97da7505d17ad3bdd8fc56302256df7e158e5e0d8b02cb766654199cbc406a9",
+    "bytes": 95284
+  },
+  {
+    "package": "passwd",
+    "version": "1:4.17.5-0+deb13u1",
+    "sha256": "35deae8ce611c865bc9fc88120d9e4eaa93e001324a1db8403adfec280ce693b",
+    "bytes": 1227048
+  },
+  {
+    "package": "adduser",
+    "version": "3.152",
+    "sha256": "e50984d2e1ef6300e3fd51303839842189a077b10cb5cadff1923df10c61c493",
+    "bytes": 190932
+  },
+  {
+    "package": "libproc2-0",
+    "version": "2:4.0.4-9",
+    "sha256": "c9d61caab1b2ddfc3f17edb95be31b9809fcb2daf27d853dff615bc4ebd08b4b",
+    "bytes": 65596
+  },
+  {
+    "package": "procps",
+    "version": "2:4.0.4-9",
+    "sha256": "4db90bb6776772fc52585d6b1fbfc52ec2a85480e1b4363b743fbb2ffa2a5375",
+    "bytes": 882088
+  },
+  {
+    "package": "sensible-utils",
+    "version": "0.0.25",
+    "sha256": "873a9b73c3478cc3148cdbf5cc2084949a0a8e4fa16131d1cbc895d2f1f3470e",
+    "bytes": 24992
+  },
+  {
+    "package": "libtext-charwidth-perl",
+    "version": "0.04-11+b4",
+    "sha256": "3a1d44df306e0252e8a16df07eba457bc9f2ef736ee890a1c35ffdfd548eafa0",
+    "bytes": 9476
+  },
+  {
+    "package": "libtext-wrapi18n-perl",
+    "version": "0.06-10",
+    "sha256": "17f98c7c09af8ac3bdbfd5a5dad32f3f51c71b02cdfc411366f49092a395de85",
+    "bytes": 8808
+  },
+  {
+    "package": "ucf",
+    "version": "3.0052",
+    "sha256": "ab5a6d5a621ad07034ce29d0c2587e6e267ecd2975458b2c8a7d0ada77dcb95b",
+    "bytes": 43296
+  },
+  {
+    "package": "libgpg-error0",
+    "version": "1.51-4",
+    "sha256": "22b95570fd41c113ef6f5651563b4d748292844baab1278a46eb940c1dec2322",
+    "bytes": 82108
+  },
+  {
+    "package": "libassuan9",
+    "version": "3.0.2-2",
+    "sha256": "9d78ef8f016e7f24b5e20d1ce91939fe0f1f897e5f9059793201e930ded7eb8e",
+    "bytes": 61520
+  },
+  {
+    "package": "libgcrypt20",
+    "version": "1.11.0-7+deb13u1",
+    "sha256": "f0eb41f8cb40896e0822e9ab65611e8383c12b721c76c54764f744abb4a8c247",
+    "bytes": 843104
+  },
+  {
+    "package": "gpgconf",
+    "version": "2.4.7-21+deb13u1+b5",
+    "sha256": "14668f3f4847d2544bdff03c2ca8dbdd2fe0ad1bc7ded00941db291954c60f1b",
+    "bytes": 128880
+  },
+  {
+    "package": "libgmp10",
+    "version": "2:6.3.0+dfsg-3",
+    "sha256": "d0d0265eb01770f17afd0f7c8c0622f80479dcfbbe13653a0debeec61464e622",
+    "bytes": 560220
+  },
+  {
+    "package": "libnettle8t64",
+    "version": "3.10.1-1",
+    "sha256": "1b03d4a9cd9c8143ba50fe6396f36937e901a317d492d179f4596862c1731cfe",
+    "bytes": 305436
+  },
+  {
+    "package": "libhogweed6t64",
+    "version": "3.10.1-1",
+    "sha256": "b059ed155115ac09da295322de48ee1ed58ef5fa45edcc9e12ff0e94636ef25f",
+    "bytes": 335240
+  },
+  {
+    "package": "libunistring5",
+    "version": "1.3-2",
+    "sha256": "6dd3490bef06ea1096f32d10766b7e016cf579bfae8451d1b7df15ce05b8aa46",
+    "bytes": 476768
+  },
+  {
+    "package": "libidn2-0",
+    "version": "2.3.8-2",
+    "sha256": "90b039bcdc4578f8e1c4935adf8dbb525e36a164deefdbbb8c45bac347d48278",
+    "bytes": 109096
+  },
+  {
+    "package": "libp11-kit0",
+    "version": "0.25.5-3",
+    "sha256": "784bf2063e166c8bc851a32623b74ebd85c499043a9d57c5bbd64fa63447f45a",
+    "bytes": 425240
+  },
+  {
+    "package": "libtasn1-6",
+    "version": "4.20.0-2+deb13u1",
+    "sha256": "23fec6e06583ce2bad9b2c04c9b485e90440e259b1abf8677cd80d3ce60831ad",
+    "bytes": 50112
+  },
+  {
+    "package": "libgnutls30t64",
+    "version": "3.8.9-3+deb13u4",
+    "sha256": "18a8bdfd91c7e3bcb01719d55a2b56849c7160b34f1f52b1c4fdfdd41bf1352b",
+    "bytes": 1469024
+  },
+  {
+    "package": "libksba8",
+    "version": "1.6.7-2+b1",
+    "sha256": "45bc1bfaf41a5e1136b1c1f58c495a950888da33a617de24202f3568e45b9572",
+    "bytes": 136048
+  },
+  {
+    "package": "libsasl2-modules-db",
+    "version": "2.1.28+dfsg1-9",
+    "sha256": "a5c38659fbd62c33c6d9bfa2be43e75a572d1818531aad32dd74d0a58cc4bd19",
+    "bytes": 19768
+  },
+  {
+    "package": "libsasl2-2",
+    "version": "2.1.28+dfsg1-9",
+    "sha256": "66e49d7ae026811b49a0050f18b0325960a2625ffd1ff60d91b7844a815fa9d2",
+    "bytes": 57512
+  },
+  {
+    "package": "libldap2",
+    "version": "2.6.10+dfsg-1",
+    "sha256": "60069e4a550ca890113fa89d3001417781b18e146ec5d637d31e368dec9909bd",
+    "bytes": 193576
+  },
+  {
+    "package": "libnpth0t64",
+    "version": "1.8-3",
+    "sha256": "37d489976ef91ca0165a7789a7a7ac5923ee3cfadf316ac3e87582e15d0523d7",
+    "bytes": 23248
+  },
+  {
+    "package": "dirmngr",
+    "version": "2.4.7-21+deb13u1+b5",
+    "sha256": "385b4689f43678dbd097ada002ec19733179777ac2a6c0229ae292cae17f0833",
+    "bytes": 383892
+  },
+  {
+    "package": "libbrotli1",
+    "version": "1.1.0-2+deb13u1",
+    "sha256": "db46824c60fee46aff3cc0be3e5f736bc606cae669b1fb17516a41e8073251a9",
+    "bytes": 303640
+  },
+  {
+    "package": "libpng16-16t64",
+    "version": "1.6.48-1+deb13u6",
+    "sha256": "0f8034d1c2547760430c81e8d87e5d6acd533a3493c80cf76dbecd0343b6773c",
+    "bytes": 283368
+  },
+  {
+    "package": "libfreetype6",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "sha256": "b57a449c874f2cc126a48149daa27b8d1a8935fbf1609ccfe28ca1610d00ee29",
+    "bytes": 452256
+  },
+  {
+    "package": "fonts-liberation",
+    "version": "1:2.1.5-3",
+    "sha256": "3d5c47480067b9615f6bf9b0eda6eefcab9d837af609827015445e8e759b5b8c",
+    "bytes": 1475396
+  },
+  {
+    "package": "fontconfig-config",
+    "version": "2.15.0-2.3",
+    "sha256": "0475c00d02660c07a15085051818625331bb502e053242106aaaa1f2ddb41225",
+    "bytes": 318308
+  },
+  {
+    "package": "libfontconfig1",
+    "version": "2.15.0-2.3",
+    "sha256": "7ae91ec59857cc8e375eb2bdd371a4a69daea38f7787d06d474a847867d852b1",
+    "bytes": 391576
+  },
+  {
+    "package": "fontconfig",
+    "version": "2.15.0-2.3",
+    "sha256": "09794b188e042c90b4a89fcb5afeb276bc231b74ddf8a3efbbc7dfb6f0eac4cb",
+    "bytes": 463312
+  },
+  {
+    "package": "fonts-opensymbol",
+    "version": "4:102.12+LibO26.8.3.1-0+deb13u1",
+    "sha256": "62431ba54a49824c31627ca624827a91f08059e378f870f94350ae792085bb47",
+    "bytes": 136036
+  },
+  {
+    "package": "gnupg-l10n",
+    "version": "2.4.7-21+deb13u1",
+    "sha256": "65c0b5b06123f81f08cfa9b0be313cbc9cf6255c550d70eabd8b175ce8928a35",
+    "bytes": 748620
+  },
+  {
+    "package": "gpg",
+    "version": "2.4.7-21+deb13u1+b5",
+    "sha256": "3aeedf3d223e5e6aff08f03227af6ce308f4317472609f383350fd2ec20d33ae",
+    "bytes": 636212
+  },
+  {
+    "package": "pinentry-curses",
+    "version": "1.3.1-2",
+    "sha256": "aed82cd9cc92b8a37f1332f951737f549595a3126aa609e632f9205d95405efc",
+    "bytes": 86388
+  },
+  {
+    "package": "gpg-agent",
+    "version": "2.4.7-21+deb13u1+b5",
+    "sha256": "ebc440c05dd5c5ba35f0b0035d7653866ce26c47c826ffbb5a3440773f28da03",
+    "bytes": 271000
+  },
+  {
+    "package": "gpgsm",
+    "version": "2.4.7-21+deb13u1+b5",
+    "sha256": "092f4675a1810ca7b51a1d53595f9e0c3ab65210c15805749e91030769e2301b",
+    "bytes": 275832
+  },
+  {
+    "package": "gnupg",
+    "version": "2.4.7-21+deb13u1",
+    "sha256": "e68f0fd24a7a62f1112ae3e442564e134f21040492f11d1aefa7b18de93ebf6e",
+    "bytes": 417112
+  },
+  {
+    "package": "libstdc++6",
+    "version": "14.2.0-19",
+    "sha256": "ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0",
+    "bytes": 713628
+  },
+  {
+    "package": "libabsl20240722",
+    "version": "20240722.0-4",
+    "sha256": "78c6d7692890990a27cb1d5bbd95b7bfe47a4183ffafec5b30f689f9b58ec6f7",
+    "bytes": 491548
+  },
+  {
+    "package": "librevenge-0.0-0",
+    "version": "0.0.5-3+b2",
+    "sha256": "ffd9f02a7d86a68a9cedae8c789012b903bc724389f09790e3c2bf4102d46d35",
+    "bytes": 295176
+  },
+  {
+    "package": "libxml2",
+    "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+    "sha256": "e0c6b63ce4602a036a526f60fe5e6c1586710688058d98fc1001b9b3147b7efd",
+    "bytes": 699724
+  },
+  {
+    "package": "libabw-0.1-1",
+    "version": "0.1.3-1+b2",
+    "sha256": "97fc7fe0b773f24badadf000bbe297d1af08f03cda3e96f07599da8e0eecabc6",
+    "bytes": 123632
+  },
+  {
+    "package": "libargon2-1",
+    "version": "0~20190702+dfsg-4+b2",
+    "sha256": "a54a6640be69c29c1e43b14ee464484a6f20e33fe73200c02949cfeb03228547",
+    "bytes": 21432
+  },
+  {
+    "package": "libatomic1",
+    "version": "14.2.0-19",
+    "sha256": "212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05",
+    "bytes": 9308
+  },
+  {
+    "package": "libblkid1",
+    "version": "2.41.5-0+deb13u1",
+    "sha256": "81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f",
+    "bytes": 171612
+  },
+  {
+    "package": "libboost-iostreams1.83.0",
+    "version": "1.83.0-4.2",
+    "sha256": "65db6c6900a35c44a23e680aa9f5b93ce6fd51c6b18eb74f64cecbd824077386",
+    "bytes": 253636
+  },
+  {
+    "package": "libboost-thread1.83.0",
+    "version": "1.83.0-4.2",
+    "sha256": "00d3ec4fa47bb2bab1afa3ef5cd354e1afd47eacf08bb7db6c4092218008ebbb",
+    "bytes": 269544
+  },
+  {
+    "package": "libicu76",
+    "version": "76.1-4",
+    "sha256": "c1bf762996de9ecba9b9d871e4928a8090f023a3e9e7fa3240b3d90f892a01dc",
+    "bytes": 9722072
+  },
+  {
+    "package": "libboost-locale1.83.0",
+    "version": "1.83.0-4.2",
+    "sha256": "789910787b4effef1f6d54422bfbafa55f315d261528b8079def49d6ea53c931",
+    "bytes": 472572
+  },
+  {
+    "package": "libpixman-1-0",
+    "version": "0.44.0-3",
+    "sha256": "3862c87596f6b4b60fc916395fd69aa10af28a875a8e5c081a8cf30ddd120bd6",
+    "bytes": 247888
+  },
+  {
+    "package": "libxau6",
+    "version": "1:1.0.11-1",
+    "sha256": "689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f",
+    "bytes": 20392
+  },
+  {
+    "package": "libxdmcp6",
+    "version": "1:1.1.5-1",
+    "sha256": "0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b",
+    "bytes": 27756
+  },
+  {
+    "package": "libxcb1",
+    "version": "1.17.0-2+b1",
+    "sha256": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b",
+    "bytes": 144340
+  },
+  {
+    "package": "libx11-data",
+    "version": "2:1.8.12-1",
+    "sha256": "c54f87069888f80ba4da586da6147d74c7598ccdd8b90906dbc4271fa414c738",
+    "bytes": 343072
+  },
+  {
+    "package": "libx11-6",
+    "version": "2:1.8.12-1",
+    "sha256": "b5a3fd3bf8c8fd0364bfb9bea00dcba7fc301229bd02dded084632d31f5b0fb3",
+    "bytes": 815292
+  },
+  {
+    "package": "libxcb-render0",
+    "version": "1.17.0-2+b1",
+    "sha256": "7f6e36978e0f70a590fbad4042a692c70b50ca7cbcdc53fa7e9d9ab87933acc6",
+    "bytes": 115100
+  },
+  {
+    "package": "libxcb-shm0",
+    "version": "1.17.0-2+b1",
+    "sha256": "d1777a813f484e89f3dcaadd1d5f2b1a13e9313b6bf70eded16d8ce743208fef",
+    "bytes": 105284
+  },
+  {
+    "package": "libxext6",
+    "version": "2:1.3.4-1+b3",
+    "sha256": "fc618ec40465e5ce48622606299cb47833efc3fb235ba15543b81f850722f443",
+    "bytes": 50448
+  },
+  {
+    "package": "libxrender1",
+    "version": "1:0.9.12-1",
+    "sha256": "9d042dfd5e613be1e02e6ddd0c5c4adef19c5eb08f6db838c2eba672c496dca4",
+    "bytes": 27896
+  },
+  {
+    "package": "libcairo2",
+    "version": "1.18.4-1+b1",
+    "sha256": "01390b049661e4cc8bd39cef78b41c2587d4035619d3b00d6c7846f43d80bbba",
+    "bytes": 537556
+  },
+  {
+    "package": "libclucene-core1t64",
+    "version": "2.3.3.4+dfsg-1.2+b1",
+    "sha256": "b02d2e355eb528c5989673284b599d24470e735405ab88dea8b415f0deccbc81",
+    "bytes": 512272
+  },
+  {
+    "package": "libclucene-contribs1t64",
+    "version": "2.3.3.4+dfsg-1.2+b1",
+    "sha256": "7ec73a0d85db45c6d2933b65a363be19e3128de44c37cc9f0bc7c08c07d744a0",
+    "bytes": 84372
+  },
+  {
+    "package": "libkrb5support0",
+    "version": "1.21.3-5+deb13u2",
+    "sha256": "b4e2515f3d5ebda994498cee895d7ba3942ac9182570087acbd1638df2b8acf4",
+    "bytes": 33960
+  },
+  {
+    "package": "libcom-err2",
+    "version": "1.47.2-3+b12",
+    "sha256": "bd43e020b8fed399db3eebf098111f10fba4c436fff99ccad72cc7e27c9764ec",
+    "bytes": 25036
+  },
+  {
+    "package": "libk5crypto3",
+    "version": "1.21.3-5+deb13u2",
+    "sha256": "782e113c8186a413b422ff2bf989874f9a5496002fd6f0ca05bd136eaca4b8b3",
+    "bytes": 82028
+  },
+  {
+    "package": "libkeyutils1",
+    "version": "1.6.3-6",
+    "sha256": "0b11ad17be0300b63ad4eeb4c6450fed24d34b7b740f23e5363dcb29ee6d5eba",
+    "bytes": 9456
+  },
+  {
+    "package": "libkrb5-3",
+    "version": "1.21.3-5+deb13u2",
+    "sha256": "cf58784dc2160fbab7968edbfa8a789c7149b5c81ae2e8300286f98763c4d92d",
+    "bytes": 328056
+  },
+  {
+    "package": "libgssapi-krb5-2",
+    "version": "1.21.3-5+deb13u2",
+    "sha256": "92e4d11b61d702ae5bcb4293c9af69625ea1cd62aac0d87db9b0344217d749be",
+    "bytes": 139256
+  },
+  {
+    "package": "libnghttp2-14",
+    "version": "1.64.0-1.1+deb13u2",
+    "sha256": "a5c10b427f9dc625754a9f323b07f2a76932a10161888e6e040c8f9448c13f05",
+    "bytes": 75412
+  },
+  {
+    "package": "libnghttp3-9",
+    "version": "1.8.0-1",
+    "sha256": "388e4c33b72829cbf0d098afdc8539fa5ba7458eddb077f5538fdb4d5538716b",
+    "bytes": 67656
+  },
+  {
+    "package": "libpsl5t64",
+    "version": "0.21.2-1.1+b1",
+    "sha256": "59d42bb1f9ebc0d1776fe616efb08a7a8568b05982e00f70b03c63863db768ab",
+    "bytes": 57188
+  },
+  {
+    "package": "librtmp1",
+    "version": "2.4+20151223.gitfa8646d.1-2+b5",
+    "sha256": "93baa2004cbe6c8721b9e81beed078612540aef120970b4751305c51c6697368",
+    "bytes": 58840
+  },
+  {
+    "package": "libssh2-1t64",
+    "version": "1.11.1-1+deb13u2",
+    "sha256": "dbb1024c192d4d292b7cfa902b96076cfe81b56a5eed4fb28da36e8bf543e49a",
+    "bytes": 245240
+  },
+  {
+    "package": "libcurl4t64",
+    "version": "8.14.1-2+deb13u7",
+    "sha256": "4f89bd3e7a33bbd8f7422817a8a8e2233c9e194fda9c331e33bf98705f525bfc",
+    "bytes": 391640
+  },
+  {
+    "package": "libcmis-0.6-6t64",
+    "version": "0.6.2-2.1+b1",
+    "sha256": "650ee757c434ff21f6037a1d6ddfaae39e2b1bc548bf53128c0bd8df4a6ad0ee",
+    "bytes": 442248
+  },
+  {
+    "package": "libngtcp2-16",
+    "version": "1.11.0-1+deb13u1",
+    "sha256": "627eec81ebbd48c4e6091f5cd9dc5070b792b7075000eed60ab08c7daa961caf",
+    "bytes": 131904
+  },
+  {
+    "package": "libngtcp2-crypto-gnutls8",
+    "version": "1.11.0-1+deb13u1",
+    "sha256": "2a7f109c0c4db6a800e4661c5e5e34e1f1f83c8162482276183d1ada9da7c96c",
+    "bytes": 29524
+  },
+  {
+    "package": "libcurl3t64-gnutls",
+    "version": "8.14.1-2+deb13u7",
+    "sha256": "9475c591b338b81859ee6d06bf2a9fbb01b52f184c235afa7f6e7f1652136e55",
+    "bytes": 384636
+  },
+  {
+    "package": "libmount1",
+    "version": "2.41.5-0+deb13u1",
+    "sha256": "6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05",
+    "bytes": 210408
+  },
+  {
+    "package": "libglib2.0-0t64",
+    "version": "2.84.4-3~deb13u5",
+    "sha256": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2",
+    "bytes": 1521120
+  },
+  {
+    "package": "libdconf1",
+    "version": "0.40.0-5",
+    "sha256": "6e7f670e1cf493ae8f60dea52f5a4aef56605d5b06d921113d7c2a2800ff5af1",
+    "bytes": 41796
+  },
+  {
+    "package": "libdeflate0",
+    "version": "1.23-2",
+    "sha256": "5fe37fb79d53f5c91da6ba3ac4c1a8453e1f2b1ff0e0ea45189c5338bbfdbf82",
+    "bytes": 47344
+  },
+  {
+    "package": "liblangtag-common",
+    "version": "0.6.7-1",
+    "sha256": "8ed9f3b81754d8ebef0ef828e577ee2593f5d867710f1173f48f70beb8428061",
+    "bytes": 190556
+  },
+  {
+    "package": "liblangtag1",
+    "version": "0.6.7-1+b2",
+    "sha256": "b39985380d5921b3231e166b1101361f24656a63104065fedc590db77c8a2259",
+    "bytes": 51168
+  },
+  {
+    "package": "libe-book-0.1-1",
+    "version": "0.1.3-2+b4",
+    "sha256": "f97e6c597ed7ff0991e7595fcda330f6a9ecabdc453c287fa616d058502c21b1",
+    "bytes": 205264
+  },
+  {
+    "package": "libeot0",
+    "version": "0.01-5+deb13u1",
+    "sha256": "889ffc62dbbf56cf455f2b223178c9a37defb821ade2d9f5ac3a1e7ae5463253",
+    "bytes": 27132
+  },
+  {
+    "package": "libepubgen-0.1-1",
+    "version": "0.1.1-1+b2",
+    "sha256": "30b36b265dcd1d12ba82cc1bcabbfe608111ff51fc8f977d415f43fc3e2fef6b",
+    "bytes": 156140
+  },
+  {
+    "package": "libetonyek-0.1-1",
+    "version": "0.1.12-1",
+    "sha256": "335c1b980ce133ff7727f6947ce8ce54e73ff18976d0fbba6596909b3056204e",
+    "bytes": 840380
+  },
+  {
+    "package": "libexttextcat-data",
+    "version": "3.4.7-1",
+    "sha256": "da52fe38e350c55ca35e90eaecb8a43bc91c19c40d1dd6bb01c126027163a912",
+    "bytes": 175944
+  },
+  {
+    "package": "libexttextcat-2.0-0",
+    "version": "3.4.7-1+b1",
+    "sha256": "6169774f5de01272c23dcd6980e72da33021c27fe8e4b01b53fb92eadcb3f0bc",
+    "bytes": 14260
+  },
+  {
+    "package": "libgpgme11t64",
+    "version": "1.24.2-3+deb13u1",
+    "sha256": "a3d10819eb2210a377676976544c605a16723461ce5613489ee2d2128e3ed853",
+    "bytes": 345644
+  },
+  {
+    "package": "libgpgmepp6t64",
+    "version": "1.24.2-3+deb13u1",
+    "sha256": "c7ca6dae0f926a6d8424550b5924629ffc52b4a99c17964ba02464702ff4274a",
+    "bytes": 340920
+  },
+  {
+    "package": "libgraphite2-3",
+    "version": "1.3.14-2+deb13u1",
+    "sha256": "1769ba3ed3c1fc75b7fbe02678e32aa24391205813eceef4e1e3500015d12ee3",
+    "bytes": 75172
+  },
+  {
+    "package": "libharfbuzz0b",
+    "version": "10.2.0-1+deb13u1",
+    "sha256": "932165b933e5eb633293afe984a983ebe89cb27c923ce7208626f1da6c0c7941",
+    "bytes": 478952
+  },
+  {
+    "package": "libharfbuzz-icu0",
+    "version": "10.2.0-1+deb13u1",
+    "sha256": "0b45d951629e98673c0da73b2bcd0886a467d833bb3b7499892a168f247165d2",
+    "bytes": 15452
+  },
+  {
+    "package": "libharfbuzz-subset0",
+    "version": "10.2.0-1+deb13u1",
+    "sha256": "2d0de8588408af221927b372c3c8d439d638a0a8abb549660ed5813ab529e6bc",
+    "bytes": 559548
+  },
+  {
+    "package": "libhunspell-1.7-0",
+    "version": "1.7.2+really1.7.2-10+b4",
+    "sha256": "a9427e5220e71f8c04c6c0f87826c6fef98e2bab6994a87d6d82e8a120790ecf",
+    "bytes": 236980
+  },
+  {
+    "package": "libhyphen0",
+    "version": "2.8.8-7+b2",
+    "sha256": "fa9dca7b8cf1381fd52800c44a385c5725a78a88bd705f7c39b1046a5293435e",
+    "bytes": 30664
+  },
+  {
+    "package": "libjbig0",
+    "version": "2.1-6.1+b2",
+    "sha256": "95cbc44561651e1b3385454df08e8f2efe84498f6963a85259be2cc2fe798709",
+    "bytes": 32116
+  },
+  {
+    "package": "libjpeg62-turbo",
+    "version": "1:2.1.5-4",
+    "sha256": "5504299ad0e3c0a9ca9f962a68a650a040db52f9f416a109e74df48d55601d3f",
+    "bytes": 168152
+  },
+  {
+    "package": "liblcms2-2",
+    "version": "2.16-2+deb13u2",
+    "sha256": "32e53c2002ccea8c60c02779bea0ba49ac132fef702988a30d64af79b6617806",
+    "bytes": 160264
+  },
+  {
+    "package": "liblerc4",
+    "version": "4.0.0+ds-5",
+    "sha256": "2e0c13c0ddbde12968c2c713c2e0474a5b78e90d5216031256a725e8c76aa31c",
+    "bytes": 182976
+  },
+  {
+    "package": "libltdl7",
+    "version": "2.5.4-4",
+    "sha256": "ab38167fc5aba8d133309fa98ca0a8b4e8b3c31588214ea70803a2bf3c6aa5ba",
+    "bytes": 415648
+  },
+  {
+    "package": "libmd4c0",
+    "version": "0.5.2-2+b1",
+    "sha256": "0bd88d7ce2bda0626836267c02beb1ddf89e99eae26bd5c717ce5601faa075a9",
+    "bytes": 48968
+  },
+  {
+    "package": "libmhash2",
+    "version": "0.9.9.9-10",
+    "sha256": "dee230ca116f5bf8728988f66a0d1e55571fd61baedc40bca32ca2ce65a7b8f0",
+    "bytes": 92436
+  },
+  {
+    "package": "libmwaw-0.3-3",
+    "version": "0.3.22-1+b2",
+    "sha256": "c9dd28b15703d4bda59ff634922cdfaecfea046b222e0c0ef57470d244f40fbe",
+    "bytes": 2839816
+  },
+  {
+    "package": "libmythes-1.2-0",
+    "version": "2:1.2.5-1+b2",
+    "sha256": "0bb8a93fac6f42aa8a2c0970d80bce5a36766912b2117f50c94e116568ebe7e7",
+    "bytes": 10824
+  },
+  {
+    "package": "libnspr4",
+    "version": "2:4.36-1",
+    "sha256": "87fc2039ee89cff2b8010fa9535706b1def40031acfc52bf12197dcb3cb7b064",
+    "bytes": 109800
+  },
+  {
+    "package": "libnss3",
+    "version": "2:3.110-1+deb13u5",
+    "sha256": "7059839165c39e734ff59c712fde83ef5ea01328872819dfbabd1c08e75f3116",
+    "bytes": 1392784
+  },
+  {
+    "package": "libnumbertext-data",
+    "version": "1.0.11-4",
+    "sha256": "3d11ce427e22a8f7e9272f917f68c0413a0e5e4c66a7fa530e257069fcb4c5e1",
+    "bytes": 70424
+  },
+  {
+    "package": "libnumbertext-1.0-0",
+    "version": "1.0.11-4+b2",
+    "sha256": "7c55b355af32e5211d4b4cf1bd2ad00e342980cd816aeee15b153062d3e8b434",
+    "bytes": 109064
+  },
+  {
+    "package": "libodfgen-0.1-1",
+    "version": "0.1.8-2+b2",
+    "sha256": "37b734370aff96ef61f8b654ef73c6ec3a34034aa1972dae419053189ed58397",
+    "bytes": 312584
+  },
+  {
+    "package": "libopenjp2-7",
+    "version": "2.5.3-2.1~deb13u2",
+    "sha256": "7ddf6360e8845853ba3c9cfaefc2ad6b92b2627eb8564a257f5f2a4c857f8748",
+    "bytes": 204616
+  },
+  {
+    "package": "libsharpyuv0",
+    "version": "1.5.0-0.1",
+    "sha256": "51934833d909588f7761fd84362114e90d8d2d38af57edf5df5c4a705e037547",
+    "bytes": 115612
+  },
+  {
+    "package": "libwebp7",
+    "version": "1.5.0-0.1",
+    "sha256": "c749744b04abdd1426b0c7718e516362c03a557c5151662092d6d4f2cef6e7c1",
+    "bytes": 317856
+  },
+  {
+    "package": "libtiff6",
+    "version": "4.7.0-3+deb13u3",
+    "sha256": "6bb2038f36817ae1ee6d33df03917b21835dcc2e0f3e3e80a71390e83c171173",
+    "bytes": 345492
+  },
+  {
+    "package": "libpoppler147",
+    "version": "25.03.0-5+deb13u4",
+    "sha256": "2466115f6d92266415f53c5fb88348d980710880bae888d96d6e3cc3a0a1ed3b",
+    "bytes": 2036064
+  },
+  {
+    "package": "libpython3.13",
+    "version": "3.13.5-2+deb13u5",
+    "sha256": "aa4cdb7e15f5f445ab268160d428518a4daf2a086ee3e6ea30f6082785236dea",
+    "bytes": 2159760
+  },
+  {
+    "package": "libxslt1.1",
+    "version": "1.1.35-1.2+deb13u3",
+    "sha256": "c8e5a745ca3afaa079b01e0c00d80a241101d1ab840407fcd4bb423de3326160",
+    "bytes": 233128
+  },
+  {
+    "package": "libyajl2",
+    "version": "2.1.0-5+b2",
+    "sha256": "98497e30d6672298111b74e59890b3232b947abe4ecf04e39f480413b755e4f5",
+    "bytes": 23340
+  },
+  {
+    "package": "libraptor2-0",
+    "version": "2.0.16-6",
+    "sha256": "793ba88f9bf9e2a7e16d980a06865e686fbceafaabbeb322e83c5fa4049dc087",
+    "bytes": 176844
+  },
+  {
+    "package": "librasqal3t64",
+    "version": "0.9.33-2.1+b2",
+    "sha256": "9d3b3ea9901d57d50dcd9c0335bba3f0ae95bfba11cb2a5331f1c9b40591ea9f",
+    "bytes": 190772
+  },
+  {
+    "package": "librdf0t64",
+    "version": "1.0.17-4+b1",
+    "sha256": "d41105f9fed3fea6a0edb6d13dddb9f6fb3fdd611fb38ab23227ccf482596cd7",
+    "bytes": 106632
+  },
+  {
+    "package": "libreoffice-style-colibre",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "44698fe5fce9d4e9875006934b7780002a5deb670415b068168708afb7a02cc0",
+    "bytes": 7371736
+  },
+  {
+    "package": "libreoffice-uiconfig-common",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "423432753d9de227faac37e366406fa15ef0df2116b6e676c41da7b2c8ee5c9b",
+    "bytes": 397976
+  },
+  {
+    "package": "libuno-sal3t64",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "cf8b6ddebdc71ede0886f049009b97e61977a7cb1c9342bbd1b72802dd310be6",
+    "bytes": 219592
+  },
+  {
+    "package": "libuno-salhelpergcc3-3t64",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "d7cbfb5a1c37c1d45837d0a8f126d2977812c7817be5de9f73432b78630279b4",
+    "bytes": 62748
+  },
+  {
+    "package": "libuno-cppu3t64",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "dbb0c315686a75e04b701bedd855844dad96fbb590580f8e5480cb8dc08907d5",
+    "bytes": 127188
+  },
+  {
+    "package": "uno-libs-private",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "c06d9d5cdb91c91bafddf6e90d2a9d016ff7e1e452b7040664eb05250f8bb6b2",
+    "bytes": 247056
+  },
+  {
+    "package": "libuno-cppuhelpergcc3-3t64",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "e4ae12a7f8e3cf7ceffed18b88048879cc1387efddf553216d52c6d226b4b400",
+    "bytes": 327060
+  },
+  {
+    "package": "libuno-purpenvhelpergcc3-3t64",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "27b5dedcc01ca457653acff8ce92b4962954e5b62f7c217e4313690af7e370ac",
+    "bytes": 59392
+  },
+  {
+    "package": "ure",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "efe1aee8d189d473dd74fb1afdc0dad1fc832efa325f112fe95d1fcc6a5a6fca",
+    "bytes": 1267212
+  },
+  {
+    "package": "libreoffice-common",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "395562d4d523a6f812ebfbb133e1cf22bd54653146e7c0482c02b1ebf6efd98b",
+    "bytes": 21652268
+  },
+  {
+    "package": "libxmlsec1t64",
+    "version": "1.2.41-1+b1",
+    "sha256": "bb5fdbea42a51b86b9105dff2d3ee656ee59cbb6d09f411c0b064659e429db21",
+    "bytes": 154912
+  },
+  {
+    "package": "libxmlsec1t64-nss",
+    "version": "1.2.41-1+b1",
+    "sha256": "17f936486ac308ae649fcb07f50594c426cd05e04998c12d057976c9ace41a6a",
+    "bytes": 65980
+  },
+  {
+    "package": "libzxcvbn0",
+    "version": "2.5+dfsg-2+b2",
+    "sha256": "7b7cfa06f02436b628e8c8a561d6bcf33debeaf25ff30bf48e761600e475282d",
+    "bytes": 859604
+  },
+  {
+    "package": "libreoffice-core-nogui",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "20199bfff0b24f1e47c4fb17395e9295b7b3772e766cc94e8da9b690b50711f8",
+    "bytes": 30550828
+  },
+  {
+    "package": "libreoffice-base-core",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "6a8e2c79d433f082961c24cab76193748a5d950241908f3bcbe5ad9c2a1c6d1b",
+    "bytes": 808640
+  },
+  {
+    "package": "libstaroffice-0.0-0",
+    "version": "0.0.7-1+b2",
+    "sha256": "22f3ec03f1143ba33fe35d5580e1074760b831d3e8edd2589df23f5f8327df16",
+    "bytes": 735280
+  },
+  {
+    "package": "libwpd-0.10-10",
+    "version": "0.10.3-2+b2",
+    "sha256": "a657efb4aa21da98bec42979755609bec01b4f896280488e76d07706c71e32b0",
+    "bytes": 262988
+  },
+  {
+    "package": "libwpg-0.3-3",
+    "version": "0.3.4-3+b2",
+    "sha256": "1cf2ef9b79563b1d13dc31e81aee09b81e180767f53868223fb42a446504d909",
+    "bytes": 81328
+  },
+  {
+    "package": "libwps-0.4-4",
+    "version": "0.4.14-2+b2",
+    "sha256": "9e5bdd4e0be21ddf35ffc50e7ba3924cbe2119f4fd8b0969a1cb23a09da7bb67",
+    "bytes": 912788
+  },
+  {
+    "package": "libreoffice-writer-nogui",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "f9e8758d50de0764adb0d0aa8624a56165d776aa3303f09e4e84b3cf4042e8f8",
+    "bytes": 9362148
+  },
+  {
+    "package": "python3-uno",
+    "version": "4:26.8.3.1-0+deb13u1",
+    "sha256": "0103bc61f3a773c8b79f87b2b003f198eb0475e6f9b9208da7550f7c82f3d037",
+    "bytes": 183104
+  }
+]

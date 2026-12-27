@@ -1,0 +1,113 @@
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_repo"], "exit_code": 0}
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "check"], "exit_code": 0}
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 12 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "intake"], "exit_code": 0}
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 2 câu đang mở
+Q-026 P0 · Cho phép cài nhóm OCR local đã khóa và tải đúng3model theo ADR-008?
+  Đề xuất · RapidOCR/ONNX CPU/PDFium +19wheel hash; giữ VRAM cho VLM, decode giới hạn và tránh callpath Pillow advisory.
+  Phương án khác · Chờ Pillow sửa advisory hoặc thẩm định Tesseract riêng; chậm phần ảnh/OCR, native vẫn tiếp tục.
+  Tác động · Không cài/kích hoạt trước duyệt; không hỏi lại Q-025 local.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "status"], "exit_code": 0}
+Playbook 1.2 · Kit 1.6.0 · GĐ kiểm tra 0 · 12 luồng
+Nhóm chưa nối: typecheck, format, lint, imports, deadcode, test, vulnerability, license, e2e
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 2 câu đang mở
+Q-026 P0 · Cho phép cài nhóm OCR local đã khóa và tải đúng3model theo ADR-008?
+  Đề xuất · RapidOCR/ONNX CPU/PDFium +19wheel hash; giữ VRAM cho VLM, decode giới hạn và tránh callpath Pillow advisory.
+  Phương án khác · Chờ Pillow sửa advisory hoặc thẩm định Tesseract riêng; chậm phần ảnh/OCR, native vẫn tiếp tục.
+  Tác động · Không cài/kích hoạt trước duyệt; không hỏi lại Q-025 local.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+# Trạng thái để tiếp tục phiên sau
+
+| Trường | Giá trị hiện tại |
+|---|---|
+| Giai đoạn | Q-024 toàn Master active; T-010/T-011 hoàn tất kỹ thuật; tiếp T-012 DOC/DOCX theo Q-028 |
+| SPEC đang dùng | [SPEC đối chiếu0.13](spec.md), [Master](document-intelligence/MASTER_SPEC.md), [Remaining plan](document-intelligence/REMAINING_PLAN.md) |
+| Câu chờ trả lời | Q-026 OCR local và Q-027 Office XSLT optional đang chờ duyệt. Q-028 đã chốt nhóm LibreOffice/UNO chỉ dữ liệu giả; Q-021–Q-025 đã chốt, không hỏi lại local/quyền code |
+| [Kế hoạch](roadmap.md) và [backlog](backlog.md) | 18task; T-001–005/008–011 hoàn tất, T-006/T-007 chờ duyệt riêng, T-012 đang làm; T-013–018 còn thiếu |
+| Phạm vi đã duyệt và nguồn xác nhận | Q-001 API1; Q-016/017 vai trò/không gian; Q-021/022 skillUI+3parserdeps; Q-023 nghiệm thuT009; Q-024 triển khai toàn Master còn lại; Q-025 localruntime tối ưu |
+| Task hiện tại | [T-012](tasks/T-012.md) · DOCX reader v6/OMML v2 có section refs kế thừa và cờ cấu hình variant, scoped nested-table annotations và giới hạn OMML; DOC giả đã chạy qua converter sandbox → parser child → worker → review capture, kiểm original/derived bytes/hash/source route trên restricted PostgreSQL/S3/HTTPS; MinIO recreate giữ byte và ca tải bị từ chối đạt. Timeout và DOC mật khẩu đều từ chối an toàn, container được dọn. API upload .doc vẫn 415. Full suite 198 test (197 đạt, 1 bỏ qua); purge đủ original/derived mọi revision, retry giữ manifest và sweep orphan DOC đã kiểm; T-012/Master còn PARTIAL vì ảnh, fidelity rộng và executor boundary  Thêm linked DOC local có positive control NO_UPDATE và parser child/entrypoint thật đạt; macro auto-trigger chưa chứng minh. |
+| Nhánh hoặc bản mã | Không có Git trong thư mục làm việc. [SHA 5 nguồn lifecycle/entrypoint](../artifacts/T-012/api.documents.docx/asset-lifecycle-pg-s3/source-current.json) chỉ ghi fingerprint checkpoint; không có Git diff/baseline hoặc danh sách untracked để đối chiếu |
+| Skill trong repo | Đã cài frontend-ui-engineering theo Q-021, audit 20/20; áp dụng cho UI T-009. [Review](../artifacts/skill-review/20261225/review.md) |
+| Người phụ trách | Chưa gán người review độc lập |
+| Việc tiếp theo | P23 tiếp T-012: fixture DOC/VBA có auto-trigger positive control và các ca fidelity còn thiếu; local INCLUDETEXT đã kiểm, HTTP/DDE/image chưa. Không dùng native Basic probe chưa kích hoạt để kết luận suppression. Q-026/Q-027 đang chờ, không hỏi lại; embedded images cần T-013 và public DOC cần executor T-017. |
+| Trở ngại | Q-026/Q-027 còn chờ quyết định. RAM/GPU snapshot 26/12 là trước lần này; chưa đo lại. Docker Desktop đã được khởi động theo quyền Q-028, image pin còn local; converter container dọn sau test. Docker daemon vẫn là ranh giới mạnh, cần executor T-017 trước khi bật DOC. Dataset, ngưỡng, production và review độc lập chưa có |
+| SHA kiểm gần nhất và loại review | 26/12 .venv full suite 198 test, 197 đạt/1 skip Documents PostgreSQL DSN, 70.902 giây; log [full-suite-asset-lifecycle-20261226.log](../artifacts/T-012/api.documents.docx/full-suite-asset-lifecycle-20261226.log) gồm DOC giả worker/review, timeout/password, phantom và section inheritance/settings tới search/citation. Harness ASGI ghi 10 response giả. Lượt mới HTTPS/PG/S3 đạt 13 nhóm, gồm 9 ca trực tiếp và 29 test PG/0 skip; có purge/retry nhiều revision và orphan DOC; chưa Word rendering. Canonical JSON Schema được export và đối chiếu runtime. Converter harness: DOC 10.240 → DOCX 5.401 byte, 0,946 giây trong container lần cuối; sample trước 1,871 giây, host 3,094 giây, peak trước 95.866.880 byte (~91,4 MiB); không SLO. Ruff/Black đạt các file Python liên quan; scripts.check_repo 54 lesson/local link và 15 API path/auth; vibe check 20 skill/89 file; plan check 18 task cấu trúc, next T-012. [PG/S3 hiện hành](../artifacts/T-012/api.documents.docx/asset-lifecycle-pg-s3/verification.md); 19 nhóm cũ là lịch sử. API1 OpenAPI 15 path. Tự review, chưa độc lập  Lượt mới [linked-policy](../artifacts/T-012/api.documents.doc-converter/policy/verification.md): linked DOC local + positive control và parser child đạt, 9/9 unit converter đạt; hai harness mới qua Ruff/Black. Chỉ harness/docs đổi, không chạy lại full/PG; kiểm tài liệu/khung/kế hoạch trong checks.log cùng thư mục. Macro experiment NOT_VERIFIED. |
+| Bàn giao phiên, hạn mức và lý do dừng | Q-028 đã thực hiện trong phạm vi dữ liệu giả; [converter evidence](../artifacts/T-012/api.documents.doc-converter/verification.md). Goal active, T-012–018 chưa đầy đủ; không coi standalone converter là xong luồng ứng dụng. Không deploy/migrate thật/shutdown |
+| Lần cập nhật | 26/12/2026 |
+
+## Bằng chứng chuyển giai đoạn
+
+| GĐ | Hồ sơ cần có | Trạng thái | Bằng chứng hoặc lý do chưa đạt |
+|---|---|---|---|
+| 0 | SPEC, sổ câu hỏi và xác nhận phạm vi | Đã xác nhận hướng | Q-000, Q-001 và Q-002. Kế hoạch 0.2 đã duyệt |
+| 1 | Khung, type, format, verify và CI | Chờ | — |
+| 2 | Kiểm tra chặn lỗi có chủ ý | Chờ | — |
+| 3 | Feature map và 3–5 E2E | Chờ | — |
+| 4 | Hướng dẫn, PR và eval cơ sở | Chờ | — |
+| 5 | Task nhỏ và tỷ lệ làm lại | Chờ | — |
+| 6 | Kiểm chứng và review | Chờ | — |
+| 7 | Phát hành và hoàn tác | Chờ | — |
+| 8 | Chỉ số ổn định và phân vùng công việc | Chờ | — |
+
+## Nhật ký các phiên trước
+
+- Starter v1.6, 19 skill khóa nội dung. T-001 hoàn tất theo Q-003. Giữ địa chỉ và hợp đồng API 1.0.
+- T-003 đã nghiệm thu theo Q-008 và hoàn tất kiểm tra Docker PostgreSQL + MinIO qua `scripts.check_txt`. Xem [bằng chứng](../artifacts/T-003/api.documents.txt/20261224/verification.md) và [cách chạy](txt-api.md).
+- T-005 đã triển khai và đạt 1/1 ca trong `tests.integration.test_admin` (61 ca toàn bộ: 60 đạt, 1 bỏ qua PG DSN). Xem [bằng chứng](../artifacts/T-005/api.documents.admin/20261224/verification.md).
+- Không có dữ liệu thật được chuyển. Chưa chạy CI từ xa, RLS PostgreSQL trực tiếp cho bảng T-004/T-005 hay model thật. Q-010 đã chốt nghiệm thu T-005.
+- T-006 kiểm trên Edge với dữ liệu minh họa và FastAPI riêng, SQLite tạm và kho trong bộ nhớ. Đã thử tạo chủ đề, nạp TXT, job, hỏi và mở nguồn ở hai kênh, thống kê, chặn quyền, thu hồi và hỏi lại.
+- Để mở bản minh họa khi không còn máy chủ, từ `web/` chạy `npm.cmd run dev` không đặt `DOCUMENTS_API_URL`. Để thử với API riêng, xem cấu hình trong [báo cáo](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md).
+- Khung đạt `vibe.py check`, `intake`, `skills audit`. `plan.py check` có sáu task hợp lệ, `next` không có ứng viên. Kiểm trực tiếp `scripts.check_repo` đạt. Không chạy lại toàn bộ kiểm thử backend đã có bằng chứng.
+- Q-014 tiếp tục T-006, bổ sung /spaces, đổi tên Kho và ẩn trường loại tài liệu. Thêm phân quyền minh họa theo bốn không gian. Phiên thật vẫn dùng quyền API. Chưa có thao tác cấp hoặc thu hồi thành viên qua UI.
+- Kiểm Q-014 đạt build 10/10, TypeScript, 4/4 test web, khung và kiểm repo. [Bằng chứng không gian](../artifacts/T-006/web.nextjs.ui/enterprise/spaces-verification.md). Bản minh họa mới chạy ở http://127.0.0.1:3000/spaces. Cấp/thu hồi thành viên thật chưa triển khai vì thiếu API.
+- Q-015 đã triển khai API/UI Thành viên với quyền quản trị riêng, CSRF, cách ly tenant, nhật ký và thu hồi tại lần gọi tiếp theo. Admin vận hành không có mục Không gian & quyền. Không chạy bootstrap trên DB thật. Chưa kiểm migration PostgreSQL mới trực tiếp, chưa có review độc lập.
+- Q-015 bản build mới đạt 10/10 trang tĩnh, TypeScript và 4/4 test web. Backend đã kiểm 63 ca trước khi thêm ca chat cuối (một bỏ qua PG), sau đó 3/3 ca membership đạt. Bản minh họa mới phục vụ trên cổng 3000. Chọn vai trò Quản lý truy cập để thao tác Thành viên, không chọn Quản trị vận hành.
+- Q-016 thay cách chọn vai trò Q-015. Đã bỏ vai trò riêng Quản lý truy cập và Ban điều hành, đưa tài liệu và Thành viên về IT doanh nghiệp. Kiểm build, TypeScript, 7/7 web, 9 backend và một ca PG bỏ qua, UI cấp/thu hồi và menu năm vai trò đều đạt. Không chạy bootstrap lên dữ liệu thật.
+- Q-017 đã bỏ lớp nhóm đọc và checkbox chat/lịch sử, chỉ còn checkbox Quản lý tài liệu. Thành viên có quyền cơ bản ngay khi thêm, bỏ quản lý vẫn giữ thành viên. Build, TypeScript, 7/7 web và 63/64 backend đạt (một PG bỏ qua), thử UI tải TXT không nhóm và chat/thu hồi đạt. Không đổi dữ liệu thật hoặc lockfile.
+- Q-018 hoàn tất hai đường Khách hàng/Nhân viên, overview.daily và select không gian trong modal tải mới. TypeScript/build, 9 ca API/TXT, 7 ca web, desktop/mobile và bàn phím đạt. Bản minh họa mới chạy trên cổng 3000. Chưa deploy, chưa kiểm lại upload proxy với backend thật trong lượt này.
+
+
+
+
+
+
+
+
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "check"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "next"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+Gợi ý T-012 · Đang làm · P1 · [DOC conversion sandbox và DOCX structural](tasks/T-012.md). Đối chiếu P23 trước khi làm.
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\ruff.EXE", "check", "--select", "F", "scripts/check_doc_converter_policy.py", "tools/doc_converter/policy_fixture.py"], "exit_code": 0}
+All checks passed!
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\black.EXE", "--check", "scripts/check_doc_converter_policy.py", "tools/doc_converter/policy_fixture.py"], "exit_code": 0}
+All done! \u2728 \U0001f370 \u2728
+2 files would be left unchanged.
+
+
+Final source and documentation checks
+{"command": [".venv/Scripts/python.exe", "-m", "scripts.check_repo"], "exit_code": 0}
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\ruff.EXE", "check", "--select", "F", "scripts/check_doc_converter_policy.py", "tools/doc_converter/policy_fixture.py"], "exit_code": 0}
+All checks passed!
+

@@ -1,0 +1,17 @@
+{
+  "baseline": "artifacts/T-011/api.documents.review/source-before.json",
+  "files": {
+    "requirements.txt": {
+      "before": "63e2b5d4211e4eb1cac5af06d35489c70e98652a01460346a77444015ab68a20",
+      "after": "63e2b5d4211e4eb1cac5af06d35489c70e98652a01460346a77444015ab68a20"
+    },
+    "skill-lock.json": {
+      "before": "60b1f89603903dfa4febc1d25eafb3ed0f970ba334ba82bd467a61bf4e05da84",
+      "after": "60b1f89603903dfa4febc1d25eafb3ed0f970ba334ba82bd467a61bf4e05da84"
+    },
+    "web/package-lock.json": {
+      "before": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31",
+      "after": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31"
+    }
+  }
+}

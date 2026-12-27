@@ -1,0 +1,14 @@
+{
+  "scope": "Observed gaps before T-009, not new capability tests",
+  "utf16_upload": {
+    "status": 415,
+    "body": {
+      "error": "invalid_utf8"
+    }
+  },
+  "markdown_escaped_pipe": {
+    "status": 422,
+    "error": "unsupported_table"
+  },
+  "stdlib_cp1258_nfc": true
+}

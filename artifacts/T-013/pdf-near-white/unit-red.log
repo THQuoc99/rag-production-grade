@@ -1,0 +1,94 @@
+﻿.venv\Scripts\python.exe : test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) ... 
+At line:2 char:107
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_pdf_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_device_nea...ot_native) ... :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.999 g') ... FAIL
+  test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.999 0.999 0.999 rg') ... FAIL
+  test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.001 0.001 0.001 0.001 k') ... FAIL
+
+======================================================================
+FAIL: test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.999 g')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 335, in 
+test_device_near_white_text_renders_blank_and_is_not_native
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', 
+structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.999 0.999 0.999 rg')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 335, in 
+test_device_near_white_text_renders_blank_and_is_not_native
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', 
+structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_device_near_white_text_renders_blank_and_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_near_white_text_renders_blank_and_is_not_native) 
+(color=b'0.001 0.001 0.001 0.001 k')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 335, in 
+test_device_near_white_text_renders_blank_and_is_not_native
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', 
+structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.119s
+
+FAILED (failures=3)

@@ -1,0 +1,18 @@
+test_uint16_white_zero_and_compression_are_explicit (tests.unit.test_image_decode.ImageDecode.test_uint16_white_zero_and_compression_are_explicit) ... 
+  test_uint16_white_zero_and_compression_are_explicit (tests.unit.test_image_decode.ImageDecode.test_uint16_white_zero_and_compression_are_explicit) (compression='raw') ... ERROR
+
+======================================================================
+ERROR: test_uint16_white_zero_and_compression_are_explicit (tests.unit.test_image_decode.ImageDecode.test_uint16_white_zero_and_compression_are_explicit) (compression='raw')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_image_decode.py", line 64, in test_uint16_white_zero_and_compression_are_explicit
+    frame = decode(raw)[0]
+            ^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 179, in decode
+    raise Problem(422, "invalid_image") from None
+app.core.errors.Problem: invalid_image
+
+----------------------------------------------------------------------
+Ran 1 test in 0.285s
+
+FAILED (errors=1)

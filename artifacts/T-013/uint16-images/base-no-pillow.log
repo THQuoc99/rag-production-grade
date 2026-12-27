@@ -1,0 +1,16 @@
+test_uint16_png_has_normalized_sources_and_review_before_index (tests.integration.test_image_workflow.ImageWorkflow.test_uint16_png_has_normalized_sources_and_review_before_index) ... Executing <Task pending name='Task-1' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+skipped 'requires optional Q-026 OCR dependencies'
+test_uint16_tiff_big_endian_white_zero_keeps_both_frames (tests.integration.test_image_workflow.ImageWorkflow.test_uint16_tiff_big_endian_white_zero_keeps_both_frames) ... Executing <Task pending name='Task-8' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+skipped 'requires optional Q-026 OCR dependencies'
+test_invisible_pdf_text_never_enters_review_index_or_citation (tests.integration.test_image_workflow.ImageWorkflow.test_invisible_pdf_text_never_enters_review_index_or_citation) ... Executing <Task pending name='Task-15' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+skipped 'requires optional Q-026 OCR dependencies'
+test_white_pdf_text_never_enters_review_index_or_citation (tests.integration.test_image_workflow.ImageWorkflow.test_white_pdf_text_never_enters_review_index_or_citation) ... Executing <Task pending name='Task-22' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+skipped 'requires optional Q-026 OCR dependencies'
+test_embedded_uint16_png_keeps_normalization_through_citation (tests.integration.test_docx_images.DocxImages.test_embedded_uint16_png_keeps_normalization_through_citation) ... Executing <Task pending name='Task-29' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+skipped 'requires optional Q-026 OCR dependencies'
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.089s
+
+OK (skipped=5)
+{"tests": 5, "skips": 5, "failures": 0, "errors": 0, "pillow_absence_simulated": true, "inference_proof": false}

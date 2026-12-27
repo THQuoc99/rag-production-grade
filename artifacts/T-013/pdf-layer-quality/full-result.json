@@ -1,0 +1,17 @@
+{
+  "tests": 252,
+  "passes": 251,
+  "skips": 1,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 440.409,
+  "exit_code": 0,
+  "skip_lines": [
+    "test_postgres_policy_without_app_predicates (integration.test_knowledge.Knowledge.test_postgres_policy_without_app_predicates) ... skipped 'requires disposable PostgreSQL test DSNs'"
+  ],
+  "source_snapshot_matches_final": true,
+  "synthetic_only": true,
+  "production": false,
+  "doc_converter_container_listing_exit": 0,
+  "doc_converter_container_listing": ""
+}

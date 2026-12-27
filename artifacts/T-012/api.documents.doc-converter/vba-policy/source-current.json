@@ -1,0 +1,24 @@
+{
+  "git_available": false,
+  "scope": "DOC/VBA synthetic fixture checkpoint, not complete repository baseline",
+  "application_image_bridge_unchanged": true,
+  "previous_full_suite": "201/200/1",
+  "status": "PASS_DOC_VBA_SOURCE_IMPORT_ONLY",
+  "files": {
+    "scripts/research_doc_vba_fixture.py": "5d3a0d8c8cb119b0beec12eacbd3e1fd864dc3c16dd627db78c6fa20ebd846d3",
+    "scripts/check_doc_vba.py": "77f6e235bb4bb7e108781cb26884cb53f364e3c81b6ce87c516b79b3444704f3",
+    "scripts/check_doc_vba_policy.py": "ea59a1d73a377fee1f77133302343cc9a2af4f5c85037ce591f1adec85785406",
+    "tools/doc_converter/vba_fixture.py": "7adda5a0117696fb624d9d445bbd480524b9f37127b8448894d9336346b23d9a",
+    "tests/integration/test_review.py": "208f8d0e0ad3e84d5dcbfb90763faae1d083d38f72fd440592d6ed53efadbef5",
+    "scripts/check_doc_vba_workflow.py": "ef9d1ccf2e4951defa47d3b37f380ceb3642b6ff051f6a9ccd7295beb3dbf035"
+  },
+  "workflow": {
+    "tests": 2,
+    "skipped": 0,
+    "passed": true,
+    "transport": "ASGI",
+    "storage": "SQLite/in-memory",
+    "real_parser_converter_worker": true,
+    "application_changed": false
+  }
+}

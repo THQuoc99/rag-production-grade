@@ -1,0 +1,26 @@
+﻿[
+    {
+        "path":  "app/ingest/pdf_text_trust.py",
+        "sha256":  "64EC6455E0F6C028306FE2E0FD26E0D751766A0E65787F579CAE56E58EAA98E3"
+    },
+    {
+        "path":  "app/ingest/pdf_ocr.py",
+        "sha256":  "674979BC5114924138E5A75F1893B8B9DE09DE2F42C310CFB7423C56ACB79006"
+    },
+    {
+        "path":  "tests/unit/test_pdf_text_trust.py",
+        "sha256":  "C893DE232AEE6273E2C6EF94944FCF8F49B5E7FE576391C950D70F10F7EEE273"
+    },
+    {
+        "path":  "tests/unit/test_pdf_ocr.py",
+        "sha256":  "A345BF2F6E59D8B31266BD0B416BC1689A8ED662EF8037C515493DA07799C9B9"
+    },
+    {
+        "path":  "tests/integration/test_image_workflow.py",
+        "sha256":  "396B9F4072A1B267270BE57E859224C265B47CF31FB758E35B90351A43BC49C5"
+    },
+    {
+        "path":  "tests/document_fixtures.py",
+        "sha256":  "5CB151DD6DA69F6D093130873B1FA6FE2B246E26F985C7020F00F8268AE4802A"
+    }
+]

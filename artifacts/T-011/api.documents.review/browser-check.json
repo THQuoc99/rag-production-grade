@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "No horizontal overflow at 320/768/1024/1440; four screenshots",
+    "Real UI correction -> resolve -> explicit approval -> worker indexing -> active revision 3",
+    "Persisted audit history rendered",
+    "Keyboard Tab reaches an interactive control; full screen-reader audit remains unverified",
+    "No uncaught browser runtime exception"
+  ],
+  "passed": 5,
+  "limits": [
+    "Synthetic SQLite + memory store; separate PG/S3 evidence",
+    "No axe or screen reader audit installed",
+    "TXT original comparison; PDF/DOCX visual viewer belongs to T-012/T-013"
+  ]
+}

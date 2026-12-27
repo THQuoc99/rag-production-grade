@@ -1,0 +1,188 @@
+test_inspect_accepts_sanitized_real_synthetic_sandbox (tests.unit.test_doc_converter.DocConverter.test_inspect_accepts_sanitized_real_synthetic_sandbox) ... ok
+test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) ... 
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-0') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-2000000000') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-None') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-noexec') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-nosuid') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-size=112m') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='tmpfs-None') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='tmpfs-{}') ... FAIL
+  test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name="tmpfs-{'/work': 'rw'}") ... FAIL
+test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) ... 
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='Mounts') ... FAIL
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='VolumesFrom') ... FAIL
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-bind') ... FAIL
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-volume') ... FAIL
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-tmpfs') ... FAIL
+  test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='missing-realized-mounts') ... FAIL
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-0')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-2000000000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='cpu-None')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-noexec')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-nosuid')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='work-without-size=112m')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='tmpfs-None')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name='tmpfs-{}')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) (name="tmpfs-{'/work': 'rw'}")
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 53, in test_inspect_rejects_cpu_and_tmpfs_configuration_drift
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='Mounts')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='VolumesFrom')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-bind')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-volume')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='realized-tmpfs')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) (name='missing-realized-mounts')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 71, in test_inspect_rejects_mount_specs_and_unexpected_realized_mounts
+    self.assert_inspect_rejected(payload)
+  File "D:\cun\rag-fastapi\tests\unit\test_doc_converter.py", line 25, in assert_inspect_rejected
+    with patch('app.ingest.doc_converter.subprocess.run', return_value=result), self.assertRaises(Problem) as caught:
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.019s
+
+FAILED (failures=15)

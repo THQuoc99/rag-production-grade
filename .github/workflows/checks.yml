@@ -1,0 +1,66 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m app.evaluation.run > report.json
+      - run: python -m scripts.check_repo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-${{ matrix.python-version }}
+          path: report.json
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:1.0.0-pg16
+        env:
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci_ephemeral
+          POSTGRES_DB: rag
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U ci -d rag"
+          --health-interval 5s --health-timeout 5s --health-retries 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-postgres.txt -r extras/documents.txt
+      - run: psql "$TEST_PG_DSN" -f deploy/00-roles.sql
+        env:
+          TEST_PG_DSN: postgresql://ci:ci_ephemeral@localhost:5432/rag
+          RAG_SERVICE_PASSWORD: ci_service_ephemeral
+      - run: python -m app migrate
+        env:
+          RAG_DATABASE: postgresql://ci:ci_ephemeral@localhost:5432/rag
+          RAG_PG_READ_ROLE: "true"
+      - run: python -m scripts.pg_check
+        env:
+          TEST_PG_DSN: postgresql://rag_service:ci_service_ephemeral@localhost:5432/rag
+          RAG_PG_READ_ROLE: "true"
+      - name: Test Documents with a separate database and restricted role
+        run: |
+          psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE ROLE documents_api LOGIN NOBYPASSRLS PASSWORD 'documents_ephemeral'"
+          psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE ROLE documents_worker LOGIN NOINHERIT NOBYPASSRLS PASSWORD 'worker_ephemeral'"
+          psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE DATABASE documents_test"
+          python -m unittest tests.integration.test_knowledge tests.integration.test_txt -v
+        env:
+          OWNER_DSN: postgresql://ci:ci_ephemeral@localhost:5432/rag
+          TEST_DOCUMENTS_OWNER_DSN: postgresql://ci:ci_ephemeral@localhost:5432/documents_test
+          TEST_DOCUMENTS_API_DSN: postgresql://documents_api:documents_ephemeral@localhost:5432/documents_test
+          TEST_DOCUMENTS_WORKER_DSN: postgresql://documents_worker:worker_ephemeral@localhost:5432/documents_test

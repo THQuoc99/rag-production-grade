@@ -1,0 +1,29 @@
+test_numbering_part_is_optional_and_reader_does_not_create_one (tests.unit.test_docx_structure.DocxStructure.test_numbering_part_is_optional_and_reader_does_not_create_one) ... ERROR
+
+======================================================================
+ERROR: test_numbering_part_is_optional_and_reader_does_not_create_one (tests.unit.test_docx_structure.DocxStructure.test_numbering_part_is_optional_and_reader_does_not_create_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 29, in test_numbering_part_is_optional_and_reader_does_not_create_one
+    parsed = extract("no-lists.docx", raw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 278, in extract
+    return process(filename, raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 99, in extract
+    return selected.extract(raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 33, in extract
+    extracted = self.read(decoded.text if decoded else raw)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 189, in _docx_sources
+    return read(raw)
+           ^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 418, in read
+    raise Problem(422, "invalid_docx") from None
+app.core.errors.Problem: invalid_docx
+
+----------------------------------------------------------------------
+Ran 1 test in 0.357s
+
+FAILED (errors=1)

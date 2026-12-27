@@ -1,0 +1,35 @@
+test_device_white_text_variants_are_not_native (tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_white_text_variants_are_not_native) ... ok
+test_forms_inherit_fill_but_do_not_leak_fill_to_parent (tests.unit.test_pdf_text_trust.PDFTextTrust.test_forms_inherit_fill_but_do_not_leak_fill_to_parent) ... ok
+test_invalid_graphics_and_excessive_stack_fail_before_ocr (tests.unit.test_pdf_text_trust.PDFTextTrust.test_invalid_graphics_and_excessive_stack_fail_before_ocr) ... ok
+test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) ... ok
+test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) ... ok
+test_transfer_function_and_blend_array_fall_back_without_hashing_objects (tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) ... ok
+test_unused_transparency_and_opaque_state_keep_native (tests.unit.test_pdf_text_trust.PDFTextTrust.test_unused_transparency_and_opaque_state_keep_native) ... ok
+test_white_background_restore_keeps_exact_native_profile (tests.unit.test_pdf_text_trust.PDFTextTrust.test_white_background_restore_keeps_exact_native_profile) ... ok
+test_broken_unicode_layer_falls_back_to_rendered_source (tests.unit.test_pdf_ocr.HybridRouting.test_broken_unicode_layer_falls_back_to_rendered_source) ... ok
+test_covered_only_page_is_not_indexable_as_native (tests.unit.test_pdf_ocr.HybridRouting.test_covered_only_page_is_not_indexable_as_native) ... ok
+test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) ... ok
+test_invisible_text_layer_is_not_retained_or_masked (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_layer_is_not_retained_or_masked) ... ok
+test_invisible_text_without_visible_content_is_not_indexable (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_without_visible_content_is_not_indexable) ... ok
+test_mixed_pdf_masks_native_and_retains_real_pdf_transform (tests.unit.test_pdf_ocr.HybridRouting.test_mixed_pdf_masks_native_and_retains_real_pdf_transform) ... ok
+test_ocr_page_budget_fails_before_engine (tests.unit.test_pdf_ocr.HybridRouting.test_ocr_page_budget_fails_before_engine) ... ok
+test_rotated_scan_and_missing_page (tests.unit.test_pdf_ocr.HybridRouting.test_rotated_scan_and_missing_page) ... ok
+test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) ... ok
+test_native_pdf_keeps_exact_reader_and_never_imports_ocr (tests.unit.test_pdf_ocr.NativeRouting.test_native_pdf_keeps_exact_reader_and_never_imports_ocr) ... ok
+test_image_polygon_and_coordinate_system_must_match (tests.unit.test_source_regions.RegionContract.test_image_polygon_and_coordinate_system_must_match) ... ok
+test_native_source_cannot_carry_fake_image_polygon (tests.unit.test_source_regions.RegionContract.test_native_source_cannot_carry_fake_image_polygon) ... ok
+test_pdf_requires_real_finite_transform_and_no_image_frame (tests.unit.test_source_regions.RegionContract.test_pdf_requires_real_finite_transform_and_no_image_frame) ... ok
+test_pixel_normalization_is_typed_and_restricted_to_decoded_bitmaps (tests.unit.test_source_regions.RegionContract.test_pixel_normalization_is_typed_and_restricted_to_decoded_bitmaps) ... ok
+test_both_vi_files_are_required_and_hash_checked (tests.unit.test_ocr_profile.OCRProfile.test_both_vi_files_are_required_and_hash_checked) ... ok
+test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph (tests.unit.test_ocr_profile.OCRProfile.test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph) ... ok
+test_install_manifest_matches_runtime_pins (tests.unit.test_ocr_profile.OCRProfile.test_install_manifest_matches_runtime_pins) ... ok
+test_native_pdf_has_no_new_profile_or_model_load (tests.unit.test_ocr_profile.OCRProfile.test_native_pdf_has_no_new_profile_or_model_load) ... ok
+test_profile_is_scoped_and_restored_after_error (tests.unit.test_ocr_profile.OCRProfile.test_profile_is_scoped_and_restored_after_error) ... ok
+test_unknown_profiles_fail_before_process_or_database (tests.unit.test_ocr_profile.OCRProfile.test_unknown_profiles_fail_before_process_or_database) ... ok
+test_vi_image_pdf_docx_require_review_and_keep_profile_identity (tests.integration.test_vi_ocr.VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity) ... ok
+test_covered_pdf_text_never_enters_review_index_or_citation (tests.integration.test_image_workflow.ImageWorkflow.test_covered_pdf_text_never_enters_review_index_or_citation) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 74.425s
+
+OK

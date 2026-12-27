@@ -1,0 +1,26 @@
+[
+  {
+    "name": "qwen-model-card",
+    "bytes": 7855,
+    "sha256": "2f7f75122a301c7022d16f23c98023c1cc31aca3296fcb62b4e77999a3406421",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/raw/52d6c8ffea26cc873ac5ad116f8631268d7eb503/README.md"
+  },
+  {
+    "name": "llama-security-policy",
+    "bytes": 7549,
+    "sha256": "1b7b261263a0bede839c970904d2d66fee6b22eb91cfbd40b05ee7d47152d7a6",
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13718/SECURITY.md"
+  },
+  {
+    "name": "llama-mtmd-cli-source",
+    "bytes": 27345,
+    "sha256": "ee5a4de948e64017d43917372ef9fcedc39bd018c43b101bd1e1d17a2db282e9",
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13718/tools/mtmd/mtmd-cli.cpp"
+  },
+  {
+    "name": "llama-advisories",
+    "bytes": 151912,
+    "sha256": "bb7070ea8026e0bdc263893b9364eb5fa32a31c1902b3737b8bb0d3d9da5670a",
+    "url": "https://api.github.com/repos/ggml-org/llama.cpp/security-advisories?per_page=50"
+  }
+]

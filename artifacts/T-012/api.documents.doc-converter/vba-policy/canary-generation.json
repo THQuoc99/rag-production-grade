@@ -1,0 +1,14 @@
+{
+  "kernel_guards": {
+    "uid": 65532,
+    "no_new_privs": 1,
+    "effective_caps": 0
+  },
+  "source_sha256": "2d2be057a8a9e9db1c89545bdd8e672f4cc9907f199597d3577ba412c1101fbe",
+  "word_loader_called": false,
+  "macro_executed": false,
+  "upstream_sha256": "39e9608c711d38f298ed20a5bfae12fcdaed6f4be2be4d26db670475216ca393",
+  "canary_source": "Attribute VB_Name = \"Module1\"\r\nSub AutoOpen()\r\nOpen \"/work/m.txt\" For Output As #1\r\nPrint #1, \"VBA_RAN\"\r\nClose #1\r\nEnd Sub\r\n",
+  "generator_sha256": "7929f8f531f2bd036ad36b5cfddf9c4193f8636457936f7243d189315857fbb1",
+  "modification": "Replace Module1 source with repo-owned AutoOpen canary. Original compiled cache is retained; only LibreOffice source import is intended, not Word execution."
+}

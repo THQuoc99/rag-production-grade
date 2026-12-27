@@ -1,0 +1,18 @@
+name: verify
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@<REVIEWED_COMMIT_SHA>
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@<REVIEWED_COMMIT_SHA>
+        with:
+          python-version: "<PINNED_PYTHON_VERSION>"
+      - name: Install pinned toolchain and locked dependencies
+        run: "<REPLACE_WITH_PROJECT_INSTALL_COMMAND>"
+      - name: Verify
+        run: python tools/vibe.py verify

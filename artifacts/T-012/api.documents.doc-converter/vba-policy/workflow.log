@@ -1,0 +1,7 @@
+test_doc_vba_canary_requires_review_before_retrieval (tests.integration.test_review.ReviewWorkflow.test_doc_vba_canary_requires_review_before_retrieval) ... ok
+test_doc_converter_runs_through_worker_and_review_capture (tests.integration.test_review.ReviewWorkflow.test_doc_converter_runs_through_worker_and_review_capture) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 7.621s
+
+OK

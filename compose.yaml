@@ -1,0 +1,91 @@
+name: rag-fastapi
+x-service: &common
+  build: .
+  image: rag-fastapi:dev
+  environment: &rag_env
+    RAG_EMBEDDER: "${RAG_EMBEDDER:-hash}"
+    RAG_DIMENSIONS: "${RAG_DIMENSIONS:-384}"
+    RAG_GENERATOR: "${RAG_GENERATOR:-extract}"
+    RAG_RERANKER: "${RAG_RERANKER:-lexical}"
+    RAG_EMBED_MODEL: "${RAG_EMBED_MODEL:-bge-m3}"
+    RAG_CHAT_MODEL: "${RAG_CHAT_MODEL:-qwen3:4b}"
+    RAG_EMBED_URL: "${RAG_EMBED_URL:-http://127.0.0.1:11434}"
+    RAG_CHAT_URL: "${RAG_CHAT_URL:-http://127.0.0.1:11434}"
+    RAG_EMBED_KEY: "${RAG_EMBED_KEY:-}"
+    RAG_CHAT_KEY: "${RAG_CHAT_KEY:-}"
+    RAG_CROSS_MODEL: "${RAG_CROSS_MODEL:-BAAI/bge-reranker-v2-m3}"
+    RAG_CROSS_DEVICE: "${RAG_CROSS_DEVICE:-cpu}"
+    RAG_DOCS: "${RAG_DOCS:-true}"
+    RAG_TOP_CANDIDATES: "${RAG_TOP_CANDIDATES:-36}"
+    RAG_RERANK_N: "${RAG_RERANK_N:-18}"
+    RAG_CHUNK_CHARS: "${RAG_CHUNK_CHARS:-1150}"
+    RAG_OVERLAP: "${RAG_OVERLAP:-130}"
+    RAG_CONTEXT_CHARS: "${RAG_CONTEXT_CHARS:-9000}"
+    RAG_LEASE_SECONDS: "${RAG_LEASE_SECONDS:-180}"
+    RAG_TIMEOUT: "${RAG_TIMEOUT:-45}"
+    RAG_MIN_COSINE: "${RAG_MIN_COSINE:-0.22}"
+    RAG_MIN_COVERAGE: "${RAG_MIN_COVERAGE:-0.4}"
+    RAG_MAX_REQUESTS: "${RAG_MAX_REQUESTS:-120}"
+    RAG_LOG_LEVEL: "${RAG_LOG_LEVEL:-INFO}"
+    RAG_CACHE_SECONDS: "${RAG_CACHE_SECONDS:-0}"
+    RAG_MMR_WEIGHT: "${RAG_MMR_WEIGHT:-1.0}"
+    RAG_DATABASE: postgresql://rag_service:${RAG_SERVICE_PASSWORD:?set RAG_SERVICE_PASSWORD}@postgres:5432/rag
+    RAG_INLINE_WORKER: "false"
+    RAG_PG_READ_ROLE: "true"
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  security_opt:
+    - no-new-privileges:true
+  cap_drop: [ALL]
+
+services:
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg16
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag_owner
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      RAG_SERVICE_PASSWORD: ${RAG_SERVICE_PASSWORD:?set RAG_SERVICE_PASSWORD}
+    volumes:
+      - data:/var/lib/postgresql/data
+      - ./deploy/00-roles.sql:/docker-entrypoint-initdb.d/00-roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag_owner -d rag -h 127.0.0.1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    <<: *common
+    command: ["python","-m","app","migrate"]
+    environment:
+      <<: *rag_env
+      RAG_DATABASE: postgresql://rag_owner:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/rag
+      RAG_PG_READ_ROLE: "true"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    <<: *common
+    ports: ["127.0.0.1:8000:8000"]
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  worker:
+    <<: *common
+    command: ["python","-m","app","worker"]
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    stop_grace_period: 70s
+volumes:
+  data:

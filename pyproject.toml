@@ -1,0 +1,26 @@
+[project]
+name = "rag-fastapi"
+version = "1.0.0"
+description = "An API-first retrieval and grounded QA backend"
+requires-python = ">=3.12,<3.14"
+dynamic = ["dependencies", "optional-dependencies"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.dynamic.optional-dependencies]
+postgres = {file = ["extras/pg.txt"]}
+documents = {file = ["extras/documents.txt"]}
+rerank = {file = ["extras/rerank.txt"]}
+ocr = {file = ["extras/ocr.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 105

@@ -1,0 +1,122 @@
+{
+  "packages": [
+    {
+      "name": "rapidocr",
+      "expected": "3.10.1",
+      "actual": "3.10.1",
+      "matches": true
+    },
+    {
+      "name": "onnxruntime",
+      "expected": "1.32.0",
+      "actual": "1.32.0",
+      "matches": true
+    },
+    {
+      "name": "pypdfium2",
+      "expected": "5.16.0",
+      "actual": "5.16.0",
+      "matches": true
+    },
+    {
+      "name": "numpy",
+      "expected": "2.5.5",
+      "actual": "2.5.5",
+      "matches": true
+    },
+    {
+      "name": "omegaconf",
+      "expected": "2.4.0",
+      "actual": "2.4.0",
+      "matches": true
+    },
+    {
+      "name": "opencv-python-headless",
+      "expected": "5.1.0.95",
+      "actual": "5.1.0.95",
+      "matches": true
+    },
+    {
+      "name": "protobuf",
+      "expected": "7.37.1",
+      "actual": "7.37.1",
+      "matches": true
+    },
+    {
+      "name": "pyclipper",
+      "expected": "1.4.0",
+      "actual": "1.4.0",
+      "matches": true
+    },
+    {
+      "name": "PyYAML",
+      "expected": "6.0.5",
+      "actual": "6.0.5",
+      "matches": true
+    },
+    {
+      "name": "shapely",
+      "expected": "2.2.0",
+      "actual": "2.2.0",
+      "matches": true
+    },
+    {
+      "name": "six",
+      "expected": "1.17.0",
+      "actual": "1.17.0",
+      "matches": true
+    },
+    {
+      "name": "colorlog",
+      "expected": "6.12.0",
+      "actual": "6.12.0",
+      "matches": true
+    },
+    {
+      "name": "flatbuffers",
+      "expected": "26.12.11",
+      "actual": "26.12.11",
+      "matches": true
+    },
+    {
+      "name": "packaging",
+      "expected": "26.4",
+      "actual": "26.4",
+      "matches": true
+    },
+    {
+      "name": "pillow",
+      "expected": "13.0.0",
+      "actual": "13.0.0",
+      "matches": true
+    },
+    {
+      "name": "requests",
+      "expected": "2.34.2",
+      "actual": "2.34.2",
+      "matches": true
+    },
+    {
+      "name": "tqdm",
+      "expected": "4.70.2",
+      "actual": "4.70.2",
+      "matches": true
+    },
+    {
+      "name": "charset-normalizer",
+      "expected": "3.5.3",
+      "actual": "3.5.3",
+      "matches": true
+    },
+    {
+      "name": "colorama",
+      "expected": "0.4.6",
+      "actual": "0.4.6",
+      "matches": true
+    }
+  ],
+  "count": 19,
+  "all_match": true,
+  "original_models_hash_verified": true,
+  "q030_model_dictionary_hash_verified": true
+}

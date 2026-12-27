@@ -1,0 +1,6 @@
+{
+  "app/ingest/image_decode.py": "af7b6bcceac3336baa49e0b829d57719cf8c564bd2a71a274c4ad0c895f829c8",
+  "app/ingest/image_ocr.py": "4db902fce7c1754d2ff5d10dc3a02ccfab4e12a3510a3a7f89e667eef9155708",
+  "app/ingest/canonical.py": "d1196852aab022aeba01c92a5928d49378316cfdac47b8ab6c0d05c7b84fcd65",
+  "app/ingest/docx_images.py": "4ec19e1f86bb1ffcb677fa105bf85bf4dc9352320e316ea553a6ee31ffbf44ff"
+}

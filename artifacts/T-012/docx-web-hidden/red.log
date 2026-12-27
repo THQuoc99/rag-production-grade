@@ -1,0 +1,41 @@
+﻿.venv\Scripts\python.exe : test_web_view_hidden_run_and_style_are_ambiguous_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_web_view_hidden_run_and_style_are_ambiguous_sources) ... 
+At line:2 char:22
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_docx ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_web_view_h...s_sources) ... :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  test_web_view_hidden_run_and_style_are_ambiguous_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_web_view_hidden_run_and_style_are_ambiguous_sources) 
+(inherited=False) ... FAIL
+  test_web_view_hidden_run_and_style_are_ambiguous_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_web_view_hidden_run_and_style_are_ambiguous_sources) (inherited=True) 
+... FAIL
+
+======================================================================
+FAIL: test_web_view_hidden_run_and_style_are_ambiguous_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_web_view_hidden_run_and_style_are_ambiguous_sources) (inherited=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 36, in 
+test_web_view_hidden_run_and_style_are_ambiguous_sources
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_web_view_hidden_run_and_style_are_ambiguous_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_web_view_hidden_run_and_style_are_ambiguous_sources) (inherited=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 36, in 
+test_web_view_hidden_run_and_style_are_ambiguous_sources
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.372s
+
+FAILED (failures=2)

@@ -1,0 +1,56 @@
+test_heading_and_nested_list_keep_markers_line_references_and_characters (tests.unit.test_txt_structure.TxtStructure.test_heading_and_nested_list_keep_markers_line_references_and_characters) ... FAIL
+test_human_correction_recomputes_sentence_spans_without_mutating_machine (tests.unit.test_txt_structure.TxtStructure.test_human_correction_recomputes_sentence_spans_without_mutating_machine) ... ERROR
+test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints (tests.unit.test_txt_structure.TxtStructure.test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints) ... ERROR
+test_unicode_separator_does_not_invent_physical_lf_line (tests.unit.test_txt_structure.TxtStructure.test_unicode_separator_does_not_invent_physical_lf_line) ... FAIL
+
+======================================================================
+ERROR: test_human_correction_recomputes_sentence_spans_without_mutating_machine (tests.unit.test_txt_structure.TxtStructure.test_human_correction_recomputes_sentence_spans_without_mutating_machine)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_txt_structure.py", line 46, in test_human_correction_recomputes_sentence_spans_without_mutating_machine
+    self.assertEqual(result.blocks[0].structure.sentences[-1].end,6)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\.venv\Lib\site-packages\pydantic\main.py", line 1042, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'CanonicalBlock' object has no attribute 'structure'
+
+======================================================================
+ERROR: test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints (tests.unit.test_txt_structure.TxtStructure.test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_txt_structure.py", line 26, in test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints
+    spans=source["structure"]["sentences"]
+          ~~~~~~^^^^^^^^^^^^^
+KeyError: 'structure'
+
+======================================================================
+FAIL: test_heading_and_nested_list_keep_markers_line_references_and_characters (tests.unit.test_txt_structure.TxtStructure.test_heading_and_nested_list_keep_markers_line_references_and_characters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_txt_structure.py", line 14, in test_heading_and_nested_list_keep_markers_line_references_and_characters
+    self.assertEqual([s["kind"] for s in sources],["heading","paragraph","list","paragraph"])
+AssertionError: Lists differ: ['paragraph'] != ['heading', 'paragraph', 'list', 'paragraph']
+
+First differing element 0:
+'paragraph'
+'heading'
+
+Second list contains 3 additional elements.
+First extra element 1:
+'paragraph'
+
+- ['paragraph']
++ ['heading', 'paragraph', 'list', 'paragraph']
+
+======================================================================
+FAIL: test_unicode_separator_does_not_invent_physical_lf_line (tests.unit.test_txt_structure.TxtStructure.test_unicode_separator_does_not_invent_physical_lf_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_txt_structure.py", line 35, in test_unicode_separator_does_not_invent_physical_lf_line
+    self.assertEqual(sources[1]["locator"]["line_start"],3)
+AssertionError: 4 != 3
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.178s
+
+FAILED (failures=2, errors=2)

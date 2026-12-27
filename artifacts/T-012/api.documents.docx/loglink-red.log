@@ -1,0 +1,16 @@
+.venv\Scripts\python.exe : Traceback (most recent call last):
+At line:2 char:1
++ .venv\Scripts\python.exe -m scripts.check_repo *> artifacts/T-012/api ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\cun\rag-fastapi\scripts\check_repo.py", line 43, in <module>
+    main()
+  File "D:\cun\rag-fastapi\scripts\check_repo.py", line 22, in main
+    assert Path(url).name == label, (page, "Log label does not match target", label, url)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (WindowsPath('docs/status.md'), 'Log label does not match target', 'full-suite-sections-20261226.log', 
+'../artifacts/T-012/api.documents.docx/full-suite-phantom-20261226.log')

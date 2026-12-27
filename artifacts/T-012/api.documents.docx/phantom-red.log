@@ -1,0 +1,170 @@
+.venv\Scripts\python.exe : test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) ... 
+At line:2 char:1
++ .venv\Scripts\python.exe -m unittest tests.unit.test_docx_structure.D ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_phantom_pr...den_facts) ... :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="0"') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="false"') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="off"') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr/>') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr><m:show/></m:phantPr>') ... FAIL
+  test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr><m:show m:val="true"/></m:phantPr>') ... FAIL
+test_hidden_only_formula_does_not_create_visible_source_or_provenance 
+(tests.unit.test_docx_structure.DocxStructure.test_hidden_only_formula_does_not_create_visible_source_or_provenance) 
+... FAIL
+test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded 
+(tests.unit.test_docx_structure.DocxStructure.test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded) 
+... FAIL
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="0"')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 32, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), '125+48')
+AssertionError: '125+phantom(999HiddenValue)48' != '125+48'
+- 125+phantom(999HiddenValue)48
++ 125+48
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="false"')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 32, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), '125+48')
+AssertionError: '125+phantom(999HiddenValue)48' != '125+48'
+- 125+phantom(999HiddenValue)48
++ 125+48
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(show='m:val="off"')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 32, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), '125+48')
+AssertionError: '125+phantom(999HiddenValue)48' != '125+48'
+- 125+phantom(999HiddenValue)48
++ 125+48
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 40, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), 'Visible125')
+AssertionError: 'phantom(Visible125)' != 'Visible125'
+- phantom(Visible125)
++ Visible125
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr/>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 40, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), 'Visible125')
+AssertionError: 'phantom(Visible125)' != 'Visible125'
+- phantom(Visible125)
++ Visible125
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr><m:show/></m:phantPr>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 40, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), 'Visible125')
+AssertionError: 'phantom(Visible125)' != 'Visible125'
+- phantom(Visible125)
++ Visible125
+
+
+======================================================================
+FAIL: test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) 
+(properties='<m:phantPr><m:show m:val="true"/></m:phantPr>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 40, in 
+test_phantom_projection_matches_show_property_without_hidden_facts
+    self.assertEqual(linearize(parse_xml(xml)), 'Visible125')
+AssertionError: 'phantom(Visible125)' != 'Visible125'
+- phantom(Visible125)
++ Visible125
+
+
+======================================================================
+FAIL: test_hidden_only_formula_does_not_create_visible_source_or_provenance 
+(tests.unit.test_docx_structure.DocxStructure.test_hidden_only_formula_does_not_create_visible_source_or_provenance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 53, in 
+test_hidden_only_formula_does_not_create_visible_source_or_provenance
+    self.assertEqual([s['text'] for s in parsed['sources']], ['Policy125'])
+AssertionError: Lists differ: ['Policy125phantom(999HiddenValue)', 'phantom(999HiddenValue)'] != ['Policy125']
+
+First differing element 0:
+'Policy125phantom(999HiddenValue)'
+'Policy125'
+
+First list contains 1 additional elements.
+First extra element 1:
+'phantom(999HiddenValue)'
+
+- ['Policy125phantom(999HiddenValue)', 'phantom(999HiddenValue)']
++ ['Policy125']
+
+======================================================================
+FAIL: test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded 
+(tests.unit.test_docx_structure.DocxStructure.test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 64, in 
+test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.411s
+
+FAILED (failures=9)

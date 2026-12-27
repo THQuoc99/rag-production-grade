@@ -1,0 +1,45 @@
+﻿.venv\Scripts\python.exe : test_rejected_admissions_keep_each_run_evidence 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_rejected_admissions_keep_each_run_evidence) ... ERROR
+At line:2 char:22
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_vlm_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_rejected_a...ence) ... ERROR:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "gpu_free_mib": 4096, "selected_device": "Vulkan1", "admitted": true}, "json_parsed": true, "numeric_exact": false, "title_exact": false, "unit_exact": true}
+test_scores_only_output_from_current_labeled_run 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_scores_only_output_from_current_labeled_run) ... ERROR
+
+======================================================================
+ERROR: test_rejected_admissions_keep_each_run_evidence 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_rejected_admissions_keep_each_run_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_vlm_benchmark.py", line 42, in 
+test_rejected_admissions_keep_each_run_evidence
+    (output / f"chart-smoke-{run_id}-admission.json").read_text(
+  File "D:\APP\Python\Python312\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 
+'C:\\Users\\Admin\\AppData\\Local\\Temp\\tmp2flmvh_w\\chart-smoke-12345-admission.json'
+
+======================================================================
+ERROR: test_scores_only_output_from_current_labeled_run 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_scores_only_output_from_current_labeled_run)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_vlm_benchmark.py", line 113, in 
+test_scores_only_output_from_current_labeled_run
+    benchmark.main()
+  File "D:\cun\rag-fastapi\scripts\benchmark_vlm_synthetic.py", line 249, in main
+    raise SystemExit(1)
+SystemExit: 1
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.064s
+
+FAILED (errors=2)

@@ -1,0 +1,63 @@
+{
+  "captured_at": "2026-12-26T06:22:51.125481+00:00",
+  "git_available": false,
+  "scope": "current fingerprints only; no claim of Git diff or before/after comparison",
+  "suite": {
+    "tests": 185,
+    "passed": 184,
+    "skipped": 1,
+    "exit_code": 0,
+    "seconds": 85.611,
+    "log": "full-suite-phantom-20261226.log"
+  },
+  "files": {
+    "app/ingest/docx_math.py": {
+      "sha256": "39a430540ec76700286e40f1cfd1b3bf86b9a0c40caebd38df45c9b0bd019906",
+      "bytes": 11685
+    },
+    "app/ingest/docx_structure.py": {
+      "sha256": "c69f7e419bc0395fc45e61d4785f523bba7454eb83d31eff02cc8538fb14cbf8",
+      "bytes": 21215
+    },
+    "app/ingest/canonical.py": {
+      "sha256": "f3982526a6eedcbe6ecf88d5a69c8f34a22f9e9d8fcf2783fc4bf3ca26035677",
+      "bytes": 14097
+    },
+    "app/ingest/document_processors.py": {
+      "sha256": "ed2445bad6c394dd200581e96b18bf85e2741f8e1d6190a4be9998036da922de",
+      "bytes": 4564
+    },
+    "tests/unit/test_docx_structure.py": {
+      "sha256": "8cf86d9293fbd30e875ce4d46177d5eafe2ef1259153030053540669207f7872",
+      "bytes": 28838
+    },
+    "tests/unit/test_canonical.py": {
+      "sha256": "97fe4e220f4b7acc06f962ebf3d6fd06691d52aa0c0b2ec7973917e26303cc55",
+      "bytes": 6037
+    },
+    "tests/integration/test_review.py": {
+      "sha256": "ed79f99cee1c3c866bbb47626f143a4e55905a9e6cba00e75a09ddbae761db38",
+      "bytes": 46828
+    },
+    "tests/integration/test_canonical.py": {
+      "sha256": "aec3fac81aadea1dee188e4d9f4152db75f8851e4744119d1e51f898e4790e4b",
+      "bytes": 13409
+    },
+    "scripts/export_documents_openapi.py": {
+      "sha256": "3173d3bf86d314629fba5cc43d263761c4f7684152b8b6cbcbb869d8bbab8330",
+      "bytes": 1190
+    },
+    "scripts/check_repo.py": {
+      "sha256": "6e8cff46cae0dc6585396b0dc8c07d0e9a6fd0b1e562434b0f08527e4db78642",
+      "bytes": 1612
+    },
+    "docs/document-intelligence/canonical.schema.json": {
+      "sha256": "ed21253511959414598d230e762809b19bfab66725d5d130be3a7be2a2638137",
+      "bytes": 26908
+    },
+    "docs/openapi-documents.json": {
+      "sha256": "ede4764fc07d3cd4a89318a5f234547e7fc6f2b28300c6b86548283984c8189e",
+      "bytes": 97519
+    }
+  }
+}

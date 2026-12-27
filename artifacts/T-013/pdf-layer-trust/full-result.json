@@ -1,0 +1,13 @@
+{
+  "tests": 242,
+  "passes": 241,
+  "skips": 1,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 367.746,
+  "exit_code": 0,
+  "skip_reason": "PostgreSQL DSN not configured",
+  "full_source_snapshot_matches_final": true,
+  "synthetic_only": true,
+  "production": false
+}

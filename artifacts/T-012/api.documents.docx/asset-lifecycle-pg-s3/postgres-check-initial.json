@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "HTTPS + real S3 immutable original; restricted worker waits for review",
+    "Restricted API approval + worker activation + approved search over PostgreSQL",
+    "RLS denies anonymous SQL inspection",
+    "HTTPS DOCX -> restricted PostgreSQL worker -> real S3 -> native v6 review capture; hidden variants/math excluded",
+    "DOCX source section inheritance survives approval, real PostgreSQL retrieval and HTTPS citation",
+    "Public DOC upload remains 415; synthetic internal DOC -> pinned converter -> restricted PG/S3 stores original and derived bytes/hash/source asset",
+    "Converted DOC approval activates real PostgreSQL search/citation with derived source identity",
+    "MinIO container recreated on retained test volume; DOCX original, DOC original and derived DOCX unchanged; unsigned derived download denied",
+    "Authenticated member without KB grant cannot download DOCX/DOC original or derived asset over HTTPS",
+    "Tombstone immediately denies both DOC revisions, derived assets and prior citation before physical purge",
+    "Injected retryable failure after one real S3 deletion retains two-revision manifest; new worker instance retries idempotently and purges all four original/derived objects",
+    "Real S3 sweep removes generated old DOC orphans in originals/quarantine while preserving unrelated keys and another live document",
+    "28 role-restricted PostgreSQL HTTP/worker regressions"
+  ],
+  "passed": 13,
+  "regression_tests": 28,
+  "regression_skipped": 0
+}

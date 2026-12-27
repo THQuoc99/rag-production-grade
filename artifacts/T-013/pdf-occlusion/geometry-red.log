@@ -1,0 +1,24 @@
+test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) ... 
+  test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) (reliable=False, digest=b'\n>>\nstartxref\n788\n%%EOF\n') ... FAIL
+  test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) (reliable=False, digest=b'\n>>\nstartxref\n618\n%%EOF\n') ... FAIL
+
+======================================================================
+FAIL: test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) (reliable=False, digest=b'\n>>\nstartxref\n788\n%%EOF\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 96, in test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint
+    self.assertEqual(bool(sources), reliable)
+AssertionError: True != False
+
+======================================================================
+FAIL: test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) (reliable=False, digest=b'\n>>\nstartxref\n618\n%%EOF\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 96, in test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint
+    self.assertEqual(bool(sources), reliable)
+AssertionError: True != False
+
+----------------------------------------------------------------------
+Ran 1 test in 0.015s
+
+FAILED (failures=2)

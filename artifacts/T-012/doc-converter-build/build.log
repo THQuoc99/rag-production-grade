@@ -1,0 +1,46 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 842B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 88B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [stage-0 1/4] FROM docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#5 resolve docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 0.1s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 27.14kB 0.0s done
+#4 DONE 0.1s
+
+#6 [stage-0 2/4] RUN --mount=type=bind,source=debs,target=/debs,readonly     DEBIAN_FRONTEND=noninteractive apt-get --yes --no-remove       --no-install-recommends install /debs/*.deb     && mkdir -p /work && chown 65532:65532 /work
+#6 CACHED
+
+#7 [stage-0 3/4] COPY bridge.py /opt/doc-converter/bridge.py
+#7 CACHED
+
+#8 [stage-0 4/4] WORKDIR /work
+#8 CACHED
+
+#9 exporting to image
+#9 exporting layers 0.0s done
+#9 exporting manifest sha256:e50be78e6c3738d8a307926139d59ac780bc6eccbbdf1fd022ef6788d357f3ef 0.0s done
+#9 exporting config sha256:eec4c921738aabc3a21236239ff7ae750ddaad70e6549bc5bbb206cd476fb8e3 0.0s done
+#9 exporting attestation manifest sha256:86fb8a0ce63093b1ccb5a6e8d5768c44a3e538cf915d1db4d13f6557df6c51e8
+#9 exporting attestation manifest sha256:86fb8a0ce63093b1ccb5a6e8d5768c44a3e538cf915d1db4d13f6557df6c51e8 0.1s done
+#9 exporting manifest list sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b
+#9 exporting manifest list sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b 0.1s done
+#9 naming to docker.io/library/rag-doc-converter-runtime:t012-26.8.3.1 done
+#9 unpacking to docker.io/library/rag-doc-converter-runtime:t012-26.8.3.1 0.0s done
+#9 DONE 0.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/ynv4sfhcutbv7rrt4piqo5h0s

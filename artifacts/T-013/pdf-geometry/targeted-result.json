@@ -1,0 +1,23 @@
+{
+  "tests": 22,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 63.64100000000326,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/document_formats.py": "a0c93ab22638fe2c217a2c77adfa0910832f1b71e54bfd7f48053452d6e344b9",
+    "app/ingest/pdf_content.py": "6ec127348d9d96e4188b9c46b87fead492f7e8b731e90031e3f9edb03ccb4c1b",
+    "app/ingest/pdf_text_trust.py": "e596e51248ec9b246d4b8878a41a808d73f4ce72a3f7000a089e6ea4bb7a0909",
+    "app/ingest/pdf_overlap.py": "02ae366e6dafb4edb2bffc635e2f235fa6c7549b5b98988deb8be39818e06ef5",
+    "app/ingest/pdf_ocr.py": "20c76e736df16a0ad4e622194e858d3148b426663d219e31f8e89d7592bd9eee",
+    "tests/document_fixtures.py": "e946ca3d58b827145288737744be77524d77d98cf884ff3d8d45461e7796d899",
+    "tests/unit/test_pdf_text_trust.py": "ee0f60b4e6150f9580245538aaa8a81179b425c2616d3af48fdb49425f4a29ba",
+    "tests/unit/test_pdf_ocr.py": "d4e409942e5da6e0e41ce858fbea3122cfbc341469573dd0ff52050c09ddb95c",
+    "tests/integration/test_image_workflow.py": "3cff1715c040b5b12ffc8880e640cb9356db1dee038555e49893228ad557442c",
+    "scripts/check_pdf_geometry.py": "92e50915e08151246151d754ccb0fd12a12a4f85f195ea058afa6171c8b7c1b7"
+  },
+  "data": "synthetic / ASGI / temporary SQLite / in-memory store",
+  "model": "actual approved Latin OCR in bounded child",
+  "production": false
+}

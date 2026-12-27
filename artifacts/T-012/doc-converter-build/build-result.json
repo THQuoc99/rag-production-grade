@@ -1,0 +1,14 @@
+{
+  "approval": "Q-028 synthetic-sandbox-only",
+  "tag": "rag-doc-converter-runtime:t012-26.8.3.1",
+  "image_id": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+  "verified_archives": 201,
+  "archive_bytes": 147894972,
+  "dockerfile_sha256": "fe045986fc4fd796ac2e35a37d4eff8c0fbac65a283d0993a31944271fb7ff8f",
+  "bridge_sha256": "813798c44fbe226b39b1c934de040ed41bcca3f8ee0f7c57daac44106629f8e2",
+  "inventory_sha256": "8e6a62c8e080f9121d274824193a7ba1cfe4b48d990560b11cccd966d4434cd4",
+  "installed_package_count_including_base": 232,
+  "reviewed_201_versions_match_installed": true,
+  "elapsed_seconds": 3.578,
+  "production_or_real_document_permission": false
+}

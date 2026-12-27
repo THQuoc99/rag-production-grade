@@ -1,0 +1,29 @@
+test_inline_picture_keeps_native_order_package_source_and_review (tests.integration.test_docx_images.DocxImages.test_inline_picture_keeps_native_order_package_source_and_review) ... Executing <Task pending name='Task-1' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:443> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+Executing <Task pending name='Task-2' coro=<DocxImages.test_inline_picture_keeps_native_order_package_source_and_review() running at D:\cun\rag-fastapi\tests\integration\test_docx_images.py:20> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.391 seconds
+Executing <Task pending name='Task-2' coro=<DocxImages.test_inline_picture_keeps_native_order_package_source_and_review() running at D:\cun\rag-fastapi\tests\integration\test_docx_images.py:24> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.250 seconds
+FAIL
+
+======================================================================
+FAIL: test_inline_picture_keeps_native_order_package_source_and_review (tests.integration.test_docx_images.DocxImages.test_inline_picture_keeps_native_order_package_source_and_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_docx_images.py", line 26, in test_inline_picture_keeps_native_order_package_source_and_review
+    self.assertEqual(result.status_code, 200, result.text + state.text)
+AssertionError: 404 != 200 : {"error":"version_not_found"}{"report":null,"error_info":{"code":"unsupported_docx_content","pages":[],"remediation":"Xu\u1ea5t n\u1ed9i dung trong hình, h\u1ed9p v\u0103n b\u1ea3n ho\u1eb7c thay \u0111\u1ed5i ch\u01b0a ch\u1ea5p nh\u1eadn thành tài li\u1ec7u có ch\u1eef \u0111\u1ea7y \u0111\u1ee7."},"document_id":"doc_ba07d5d2737445f386862b204f809e68","revision":1,"job_id":"job_6395532c00774e29bf9b0762959d5c0b","state":"failed","attempts":1,"error":"unsupported_docx_content","operation":"index","processing_status":"extracting","review_status":"not_started","availability_status":"not_ready"}
+
+----------------------------------------------------------------------
+Ran 1 test in 2.342s
+
+FAILED (failures=1)

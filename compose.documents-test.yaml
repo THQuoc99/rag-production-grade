@@ -1,0 +1,24 @@
+# Disposable T-003 fixture only. Supply random credentials via scripts.check_txt.
+services:
+  minio:
+    image: cgr.dev/chainguard/minio@sha256:5c811a8c8f15acb94880f795e5544b76ef25f83f091327d13be73709b016cf4f
+    command: ["server", "/data"]
+    environment:
+      MINIO_ROOT_USER: ${TEST_MINIO_USER:?test credentials required}
+      MINIO_ROOT_PASSWORD: ${TEST_MINIO_PASSWORD:?test credentials required}
+      MINIO_BROWSER: "off"
+      MINIO_UPDATE: "off"
+    ports: ["127.0.0.1:${TEST_MINIO_PORT:?test port required}:9000"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    volumes: ["objects:/data"]
+    mem_limit: 1g
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg16
+    environment:
+      POSTGRES_PASSWORD: ${TEST_OWNER_PASSWORD:?test credentials required}
+      POSTGRES_DB: documents_test
+    ports: ["127.0.0.1:${TEST_DB_PORT:?test port required}:5432"]
+    tmpfs: [/var/lib/postgresql/data]
+volumes:
+  objects:

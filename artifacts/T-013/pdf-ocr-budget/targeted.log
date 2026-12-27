@@ -1,0 +1,24 @@
+﻿.venv\Scripts\python.exe : test_ocr_page_budget_fails_before_engine 
+(tests.unit.test_pdf_ocr.HybridRouting.test_ocr_page_budget_fails_before_engine) ... ok
+At line:2 char:107
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_pdf_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_ocr_page_b..._engine) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_pdf_ocr_budget_reports_actionable_job_failure 
+(tests.integration.test_image_workflow.ImageWorkflow.test_pdf_ocr_budget_reports_actionable_job_failure) ... Executing 
+<Task pending name='Task-1' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:459> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.265 seconds
+Executing <Task pending name='Task-2' coro=<ImageWorkflow.test_pdf_ocr_budget_reports_actionable_job_failure() running 
+at D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:43> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.719 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.646s
+
+OK

@@ -1,0 +1,16 @@
+{
+  "playbook": "1.2",
+  "kit": "1.6.0",
+  "phase": 0,
+  "checks": {
+    "typecheck": [],
+    "format": [],
+    "lint": [],
+    "imports": [],
+    "deadcode": [],
+    "test": [],
+    "vulnerability": [],
+    "license": [],
+    "e2e": []
+  }
+}

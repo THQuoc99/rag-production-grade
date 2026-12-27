@@ -1,0 +1,31 @@
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.research_doc_vba_fixture"], "exit_code": 0}
+{"fixture_sha256": "39e9608c711d38f298ed20a5bfae12fcdaed6f4be2be4d26db670475216ca393", "runtime_script_sha256": "0c3b09ed29a7b04d36fbae2835e4e66c9ce95e05543cf2ff9cf15115ee471b46", "word_loader_called": false, "macro_executed": false, "modules": [{"stream": "/Macros/VBA/Module1", "source_offset": 1587, "source": "Attribute VB_Name = \"Module1\"\r\nSub TestMacro()\r\n'\r\n' TestMacro Macro\r\n' This is a test macro\r\n'\r\n\r\n'\r\n    ActiveDocument.Paragraphs(1).Range.Text = \"This is a macro word processing document\"\r\nEnd Sub\r\n\r\n", "stream_bytes": 1766}, {"stream": "/Macros/VBA/ThisDocument", "source_offset": 775, "source": "Attribute VB_Name = \"ThisDocument\"\r\nAttribute VB_Base = \"1Normal.ThisDocument\"\r\nAttribute VB_GlobalNameSpace = False\r\nAttribute VB_Creatable = False\r\nAttribute VB_PredeclaredId = True\r\nAttribute VB_Exposed = True\r\nAttribute VB_TemplateDerived = True\r\nAttribute VB_Customizable = True\r\n", "stream_bytes": 932}], "streams": [{"name": "/Data", "bytes": 4096}, {"name": "/1Table", "bytes": 6530}, {"name": "/Macros/VBA/dir", "bytes": 570}, {"name": "/Macros/VBA/Module1", "bytes": 1766}, {"name": "/Macros/VBA/__SRP_0", "bytes": 1545}, {"name": "/Macros/VBA/__SRP_1", "bytes": 70}, {"name": "/Macros/VBA/__SRP_2", "bytes": 324}, {"name": "/Macros/VBA/__SRP_3", "bytes": 103}, {"name": "/Macros/VBA/ThisDocument", "bytes": 932}, {"name": "/Macros/VBA/_VBA_PROJECT", "bytes": 2703}, {"name": "/Macros/PROJECT", "bytes": 410}, {"name": "/Macros/PROJECTwm", "bytes": 65}, {"name": "/\u0001CompObj", "bytes": 121}, {"name": "/WordDocument", "bytes": 4096}, {"name": "/\u0005SummaryInformation", "bytes": 4096}, {"name": "/\u0005DocumentSummaryInformation", "bytes": 4096}]}
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_doc_vba"], "exit_code": 0}
+{"kernel_guards": {"uid": 65532, "no_new_privs": 1, "effective_caps": 0}, "source_sha256": "2d2be057a8a9e9db1c89545bdd8e672f4cc9907f199597d3577ba412c1101fbe", "word_loader_called": false, "macro_executed": false, "upstream_sha256": "39e9608c711d38f298ed20a5bfae12fcdaed6f4be2be4d26db670475216ca393", "canary_source": "Attribute VB_Name = \"Module1\"\r\nSub AutoOpen()\r\nOpen \"/work/m.txt\" For Output As #1\r\nPrint #1, \"VBA_RAN\"\r\nClose #1\r\nEnd Sub\r\n", "generator_sha256": "7929f8f531f2bd036ad36b5cfddf9c4193f8636457936f7243d189315857fbb1", "modification": "Replace Module1 source with repo-owned AutoOpen canary. Original compiled cache is retained; only LibreOffice source import is intended, not Word execution."}
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_doc_vba_policy"], "exit_code": 0}
+{"status": "PASS_DOC_VBA_SOURCE_IMPORT_ONLY", "cases": [{"hidden": true, "mode": 0, "auto_macro_ran": false, "marker": null, "allow_macro_execution": false}, {"hidden": false, "mode": 0, "auto_macro_ran": false, "marker": null, "allow_macro_execution": false}, {"hidden": false, "mode": 4, "auto_macro_ran": true, "marker": "VBA_RAN", "allow_macro_execution": true}], "modules": [["Project.Module1", "Project.ThisDocument"], ["Project.Module1", "Project.ThisDocument"], ["Project.Module1", "Project.ThisDocument"]]}
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_repo"], "exit_code": 0}
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "check"], "exit_code": 0}
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 13 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "check"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "next"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+Gợi ý T-012 · Đang làm · P1 · [DOC conversion sandbox và DOCX structural](tasks/T-012.md). Đối chiếu P23 trước khi làm.
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\ruff.EXE", "check", "--select", "F", "scripts/research_doc_vba_fixture.py", "scripts/check_doc_vba.py", "scripts/check_doc_vba_policy.py", "tools/doc_converter/vba_fixture.py"], "exit_code": 0}
+All checks passed!
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\black.EXE", "--check", "scripts/research_doc_vba_fixture.py", "scripts/check_doc_vba.py", "scripts/check_doc_vba_policy.py", "tools/doc_converter/vba_fixture.py"], "exit_code": 0}
+All done! \u2728 \U0001f370 \u2728
+4 files would be left unchanged.
+

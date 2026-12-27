@@ -1,0 +1,116 @@
+{
+  "text": "Rà soát nội dung\n\nPhiên bản tệp 1 · Đối chiếu bản gốc trước khi đưa vào tra cứu\n\nVề tài liệu\nTải bản gốc\nTải lại\n\nĐã ghi nhận thay đổi.\n\nĐang rà soát\nChưa phục vụ\nBản nội dung 5\nĐang phục vụ: chưa có\nKhối nội dung\n1. Enterprise corrected policy 72 hours.\n2. INV-125.\n3. Payment\n4. 48\n5. hours.\n6. Tài\n7. liêu\n8. doanh\n9. nghip\n10. 125\nKhối trước\nKhối tiếp\n12 khối · Hiển thị tối đa 10 khối mỗi trang\nĐối chiếu bản gốc\ninvoice.png · Khung ảnh 1\n\nĐang tải khung ảnh…\n\nTải tệp gốc để đối chiếu\nBản trích xuất máy · giữ nguyên\nNội dung hiệu chỉnh\nNội dung khối đang chọn\nBỏ khối không liên quan khỏi nội dung phục vụ\nLý do hiệu chỉnh\nLưu hiệu chỉnh\nKhôi phục bản máy\nĐọc trước khối liền trước\nĐọc sau khối liền sau\nLưu tạo một bản nội dung mới và yêu cầu đối chiếu lại cảnh báo. Bản đang phục vụ giữ nguyên tới khi bản mới được duyệt và lập chỉ mục thành công.\nCảnh báo và phê duyệt\n\n0 cảnh báo cần đối chiếu · 0 lỗi chặn duyệt.\n\nCảnh báo · Đã đối chiếu\n\nChưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.\n\nĐối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nOCR chưa được xác minh độ chính xác với bản gốc.\n\nĐối chiếu chữ, dấu và số với vùng ảnh gốc trước khi duyệt.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nChưa đối chiếu số liệu với bản gốc.\n\nĐối chiếu số tiền, ngày tháng, đơn vị và mã định danh.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nChưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.\n\nĐối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nOCR chưa được xác minh độ chính xác với bản gốc.\n\nĐối chiếu chữ, dấu và số với vùng ảnh gốc trước khi duyệt.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nChưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.\n\nĐối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nOCR chưa được xác minh độ chính xác với bản gốc.\n\nĐối chiếu chữ, dấu và số với vùng ảnh gốc trước khi duyệt.\nMở khối liên quan\nCảnh báo · Đã đối chiếu\n\nChưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.\n\nĐối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.\nMở khối liên quan\nCảnh báo trước\nCảnh báo tiếp\nLý do / kết quả đối chiếu\nGhi nhận cảnh báo đã đối chiếu (0)\nTôi đã kiểm tra bản gốc, nội dung hiệu chỉnh và toàn bộ cảnh báo\nDuyệt nội dung và lập chỉ mục\nTừ chối bản này\nTạm ngưng tài liệu\nTạm ngưng áp dụng cho toàn bộ tài liệu, bao gồm các bản cũ và kênh công khai.\nChính sách rà soát\nLịch sử rà soát",
+  "controls": [
+    {
+      "text": "Tải lại",
+      "disabled": false
+    },
+    {
+      "text": "Khối trước",
+      "disabled": true
+    },
+    {
+      "text": "Khối tiếp",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "checked": false
+    },
+    {
+      "text": "Lưu hiệu chỉnh",
+      "disabled": true
+    },
+    {
+      "text": "Khôi phục bản máy",
+      "disabled": true
+    },
+    {
+      "text": "Đọc trước khối liền trước",
+      "disabled": true
+    },
+    {
+      "text": "Đọc sau khối liền sau",
+      "disabled": true
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Mở khối liên quan",
+      "disabled": false
+    },
+    {
+      "text": "Cảnh báo trước",
+      "disabled": false
+    },
+    {
+      "text": "Cảnh báo tiếp",
+      "disabled": true
+    },
+    {
+      "text": "Ghi nhận cảnh báo đã đối chiếu (0)",
+      "disabled": true
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "checked": false
+    },
+    {
+      "text": "Duyệt nội dung và lập chỉ mục",
+      "disabled": true
+    },
+    {
+      "text": "Từ chối bản này",
+      "disabled": true
+    },
+    {
+      "text": "Tạm ngưng tài liệu",
+      "disabled": true
+    },
+    {
+      "text": "",
+      "disabled": false,
+      "checked": false
+    },
+    {
+      "text": "Lưu chính sách tài liệu",
+      "disabled": false
+    },
+    {
+      "text": "Lịch sử trước",
+      "disabled": true
+    },
+    {
+      "text": "Lịch sử tiếp",
+      "disabled": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# ADR-014 · Ảnh nội bộ trong DOCX và nguồn rà soát
+
+26/12/2026 · T-012 trong Q-024/Q-026, chỉ dev/dữ liệu giả. Q-030/Q-029 vẫn chờ, không đổi model/package/skill/lockfile.
+
+Tái dùng python-docx/package preflight, decoder/OCR/preview trong parser child, canonical/review/index và quyền quản lý hiện có. Không tạo object storage mới cho bản sao ảnh: nguồn vẫn là original DOCX hoặc derived DOCX đã khai báo cho DOC, ảnh được định danh bằng package part, drawing element path, relationship và SHA ảnh. Không phát page number từ thứ tự XML.
+
+Reader mặc định v6 giữ nguyên. Nhánh dev thêm processor có phiên bản riêng khi gặp ảnh, cùng cờ worker rõ ràng. Chữ native trước/sau ảnh trong paragraph được giữ thành các segment theo thứ tự XML; không OCR lại chữ native. Ảnh trong cell/header/footer/note giữ context/role/section/cell, variant bị tắt không phục vụ. Layout floating và liên hệ thị giác chưa được coi là reconstruction đầy đủ.
+
+Canonical thêm locator riêng `docx_image_region`, thông tin frame/EXIF/pixel polygon thực và picture metadata gồm image part/hash, kích thước nguồn, crop/flip/rotation có profile xác định. Chỉ OCR vùng ảnh được giữ sau crop; không đưa chữ ngoài vùng crop vào tra cứu. Profile raster-v2 hỗ trợ góc xoay bất kỳ theo đơn vị OOXML; pixel budget kiểm cả canvas sau xoay trước cấp phát. Góc vuông dùng transpose chính xác, góc khác dùng bicubic/white canvas. Profile v1 vẫn đọc/preview được và giữ kiểu số int khi roundtrip, không làm đổi hash chỉ vì0→0.0. Crop âm được padding trắng có bounds rõ; converter LibreOffice thực tế đã xuất `noFill` và crop âm rất nhỏ, có test/fixture kiểm lại. Giới hạn image/frame/pixel tổng theo Q-026, cùng một engine CPU trong child. Shape không xác minh được, ảnh external, relationship sai hoặc hiệu ứng/clip chưa triển khai phải lỗi rõ, không silent drop.
+
+Trình xem nguồn chỉ manager đúng tenant/KB, lấy block canonical đã lưu rồi resolve đúng asset/package/drawing, không nhận path hoặc URL từ request. Child re-derive relationship và image hash trước chuẩn hóa; kiểm lại quyền sau render. Không persist ảnh giải nén ra host hay tạo signed URL. Preview cùng transform profile với OCR, không giả là ảnh chụp trang Word.
+
+Ca nghiệm thu: native trước/ảnh/native sau đúng thứ tự; crop/flip/góc vuông/góc45 và TIFF frame có nguồn thật; crop ngoài vùng và hình ẩn không phát nội dung, source frame là frame của ảnh nhúng không phải trang Word; ảnh trong table/header/note giữ scope; external link/đường dẫn lạ/shape không biết/malformed/bounds bị từ chối; upload→worker→mandatory review→approval→citation/source viewer và quyền/revoke-during-render; DOC thật→derived DOCX→picture preview có kiểm manifest/hash. Không đóng T-012 hoặc T-013 chỉ vì nhánh này xanh: alphabet Việt, visual reconstruction, broad corpus và executor production vẫn là phần còn lại.
+
+P9: tái dùng toàn bộ dependency đã được duyệt, không khảo sát/cài engine khác để xử lý container DOCX. Không thực thi field, macro hoặc tải relationship URL. Nguồn triển khai là OPC package/OOXML đã được reader hiện tại kiểm; các fallback converter/model giữ nguyên quyết định riêng.

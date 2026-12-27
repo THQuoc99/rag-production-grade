@@ -1,0 +1,34 @@
+﻿.venv\Scripts\python.exe : test_picture_inside_table_cell_keeps_text_image_text_order 
+(tests.unit.test_docx_structure.DocxStructure.test_picture_inside_table_cell_keeps_text_image_text_order) ... FAIL
+At line:2 char:109
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_docx ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_picture_in...order) ... FAIL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+======================================================================
+FAIL: test_picture_inside_table_cell_keeps_text_image_text_order 
+(tests.unit.test_docx_structure.DocxStructure.test_picture_inside_table_cell_keeps_text_image_text_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 39, in 
+test_picture_inside_table_cell_keeps_text_image_text_order
+    self.assertEqual(
+AssertionError: Lists differ: ['Cell-beforeCell-after', 'IMAGE-125'] != ['Cell-before', 'IMAGE-125', 'Cell-after']
+
+First differing element 0:
+'Cell-beforeCell-after'
+'Cell-before'
+
+Second list contains 1 additional elements.
+First extra element 2:
+'Cell-after'
+
+- ['Cell-beforeCell-after', 'IMAGE-125']
++ ['Cell-before', 'IMAGE-125', 'Cell-after']
+
+----------------------------------------------------------------------
+Ran 1 test in 0.381s
+
+FAILED (failures=1)

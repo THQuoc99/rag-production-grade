@@ -1,0 +1,27 @@
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_repo"], "exit_code": 0}
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "check"], "exit_code": 0}
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 13 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "intake"], "exit_code": 0}
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 2 câu đang mở
+Q-026 P0 · Cho phép cài nhóm OCR local đã khóa và tải đúng3model theo ADR-008?
+  Đề xuất · RapidOCR/ONNX CPU/PDFium +19wheel hash; giữ VRAM cho VLM, decode giới hạn và tránh callpath Pillow advisory.
+  Phương án khác · Chờ Pillow sửa advisory hoặc thẩm định Tesseract riêng; chậm phần ảnh/OCR, native vẫn tiếp tục.
+  Tác động · Không cài/kích hoạt trước duyệt; không hỏi lại Q-025 local.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "check"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "next"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+Gợi ý T-012 · Đang làm · P1 · [DOC conversion sandbox và DOCX structural](tasks/T-012.md). Đối chiếu P23 trước khi làm.
+

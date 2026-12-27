@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-12-26T06:52:32.624411+00:00",
+  "git_available": false,
+  "scope": "current lifecycle sources and entrypoint; not a Git diff or complete-repository baseline",
+  "full_suite": {
+    "tests": 198,
+    "passed": 197,
+    "skipped": 1,
+    "seconds": 70.902,
+    "exit_code": 0,
+    "log": "../full-suite-asset-lifecycle-20261226.log"
+  },
+  "pg": {
+    "groups": 13,
+    "regression_tests": 29,
+    "regression_skipped": 0,
+    "seconds": 88.631,
+    "exit_code": 0
+  },
+  "files": {
+    "app/ingest/txt_worker.py": {
+      "sha256": "8033145134a0d147f860254bc528af62c7b01aa0c33f2760656f4b81862440b7",
+      "bytes": 12781
+    },
+    "tests/integration/test_asset_lifecycle.py": {
+      "sha256": "15b49e10ecb89b2c1e869cb79abd701d8a8b596fcd13847475cf4512511533ea",
+      "bytes": 12404
+    },
+    "scripts/check_review.py": {
+      "sha256": "c02008a5b7e2a0edd2221deb79a5be78ac2566ac3883a6d6b7b908cf072d2dd2",
+      "bytes": 8142
+    },
+    "scripts/check_docx_assets.py": {
+      "sha256": "d38e623eb64418dd2004333a89bcf370fae5f701d3b3c8b60c7f8cc0f15d1844",
+      "bytes": 18140
+    },
+    "scripts/check_docx_pg.py": {
+      "sha256": "4dc388f0eee7d3ff2acc0d721ed7cbb9530dd80dd4827762b6de1b66ffcd1ff5",
+      "bytes": 694
+    }
+  }
+}

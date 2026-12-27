@@ -1,0 +1,126 @@
+{
+  "changed": {
+    "app/ingest/canonical.py": {
+      "before": "06bf7b288a71b8523e120932b6841866867f32f41cabf99f2b0f4972820ef027",
+      "after": "850feb00d96d157cdba5caf2c79034ba9237596b0d9baf47ff91431922cfe348"
+    },
+    "app/ingest/document_errors.py": {
+      "before": "eeb17c294b51f8f003dea6e796c6a8b7facb82fbd402d57d9ea8fd34d99bf0f6",
+      "after": "5d75c2be1fa0e3cab645d51aae7f41b3cc5ba80f63688dde6f2d9989e549b0ad"
+    },
+    "app/ingest/document_formats.py": {
+      "before": "31db179c16613fb910adf8ff76025c7f18a810ac3a2e8714a628957e7d4536dd",
+      "after": "036e3d0bcb695bc6c63d8c505bc329f9d41130c376781b8113483153f7cddc12"
+    },
+    "app/ingest/document_processors.py": {
+      "before": "5a14bc1f1538ca4f70f41aea12a9ef9fbd48484b71ca5d3be91cbebbc477c746",
+      "after": "5097d939d88005403c6771ff3fe32bff203a54a55b9cef792f3f8f99e99da03a"
+    },
+    "app/ingest/quality.py": {
+      "before": "af479e1a070efd61229133dbc624770a708b8707b300ff64e0d1fccfb35ac0ff",
+      "after": "02091baf341cf64b45ebd0c964a67319047edd88e34d7e303f6fda0d71566307"
+    },
+    "app/retrieval/knowledge_search.py": {
+      "before": "c61562d91362a02569fd629125b5f141d1aa828dae1a6854239519a72f5a5409",
+      "after": "9727257799c8d4f524ffc5914d09730b8699b7e0c973ff2848d189ebead3ccd7"
+    },
+    "app/review/indexing.py": {
+      "before": "1b0c75a60d21c2c33778d4630cd087411da6c869fbbba7d922c643e6640c463d",
+      "after": "cbe2e080718e66b70898c039b021d04b71e84506774b7992393f561ae9f69226"
+    },
+    "app/review/service.py": {
+      "before": "0f8ec3b128104f38474aa10c85ffd341be69b1028a087c232760c6f5018472fb",
+      "after": "57d112052e8254d2a5a1e7adad5c37625c6880242a10b705442e75c1fc1c6916"
+    },
+    "web/src/lib/citations.ts": {
+      "before": "c218096f4f1257dc53f152e62a0baf45ee34e9f28fb09b90d3da634b4dd71a10",
+      "after": "7d3c4a33da502a64b40bf88cd82b1ab70326621984d5581541369527bd22bb32"
+    },
+    "tests/document_fixtures.py": {
+      "before": "df3113dea63d82b9855c3cf62083aee4f48f7920611d40fe0f15856718195976",
+      "after": "48255d345ef35a769f1cb09041003cd28606d8b707fc55f4b9087ae43890f33e"
+    },
+    "tests/integration/test_review.py": {
+      "before": "82f97989e22a6ea4dad2aa6cf1d78df9adb26a881eedbc2b35d5ed465f3d0162",
+      "after": "f02a0bd9699317a6ffcbbf14e294a50e12dbf8d65f75bf0e49159541a95ff092"
+    },
+    "tests/unit/test_document_reader.py": {
+      "before": "9fd8c32e08c8694d265a79b29d691f6c40493efd62fdd25dd6ae9b481b07f536",
+      "after": "65a995bb075b974d49c8d7bdb5dfa39ad28f18470be48f2f28decc915f00f7a9"
+    },
+    "scripts/check_review.py": {
+      "before": "fff902ff61f8543c1a740ecbc044d7d8a8a0e015b6ef246d6c15e66a61fa7e79",
+      "after": "3b75ad68d4d8d68afc652bbe39aba8fd3a7fc2fa5c11b4e9b27a0e4554341090"
+    },
+    "docs/backlog.md": {
+      "before": "3180a292726ab63c6c9d86523153cec2e55a3afea7adddbeaf083cb351bf1d22",
+      "after": "991556b1ac8cfe74974c595dbca62a918f4eefd51bf4f516cd7f8b0f17792925"
+    },
+    "docs/feature-map.yaml": {
+      "before": "e6c5cec36e336078947ef93c60376f8b79f2802d0d40f7b30f1dc8a459630402",
+      "after": "8a6ec44f7d6a8329e90015dd487450d9489de8cee0a1ad26db11870538bbe0c4"
+    },
+    "docs/questions.md": {
+      "before": "f028a15efc0b4eb10b0ca73c53f55ce122c4d973604b37b9551d49b1f907dea0",
+      "after": "f85f2ca613a08eb4e05c13663e17e06ce6c9f92e3daab3793a98119b55aef0d9"
+    },
+    "docs/skill-audit.md": {
+      "before": "1e7859decdcefb6cc994f594304e22d3245c37b6031fc4a5e04177367b281e53",
+      "after": "0ac006779b7e87cfbdd0023f84f76d50da64fff24c17c13b246067162fddc05f"
+    },
+    "docs/spec.md": {
+      "before": "de530e7c21078fa543d7fab360263fcb575a782858bb5b6a45ebd70f0542f2c3",
+      "after": "c2b16ab81e8d013ab67a466118d29971d4fbd26298e512a289068fe86248234a"
+    },
+    "docs/status.md": {
+      "before": "f882039b64decffafbaac17b530d5022c50594ca3da886778c9a785bfbc8edfb",
+      "after": "813bf20557b4df52db28361c4776de3c664e976929c36d5f244d1489796b0dd1"
+    },
+    "docs/document-intelligence/PROGRESS.md": {
+      "before": "3ce5112d05d0b09aa5980e95ba85038b4e7d85ae9f23d3b2e266e0cf07716353",
+      "after": "90b6d26509932404147fae1713b6509181f72c48468126aa3c49e1b16d3de778"
+    },
+    "docs/document-intelligence/REQUIREMENTS.md": {
+      "before": "31fd2cc84bf13ab2a6a294ada8e52695313491881446c15bdb80ee94dcdcf166",
+      "after": "1b23c4f09c048f88ce67cdfe550fe942dfeee013506f500eba772a2b9bd2880f"
+    },
+    "docs/document-intelligence/RUNTIME_RESEARCH.md": {
+      "before": "7d9aca9543478420fc3686425b4d5f53dd33f7063a6a502822d7400d16c9066c",
+      "after": "23338445aca982561b483bc64b3ef7bf5befb523e6a60a4086c25888eabb5e39"
+    },
+    "docs/tasks/T-012.md": {
+      "before": "c566000bb3bf83ec997738a6f5eecd4a4db6fa610093d46db7d56050979eea09",
+      "after": "594b364b2eed310d46a5bba9e0893665f5eff367facbd14a8331d62d26d95f4d"
+    },
+    "docs/tasks/T-017.md": {
+      "before": "85da39facf0435aa718ae48276c7ee31550319da780533f13cce8b9be4b60a68",
+      "after": "8f498bc5e543740a5dade51f23b396d0720e09dca92b759056a466473b1f76fd"
+    }
+  },
+  "added": {
+    "app/ingest/docx_fields.py": "2121ff48e8fbf64fd9ab7db402a33cc7d74133ab01b5d8e171ae386f156efae6",
+    "app/ingest/docx_guards.py": "f45310b652768ed59f0b09aa7efa6de3787c33083a7d7f33086179edd1f03285",
+    "app/ingest/docx_package.py": "8342bc5969c72974f4d4f8ac1b4cd335dc473c5c9926197ffce9c44d67303250",
+    "app/ingest/docx_structure.py": "3f95d453201dff2d28a6b82fd3d597569862a3dd5587e5fff5cfd4ade57b6c8a",
+    "app/ingest/docx_tables.py": "333e10c5a2502fa0bc6f5d1ae1e48cfa966ced7f2ef748218b7beb22e4469993",
+    "app/ingest/docx_text.py": "9f3495bb8a71c2f59b0e439ae28a67a1185d876cb99390ab76e66811bbb38746",
+    "app/ingest/txt_structure.py": "146a0cdc2d29adcfd503916e74e522a222afe476728a8d55b8a916ffbb79e685",
+    "app/review/context.py": "635a05f3081133fdd916797237f10e71ca191c51d3b1d8ee90dff758b4229fa1",
+    "docs/decisions/ADR-009-office-math.md": "fe793ae4bcdd3f1cb4b26472f5640a89d5c97985dda0502fc2a27734a6534815",
+    "docs/decisions/ADR-010-native-structure.md": "943b538ec07a2c5001153a008d8e81f950a5af3cdcb79e2d4d7701a730c3d570",
+    "docs/document-intelligence/DOCX_DESIGN.md": "2e4cd1a83f95512f7241b10ff25f9f41f3001fb1f6ad93cd2f4af9853feab3a7",
+    "scripts/check_docx_pg.py": "c6a58b63e86c22fe0d8633a5f5b997d33c789c1fa218a862b3ed5636d66d6ee5",
+    "tests/unit/test_docx_fidelity.py": "1160cc7fad1d460b1c5ab1dfeb9be40113a0eb6264f9b107ce2cd57df19e5c99",
+    "tests/unit/test_docx_fields.py": "37db98347c8e14eb2d3d081eddd1ccf51d05aa2dc7f73b5fc3fb7bf10bf83eae",
+    "tests/unit/test_docx_structure.py": "e9778f3015908851c9af6e4ab5b499b3c7bc69d2afd3fd7851440b0989d90bb2",
+    "tests/unit/test_review_context.py": "992789ffdb28468eb4ff8d394e724dc11a9996613b30475b3ca78b249f820856",
+    "tests/unit/test_txt_structure.py": "d1f171d72b0ffb7acd6baffeec9b7c00a9e31f6c5fafac423bd668f894b8edde"
+  },
+  "missing_baseline_files": [],
+  "no_git": true,
+  "inventory_scope": "Captured baseline plus known additions; not a complete Git untracked inventory",
+  "authorized_external_note": {
+    "path": "../Starter-v1.6/note..md",
+    "sha256": "f6c3cb2e4a0f88fdc96ce4e6744f8121e43a15ff8298c8e1a6e9d1f945d68e04"
+  }
+}

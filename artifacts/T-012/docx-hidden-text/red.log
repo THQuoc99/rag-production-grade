@@ -1,0 +1,43 @@
+﻿python.exe : test_hidden_run_and_inherited_hidden_style_do_not_enter_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hidden_run_and_inherited_hidden_style_do_not_enter_sources) ... 
+At line:2 char:109
++ ... ONUTF8='1'; & .venv\Scripts\python.exe -m unittest tests.unit.test_do ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_hidden_run...r_sources) ... :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  test_hidden_run_and_inherited_hidden_style_do_not_enter_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hidden_run_and_inherited_hidden_style_do_not_enter_sources) 
+(inherited=False) ... FAIL
+  test_hidden_run_and_inherited_hidden_style_do_not_enter_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hidden_run_and_inherited_hidden_style_do_not_enter_sources) 
+(inherited=True) ... FAIL
+
+======================================================================
+FAIL: test_hidden_run_and_inherited_hidden_style_do_not_enter_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hidden_run_and_inherited_hidden_style_do_not_enter_sources) 
+(inherited=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 36, in 
+test_hidden_run_and_inherited_hidden_style_do_not_enter_sources
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_hidden_run_and_inherited_hidden_style_do_not_enter_sources 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hidden_run_and_inherited_hidden_style_do_not_enter_sources) 
+(inherited=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 36, in 
+test_hidden_run_and_inherited_hidden_style_do_not_enter_sources
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.379s
+
+FAILED (failures=2)

@@ -1,0 +1,1144 @@
+[
+  {
+    "filename": "vi.png",
+    "canonical": {
+      "schema_version": "1.0",
+      "tenant_id": "172c687f32e44be0894dbd5839d17dc5",
+      "kb_id": "shared",
+      "document_id": "doc_3ee3720e9b574c3ba258b81a13dc19d1",
+      "document_version": 1,
+      "source_format": "image",
+      "original_format": null,
+      "source_sha256": "97e810cda630d5937547719a10c13344523cfa9f78bc680322695775e4fc9320",
+      "original_asset_id": "original:ad8b54a687a665a7ca92035f15507363",
+      "title": "Đổi áo thêu",
+      "reader_version": "documents-image-ocr-v2-vi1",
+      "text_encoding": null,
+      "metadata": null,
+      "derived_assets": [],
+      "review_status": "not_started",
+      "blocks": [
+        {
+          "engine_score": 0.99814,
+          "block_id": "frame-1-region-1",
+          "block_type": "paragraph",
+          "reading_order": 0,
+          "heading_path": [],
+          "text": "Invoice INV-125. Payment 48 hours.",
+          "source_refs": [
+            {
+              "asset_id": "original:ad8b54a687a665a7ca92035f15507363",
+              "location": {
+                "kind": "image_region",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": 1,
+                "width": 1150,
+                "height": 180,
+                "original_orientation": 1,
+                "coordinate_space": "exif_oriented_pixels",
+                "pdf_transform": null,
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    20.0,
+                    17.0
+                  ],
+                  [
+                    608.0,
+                    21.0
+                  ],
+                  [
+                    608.0,
+                    68.0
+                  ],
+                  [
+                    20.0,
+                    64.0
+                  ]
+                ],
+                "page": null,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": null,
+                "element_path": null,
+                "role": null,
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": null,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-image-ocr-v2-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": 0.99525,
+          "block_id": "frame-1-region-2",
+          "block_type": "paragraph",
+          "reading_order": 1,
+          "heading_path": [],
+          "text": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "source_refs": [
+            {
+              "asset_id": "original:ad8b54a687a665a7ca92035f15507363",
+              "location": {
+                "kind": "image_region",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": 1,
+                "width": 1150,
+                "height": 180,
+                "original_orientation": 1,
+                "coordinate_space": "exif_oriented_pixels",
+                "pdf_transform": null,
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    19.0,
+                    88.0
+                  ],
+                  [
+                    621.0,
+                    88.0
+                  ],
+                  [
+                    621.0,
+                    138.0
+                  ],
+                  [
+                    19.0,
+                    138.0
+                  ]
+                ],
+                "page": null,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": null,
+                "element_path": null,
+                "role": null,
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": null,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-image-ocr-v2-vi1"
+          },
+          "structure": null
+        }
+      ],
+      "block_count": 2,
+      "next_cursor": null
+    },
+    "review_status": "needs_review",
+    "citation": {
+      "document_id": "doc_3ee3720e9b574c3ba258b81a13dc19d1",
+      "revision": 1,
+      "content_revision": 2,
+      "chunk_id": "4359e42d3f856849a5c940153048e04f",
+      "locator": {
+        "kind": "image_region",
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "polygon": [
+          [
+            19.0,
+            88.0
+          ],
+          [
+            621.0,
+            88.0
+          ],
+          [
+            621.0,
+            138.0
+          ],
+          [
+            19.0,
+            138.0
+          ]
+        ],
+        "source_id": "rs_0a285038860968a1efed6f4810848176",
+        "section_path": [],
+        "start": 0,
+        "end": 37,
+        "block_kind": "paragraph",
+        "content_revision": 2,
+        "original_block_id": "frame-1-region-2",
+        "source_layer": "approved_machine",
+        "original_source_ref": {
+          "asset_id": "original:ad8b54a687a665a7ca92035f15507363",
+          "location": {
+            "kind": "image_region",
+            "frame": 1,
+            "width": 1150,
+            "height": 180,
+            "original_orientation": 1,
+            "coordinate_space": "exif_oriented_pixels",
+            "alpha_background": "white",
+            "polygon": [
+              [
+                19.0,
+                88.0
+              ],
+              [
+                621.0,
+                88.0
+              ],
+              [
+                621.0,
+                138.0
+              ],
+              [
+                19.0,
+                138.0
+              ]
+            ]
+          }
+        },
+        "as_of": "2026-12-27"
+      },
+      "text": "Tài liệu doanh nghiệp 125 triệu đồng."
+    },
+    "cross_tenant_denied": true,
+    "pending_not_searchable": true
+  },
+  {
+    "filename": "vi.pdf",
+    "canonical": {
+      "schema_version": "1.0",
+      "tenant_id": "172c687f32e44be0894dbd5839d17dc5",
+      "kb_id": "shared",
+      "document_id": "doc_761f6d22b0214117b8663c2f68513fe8",
+      "document_version": 1,
+      "source_format": "pdf",
+      "original_format": null,
+      "source_sha256": "aa9fa65b79585446b6ec67b4c679e0f7f29211675b8c1e403455775344e692ee",
+      "original_asset_id": "original:750cf20965247635d04e9eb0c6114263",
+      "title": "Đổi áo thêu",
+      "reader_version": "documents-pdf-hybrid-v9-vi1",
+      "text_encoding": null,
+      "metadata": null,
+      "derived_assets": [],
+      "review_status": "not_started",
+      "blocks": [
+        {
+          "engine_score": null,
+          "block_id": "page_1",
+          "block_type": "page",
+          "reading_order": 0,
+          "heading_path": [],
+          "text": "NATIVE-777 retained text.\n",
+          "source_refs": [
+            {
+              "asset_id": "original:750cf20965247635d04e9eb0c6114263",
+              "location": {
+                "kind": "page",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": null,
+                "width": null,
+                "height": null,
+                "original_orientation": null,
+                "coordinate_space": null,
+                "pdf_transform": null,
+                "alpha_background": null,
+                "polygon": null,
+                "page": 1,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": null,
+                "element_path": null,
+                "role": null,
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": null,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "native",
+            "model_hashes": null,
+            "engine": "pypdf",
+            "engine_version": "6.21.4",
+            "reader_version": "documents-pdf-hybrid-v9-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": 0.99808,
+          "block_id": "page-1-frame-1-region-1",
+          "block_type": "paragraph",
+          "reading_order": 1,
+          "heading_path": [],
+          "text": "Invoice INV-125. Payment 48 hours.",
+          "source_refs": [
+            {
+              "asset_id": "original:750cf20965247635d04e9eb0c6114263",
+              "location": {
+                "kind": "pdf_region",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": null,
+                "width": 1224,
+                "height": 1584,
+                "original_orientation": null,
+                "coordinate_space": "pdf_render_pixels",
+                "pdf_transform": [
+                  [
+                    0.0,
+                    792.0
+                  ],
+                  [
+                    612.0,
+                    792.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    61.0,
+                    622.0
+                  ],
+                  [
+                    647.0,
+                    625.0
+                  ],
+                  [
+                    647.0,
+                    667.0
+                  ],
+                  [
+                    60.0,
+                    664.0
+                  ]
+                ],
+                "page": 1,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": null,
+                "element_path": null,
+                "role": null,
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": null,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-pdf-hybrid-v9-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": 0.9999,
+          "block_id": "page-1-frame-1-region-2",
+          "block_type": "paragraph",
+          "reading_order": 2,
+          "heading_path": [],
+          "text": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "source_refs": [
+            {
+              "asset_id": "original:750cf20965247635d04e9eb0c6114263",
+              "location": {
+                "kind": "pdf_region",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": null,
+                "width": 1224,
+                "height": 1584,
+                "original_orientation": null,
+                "coordinate_space": "pdf_render_pixels",
+                "pdf_transform": [
+                  [
+                    0.0,
+                    792.0
+                  ],
+                  [
+                    612.0,
+                    792.0
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    58.0,
+                    692.0
+                  ],
+                  [
+                    662.0,
+                    692.0
+                  ],
+                  [
+                    662.0,
+                    741.0
+                  ],
+                  [
+                    58.0,
+                    741.0
+                  ]
+                ],
+                "page": 1,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": null,
+                "element_path": null,
+                "role": null,
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": null,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-pdf-hybrid-v9-vi1"
+          },
+          "structure": null
+        }
+      ],
+      "block_count": 3,
+      "next_cursor": null
+    },
+    "review_status": "needs_review",
+    "citation": {
+      "document_id": "doc_761f6d22b0214117b8663c2f68513fe8",
+      "revision": 1,
+      "content_revision": 2,
+      "chunk_id": "ba9c1b322911e8eb3a043ec5654b4e0a",
+      "locator": {
+        "kind": "pdf_region",
+        "width": 1224,
+        "height": 1584,
+        "coordinate_space": "pdf_render_pixels",
+        "pdf_transform": [
+          [
+            0.0,
+            792.0
+          ],
+          [
+            612.0,
+            792.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "alpha_background": "white",
+        "polygon": [
+          [
+            58.0,
+            692.0
+          ],
+          [
+            662.0,
+            692.0
+          ],
+          [
+            662.0,
+            741.0
+          ],
+          [
+            58.0,
+            741.0
+          ]
+        ],
+        "page": 1,
+        "source_id": "rs_e093ec12153963177b1e215e9163581e",
+        "section_path": [],
+        "start": 0,
+        "end": 37,
+        "block_kind": "paragraph",
+        "content_revision": 2,
+        "original_block_id": "page-1-frame-1-region-2",
+        "source_layer": "approved_machine",
+        "original_source_ref": {
+          "asset_id": "original:750cf20965247635d04e9eb0c6114263",
+          "location": {
+            "kind": "pdf_region",
+            "width": 1224,
+            "height": 1584,
+            "coordinate_space": "pdf_render_pixels",
+            "pdf_transform": [
+              [
+                0.0,
+                792.0
+              ],
+              [
+                612.0,
+                792.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "alpha_background": "white",
+            "polygon": [
+              [
+                58.0,
+                692.0
+              ],
+              [
+                662.0,
+                692.0
+              ],
+              [
+                662.0,
+                741.0
+              ],
+              [
+                58.0,
+                741.0
+              ]
+            ],
+            "page": 1
+          }
+        },
+        "as_of": "2026-12-27"
+      },
+      "text": "Tài liệu doanh nghiệp 125 triệu đồng."
+    },
+    "cross_tenant_denied": true,
+    "pending_not_searchable": true
+  },
+  {
+    "filename": "vi.docx",
+    "canonical": {
+      "schema_version": "1.0",
+      "tenant_id": "172c687f32e44be0894dbd5839d17dc5",
+      "kb_id": "shared",
+      "document_id": "doc_fda2230dd0ea4a0485454ac306aefc9f",
+      "document_version": 1,
+      "source_format": "docx",
+      "original_format": null,
+      "source_sha256": "c6404746647d03cc47fde30dc7621b65c87f483399781fe65c795fe8c0d2438d",
+      "original_asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+      "title": "Đổi áo thêu",
+      "reader_version": "documents-docx-pictures-v5/ocr-v2-vi1",
+      "text_encoding": null,
+      "metadata": {
+        "source_part": "docProps/core.xml",
+        "title": null,
+        "creator": "python-docx",
+        "subject": null,
+        "description": "generated by python-docx",
+        "language": null,
+        "keywords": null,
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z",
+        "last_modified_by": null
+      },
+      "derived_assets": [],
+      "review_status": "not_started",
+      "blocks": [
+        {
+          "engine_score": null,
+          "block_id": "paragraph_1_segment_1",
+          "block_type": "paragraph",
+          "reading_order": 0,
+          "heading_path": [],
+          "text": "Native-before",
+          "source_refs": [
+            {
+              "asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+              "location": {
+                "kind": "paragraph",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": 1,
+                "column": null,
+                "frame": null,
+                "width": null,
+                "height": null,
+                "original_orientation": null,
+                "coordinate_space": null,
+                "pdf_transform": null,
+                "alpha_background": null,
+                "polygon": null,
+                "page": null,
+                "paragraph": 1,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": "word/document.xml",
+                "element_path": "/w:document/w:body/w:p",
+                "role": "body",
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": 1,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "native",
+            "model_hashes": null,
+            "engine": "python-docx",
+            "engine_version": "1.2.0",
+            "reader_version": "documents-docx-pictures-v5/ocr-v2-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": 0.99814,
+          "block_id": "picture_1_frame_1_region_1",
+          "block_type": "paragraph",
+          "reading_order": 1,
+          "heading_path": [],
+          "text": "Invoice INV-125. Payment 48 hours.",
+          "source_refs": [
+            {
+              "asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+              "location": {
+                "kind": "docx_image_region",
+                "picture": {
+                  "profile": "docx-picture-raster-v2",
+                  "image_part": "word/media/image1.png",
+                  "relationship_id": "rId9",
+                  "image_sha256": "97e810cda630d5937547719a10c13344523cfa9f78bc680322695775e4fc9320",
+                  "source_width": 1150,
+                  "source_height": 180,
+                  "crop_box": [
+                    0,
+                    0,
+                    1150,
+                    180
+                  ],
+                  "rotation_degrees": 0,
+                  "flip_horizontal": false,
+                  "flip_vertical": false,
+                  "layout": "inline"
+                },
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": 1,
+                "width": 1150,
+                "height": 180,
+                "original_orientation": 1,
+                "coordinate_space": "docx_picture_pixels",
+                "pdf_transform": null,
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    20.0,
+                    17.0
+                  ],
+                  [
+                    608.0,
+                    21.0
+                  ],
+                  [
+                    608.0,
+                    68.0
+                  ],
+                  [
+                    20.0,
+                    64.0
+                  ]
+                ],
+                "page": null,
+                "paragraph": 1,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": "word/document.xml",
+                "element_path": "/w:document/w:body/w:p/w:r[2]/w:drawing",
+                "role": "body",
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": 1,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-docx-pictures-v5/ocr-v2-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": 0.99525,
+          "block_id": "picture_1_frame_1_region_2",
+          "block_type": "paragraph",
+          "reading_order": 2,
+          "heading_path": [],
+          "text": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "source_refs": [
+            {
+              "asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+              "location": {
+                "kind": "docx_image_region",
+                "picture": {
+                  "profile": "docx-picture-raster-v2",
+                  "image_part": "word/media/image1.png",
+                  "relationship_id": "rId9",
+                  "image_sha256": "97e810cda630d5937547719a10c13344523cfa9f78bc680322695775e4fc9320",
+                  "source_width": 1150,
+                  "source_height": 180,
+                  "crop_box": [
+                    0,
+                    0,
+                    1150,
+                    180
+                  ],
+                  "rotation_degrees": 0,
+                  "flip_horizontal": false,
+                  "flip_vertical": false,
+                  "layout": "inline"
+                },
+                "pixel_normalization": null,
+                "paragraph_segment": null,
+                "column": null,
+                "frame": 1,
+                "width": 1150,
+                "height": 180,
+                "original_orientation": 1,
+                "coordinate_space": "docx_picture_pixels",
+                "pdf_transform": null,
+                "alpha_background": "white",
+                "polygon": [
+                  [
+                    19.0,
+                    88.0
+                  ],
+                  [
+                    621.0,
+                    88.0
+                  ],
+                  [
+                    621.0,
+                    138.0
+                  ],
+                  [
+                    19.0,
+                    138.0
+                  ]
+                ],
+                "page": null,
+                "paragraph": 1,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": "word/document.xml",
+                "element_path": "/w:document/w:body/w:p/w:r[2]/w:drawing",
+                "role": "body",
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": 1,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "ocr",
+            "model_hashes": {
+              "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+              "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+              "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+              "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+            },
+            "engine": "RapidOCR",
+            "engine_version": "3.10.1",
+            "reader_version": "documents-docx-pictures-v5/ocr-v2-vi1"
+          },
+          "structure": null
+        },
+        {
+          "engine_score": null,
+          "block_id": "paragraph_1_segment_3",
+          "block_type": "paragraph",
+          "reading_order": 3,
+          "heading_path": [],
+          "text": "Native-after",
+          "source_refs": [
+            {
+              "asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+              "location": {
+                "kind": "paragraph",
+                "picture": null,
+                "pixel_normalization": null,
+                "paragraph_segment": 3,
+                "column": null,
+                "frame": null,
+                "width": null,
+                "height": null,
+                "original_orientation": null,
+                "coordinate_space": null,
+                "pdf_transform": null,
+                "alpha_background": null,
+                "polygon": null,
+                "page": null,
+                "paragraph": 1,
+                "table": null,
+                "row": null,
+                "line_start": null,
+                "line_end": null,
+                "header_line": null,
+                "document_start": null,
+                "columns": null,
+                "part": "word/document.xml",
+                "element_path": "/w:document/w:body/w:p",
+                "role": "body",
+                "numbering": null,
+                "note_refs": null,
+                "note_id": null,
+                "cells": null,
+                "header_present": null,
+                "header_rows": null,
+                "section": 1,
+                "style_id": null,
+                "semantic_role": null,
+                "page_breaks": null,
+                "page_break_before": null,
+                "hyperlinks": null,
+                "fields": null,
+                "formulas": null,
+                "section_refs": null
+              }
+            }
+          ],
+          "provenance": {
+            "method": "native",
+            "model_hashes": null,
+            "engine": "python-docx",
+            "engine_version": "1.2.0",
+            "reader_version": "documents-docx-pictures-v5/ocr-v2-vi1"
+          },
+          "structure": null
+        }
+      ],
+      "block_count": 4,
+      "next_cursor": null
+    },
+    "review_status": "needs_review",
+    "citation": {
+      "document_id": "doc_fda2230dd0ea4a0485454ac306aefc9f",
+      "revision": 1,
+      "content_revision": 2,
+      "chunk_id": "bb421ebb4600228c3b2be5091d101ad9",
+      "locator": {
+        "kind": "docx_image_region",
+        "picture": {
+          "profile": "docx-picture-raster-v2",
+          "image_part": "word/media/image1.png",
+          "relationship_id": "rId9",
+          "image_sha256": "97e810cda630d5937547719a10c13344523cfa9f78bc680322695775e4fc9320",
+          "source_width": 1150,
+          "source_height": 180,
+          "crop_box": [
+            0,
+            0,
+            1150,
+            180
+          ],
+          "rotation_degrees": 0,
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "layout": "inline"
+        },
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "docx_picture_pixels",
+        "alpha_background": "white",
+        "polygon": [
+          [
+            19.0,
+            88.0
+          ],
+          [
+            621.0,
+            88.0
+          ],
+          [
+            621.0,
+            138.0
+          ],
+          [
+            19.0,
+            138.0
+          ]
+        ],
+        "paragraph": 1,
+        "part": "word/document.xml",
+        "element_path": "/w:document/w:body/w:p/w:r[2]/w:drawing",
+        "role": "body",
+        "section": 1,
+        "source_id": "rs_87a06dbd7e1bbbe38732e7dfa5062b56",
+        "section_path": [],
+        "start": 0,
+        "end": 37,
+        "block_kind": "paragraph",
+        "content_revision": 2,
+        "original_block_id": "picture_1_frame_1_region_2",
+        "source_layer": "approved_machine",
+        "original_source_ref": {
+          "asset_id": "original:18a918d65c8e8322de6a0184f24899c2",
+          "location": {
+            "kind": "docx_image_region",
+            "picture": {
+              "profile": "docx-picture-raster-v2",
+              "image_part": "word/media/image1.png",
+              "relationship_id": "rId9",
+              "image_sha256": "97e810cda630d5937547719a10c13344523cfa9f78bc680322695775e4fc9320",
+              "source_width": 1150,
+              "source_height": 180,
+              "crop_box": [
+                0,
+                0,
+                1150,
+                180
+              ],
+              "rotation_degrees": 0,
+              "flip_horizontal": false,
+              "flip_vertical": false,
+              "layout": "inline"
+            },
+            "frame": 1,
+            "width": 1150,
+            "height": 180,
+            "original_orientation": 1,
+            "coordinate_space": "docx_picture_pixels",
+            "alpha_background": "white",
+            "polygon": [
+              [
+                19.0,
+                88.0
+              ],
+              [
+                621.0,
+                88.0
+              ],
+              [
+                621.0,
+                138.0
+              ],
+              [
+                19.0,
+                138.0
+              ]
+            ],
+            "paragraph": 1,
+            "part": "word/document.xml",
+            "element_path": "/w:document/w:body/w:p/w:r[2]/w:drawing",
+            "role": "body",
+            "section": 1
+          }
+        },
+        "as_of": "2026-12-27"
+      },
+      "text": "Tài liệu doanh nghiệp 125 triệu đồng."
+    },
+    "cross_tenant_denied": true,
+    "pending_not_searchable": true
+  }
+]

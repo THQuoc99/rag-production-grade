@@ -1,0 +1,6 @@
+{
+  "synthetic_only": true,
+  "native_default_unchanged": true,
+  "legacy_default_extracts_covered_canary": true,
+  "scope_of_fix": "explicit development hybrid-v4 only; not redaction/privacy clearance for default native reader"
+}

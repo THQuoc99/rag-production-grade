@@ -1,0 +1,135 @@
+test_alternate_branches_are_never_both_indexed_or_silently_dropped (tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) ... 
+  test_alternate_branches_are_never_both_indexed_or_silently_dropped (tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) (block=True) ... FAIL
+  test_alternate_branches_are_never_both_indexed_or_silently_dropped (tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) (block=False) ... FAIL
+test_font_encoded_symbols_are_not_silently_erased (tests.unit.test_docx_fidelity.DocxFidelity.test_font_encoded_symbols_are_not_silently_erased) ... FAIL
+test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden (tests.unit.test_docx_fidelity.DocxFidelity.test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden) ... ERROR
+test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct (tests.unit.test_docx_fidelity.DocxFidelity.test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct) ... FAIL
+test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) ... 
+  test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='moveFrom') ... FAIL
+  test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='moveTo') ... FAIL
+  test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='pPrChange') ... FAIL
+  test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='rPrChange') ... FAIL
+  test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='delText') ... FAIL
+
+======================================================================
+ERROR: test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden (tests.unit.test_docx_fidelity.DocxFidelity.test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 104, in test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden
+    source = read(doc)["sources"][0]
+             ^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 17, in read
+    return extract("source.docx", buffer.getvalue())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 278, in extract
+    return process(filename, raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 99, in extract
+    return selected.extract(raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 33, in extract
+    extracted = self.read(decoded.text if decoded else raw)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 189, in _docx_sources
+    return read(raw)
+           ^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 429, in read
+    return NativeExtraction(Reader(document).extract(), core_metadata(document))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 335, in extract
+    self.fields = Projection(body)
+                  ^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_fields.py", line 137, in __init__
+    finish()
+  File "D:\cun\rag-fastapi\app\ingest\docx_fields.py", line 102, in finish
+    raise Problem(422, "field_cache_missing")
+app.core.errors.Problem: field_cache_missing
+
+======================================================================
+FAIL: test_alternate_branches_are_never_both_indexed_or_silently_dropped (tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) (block=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 62, in test_alternate_branches_are_never_both_indexed_or_silently_dropped
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_alternate_branches_are_never_both_indexed_or_silently_dropped (tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) (block=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 62, in test_alternate_branches_are_never_both_indexed_or_silently_dropped
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_font_encoded_symbols_are_not_silently_erased (tests.unit.test_docx_fidelity.DocxFidelity.test_font_encoded_symbols_are_not_silently_erased)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 74, in test_font_encoded_symbols_are_not_silently_erased
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct (tests.unit.test_docx_fidelity.DocxFidelity.test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 86, in test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct
+    self.assertEqual(source["text"], "INV\u2011125 re\u00adview")
+AssertionError: 'INV125 review' != 'INV‑125 re\xadview'
+- INV125 review
++ INV‑125 re­view
+?    +      +
+
+
+======================================================================
+FAIL: test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='moveFrom')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 41, in test_moved_content_and_property_revisions_require_explicit_resolution
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='moveTo')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 41, in test_moved_content_and_property_revisions_require_explicit_resolution
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='pPrChange')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 41, in test_moved_content_and_property_revisions_require_explicit_resolution
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='rPrChange')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 41, in test_moved_content_and_property_revisions_require_explicit_resolution
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_moved_content_and_property_revisions_require_explicit_resolution (tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) (element='delText')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 41, in test_moved_content_and_property_revisions_require_explicit_resolution
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.033s
+
+FAILED (failures=9, errors=1)

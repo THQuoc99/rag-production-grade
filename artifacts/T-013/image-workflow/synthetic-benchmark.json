@@ -1,0 +1,69 @@
+{
+  "synthetic_only": true,
+  "samples": 2,
+  "acceptance": false,
+  "hardware": "current local Windows CPU",
+  "cold_child_per_sample": true,
+  "limits": [
+    "no enterprise/holdout corpus",
+    "not p95/p99 or throughput",
+    "Peak Windows job committed memory includes launcher and all child processes; not RSS/VRAM",
+    "Python socket block is not OS network isolation"
+  ],
+  "records": [
+    {
+      "filename": "invoice.png",
+      "reader": "documents-image-ocr-v2",
+      "texts": [
+        "Invoice INV-125. Payment 48 hours.",
+        "Tài liu doanh nghip 125 triu dng."
+      ],
+      "expected": [
+        "Invoice INV-125. Payment 48 hours.",
+        "Tài liệu doanh nghiệp 125 triệu đồng."
+      ],
+      "per_line_cer": [
+        {
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "edits": 5,
+          "characters": 37,
+          "cer": 0.13513513513513514
+        }
+      ],
+      "elapsed_seconds": 3.9219999999986612,
+      "peak_process_commit_bytes": 612016128,
+      "peak_job_commit_bytes": 614047744
+    },
+    {
+      "filename": "mixed.pdf",
+      "reader": "documents-pdf-hybrid-v1",
+      "texts": [
+        "Invoice INV-125. Payment 48 hours.",
+        "Tài liu doanh nghip 125 triu dng."
+      ],
+      "expected": [
+        "Invoice INV-125. Payment 48 hours.",
+        "Tài liệu doanh nghiệp 125 triệu đồng."
+      ],
+      "per_line_cer": [
+        {
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "edits": 5,
+          "characters": 37,
+          "cer": 0.13513513513513514
+        }
+      ],
+      "elapsed_seconds": 5.4060000000026776,
+      "peak_process_commit_bytes": 871374848,
+      "peak_job_commit_bytes": 873381888
+    }
+  ]
+}

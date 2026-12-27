@@ -1,0 +1,15 @@
+{
+  "tests": 13,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/document_formats.py": "6c6f6be0c2aad97a784987edf23a5dabf244afa0f2deef84eaa0eb59d9d13074",
+    "app/ingest/pdf_overlap.py": "3f20d47ba1e97e79064b2bcf7257c59b35062f1dbfbe20ade3185a8d88d11f79",
+    "app/ingest/pdf_ocr.py": "e196b0998be5714a3554c599d642ba58f23d5c7a6a70f52d8fb1e4100ce2a700",
+    "tests/document_fixtures.py": "75e19cdc193925ca1767d9bad9efbb36f639ad9f693577773c7d9a8579b955b7",
+    "tests/unit/test_pdf_text_trust.py": "04891300ed4efdc52a134b6e7230f4510b02a6246d1a039ca2569fe26fe886f0",
+    "tests/unit/test_pdf_ocr.py": "1e212c2043b5cb96a814a6ebcf47fd3c26908a6607b0d99ed1cf77ad86ea5bba"
+  }
+}

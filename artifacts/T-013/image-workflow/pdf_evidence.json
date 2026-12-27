@@ -1,0 +1,473 @@
+{
+  "canonical": {
+    "schema_version": "1.0",
+    "tenant_id": "704a4da10de24bebbd6d283761bb7a76",
+    "kb_id": "shared",
+    "document_id": "doc_1954fd361fc8440086ec7464ebea5b1e",
+    "document_version": 1,
+    "source_format": "pdf",
+    "original_format": null,
+    "source_sha256": "aa9fa65b79585446b6ec67b4c679e0f7f29211675b8c1e403455775344e692ee",
+    "original_asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+    "title": "Đổi áo thêu",
+    "reader_version": "documents-pdf-hybrid-v1",
+    "text_encoding": null,
+    "metadata": null,
+    "derived_assets": [],
+    "review_status": "not_started",
+    "blocks": [
+      {
+        "engine_score": null,
+        "block_id": "page_1",
+        "block_type": "page",
+        "reading_order": 0,
+        "heading_path": [],
+        "text": "NATIVE-777 retained text.\n",
+        "source_refs": [
+          {
+            "asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+            "location": {
+              "kind": "page",
+              "frame": null,
+              "width": null,
+              "height": null,
+              "original_orientation": null,
+              "coordinate_space": null,
+              "pdf_transform": null,
+              "alpha_background": null,
+              "polygon": null,
+              "page": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "native",
+          "model_hashes": null,
+          "engine": "pypdf",
+          "engine_version": "6.21.4",
+          "reader_version": "documents-pdf-hybrid-v1"
+        },
+        "structure": null
+      },
+      {
+        "engine_score": 0.99928,
+        "block_id": "page-1-frame-1-region-1",
+        "block_type": "paragraph",
+        "reading_order": 1,
+        "heading_path": [],
+        "text": "Invoice INV-125. Payment 48 hours.",
+        "source_refs": [
+          {
+            "asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+            "location": {
+              "kind": "pdf_region",
+              "frame": null,
+              "width": 1224,
+              "height": 1584,
+              "original_orientation": null,
+              "coordinate_space": "pdf_render_pixels",
+              "pdf_transform": [
+                [
+                  0.0,
+                  792.0
+                ],
+                [
+                  612.0,
+                  792.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  61.0,
+                  622.0
+                ],
+                [
+                  647.0,
+                  625.0
+                ],
+                [
+                  647.0,
+                  667.0
+                ],
+                [
+                  60.0,
+                  664.0
+                ]
+              ],
+              "page": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "ocr",
+          "model_hashes": {
+            "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+            "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+            "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+          },
+          "engine": "RapidOCR",
+          "engine_version": "3.10.1",
+          "reader_version": "documents-pdf-hybrid-v1"
+        },
+        "structure": null
+      },
+      {
+        "engine_score": 0.99767,
+        "block_id": "page-1-frame-1-region-2",
+        "block_type": "paragraph",
+        "reading_order": 2,
+        "heading_path": [],
+        "text": "Tài liu doanh nghip 125 triu dng.",
+        "source_refs": [
+          {
+            "asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+            "location": {
+              "kind": "pdf_region",
+              "frame": null,
+              "width": 1224,
+              "height": 1584,
+              "original_orientation": null,
+              "coordinate_space": "pdf_render_pixels",
+              "pdf_transform": [
+                [
+                  0.0,
+                  792.0
+                ],
+                [
+                  612.0,
+                  792.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  58.0,
+                  692.0
+                ],
+                [
+                  662.0,
+                  692.0
+                ],
+                [
+                  662.0,
+                  741.0
+                ],
+                [
+                  58.0,
+                  741.0
+                ]
+              ],
+              "page": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "ocr",
+          "model_hashes": {
+            "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+            "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+            "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+          },
+          "engine": "RapidOCR",
+          "engine_version": "3.10.1",
+          "reader_version": "documents-pdf-hybrid-v1"
+        },
+        "structure": null
+      }
+    ],
+    "block_count": 3,
+    "next_cursor": null
+  },
+  "search": {
+    "executed_mode": "hybrid",
+    "degraded_reason": null,
+    "hits": [
+      {
+        "document_id": "doc_1954fd361fc8440086ec7464ebea5b1e",
+        "revision": 1,
+        "content_revision": 2,
+        "chunk_id": "bb234a33d40dc1ca3382ccd6ecf1b466",
+        "locator": {
+          "kind": "pdf_region",
+          "width": 1224,
+          "height": 1584,
+          "coordinate_space": "pdf_render_pixels",
+          "pdf_transform": [
+            [
+              0.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "alpha_background": "white",
+          "polygon": [
+            [
+              61.0,
+              622.0
+            ],
+            [
+              647.0,
+              625.0
+            ],
+            [
+              647.0,
+              667.0
+            ],
+            [
+              60.0,
+              664.0
+            ]
+          ],
+          "page": 1,
+          "source_id": "rs_46548cdf94997b8715f748274ffdc080",
+          "section_path": [],
+          "start": 0,
+          "end": 34,
+          "block_kind": "paragraph",
+          "content_revision": 2,
+          "original_block_id": "page-1-frame-1-region-1",
+          "source_layer": "approved_machine",
+          "original_source_ref": {
+            "asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+            "location": {
+              "kind": "pdf_region",
+              "width": 1224,
+              "height": 1584,
+              "coordinate_space": "pdf_render_pixels",
+              "pdf_transform": [
+                [
+                  0.0,
+                  792.0
+                ],
+                [
+                  612.0,
+                  792.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  61.0,
+                  622.0
+                ],
+                [
+                  647.0,
+                  625.0
+                ],
+                [
+                  647.0,
+                  667.0
+                ],
+                [
+                  60.0,
+                  664.0
+                ]
+              ],
+              "page": 1
+            }
+          },
+          "as_of": "2026-12-26"
+        },
+        "text": "Invoice INV-125. Payment 48 hours."
+      }
+    ]
+  },
+  "citation": {
+    "document_id": "doc_1954fd361fc8440086ec7464ebea5b1e",
+    "revision": 1,
+    "content_revision": 2,
+    "chunk_id": "bb234a33d40dc1ca3382ccd6ecf1b466",
+    "locator": {
+      "kind": "pdf_region",
+      "width": 1224,
+      "height": 1584,
+      "coordinate_space": "pdf_render_pixels",
+      "pdf_transform": [
+        [
+          0.0,
+          792.0
+        ],
+        [
+          612.0,
+          792.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "alpha_background": "white",
+      "polygon": [
+        [
+          61.0,
+          622.0
+        ],
+        [
+          647.0,
+          625.0
+        ],
+        [
+          647.0,
+          667.0
+        ],
+        [
+          60.0,
+          664.0
+        ]
+      ],
+      "page": 1,
+      "source_id": "rs_46548cdf94997b8715f748274ffdc080",
+      "section_path": [],
+      "start": 0,
+      "end": 34,
+      "block_kind": "paragraph",
+      "content_revision": 2,
+      "original_block_id": "page-1-frame-1-region-1",
+      "source_layer": "approved_machine",
+      "original_source_ref": {
+        "asset_id": "original:2b267e811ac1faeab604ea6aa5559e58",
+        "location": {
+          "kind": "pdf_region",
+          "width": 1224,
+          "height": 1584,
+          "coordinate_space": "pdf_render_pixels",
+          "pdf_transform": [
+            [
+              0.0,
+              792.0
+            ],
+            [
+              612.0,
+              792.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "alpha_background": "white",
+          "polygon": [
+            [
+              61.0,
+              622.0
+            ],
+            [
+              647.0,
+              625.0
+            ],
+            [
+              647.0,
+              667.0
+            ],
+            [
+              60.0,
+              664.0
+            ]
+          ],
+          "page": 1
+        }
+      },
+      "as_of": "2026-12-26"
+    },
+    "text": "Invoice INV-125. Payment 48 hours."
+  },
+  "original_verified": false
+}

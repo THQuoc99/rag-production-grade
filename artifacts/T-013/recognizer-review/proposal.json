@@ -1,0 +1,32 @@
+{
+  "decision": "Q-030 proposed; recognizer weights not downloaded or executed",
+  "repository": "dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588",
+  "revision": "6bf8e49a3e20eefc3b1f719b49038d22cba57706",
+  "declared_license": "Apache-2.0 model card; no standalone LICENSE in registry",
+  "scope": "local synthetic development/benchmark; no production clearance",
+  "files": [
+    {
+      "filename": "ppocrv5_vi_rec.onnx",
+      "bytes": 8068048,
+      "sha256": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+      "url": "https://huggingface.co/dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588/resolve/6bf8e49a3e20eefc3b1f719b49038d22cba57706/ppocrv5_vi_rec.onnx"
+    },
+    {
+      "filename": "vi_dict.txt",
+      "bytes": 2976,
+      "sha256": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d",
+      "url": "https://huggingface.co/dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588/resolve/6bf8e49a3e20eefc3b1f719b49038d22cba57706/vi_dict.txt"
+    }
+  ],
+  "unchanged": [
+    "19 installed Python wheels",
+    "existing detection and classification models",
+    "original Latin recognizer kept for comparison"
+  ],
+  "unknown": [
+    "actual ONNX metadata/input-output compatibility",
+    "independent accuracy incl digits",
+    "full licensing/training-data provenance and security clearance"
+  ],
+  "total_bytes": 8071024
+}

@@ -1,0 +1,245 @@
+{
+  "scope": "synthetic chart OCR diagnostic only, not VLM or production acceptance",
+  "input_sha256": "d4ee97b62514b6912d352839b792287f6f6768f4f3212de84b2f70a055c6065e",
+  "reader": "documents-image-ocr-v2-vi1",
+  "model_hashes": {
+    "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+    "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+    "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+  },
+  "sources": [
+    {
+      "text": "Sales by team",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            55.0,
+            5.0
+          ],
+          [
+            225.0,
+            7.0
+          ],
+          [
+            225.0,
+            41.0
+          ],
+          [
+            55.0,
+            39.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "Units",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            9.0,
+            43.0
+          ],
+          [
+            66.0,
+            43.0
+          ],
+          [
+            66.0,
+            72.0
+          ],
+          [
+            9.0,
+            72.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "65",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            205.0,
+            102.0
+          ],
+          [
+            239.0,
+            102.0
+          ],
+          [
+            239.0,
+            130.0
+          ],
+          [
+            205.0,
+            130.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "40",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            86.0,
+            153.0
+          ],
+          [
+            118.0,
+            153.0
+          ],
+          [
+            118.0,
+            178.0
+          ],
+          [
+            86.0,
+            178.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "25",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            327.0,
+            183.0
+          ],
+          [
+            357.0,
+            183.0
+          ],
+          [
+            357.0,
+            209.0
+          ],
+          [
+            327.0,
+            209.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "A",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            95.0,
+            274.0
+          ],
+          [
+            116.0,
+            274.0
+          ],
+          [
+            116.0,
+            297.0
+          ],
+          [
+            95.0,
+            297.0
+          ]
+        ]
+      }
+    },
+    {
+      "text": "B",
+      "locator": {
+        "frame": 1,
+        "width": 448,
+        "height": 320,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            216.0,
+            275.0
+          ],
+          [
+            233.0,
+            275.0
+          ],
+          [
+            233.0,
+            297.0
+          ],
+          [
+            216.0,
+            297.0
+          ]
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "title": "Sales by team",
+    "unit": "Units",
+    "bars": {
+      "A": 40,
+      "B": 65,
+      "C": 25
+    }
+  },
+  "numeric_text_present": {
+    "A": true,
+    "B": true,
+    "C": true
+  },
+  "bar_label_present": {
+    "A": true,
+    "B": true,
+    "C": false
+  },
+  "title_present": true,
+  "unit_present": true,
+  "grounding_complete": false
+}

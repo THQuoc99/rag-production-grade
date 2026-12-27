@@ -1,0 +1,298 @@
+{
+  "synthetic_only": true,
+  "transport": "real HTTPS + PostgreSQL restricted roles + S3",
+  "docx_reader": "documents-docx-structure-v6/docx1.2.0",
+  "section_refs": [
+    {
+      "section": 1,
+      "variant": "default",
+      "inherited_from_section": null,
+      "enabled_by_settings": true
+    },
+    {
+      "section": 2,
+      "variant": "default",
+      "inherited_from_section": 1,
+      "enabled_by_settings": true
+    }
+  ],
+  "doc_sha256": "51953e3954891e2e87249dd77438e74f1bfbacf8e53728f1384b5ebbf94068df",
+  "derived_sha256": "e764d8db6e3bc93b59e0b71d6c54edb4f69aec28e6332c7f54eb5f9ffd3d1cc9",
+  "derived_bytes": 5402,
+  "minio_recreated": true,
+  "public_doc_upload_enabled": false,
+  "purge": {
+    "revisions": 2,
+    "objects": 4,
+    "partial_delete_then_retry": true,
+    "manifest_retained": true,
+    "new_worker_instance": true,
+    "other_document_preserved": true
+  },
+  "checks": [
+    "HTTPS DOCX -> restricted PostgreSQL worker -> real S3 -> native v6 review capture; hidden variants/math excluded",
+    "DOCX source section inheritance survives approval, real PostgreSQL retrieval and HTTPS citation",
+    "Public DOC upload remains 415; synthetic internal DOC -> pinned converter -> restricted PG/S3 stores original and derived bytes/hash/source asset",
+    "Converted DOC approval activates real PostgreSQL search/citation with derived source identity",
+    "MinIO container recreated on retained test volume; DOCX original, DOC original and derived DOCX unchanged; unsigned derived download denied",
+    "Authenticated member without KB grant cannot download DOCX/DOC original or derived asset over HTTPS",
+    "Tombstone immediately denies both DOC revisions, derived assets and prior citation before physical purge",
+    "Injected retryable failure after one real S3 deletion retains two-revision manifest; new worker instance retries idempotently and purges all four original/derived objects",
+    "Real S3 sweep removes generated old DOC orphans in originals/quarantine while preserving unrelated keys and another live document"
+  ],
+  "calls": [
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_03a804cf647a4392b901cff1c75e048f",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/canonical",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/review/resolve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/review/approve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_03a804cf647a4392b901cff1c75e048f",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/citations/39e200e2897ff5077686a8a54a1196d2",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 415
+    },
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_0991f325dc0849f0bc11c03b12550710",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/canonical",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/assets/derived:b22d9edfa2980d5f51d9013e1f6ced4f/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/review/resolve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/review/approve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_0991f325dc0849f0bc11c03b12550710",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/citations/d9169c8837ea0e5dd2fce143c319f912",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/sources/paragraph_1",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/assets/derived:b22d9edfa2980d5f51d9013e1f6ced4f/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/assets/derived:b22d9edfa2980d5f51d9013e1f6ced4f/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_299607a178ee4b87802ec5049d2cb7fe",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/canonical",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/review",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/assets/derived:cec0e981fa4873b8a7df9e661a66ca9f/file",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/file",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/1/assets/derived:b22d9edfa2980d5f51d9013e1f6ced4f/file",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/file",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_b0f0a651ba184004984e8086970dc58f/versions/2/assets/derived:cec0e981fa4873b8a7df9e661a66ca9f/file",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/v1/citations/d9169c8837ea0e5dd2fce143c319f912",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "path": "/v1/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_b27c628f2486496b9f1c7fa56cb04995",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_b27c628f2486496b9f1c7fa56cb04995",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_3710f6adf90540e794155e7527f40468/versions/1/file",
+      "status": 200
+    }
+  ]
+}

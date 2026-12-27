@@ -1,0 +1,270 @@
+$ ruff check app/ingest/pdf_content.py app/ingest/document_formats.py app/ingest/pdf_ocr.py tests/unit/test_pdf_ocr.py tests/document_fixtures.py tests/integration/test_image_workflow.py scripts/check_pdf_visibility.py
+All checks passed!
+
+exit=0
+
+$ black --check app/ingest/pdf_content.py app/ingest/document_formats.py app/ingest/pdf_ocr.py tests/unit/test_pdf_ocr.py tests/document_fixtures.py tests/integration/test_image_workflow.py scripts/check_pdf_visibility.py
+All done! ✨ 🍰 ✨
+7 files would be left unchanged.
+
+exit=0
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe -m scripts.check_repo
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\cun\rag-fastapi\scripts\check_repo.py", line 50, in <module>
+    main()
+  File "D:\cun\rag-fastapi\scripts\check_repo.py", line 22, in main
+    assert (page.parent / url).is_file(), (page, url)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (WindowsPath('docs/status.md'), '../artifacts/T-013/pdf-layer-trust/source-current.json')
+
+exit=1
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/vibe.py check
+Chưa đạt: Liên kết hỏng: docs/status.md → ../artifacts/T-013/pdf-layer-trust/source-current.json
+
+exit=2
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/vibe.py intake
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 3 câu đang mở
+Q-030 P0 · Cho phép thử đúng recognizer ONNX và dictionary tiếng Việt trong ADR-013 để gỡ T-013?
+  Đề xuất · Hai file tổng7.70MiB, cùng ONNX CPU đã cài; kiểm weights/dict/shape/hash và benchmark số/chữ trước profile mới.
+  Phương án khác · Giữ model cũ chỉ dev; không thể đạt đủ dấu Việt vì thiếu output alphabet. Stack khác/training cần thẩm định và tài nguyên lớn hơn.
+  Tác động · Ngoài quyền ba model Q-026. Card cộng đồng khai báo Apache-2.0 và nguồn huấn luyện giấy phép riêng, chưa legal/accuracy clearance; chỉ xin thử dữ liệu giả.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Q-029 P1 · Cho phép tải/kiểm và thử VLM local đúng ba artifact trong ADR-012 cho T-014?
+  Đề xuất · llama.cpp b13718 Windows Vulkan + Qwen3-VL-2B Q4_K_M + projector F16, khoảng 1.82 GiB; không thêm Python dependency, chạy tuần tự trên dữ liệu giả.
+  Phương án khác · Chưa cài VLM, tiếp phần độc lập; biểu đồ/sơ đồ/visual reconstruction chưa hoàn tất. Projector Q8 nhẹ hơn nhưng cần thẩm định/benchmark riêng, không tự thay.
+  Tác động · Ngoài quyền Q-026. Chỉ tải/thử khi được duyệt và kiểm bytes/notices/advisory/backend; chưa hứa vừa RAM/VRAM hoặc production.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+
+exit=0
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/vibe.py status
+Playbook 1.2 · Kit 1.6.0 · GĐ kiểm tra 0 · 15 luồng
+Nhóm chưa nối: typecheck, format, lint, imports, deadcode, test, vulnerability, license, e2e
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 3 câu đang mở
+Q-030 P0 · Cho phép thử đúng recognizer ONNX và dictionary tiếng Việt trong ADR-013 để gỡ T-013?
+  Đề xuất · Hai file tổng7.70MiB, cùng ONNX CPU đã cài; kiểm weights/dict/shape/hash và benchmark số/chữ trước profile mới.
+  Phương án khác · Giữ model cũ chỉ dev; không thể đạt đủ dấu Việt vì thiếu output alphabet. Stack khác/training cần thẩm định và tài nguyên lớn hơn.
+  Tác động · Ngoài quyền ba model Q-026. Card cộng đồng khai báo Apache-2.0 và nguồn huấn luyện giấy phép riêng, chưa legal/accuracy clearance; chỉ xin thử dữ liệu giả.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Q-029 P1 · Cho phép tải/kiểm và thử VLM local đúng ba artifact trong ADR-012 cho T-014?
+  Đề xuất · llama.cpp b13718 Windows Vulkan + Qwen3-VL-2B Q4_K_M + projector F16, khoảng 1.82 GiB; không thêm Python dependency, chạy tuần tự trên dữ liệu giả.
+  Phương án khác · Chưa cài VLM, tiếp phần độc lập; biểu đồ/sơ đồ/visual reconstruction chưa hoàn tất. Projector Q8 nhẹ hơn nhưng cần thẩm định/benchmark riêng, không tự thay.
+  Tác động · Ngoài quyền Q-026. Chỉ tải/thử khi được duyệt và kiểm bytes/notices/advisory/backend; chưa hứa vừa RAM/VRAM hoặc production.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+# Trạng thái để tiếp tục phiên sau
+
+| Trường | Giá trị hiện tại |
+|---|---|
+| Giai đoạn | T-012 ảnh nhúng DOC/DOCX và T-013 ảnh/PDF hybrid đã end-to-end dev; task còn mở, Master chưa hoàn tất. |
+| SPEC đang dùng | [SPEC đối chiếu0.13](spec.md), [Master](document-intelligence/MASTER_SPEC.md), [Remaining plan](document-intelligence/REMAINING_PLAN.md) |
+| Câu chờ trả lời | Q-030 P0: hai file recognizer/dict Việt, ADR-013; Q-029 P1: ba artifact VLM ADR-012; Q-027 Office XSLT optional. Q-025/Q-026/Q-028 đã chốt, không hỏi lại |
+| [Kế hoạch](roadmap.md) và [backlog](backlog.md) | 18task; T-001–005/008–011 hoàn tất, T-006/T-007 chờ duyệt riêng, T-012 đang làm; T-013–018 còn thiếu |
+| Phạm vi đã duyệt và nguồn xác nhận | Q-001 API1; Q-016/017 vai trò/không gian; Q-021/022 skillUI+3parserdeps; Q-023 nghiệm thuT009; Q-024 triển khai toàn Master còn lại; Q-025 localruntime tối ưu |
+| Task hiện tại | T-012 ảnh DOC/DOCX: harness16/16,0skip,52.588s; Edge8nhóm. T-013 hybrid-v2: đã sửa lỗi native giữ chữ ẩn mode3/7 qua nested Form; targeted11/11,0skip,67.905s kiểm tới review/index/citation. [Ảnh nhúng](../artifacts/T-012/docx-pictures/verification.md), [PDF visibility](../artifacts/T-013/pdf-layer-trust/verification.md). |
+| Nhánh hoặc bản mã | Không có Git tại project root; không có tracked/untracked hoặc Git diff. [Fingerprint có phạm vi](../artifacts/T-013/pdf-layer-trust/source-current.json) so checkpoint cũ tại các file chung; không phải baseline toàn repo. |
+| Skill trong repo | Đã cài frontend-ui-engineering theo Q-021, audit 20/20; áp dụng cho UI T-009. [Review](../artifacts/skill-review/20261225/review.md) |
+| Người phụ trách | Chưa gán người review độc lập |
+| Việc tiếp theo | T-013 còn alphabet Việt/corpus/routing edges; Q-030 cần cho đúng model/dict khác, Q-029 cho VLM riêng. Không làm lại upload/review/viewer đã có bằng chứng. Transparency/occlusion/duplicate layer/OCG, layout/reconstruction, executor và T-015–018 còn theo kế hoạch. |
+| Trở ngại | Latin recognizer Q-026 không có đủ chữ Việt (metadata thực); mẫu Việt sai5/37. Q-030 model cộng đồng7.70MiB chưa tải/chạy; Q-029 VLM1.82GiB chưa tải/chạy. RAM trống snapshot~0.8GiB, mixedPDF peak Job committed~873MB dưới trần1GiB; chưa admission/OS egress isolation hoặc corpus/ngưỡng doanh nghiệp. |
+| SHA kiểm gần nhất và loại review | DOCX checkpoint full239/238pass/1skip DSN,230.147s; sau hai chỉnh warning đã kiểm lại16/16. PDF visibility11/11,67.905s. Hồi quy hybrid-v2 cuối ghi full-suite.log ở artifact pdf-layer-trust, không nhầm với checkpoint trước. Tự code/security review, chưa độc lập/CI/production; chưa chạy lại PG/S3 cho nhánh mới. |
+| Bàn giao phiên, hạn mức và lý do dừng | Đã hoàn thiện lát cắt ảnh nhúng và sửa lỗi text layer ẩn bằng dữ liệu giả; không đóng toàn T-012/T-013. Q-030/Q-029 vẫn chưa duyệt, chưa tải/chạy model mới. Không đổi dependency/skill/lockfile/migration, không commit/push/deploy hoặc xử lý dữ liệu thật. Goal toàn Master còn active. |
+| Lần cập nhật | 26/12/2026 |
+
+## Bằng chứng chuyển giai đoạn
+
+| GĐ | Hồ sơ cần có | Trạng thái | Bằng chứng hoặc lý do chưa đạt |
+|---|---|---|---|
+| 0 | SPEC, sổ câu hỏi và xác nhận phạm vi | Đã xác nhận hướng | Q-000, Q-001 và Q-002. Kế hoạch 0.2 đã duyệt |
+| 1 | Khung, type, format, verify và CI | Chờ | — |
+| 2 | Kiểm tra chặn lỗi có chủ ý | Chờ | — |
+| 3 | Feature map và 3–5 E2E | Chờ | — |
+| 4 | Hướng dẫn, PR và eval cơ sở | Chờ | — |
+| 5 | Task nhỏ và tỷ lệ làm lại | Chờ | — |
+| 6 | Kiểm chứng và review | Chờ | — |
+| 7 | Phát hành và hoàn tác | Chờ | — |
+| 8 | Chỉ số ổn định và phân vùng công việc | Chờ | — |
+
+## Nhật ký các phiên trước
+
+- Starter v1.6, 19 skill khóa nội dung. T-001 hoàn tất theo Q-003. Giữ địa chỉ và hợp đồng API 1.0.
+- T-003 đã nghiệm thu theo Q-008 và hoàn tất kiểm tra Docker PostgreSQL + MinIO qua `scripts.check_txt`. Xem [bằng chứng](../artifacts/T-003/api.documents.txt/20261224/verification.md) và [cách chạy](txt-api.md).
+- T-005 đã triển khai và đạt 1/1 ca trong `tests.integration.test_admin` (61 ca toàn bộ: 60 đạt, 1 bỏ qua PG DSN). Xem [bằng chứng](../artifacts/T-005/api.documents.admin/20261224/verification.md).
+- Không có dữ liệu thật được chuyển. Chưa chạy CI từ xa, RLS PostgreSQL trực tiếp cho bảng T-004/T-005 hay model thật. Q-010 đã chốt nghiệm thu T-005.
+- T-006 kiểm trên Edge với dữ liệu minh họa và FastAPI riêng, SQLite tạm và kho trong bộ nhớ. Đã thử tạo chủ đề, nạp TXT, job, hỏi và mở nguồn ở hai kênh, thống kê, chặn quyền, thu hồi và hỏi lại.
+- Để mở bản minh họa khi không còn máy chủ, từ `web/` chạy `npm.cmd run dev` không đặt `DOCUMENTS_API_URL`. Để thử với API riêng, xem cấu hình trong [báo cáo](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md).
+- Khung đạt `vibe.py check`, `intake`, `skills audit`. `plan.py check` có sáu task hợp lệ, `next` không có ứng viên. Kiểm trực tiếp `scripts.check_repo` đạt. Không chạy lại toàn bộ kiểm thử backend đã có bằng chứng.
+- Q-014 tiếp tục T-006, bổ sung /spaces, đổi tên Kho và ẩn trường loại tài liệu. Thêm phân quyền minh họa theo bốn không gian. Phiên thật vẫn dùng quyền API. Chưa có thao tác cấp hoặc thu hồi thành viên qua UI.
+- Kiểm Q-014 đạt build 10/10, TypeScript, 4/4 test web, khung và kiểm repo. [Bằng chứng không gian](../artifacts/T-006/web.nextjs.ui/enterprise/spaces-verification.md). Bản minh họa mới chạy ở http://127.0.0.1:3000/spaces. Cấp/thu hồi thành viên thật chưa triển khai vì thiếu API.
+- Q-015 đã triển khai API/UI Thành viên với quyền quản trị riêng, CSRF, cách ly tenant, nhật ký và thu hồi tại lần gọi tiếp theo. Admin vận hành không có mục Không gian & quyền. Không chạy bootstrap trên DB thật. Chưa kiểm migration PostgreSQL mới trực tiếp, chưa có review độc lập.
+- Q-015 bản build mới đạt 10/10 trang tĩnh, TypeScript và 4/4 test web. Backend đã kiểm 63 ca trước khi thêm ca chat cuối (một bỏ qua PG), sau đó 3/3 ca membership đạt. Bản minh họa mới phục vụ trên cổng 3000. Chọn vai trò Quản lý truy cập để thao tác Thành viên, không chọn Quản trị vận hành.
+- Q-016 thay cách chọn vai trò Q-015. Đã bỏ vai trò riêng Quản lý truy cập và Ban điều hành, đưa tài liệu và Thành viên về IT doanh nghiệp. Kiểm build, TypeScript, 7/7 web, 9 backend và một ca PG bỏ qua, UI cấp/thu hồi và menu năm vai trò đều đạt. Không chạy bootstrap lên dữ liệu thật.
+- Q-017 đã bỏ lớp nhóm đọc và checkbox chat/lịch sử, chỉ còn checkbox Quản lý tài liệu. Thành viên có quyền cơ bản ngay khi thêm, bỏ quản lý vẫn giữ thành viên. Build, TypeScript, 7/7 web và 63/64 backend đạt (một PG bỏ qua), thử UI tải TXT không nhóm và chat/thu hồi đạt. Không đổi dữ liệu thật hoặc lockfile.
+- Q-018 hoàn tất hai đường Khách hàng/Nhân viên, overview.daily và select không gian trong modal tải mới. TypeScript/build, 9 ca API/TXT, 7 ca web, desktop/mobile và bàn phím đạt. Bản minh họa mới chạy trên cổng 3000. Chưa deploy, chưa kiểm lại upload proxy với backend thật trong lượt này.
+
+
+
+
+
+
+
+
+
+exit=0
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/vibe.py skills audit
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+
+exit=0
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/plan.py check
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+exit=0
+
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/plan.py next
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+Gợi ý T-013 · Đang làm · P0 · [Shared image service và PDF region OCR](tasks/T-013.md). Đối chiếu P23 trước khi làm.
+
+exit=0
+
+
+# Follow-up after creating the referenced scoped source snapshot
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe -m scripts.check_repo
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+exit=0
+$ D:\cun\rag-fastapi\.venv\Scripts\python.exe tools/vibe.py check
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 15 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+exit=0
+
+# Final documentation/source checkpoint after full suite
+$ python -m scripts.check_repo
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+exit=0
+$ python tools/vibe.py check
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 15 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+exit=0
+$ python tools/vibe.py intake
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 3 câu đang mở
+Q-030 P0 · Cho phép thử đúng recognizer ONNX và dictionary tiếng Việt trong ADR-013 để gỡ T-013?
+  Đề xuất · Hai file tổng7.70MiB, cùng ONNX CPU đã cài; kiểm weights/dict/shape/hash và benchmark số/chữ trước profile mới.
+  Phương án khác · Giữ model cũ chỉ dev; không thể đạt đủ dấu Việt vì thiếu output alphabet. Stack khác/training cần thẩm định và tài nguyên lớn hơn.
+  Tác động · Ngoài quyền ba model Q-026. Card cộng đồng khai báo Apache-2.0 và nguồn huấn luyện giấy phép riêng, chưa legal/accuracy clearance; chỉ xin thử dữ liệu giả.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Q-029 P1 · Cho phép tải/kiểm và thử VLM local đúng ba artifact trong ADR-012 cho T-014?
+  Đề xuất · llama.cpp b13718 Windows Vulkan + Qwen3-VL-2B Q4_K_M + projector F16, khoảng 1.82 GiB; không thêm Python dependency, chạy tuần tự trên dữ liệu giả.
+  Phương án khác · Chưa cài VLM, tiếp phần độc lập; biểu đồ/sơ đồ/visual reconstruction chưa hoàn tất. Projector Q8 nhẹ hơn nhưng cần thẩm định/benchmark riêng, không tự thay.
+  Tác động · Ngoài quyền Q-026. Chỉ tải/thử khi được duyệt và kiểm bytes/notices/advisory/backend; chưa hứa vừa RAM/VRAM hoặc production.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+
+exit=0
+$ python tools/vibe.py status
+Playbook 1.2 · Kit 1.6.0 · GĐ kiểm tra 0 · 15 luồng
+Nhóm chưa nối: typecheck, format, lint, imports, deadcode, test, vulnerability, license, e2e
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 3 câu đang mở
+Q-030 P0 · Cho phép thử đúng recognizer ONNX và dictionary tiếng Việt trong ADR-013 để gỡ T-013?
+  Đề xuất · Hai file tổng7.70MiB, cùng ONNX CPU đã cài; kiểm weights/dict/shape/hash và benchmark số/chữ trước profile mới.
+  Phương án khác · Giữ model cũ chỉ dev; không thể đạt đủ dấu Việt vì thiếu output alphabet. Stack khác/training cần thẩm định và tài nguyên lớn hơn.
+  Tác động · Ngoài quyền ba model Q-026. Card cộng đồng khai báo Apache-2.0 và nguồn huấn luyện giấy phép riêng, chưa legal/accuracy clearance; chỉ xin thử dữ liệu giả.
+Q-027 P1 · Cho phép dùng stylesheet chuyển OMML→MathML của Office đã có trên máy?
+  Đề xuất · Adapter tùy chọn dùng đúng path/hash ADR-009, không cài/chạy Word hoặc phân phối XSL; xử lý cấu trúc gốc thay vì OCR.
+  Phương án khác · Khảo sát codec mở riêng, tăng thời gian/kiểm nhưng ít ràng buộc Office.
+  Tác động · Chưa chạy stylesheet; field/native độc lập tiếp tục.
+Q-029 P1 · Cho phép tải/kiểm và thử VLM local đúng ba artifact trong ADR-012 cho T-014?
+  Đề xuất · llama.cpp b13718 Windows Vulkan + Qwen3-VL-2B Q4_K_M + projector F16, khoảng 1.82 GiB; không thêm Python dependency, chạy tuần tự trên dữ liệu giả.
+  Phương án khác · Chưa cài VLM, tiếp phần độc lập; biểu đồ/sơ đồ/visual reconstruction chưa hoàn tất. Projector Q8 nhẹ hơn nhưng cần thẩm định/benchmark riêng, không tự thay.
+  Tác động · Ngoài quyền Q-026. Chỉ tải/thử khi được duyệt và kiểm bytes/notices/advisory/backend; chưa hứa vừa RAM/VRAM hoặc production.
+Còn P0. Làm rõ theo playbook/project-discovery.md.
+# Trạng thái để tiếp tục phiên sau
+
+| Trường | Giá trị hiện tại |
+|---|---|
+| Giai đoạn | T-012 ảnh nhúng DOC/DOCX và T-013 ảnh/PDF hybrid đã end-to-end dev; task còn mở, Master chưa hoàn tất. |
+| SPEC đang dùng | [SPEC đối chiếu0.13](spec.md), [Master](document-intelligence/MASTER_SPEC.md), [Remaining plan](document-intelligence/REMAINING_PLAN.md) |
+| Câu chờ trả lời | Q-030 P0: hai file recognizer/dict Việt, ADR-013; Q-029 P1: ba artifact VLM ADR-012; Q-027 Office XSLT optional. Q-025/Q-026/Q-028 đã chốt, không hỏi lại |
+| [Kế hoạch](roadmap.md) và [backlog](backlog.md) | 18task; T-001–005/008–011 hoàn tất, T-006/T-007 chờ duyệt riêng, T-012 đang làm; T-013–018 còn thiếu |
+| Phạm vi đã duyệt và nguồn xác nhận | Q-001 API1; Q-016/017 vai trò/không gian; Q-021/022 skillUI+3parserdeps; Q-023 nghiệm thuT009; Q-024 triển khai toàn Master còn lại; Q-025 localruntime tối ưu |
+| Task hiện tại | T-012 ảnh DOC/DOCX: harness16/16,0skip,52.588s; Edge8nhóm. T-013 hybrid-v2: đã sửa lỗi native giữ chữ ẩn mode3/7 qua nested Form; targeted11/11,0skip,67.905s kiểm tới review/index/citation. [Ảnh nhúng](../artifacts/T-012/docx-pictures/verification.md), [PDF visibility](../artifacts/T-013/pdf-layer-trust/verification.md). |
+| Nhánh hoặc bản mã | Không có Git tại project root; không có tracked/untracked hoặc Git diff. [Fingerprint có phạm vi](../artifacts/T-013/pdf-layer-trust/source-current.json) so checkpoint cũ tại các file chung; không phải baseline toàn repo. |
+| Skill trong repo | frontend-ui-engineering theo Q-021; audit20/20. Lượt này áp dụng các skill implement/tests/verify/code/security/repo và UI đã có; không thêm skill/stack/lockfile. [Nhật ký P17](skill-audit.md). |
+| Người phụ trách | Chưa gán người review độc lập |
+| Việc tiếp theo | T-013 còn alphabet Việt/corpus/routing edges; Q-030 cần cho đúng model/dict khác, Q-029 cho VLM riêng. Không làm lại upload/review/viewer đã có bằng chứng. Transparency/occlusion/duplicate layer/OCG, layout/reconstruction, executor và T-015–018 còn theo kế hoạch. |
+| Trở ngại | Latin recognizer Q-026 không có đủ chữ Việt (metadata thực); mẫu Việt sai5/37. Q-030 model cộng đồng7.70MiB chưa tải/chạy; Q-029 VLM1.82GiB chưa tải/chạy. RAM trống snapshot~0.8GiB, mixedPDF peak Job committed~873MB dưới trần1GiB; chưa admission/OS egress isolation hoặc corpus/ngưỡng doanh nghiệp. |
+| SHA kiểm gần nhất và loại review | **Full242/241pass/1skip PostgreSQL DSN,367.746s,exit0**, source snapshot khớp sau chạy. DOCX targeted16/16; PDF visibility11/11; Edge DOCX8nhóm. [Verification cuối](../artifacts/T-013/pdf-layer-trust/verification.md), full-suite.log/full-result.json/checks.log/source-current.json cùng thư mục. Tự code/security review, chưa độc lập/CI/production; PG/S3 nhánh mới chưa kiểm lại. |
+| Bàn giao phiên, hạn mức và lý do dừng | Đã hoàn thiện lát cắt ảnh nhúng và sửa lỗi text layer ẩn bằng dữ liệu giả; không đóng toàn T-012/T-013. Q-030/Q-029 vẫn chưa duyệt, chưa tải/chạy model mới. Không đổi dependency/skill/lockfile/migration, không commit/push/deploy hoặc xử lý dữ liệu thật. Goal toàn Master còn active. |
+| Lần cập nhật | 26/12/2026 |
+
+## Bằng chứng chuyển giai đoạn
+
+| GĐ | Hồ sơ cần có | Trạng thái | Bằng chứng hoặc lý do chưa đạt |
+|---|---|---|---|
+| 0 | SPEC, sổ câu hỏi và xác nhận phạm vi | Đã xác nhận hướng | Q-000, Q-001 và Q-002. Kế hoạch 0.2 đã duyệt |
+| 1 | Khung, type, format, verify và CI | Chờ | — |
+| 2 | Kiểm tra chặn lỗi có chủ ý | Chờ | — |
+| 3 | Feature map và 3–5 E2E | Chờ | — |
+| 4 | Hướng dẫn, PR và eval cơ sở | Chờ | — |
+| 5 | Task nhỏ và tỷ lệ làm lại | Chờ | — |
+| 6 | Kiểm chứng và review | Chờ | — |
+| 7 | Phát hành và hoàn tác | Chờ | — |
+| 8 | Chỉ số ổn định và phân vùng công việc | Chờ | — |
+
+## Nhật ký các phiên trước
+
+- Starter v1.6, 19 skill khóa nội dung. T-001 hoàn tất theo Q-003. Giữ địa chỉ và hợp đồng API 1.0.
+- T-003 đã nghiệm thu theo Q-008 và hoàn tất kiểm tra Docker PostgreSQL + MinIO qua `scripts.check_txt`. Xem [bằng chứng](../artifacts/T-003/api.documents.txt/20261224/verification.md) và [cách chạy](txt-api.md).
+- T-005 đã triển khai và đạt 1/1 ca trong `tests.integration.test_admin` (61 ca toàn bộ: 60 đạt, 1 bỏ qua PG DSN). Xem [bằng chứng](../artifacts/T-005/api.documents.admin/20261224/verification.md).
+- Không có dữ liệu thật được chuyển. Chưa chạy CI từ xa, RLS PostgreSQL trực tiếp cho bảng T-004/T-005 hay model thật. Q-010 đã chốt nghiệm thu T-005.
+- T-006 kiểm trên Edge với dữ liệu minh họa và FastAPI riêng, SQLite tạm và kho trong bộ nhớ. Đã thử tạo chủ đề, nạp TXT, job, hỏi và mở nguồn ở hai kênh, thống kê, chặn quyền, thu hồi và hỏi lại.
+- Để mở bản minh họa khi không còn máy chủ, từ `web/` chạy `npm.cmd run dev` không đặt `DOCUMENTS_API_URL`. Để thử với API riêng, xem cấu hình trong [báo cáo](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md).
+- Khung đạt `vibe.py check`, `intake`, `skills audit`. `plan.py check` có sáu task hợp lệ, `next` không có ứng viên. Kiểm trực tiếp `scripts.check_repo` đạt. Không chạy lại toàn bộ kiểm thử backend đã có bằng chứng.
+- Q-014 tiếp tục T-006, bổ sung /spaces, đổi tên Kho và ẩn trường loại tài liệu. Thêm phân quyền minh họa theo bốn không gian. Phiên thật vẫn dùng quyền API. Chưa có thao tác cấp hoặc thu hồi thành viên qua UI.
+- Kiểm Q-014 đạt build 10/10, TypeScript, 4/4 test web, khung và kiểm repo. [Bằng chứng không gian](../artifacts/T-006/web.nextjs.ui/enterprise/spaces-verification.md). Bản minh họa mới chạy ở http://127.0.0.1:3000/spaces. Cấp/thu hồi thành viên thật chưa triển khai vì thiếu API.
+- Q-015 đã triển khai API/UI Thành viên với quyền quản trị riêng, CSRF, cách ly tenant, nhật ký và thu hồi tại lần gọi tiếp theo. Admin vận hành không có mục Không gian & quyền. Không chạy bootstrap trên DB thật. Chưa kiểm migration PostgreSQL mới trực tiếp, chưa có review độc lập.
+- Q-015 bản build mới đạt 10/10 trang tĩnh, TypeScript và 4/4 test web. Backend đã kiểm 63 ca trước khi thêm ca chat cuối (một bỏ qua PG), sau đó 3/3 ca membership đạt. Bản minh họa mới phục vụ trên cổng 3000. Chọn vai trò Quản lý truy cập để thao tác Thành viên, không chọn Quản trị vận hành.
+- Q-016 thay cách chọn vai trò Q-015. Đã bỏ vai trò riêng Quản lý truy cập và Ban điều hành, đưa tài liệu và Thành viên về IT doanh nghiệp. Kiểm build, TypeScript, 7/7 web, 9 backend và một ca PG bỏ qua, UI cấp/thu hồi và menu năm vai trò đều đạt. Không chạy bootstrap lên dữ liệu thật.
+- Q-017 đã bỏ lớp nhóm đọc và checkbox chat/lịch sử, chỉ còn checkbox Quản lý tài liệu. Thành viên có quyền cơ bản ngay khi thêm, bỏ quản lý vẫn giữ thành viên. Build, TypeScript, 7/7 web và 63/64 backend đạt (một PG bỏ qua), thử UI tải TXT không nhóm và chat/thu hồi đạt. Không đổi dữ liệu thật hoặc lockfile.
+- Q-018 hoàn tất hai đường Khách hàng/Nhân viên, overview.daily và select không gian trong modal tải mới. TypeScript/build, 9 ca API/TXT, 7 ca web, desktop/mobile và bàn phím đạt. Bản minh họa mới chạy trên cổng 3000. Chưa deploy, chưa kiểm lại upload proxy với backend thật trong lượt này.
+
+
+
+
+
+
+
+
+
+exit=0
+$ python tools/vibe.py skills audit
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+
+exit=0
+$ python tools/plan.py check
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+exit=0
+$ python tools/plan.py next
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+Gợi ý T-013 · Đang làm · P0 · [Shared image service và PDF region OCR](tasks/T-013.md). Đối chiếu P23 trước khi làm.
+
+exit=0

@@ -1,0 +1,48 @@
+﻿python.exe : test_unused_hidden_style_does_not_reject_visible_content 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_unused_hidden_style_does_not_reject_visible_content) ... ERROR
+At line:2 char:22
++ ... ONUTF8='1'; & .venv\Scripts\python.exe -m unittest tests.unit.test_do ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_unused_hid...tent) ... ERROR:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+======================================================================
+ERROR: test_unused_hidden_style_does_not_reject_visible_content 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_unused_hidden_style_does_not_reject_visible_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 50, in 
+test_unused_hidden_style_does_not_reject_visible_content
+    self.assertEqual(read(document)["sources"][0]["text"], "Visible invoice 125")
+                     ^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fidelity.py", line 18, in read
+    return extract("source.docx", buffer.getvalue())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 423, in extract
+    return process(filename, raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 118, in extract
+    return selected.extract(raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 33, in extract
+    extracted = self.read(decoded.text if decoded else raw)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 234, in _docx_sources
+    return read(raw)
+           ^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 618, in read
+    Reader(document, image_handler).extract(), core_metadata(document)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 515, in extract
+    check_hidden_styles(self.document.styles.element)
+  File "D:\cun\rag-fastapi\app\ingest\docx_guards.py", line 73, in check_hidden_styles
+    _check_hidden_text(node)
+  File "D:\cun\rag-fastapi\app\ingest\docx_guards.py", line 64, in _check_hidden_text
+    raise Problem(422, "unsupported_docx_hidden_text")
+app.core.errors.Problem: unsupported_docx_hidden_text
+
+----------------------------------------------------------------------
+Ran 1 test in 0.222s
+
+FAILED (errors=1)

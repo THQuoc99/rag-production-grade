@@ -1,0 +1,121 @@
+{
+  "transport": "HTTPS, verified temporary CA",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_d5a688a622874ca7bdafb21e9881c0e1/versions/1/quality-report",
+      "status": 200,
+      "response": {
+        "engine": "canonical-quality-v1",
+        "document_id": "doc_d5a688a622874ca7bdafb21e9881c0e1",
+        "document_version": 1,
+        "revision_id": "machine_b96be3b406cfea0974877a596de7425b",
+        "source_sha256": "b7ebec80f48d2cdd188a6fe7ed1a2da8f3d8c309c0d7ca6577033ad7be2925ae",
+        "decision": "NEEDS_REVIEW",
+        "checked_blocks": 1,
+        "checks": {
+          "canonical_contract": "passed",
+          "source_snapshot_consistency": "passed",
+          "unicode_controls": "passed",
+          "normalization": "passed"
+        },
+        "unverified_checks": [
+          "original_content_coverage",
+          "numeric_accuracy",
+          "reading_order",
+          "cross_page_continuity",
+          "visual_grounding"
+        ],
+        "issues": [
+          {
+            "issue_id": "qi_00973546bc0905c9ac9fb54e022d972e",
+            "document_version": 1,
+            "revision_id": "machine_b96be3b406cfea0974877a596de7425b",
+            "block_id": "block_1",
+            "source_refs": [
+              {
+                "asset_id": "original:0053d2039c47d2982347c90f7eccc625",
+                "location": {
+                  "kind": "line",
+                  "page": null,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "line_start": 1,
+                  "line_end": 1,
+                  "header_line": null,
+                  "document_start": 0,
+                  "columns": null
+                }
+              }
+            ],
+            "issue_type": "numeric_accuracy_unverified",
+            "severity": "WARNING",
+            "description": "Chưa đối chiếu số liệu với bản gốc.",
+            "evidence": {
+              "numeric_token_count": 1
+            },
+            "suggested_action": "Đối chiếu số tiền, ngày tháng, đơn vị và mã định danh.",
+            "retry_eligible": false,
+            "resolution_status": "unresolved"
+          },
+          {
+            "issue_id": "qi_9a97f09b84164e1511470987386d49e5",
+            "document_version": 1,
+            "revision_id": "machine_b96be3b406cfea0974877a596de7425b",
+            "block_id": "block_1",
+            "source_refs": [
+              {
+                "asset_id": "original:0053d2039c47d2982347c90f7eccc625",
+                "location": {
+                  "kind": "line",
+                  "page": null,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "line_start": 1,
+                  "line_end": 1,
+                  "header_line": null,
+                  "document_start": 0,
+                  "columns": null
+                }
+              }
+            ],
+            "issue_type": "original_not_compared",
+            "severity": "WARNING",
+            "description": "Chưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.",
+            "evidence": {
+              "evidence_level": "stored_source_consistency"
+            },
+            "suggested_action": "Đối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.",
+            "retry_eligible": false,
+            "resolution_status": "unresolved"
+          }
+        ],
+        "issue_count": 2,
+        "next_cursor": null,
+        "review_mode": "smart_review",
+        "review_decision": "needs_review",
+        "review_reasons": [
+          "unverified_quality",
+          "quality_issues"
+        ]
+      }
+    },
+    {
+      "check": "original bytes unchanged",
+      "sha256": "b7ebec80f48d2cdd188a6fe7ed1a2da8f3d8c309c0d7ca6577033ad7be2925ae"
+    },
+    {
+      "method": "GET",
+      "principal": "read-only",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "principal": "anonymous",
+      "status": 401
+    }
+  ],
+  "limits": "Synthetic data, SQLite and memory ObjectStore; not PostgreSQL/S3/model/production benchmark"
+}

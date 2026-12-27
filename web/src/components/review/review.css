@@ -1,0 +1,89 @@
+.review-workspace {
+  gap: 1rem;
+}
+.review-source-scroll {
+  overflow: auto;
+  max-height: 32rem;
+  border: 1px solid var(--line);
+}
+.review-source-image {
+  height: auto;
+  display: block;
+  max-width: none;
+}
+.review-source-region {
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2;
+}
+.review-policy-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.review-workspace label:not(.row) {
+  display: grid;
+  gap: 0.5rem;
+}
+.review-workspace input:not([type="checkbox"]),
+.review-workspace select,
+.review-workspace textarea {
+  width: 100%;
+  min-width: 0;
+}
+.review-workspace .row input[type="checkbox"] {
+  flex: 0 0 auto;
+  align-self: start;
+  margin-top: 0.25rem;
+}
+.review-workspace select {
+  max-width: 28rem;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.review-grid > *,
+.review-panel {
+  min-width: 0;
+}
+.review-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  max-height: 36rem;
+  overflow: auto;
+}
+.review-issue {
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+.review-workspace .card {
+  padding: 1rem;
+}
+.review-workspace textarea {
+  resize: vertical;
+}
+.review-workspace summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+@media (min-width: 64rem) {
+  .review-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .review-grid > :last-child {
+    grid-column: 1/-1;
+  }
+}
+@media (min-width: 88rem) {
+  .review-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .review-grid > :last-child {
+    grid-column: auto;
+  }
+}

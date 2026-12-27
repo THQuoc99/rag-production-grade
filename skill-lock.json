@@ -1,0 +1,188 @@
+{
+  "format": 1,
+  "skills": {
+    "add-lint-rule": {
+      "files": {
+        "SKILL.md": "a57f92f08dfcc85c78d1141ed45fd18301f26690ae0d937abb3d9f05bc96b8dc"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "bounded-run": {
+      "files": {
+        "SKILL.md": "0c7df13be109b133dd0624af959b370665e688f0d305b33e89baf5bc3fe5d9bc"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.5.0"
+    },
+    "code-review": {
+      "files": {
+        "SKILL.md": "48cc481ef41b187bdb5b202d5ad9d2e00fb594c4132be433b23e1aae048ef0ea"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "docker-development": {
+      "approval_ref": "Q-004",
+      "batch": "b7f838c8efa25319ca26",
+      "files": {
+        "SKILL.md": "00d94e078b06dd796299f539eff962f05ede75279f9366d32eeeb86989be62bc"
+      },
+      "installed_at": "2026-12-24T06:02:27+00:00",
+      "kind": "bundled",
+      "license": "project",
+      "source": "templates/skill-packs.json",
+      "version": "1.4.0"
+    },
+    "fastapi-development": {
+      "approval_ref": "Q-004",
+      "batch": "b7f838c8efa25319ca26",
+      "files": {
+        "SKILL.md": "a314ef9ba08b654f18aa285b046a697fec0629a7f0a890cddcb2a4738292b520"
+      },
+      "installed_at": "2026-12-24T06:02:27+00:00",
+      "kind": "bundled",
+      "license": "project",
+      "source": "templates/skill-packs.json",
+      "version": "1.4.0"
+    },
+    "frontend-ui-engineering": {
+      "approval_ref": "Q-021",
+      "batch": "b84b05a346483f2bac48",
+      "directory": "skills/frontend-ui-engineering",
+      "files": {
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "SKILL.md": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+        "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743"
+      },
+      "installed_at": "2026-12-25T01:28:49+00:00",
+      "kind": "github",
+      "license": "MIT",
+      "source": "addyosmani/agent-skills",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+    },
+    "implement-feature": {
+      "files": {
+        "SKILL.md": "70b08e59d78be09643e28ff566ad30a5fdd8e2dfe6292c360999c369b723d75d"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "independent-verification": {
+      "files": {
+        "SKILL.md": "c09b23b5d013fbae700a1cfa0f54f34b50950b9238d35d11ee16e70337df5936"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.5.0"
+    },
+    "performance-review": {
+      "files": {
+        "SKILL.md": "4924988a325085037d9af6a518756ecd401c717b92ccb6dcd3e0da9fd7c2969a"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "postgresql-design": {
+      "approval_ref": "Q-004",
+      "batch": "b7f838c8efa25319ca26",
+      "files": {
+        "SKILL.md": "8f829bea05373ffa75a283a4e6e637bdfc77f86e1d94eb21ffba574fa1287dda"
+      },
+      "installed_at": "2026-12-24T06:02:27+00:00",
+      "kind": "bundled",
+      "license": "project",
+      "source": "templates/skill-packs.json",
+      "version": "1.4.0"
+    },
+    "prior-art-research": {
+      "files": {
+        "SKILL.md": "b4bdd3eadf79f035644bf5dbb7db6d4041da7657c1e58271d9fa730b7d401738"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "rag-engineering": {
+      "approval_ref": "Q-004",
+      "batch": "b7f838c8efa25319ca26",
+      "files": {
+        "SKILL.md": "7541e27fe315381d347b4823656e4766d0e20e32682161764f3c24b61cdd3e65"
+      },
+      "installed_at": "2026-12-24T06:02:27+00:00",
+      "kind": "bundled",
+      "license": "project",
+      "source": "templates/skill-packs.json",
+      "version": "1.4.0"
+    },
+    "release-checklist": {
+      "files": {
+        "SKILL.md": "bf1f8e28bcee5444400a8a3e8f13acdcdb247a5048f7905d685141a4f7151a0c"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "repo-conventions": {
+      "files": {
+        "SKILL.md": "8a5140d02ffb0e2e08d92b20e98e59f6e3440683ce4a22a2721296461bf6fdc6"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "security-review": {
+      "files": {
+        "SKILL.md": "0c00ec28b1129f1db6c8f57f638cc040a35499b21cddb57f5d5b8a9b293d9fbf"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "skill-management": {
+      "files": {
+        "SKILL.md": "0d968056f27c129c9efe5241ee7f6fd18c943d9fbd1e98035dceb577d09aa7c1"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "systematic-debugging": {
+      "files": {
+        "SKILL.md": "c754d9c189483ad6f08cab0c5e684d13e85b72973eec2e6528345732f2e853bf"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "triage-feedback": {
+      "files": {
+        "SKILL.md": "b6a59f305a41e3c4171aec6a7e572a8d8c2de561ffa0cd797b4d7581ca6b045a"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.5.0"
+    },
+    "verify-app": {
+      "files": {
+        "SKILL.md": "cbc4b8af124bef05c98b6a04bb9be685971a138efdbd49757c82c8970a148ca3"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    },
+    "write-tests": {
+      "files": {
+        "SKILL.md": "53be9ddef23ec25bb1138dd6999ea088ece5d852be3f642d0c9b26275e0bc2c1"
+      },
+      "kind": "core",
+      "source": "Vibecoding",
+      "version": "1.4.0"
+    }
+  }
+}

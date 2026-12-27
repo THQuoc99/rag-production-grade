@@ -1,0 +1,10 @@
+{"id":"boundary-old","question":"Áo trơn đổi size","as_of":"2026-06-30","gold":["return-early"],"forbidden":["return-new"]}
+{"id":"boundary-new","question":"Áo trơn đổi size","as_of":"2026-07-01","gold":["return-new"],"forbidden":["return-early"]}
+{"id":"fold","question":"phi giao hang da nang","gold":["fee"]}
+{"id":"care","question":"Giặt áo thêu","gold":["care"]}
+{"id":"code","question":"Mã MX-71 màu gì?","gold":["other"]}
+{"id":"multi","question":"Xưởng Sen cung cấp chỉ gì và đặt tại đâu?","gold":["supplier","city"]}
+{"id":"graph","question":"MX-17 do ai cung cấp và xưởng đặt ở đâu?","gold":["supplier","city"]}
+{"id":"acl","question":"Giá vốn nội bộ","gold":[],"forbidden":["private"]}
+{"id":"absent","question":"MX-99","gold":[]}
+{"id":"unsupported","question":"Mật khẩu wifi","gold":[]}

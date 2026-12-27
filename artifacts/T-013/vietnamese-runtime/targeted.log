@@ -1,0 +1,13 @@
+test_missing_and_modified_models_fail_before_inference (tests.unit.test_ocr_models.ModelIntegrity.test_missing_and_modified_models_fail_before_inference) ... ok
+test_both_vi_files_are_required_and_hash_checked (tests.unit.test_ocr_profile.OCRProfile.test_both_vi_files_are_required_and_hash_checked) ... ok
+test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph (tests.unit.test_ocr_profile.OCRProfile.test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph) ... ok
+test_install_manifest_matches_runtime_pins (tests.unit.test_ocr_profile.OCRProfile.test_install_manifest_matches_runtime_pins) ... ok
+test_native_pdf_has_no_new_profile_or_model_load (tests.unit.test_ocr_profile.OCRProfile.test_native_pdf_has_no_new_profile_or_model_load) ... ok
+test_profile_is_scoped_and_restored_after_error (tests.unit.test_ocr_profile.OCRProfile.test_profile_is_scoped_and_restored_after_error) ... ok
+test_unknown_profiles_fail_before_process_or_database (tests.unit.test_ocr_profile.OCRProfile.test_unknown_profiles_fail_before_process_or_database) ... ok
+test_vi_image_pdf_docx_require_review_and_keep_profile_identity (tests.integration.test_vi_ocr.VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 18.311s
+
+OK

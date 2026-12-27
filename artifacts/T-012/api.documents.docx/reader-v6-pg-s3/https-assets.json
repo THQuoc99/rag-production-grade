@@ -1,0 +1,202 @@
+{
+  "synthetic_only": true,
+  "transport": "real HTTPS + PostgreSQL restricted roles + S3",
+  "docx_reader": "documents-docx-structure-v6/docx1.2.0",
+  "section_refs": [
+    {
+      "section": 1,
+      "variant": "default",
+      "inherited_from_section": null,
+      "enabled_by_settings": true
+    },
+    {
+      "section": 2,
+      "variant": "default",
+      "inherited_from_section": 1,
+      "enabled_by_settings": true
+    }
+  ],
+  "doc_sha256": "bbeb08d7ebbb974df25d02092a3a00f1e3b5670b62bd8c61d93db2ce2f4df207",
+  "derived_sha256": "f712f0448c3cf117ae933b8585705a61773427f004ea9696308008eedef5db7a",
+  "derived_bytes": 5400,
+  "minio_recreated": true,
+  "public_doc_upload_enabled": false,
+  "checks": [
+    "HTTPS DOCX -> restricted PostgreSQL worker -> real S3 -> native v6 review capture; hidden variants/math excluded",
+    "DOCX source section inheritance survives approval, real PostgreSQL retrieval and HTTPS citation",
+    "Public DOC upload remains 415; synthetic internal DOC -> pinned converter -> restricted PG/S3 stores original and derived bytes/hash/source asset",
+    "Converted DOC approval activates real PostgreSQL search/citation with derived source identity",
+    "MinIO container recreated on retained test volume; DOCX original, DOC original and derived DOCX unchanged; unsigned derived download denied",
+    "Authenticated member without KB grant cannot download DOCX/DOC original or derived asset over HTTPS"
+  ],
+  "calls": [
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_0433ed5dd2f74dd3bdc0cbca9aec6ee2",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/canonical",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/review/resolve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/review/approve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_0433ed5dd2f74dd3bdc0cbca9aec6ee2",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/citations/7412ed99f5d98ad8d1616f984614a651",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 415
+    },
+    {
+      "method": "POST",
+      "path": "/v1/kbs/shared/documents",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_7db174b9ef7e4eacb0f82970f1b414ab",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/canonical",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/assets/derived:ab3078ffed147bbb4d5ed5693974d9ed/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/review/resolve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/review",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/review/approve",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jobs/job_7db174b9ef7e4eacb0f82970f1b414ab",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/search",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/citations/15e12a9e498e5a171aea212e2c3a801a",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/sources/paragraph_1",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/assets/derived:ab3078ffed147bbb4d5ed5693974d9ed/file",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_1a8eb517316f4ec39873b4f9425d695f/versions/1/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/documents/doc_87cabe467e13485eb87c97265e5e20f5/versions/1/assets/derived:ab3078ffed147bbb4d5ed5693974d9ed/file",
+      "status": 404,
+      "identity": "no-kb-grant"
+    }
+  ]
+}

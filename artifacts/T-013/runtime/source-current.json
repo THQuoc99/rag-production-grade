@@ -1,0 +1,20 @@
+{
+  "approval": "Q-026",
+  "scope": "development/benchmark only",
+  "models": 3,
+  "wheels": 19,
+  "full_suite": {
+    "tests": 202,
+    "passed": 201,
+    "skipped": 1,
+    "seconds": 112.028
+  },
+  "files": {
+    "extras/ocr.lock": "bb403404c616fec94465e899e5a6400044b2029043a5db9f4fd924fa16df656e",
+    "extras/ocr.txt": "6f7280e5034de0b47b462d0bf0575e54cb32fd3f5a3a66711a7a3d86b7f93ea7",
+    "pyproject.toml": "d9746faf06772b12c7e13f11f570d61b44ed89263deb69e9bee7696e6373f1bb",
+    "scripts/install_ocr_models.py": "691cb1953e2ca1fbc19e236f55e78f74a3abf6a7486b204c74755928fa7d9b7b",
+    "scripts/check_ocr_runtime.py": "dbb2303026310b5ddb103112af745c363636bd449814b484f1a69703b2dc14fb",
+    "models/ocr/manifest.json": "b4bcd879cef65f841418e78a202d60e3e6184c1894ec58d83090b5b7e55e09ee"
+  }
+}

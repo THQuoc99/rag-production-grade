@@ -1,0 +1,78 @@
+{
+  "captured_at": "2026-12-26T06:39:08.084614+00:00",
+  "git_available": false,
+  "scope": "current harness fingerprints; twelve baseline source hashes match reader v6 checkpoint; no Git diff claim",
+  "baseline_manifest": "../source-current-sections.json",
+  "baseline_matched": 12,
+  "current_pg_groups": 10,
+  "current_pg_regression_tests": 23,
+  "current_pg_regression_skipped": 0,
+  "current_pg_regression_seconds": 74.788,
+  "runner_exit_code": 0,
+  "files": {
+    "app/ingest/docx_sections.py": {
+      "sha256": "6ea61545f7a135dd479a974d74661f20f32b94735a138febd337e33cfe60ba40",
+      "bytes": 4616
+    },
+    "app/ingest/docx_structure.py": {
+      "sha256": "77351a984c286a89af9501b4fbb98bd2685e6caabf4d4121894094820a92b9ef",
+      "bytes": 20087
+    },
+    "app/ingest/canonical.py": {
+      "sha256": "c6bcc887dbe53bf18a7a09b379b48692563c16dc9952bd9ec3634410f5e02ed3",
+      "bytes": 14493
+    },
+    "app/ingest/document_processors.py": {
+      "sha256": "5954789095b37db182da4e80325fc3f9cca529c58d562384dffe85a706ff1d97",
+      "bytes": 4564
+    },
+    "app/ingest/document_errors.py": {
+      "sha256": "665815f279ed7a0ef15625cc1b709ee03b6e080e8019cac24d01f2c5070dfef6",
+      "bytes": 5724
+    },
+    "tests/unit/test_docx_sections.py": {
+      "sha256": "b49d8e4dfb155551798e07e669c7dc175f15458fc2a5e3011170043f4f5b52de",
+      "bytes": 8484
+    },
+    "tests/unit/test_docx_structure.py": {
+      "sha256": "ee7d8962b4fa16fee6fa1598443e5daa2623e940ddff98d28d9ad0fbaa1479a5",
+      "bytes": 29165
+    },
+    "tests/integration/test_canonical.py": {
+      "sha256": "4443dc53fb73d38da267195372c9a9cc116ab450408380cc26055320b2a10a84",
+      "bytes": 14189
+    },
+    "tests/integration/test_review.py": {
+      "sha256": "7ac3b2accd79f9b759de4a4f78b9bd87441b4dc75d4cf945b71ff448ca7bfd08",
+      "bytes": 48040
+    },
+    "scripts/check_docx_sections.py": {
+      "sha256": "31d26daedafad76940f23ca62a21cb43daf619b8adcfd00f6318c0abfca1d3ac",
+      "bytes": 2493
+    },
+    "docs/document-intelligence/canonical.schema.json": {
+      "sha256": "aa6c67acbee7710cebd927aa14aac1a25789f05c8dbf04a84a3935b2f03c2394",
+      "bytes": 27495
+    },
+    "docs/openapi-documents.json": {
+      "sha256": "42747559bf55c36e595fb830acbeba524c8c728184ad08c53b7069b2ca0147a2",
+      "bytes": 98098
+    },
+    "scripts/check_docx_assets.py": {
+      "sha256": "0c2efdda2feb5634b7ffc963cb53b490eaa8ee79aebc4cecd08c6df0e116652c",
+      "bytes": 11957
+    },
+    "scripts/check_docx_pg.py": {
+      "sha256": "4dc388f0eee7d3ff2acc0d721ed7cbb9530dd80dd4827762b6de1b66ffcd1ff5",
+      "bytes": 694
+    },
+    "scripts/check_review.py": {
+      "sha256": "d29db8e550bd9b4f6fd05b623ff5a77bbdff0e2ebeed977b5903fce9eb878e0e",
+      "bytes": 7911
+    },
+    "scripts/check_repo.py": {
+      "sha256": "7f6d9d886e91d370691efc7bc48f74ca40c33ab2b8a27e58935eda2bf7df1fb3",
+      "bytes": 1941
+    }
+  }
+}

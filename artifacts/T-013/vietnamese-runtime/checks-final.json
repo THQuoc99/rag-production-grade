@@ -1,0 +1,110 @@
+[
+  {
+    "command": [
+      "ruff",
+      "check",
+      "app/ingest/ocr_profile.py",
+      "app/ingest/image_ocr.py",
+      "app/ingest/document_parser.py",
+      "app/ingest/parser_process.py",
+      "app/ingest/pdf_ocr.py",
+      "app/ingest/docx_images.py",
+      "app/ingest/txt_worker.py",
+      "app/ingest/document_pipeline.py",
+      "scripts/install_vi_ocr_models.py",
+      "scripts/inspect_vi_ocr_models.py",
+      "scripts/benchmark_vi_ocr.py",
+      "scripts/check_vi_ocr.py",
+      "tests/unit/test_ocr_profile.py",
+      "tests/integration/test_vi_ocr.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "black",
+      "--check",
+      "app/ingest/ocr_profile.py",
+      "app/ingest/image_ocr.py",
+      "app/ingest/document_parser.py",
+      "app/ingest/parser_process.py",
+      "app/ingest/pdf_ocr.py",
+      "app/ingest/docx_images.py",
+      "app/ingest/txt_worker.py",
+      "app/ingest/document_pipeline.py",
+      "scripts/install_vi_ocr_models.py",
+      "scripts/inspect_vi_ocr_models.py",
+      "scripts/benchmark_vi_ocr.py",
+      "scripts/check_vi_ocr.py",
+      "tests/unit/test_ocr_profile.py",
+      "tests/integration/test_vi_ocr.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.check_repo"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "intake"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "status"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "skills",
+      "audit"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/plan.py",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/plan.py",
+      "next"
+    ],
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,187 @@
+.venv\Scripts\python.exe : test_purge_removes_all_revision_assets_and_preserves_other_document (tests.integration.test_
+asset_lifecycle.AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document) ... Executing 
+<Task pending name='Task-1' coro=<AssetLifecycle.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:19> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.250 seconds
+At line:2 char:1
++ .venv\Scripts\python.exe -m unittest tests.integration.test_asset_lif ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_purge_remo...k 0.250 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:77> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.375 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:77> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:82> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.469 seconds
+FAIL
+test_stale_purge_owner_cannot_delete_objects 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_stale_purge_owner_cannot_delete_objects) ... Executing 
+<Task pending name='Task-9' coro=<AssetLifecycle.test_stale_purge_owner_cannot_delete_objects() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:120> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.172 seconds
+Executing <Task pending name='Task-9' coro=<AssetLifecycle.test_stale_purge_owner_cannot_delete_objects() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:120> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.110 seconds
+FAIL
+test_storage_failure_keeps_manifest_and_new_worker_retries_purge (tests.integration.test_asset_lifecycle.AssetLifecycle
+.test_storage_failure_keeps_manifest_and_new_worker_retries_purge) ... Executing <Task pending name='Task-16' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:90> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+Executing <Task pending name='Task-16' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:90> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+FAIL
+test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated (tests.integration.test_asset_lifecycle.AssetLife
+cycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated) ... Executing <Task pending 
+name='Task-23' coro=<AssetLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:136> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.141 seconds
+FAIL
+
+======================================================================
+FAIL: test_purge_removes_all_revision_assets_and_preserves_other_document (tests.integration.test_asset_lifecycle.Asset
+Lifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 86, in 
+test_purge_removes_all_revision_assets_and_preserves_other_document
+    self.assert_removed(doc, versions, assets)
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 65, in assert_removed
+    self.assertNotIn((row['bucket'], row['object_key']), set(self.store.data))
+AssertionError: ('originals', 'test/3840b5f80fb84583966eea322f5d7bba/tenants/08476ac2cb85427ea14721853b78ece3/kb/shared
+/documents/doc_a15cd225a9764b339d77b3e5cee2195e/revisions/1/derived/1798267354_cdb48a803fbbfb8590f09baf57b71a9d_0031758
+786a84c9fbbe0fd746de29a06.docx') unexpectedly found in {('originals', 'test/3840b5f80fb84583966eea322f5d7bba/tenants/08
+476ac2cb85427ea14721853b78ece3/kb/shared/documents/doc_006e6b2c0d62423484998a359a3ebc91/revisions/1/1798267355_34577eae
+b34d4d508b97b578addaccfd.txt'), ('originals', 'test/3840b5f80fb84583966eea322f5d7bba/tenants/08476ac2cb85427ea14721853b
+78ece3/kb/shared/documents/doc_a15cd225a9764b339d77b3e5cee2195e/revisions/1/derived/1798267354_cdb48a803fbbfb8590f09baf
+57b71a9d_0031758786a84c9fbbe0fd746de29a06.docx')}
+
+======================================================================
+FAIL: test_stale_purge_owner_cannot_delete_objects 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_stale_purge_owner_cannot_delete_objects)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 133, in 
+test_stale_purge_owner_cannot_delete_objects
+    self.assert_removed(doc, versions, assets)
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 65, in assert_removed
+    self.assertNotIn((row['bucket'], row['object_key']), set(self.store.data))
+AssertionError: ('originals', 'test/6a79fc616a664fc794866a3a1dec537b/tenants/16b7814f641747e28a7a068cda95f4f4/kb/shared
+/documents/doc_5d555f0b5fee4147ba278820ffac375e/revisions/1/derived/1798267355_b19bfb7a2bc8a86fd6cc3ada9e0c74cc_f03821f
+70d4c4ebab8e64ecaa83a8bc4.docx') unexpectedly found in {('originals', 'test/6a79fc616a664fc794866a3a1dec537b/tenants/16
+b7814f641747e28a7a068cda95f4f4/kb/shared/documents/doc_5d555f0b5fee4147ba278820ffac375e/revisions/1/derived/1798267355_
+b19bfb7a2bc8a86fd6cc3ada9e0c74cc_f03821f70d4c4ebab8e64ecaa83a8bc4.docx')}
+
+======================================================================
+FAIL: test_storage_failure_keeps_manifest_and_new_worker_retries_purge (tests.integration.test_asset_lifecycle.AssetLif
+ecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 116, in 
+test_storage_failure_keeps_manifest_and_new_worker_retries_purge
+    self.assert_removed(doc, versions, assets)
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 65, in assert_removed
+    self.assertNotIn((row['bucket'], row['object_key']), set(self.store.data))
+AssertionError: ('originals', 'test/79aaaf43dddf4cd7bf95df62564b8b88/tenants/bd5880190d154f71812a71046cfd7c19/kb/shared
+/documents/doc_e841c465d2a74735881742667812511a/revisions/1/derived/1798267356_9eb755957b0668542d00a86a843a6b2e_6960324
+0e96b482da1c9901f297e48d7.docx') unexpectedly found in {('originals', 'test/79aaaf43dddf4cd7bf95df62564b8b88/tenants/bd
+5880190d154f71812a71046cfd7c19/kb/shared/documents/doc_e841c465d2a74735881742667812511a/revisions/1/derived/1798267356_
+9eb755957b0668542d00a86a843a6b2e_69603240e96b482da1c9901f297e48d7.docx')}
+
+======================================================================
+FAIL: test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated (tests.integration.test_asset_lifecycle.Ass
+etLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 90, in _callTestMethod
+    if self._callMaybeAsync(method) is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\unittest\async_case.py", line 112, in _callMaybeAsync
+    return self._asyncioRunner.run(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\APP\Python\Python312\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py", line 154, in 
+test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated
+    self.assertNotIn((self.store.originals, orphan), set(self.store.data))
+AssertionError: ('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared
+/documents/doc_ee769463a1944641903b9a75ef5df374/revisions/1/1000000000_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.doc') 
+unexpectedly found in {('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb
+/shared/documents/doc_ee769463a1944641903b9a75ef5df374/revisions/1/1000000000_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.doc'), 
+('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared/documents/doc_e
+e769463a1944641903b9a75ef5df374/revisions/2/1798267356_4fdf7b56e88e4cc08f5c4bc82e1088c6.docx'), ('originals', 'test/7b1
+c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared/documents/doc_ee769463a1944641903b9a75
+ef5df374/revisions/1/1000000000_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.doc'), ('originals', 
+'test/7b1c575353634072a7338fe0d73a72cd/tenants/unrelated/1000000000_saved.doc'), ('quarantine', 'test/7b1c575353634072a
+7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared/staging/1000000000_job_ccccccccccccccccccccccccccccc
+ccc.doc'), ('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared/docu
+ments/doc_ee769463a1944641903b9a75ef5df374/revisions/2/derived/1798267356_557432073bad2b6f46d27605515d6b89_46b8ada68362
+417391f025dbac4d2598.docx'), ('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e94944
+6fa/kb/shared/documents/doc_ee769463a1944641903b9a75ef5df374/revisions/1/1798267356_dddddddddddddddddddddddddddddddd.do
+c'), ('originals', 'test/7b1c575353634072a7338fe0d73a72cd/tenants/b551d428c286499dbe93841e949446fa/kb/shared/documents/
+doc_ee769463a1944641903b9a75ef5df374/revisions/1/derived/1798267356_e7a26c0a2853d3896883a11aa381dba8_777e9fce83684072ad
+41487f1c8bed84.docx')}
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.064s
+
+FAILED (failures=4)

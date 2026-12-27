@@ -1,0 +1,25 @@
+{
+  "scope": "targeted",
+  "tests": 29,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "skip_reasons": [],
+  "seconds": 68.313,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/document_formats.py": "0fb0c4140086a8f5b696576d606000439116f99c42ea6bc3a664e7d64bc7d7a5",
+    "app/ingest/pdf_content.py": "6ec127348d9d96e4188b9c46b87fead492f7e8b731e90031e3f9edb03ccb4c1b",
+    "app/ingest/pdf_text_trust.py": "e596e51248ec9b246d4b8878a41a808d73f4ce72a3f7000a089e6ea4bb7a0909",
+    "app/ingest/pdf_overlap.py": "a8eda6369dd886ea47eb35c3790b1074a3068fb4cace6f19d6dfa92370a6bd61",
+    "app/ingest/pdf_ocr.py": "854b9502ab21834c3dbd242c82914b62fbba9e0e05ae451f11f6103f5c156924",
+    "tests/document_fixtures.py": "453a51578bb80996ec330063977132b3e6df8dd0896efcbf48b5ab85889c17a0",
+    "tests/unit/test_pdf_text_trust.py": "b690757a50674615d9b505588c1b95d500197e992bd194a612dd2f7e404c88f6",
+    "tests/unit/test_pdf_ocr.py": "e4146dd69c4f8915128794b01b5538ca9f7c9e83948f5c058d8ae18505e4ee02",
+    "tests/integration/test_image_workflow.py": "96becf43696235721dc1b1f3f6597fadfd7e391e1597c6cb0ec4a778d7ac14fa",
+    "scripts/check_pdf_crop.py": "c5a616a384e38be77c0960d909ac9c54d7da7072e361dc6703645baa0e77a8fe"
+  },
+  "converter_image": null,
+  "data": "synthetic / isolated SQLite / in-memory object store",
+  "production": false
+}

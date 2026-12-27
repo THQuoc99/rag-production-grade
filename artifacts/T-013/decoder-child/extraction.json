@@ -1,0 +1,428 @@
+{
+  "reader": "documents-image-ocr-v1",
+  "format": "image",
+  "provenance": {
+    "method": "ocr",
+    "engine": "RapidOCR",
+    "engine_version": "3.10.1"
+  },
+  "model_hashes": {
+    "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+    "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+    "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+  },
+  "sources": [
+    {
+      "source_id": "frame-1-region-1",
+      "text": "Invoice",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            23.0,
+            23.0
+          ],
+          [
+            142.0,
+            24.0
+          ],
+          [
+            142.0,
+            57.0
+          ],
+          [
+            23.0,
+            56.0
+          ]
+        ]
+      },
+      "engine_score": 0.99984
+    },
+    {
+      "source_id": "frame-1-region-2",
+      "text": "INV-125.",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            148.0,
+            23.0
+          ],
+          [
+            293.0,
+            23.0
+          ],
+          [
+            293.0,
+            57.0
+          ],
+          [
+            148.0,
+            57.0
+          ]
+        ]
+      },
+      "engine_score": 0.99942
+    },
+    {
+      "source_id": "frame-1-region-3",
+      "text": "Payment",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            296.0,
+            21.0
+          ],
+          [
+            449.0,
+            23.0
+          ],
+          [
+            449.0,
+            64.0
+          ],
+          [
+            295.0,
+            62.0
+          ]
+        ]
+      },
+      "engine_score": 0.99995
+    },
+    {
+      "source_id": "frame-1-region-4",
+      "text": "48",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            451.0,
+            24.0
+          ],
+          [
+            495.0,
+            24.0
+          ],
+          [
+            495.0,
+            56.0
+          ],
+          [
+            451.0,
+            56.0
+          ]
+        ]
+      },
+      "engine_score": 1.0
+    },
+    {
+      "source_id": "frame-1-region-5",
+      "text": "hours.",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            502.0,
+            25.0
+          ],
+          [
+            603.0,
+            27.0
+          ],
+          [
+            602.0,
+            57.0
+          ],
+          [
+            501.0,
+            55.0
+          ]
+        ]
+      },
+      "engine_score": 0.99988
+    },
+    {
+      "source_id": "frame-1-region-6",
+      "text": "T\u00e0i",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            23.0,
+            93.0
+          ],
+          [
+            78.0,
+            93.0
+          ],
+          [
+            78.0,
+            127.0
+          ],
+          [
+            23.0,
+            127.0
+          ]
+        ]
+      },
+      "engine_score": 0.99995
+    },
+    {
+      "source_id": "frame-1-region-7",
+      "text": "li\u00eau",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            82.0,
+            94.0
+          ],
+          [
+            143.0,
+            95.0
+          ],
+          [
+            142.0,
+            128.0
+          ],
+          [
+            81.0,
+            126.0
+          ]
+        ]
+      },
+      "engine_score": 0.94936
+    },
+    {
+      "source_id": "frame-1-region-8",
+      "text": "doanh",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            148.0,
+            94.0
+          ],
+          [
+            253.0,
+            94.0
+          ],
+          [
+            253.0,
+            128.0
+          ],
+          [
+            148.0,
+            128.0
+          ]
+        ]
+      },
+      "engine_score": 0.99998
+    },
+    {
+      "source_id": "frame-1-region-9",
+      "text": "nghip",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            257.0,
+            94.0
+          ],
+          [
+            372.0,
+            93.0
+          ],
+          [
+            372.0,
+            134.0
+          ],
+          [
+            257.0,
+            135.0
+          ]
+        ]
+      },
+      "engine_score": 0.99972
+    },
+    {
+      "source_id": "frame-1-region-10",
+      "text": "125",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            381.0,
+            93.0
+          ],
+          [
+            440.0,
+            93.0
+          ],
+          [
+            440.0,
+            127.0
+          ],
+          [
+            381.0,
+            127.0
+          ]
+        ]
+      },
+      "engine_score": 0.99999
+    },
+    {
+      "source_id": "frame-1-region-11",
+      "text": "triu",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            447.0,
+            93.0
+          ],
+          [
+            520.0,
+            94.0
+          ],
+          [
+            520.0,
+            128.0
+          ],
+          [
+            447.0,
+            127.0
+          ]
+        ]
+      },
+      "engine_score": 0.99985
+    },
+    {
+      "source_id": "frame-1-region-12",
+      "text": "d\u00f2ng.",
+      "kind": "paragraph",
+      "path": [],
+      "locator": {
+        "frame": 1,
+        "width": 1150,
+        "height": 180,
+        "original_orientation": 1,
+        "coordinate_space": "exif_oriented_pixels",
+        "alpha_background": "white",
+        "kind": "image_region",
+        "polygon": [
+          [
+            525.0,
+            84.0
+          ],
+          [
+            618.0,
+            88.0
+          ],
+          [
+            616.0,
+            137.0
+          ],
+          [
+            523.0,
+            133.0
+          ]
+        ]
+      },
+      "engine_score": 0.91701
+    }
+  ],
+  "warnings": [
+    "ocr_accuracy_unverified",
+    "mandatory_review_required"
+  ]
+}

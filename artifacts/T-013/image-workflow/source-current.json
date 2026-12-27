@@ -1,0 +1,62 @@
+{
+  "git_available": false,
+  "scope": "Explicit file list for T-013 image/PDF dev workflow; not full repository baseline or Git diff",
+  "files": {
+    "app/api/knowledge_files.py": "0c0605f7eb6294af9bd9aeb327489a32ea747db564a223bd29750b28a877ba3c",
+    "app/knowledge.py": "b69907d68bdc6e95e7722623a71585baa5d3bff4f1358263794b9cc5dded0a11",
+    "app/ingest/canonical.py": "ab1497be303862f1fadc0f3d014cda90d8b7006536f06c48d9098c831cc027f0",
+    "app/ingest/document_formats.py": "cc9250e5a29aa3fccb158a6eba774ed76961e8f8da8d5fed2ebbdf01c1aefac2",
+    "app/ingest/document_parser.py": "d439a1dcca88921c49c33f62c45b92fe9e1090859c36a947e9dc461bc1cef639",
+    "app/ingest/document_pipeline.py": "5f9d67a56e76e029c748a4c344777eea5e8146dc95d8cf36f79ffba4e0f9de05",
+    "app/ingest/image_decode.py": "af7b6bcceac3336baa49e0b829d57719cf8c564bd2a71a274c4ad0c895f829c8",
+    "app/ingest/image_ocr.py": "4db902fce7c1754d2ff5d10dc3a02ccfab4e12a3510a3a7f89e667eef9155708",
+    "app/ingest/pdf_ocr.py": "77b79eae0d995202df6a25e8b600267a3a490ccdda98cf56f1aace6ad7f63ae4",
+    "app/ingest/parser_process.py": "1cd0100d1ac9d9a7af6013cbac787dac070c30ddc39146c0f636a07ba2486ea1",
+    "app/ingest/quality.py": "b07def8c43bb154b34fc369819d41fb4755c94256457c3a3bd249832538f5cc2",
+    "app/ingest/txt.py": "d5c78fe41aa9233c579bb117a1635af7edc3d4feae5efc17b1030327097cd3a0",
+    "app/ingest/txt_worker.py": "06c63f201b0ad29d42698543dc9282207201e70c17522ce4efc19578c5df9187",
+    "app/review/capture.py": "d5c596ccfb606d42ee6bceeb4d873c1800b0c58a6d1602fc9b3f1db558bc1d09",
+    "tests/document_fixtures.py": "4aefefb523e246778228aed1d72c38852b3461a6456a02ca2c1cc4546faa3ba4",
+    "tests/integration/test_image_workflow.py": "92c78d9d0cf140fd252962d0481d9471fb72cebc66fe14d8f7693830ac41bd0a",
+    "tests/unit/test_pdf_ocr.py": "719457e25740d875ddf112dfdd4cce510bb9de8cba6f778f7eccccaa571e8e09",
+    "tests/unit/test_source_regions.py": "b94c3ce8b79678d33d81d5d0fa7fecc4cdc5c93055d189f8b3abd0341b256295",
+    "scripts/check_image_ui.py": "24e6c3f6fa63c6a3013092d7b57c61238c8841355453497ff00d6baba9cca930",
+    "scripts/check_image_browser.py": "a1d6c434ae30ccb95fabfd0d93b2658686569fe0097e8d58e074f660b66d0eae",
+    "scripts/check_image_workflow.py": "6a7623277841288e6cba6e3acc4e5ba3a44aca423ac85b28020b7fe2295349a0",
+    "scripts/benchmark_ocr_synthetic.py": "aa1399ac5f021197a3b1380622f93707462aa234a12ddb741a701deb1cced29c",
+    "web/src/components/DocumentAction.tsx": "77867072aa17cddeb10210bb7cbfd6dfaec59129d51c23d78465137b7eec5b75",
+    "web/src/components/TextFileInput.tsx": "1b16d2d14a09f22e5ba03d0200f84b525d016c2cea102cae55a0946f604e7e04",
+    "web/src/components/review/OriginalPanel.tsx": "9f3ec8e0a58f14fd6d27fc49c615dd7c2988973d29e9ab8778cd39b051accf24",
+    "web/src/components/review/ImageSource.tsx": "a91674f3b5ee59c0c75b0e87b3a8310eb63a515d99a974af28ba8650b9c6c623",
+    "web/src/components/review/review.css": "545e9b8641cca35fc180c3310b1f587d86f33747f0883f6b74534015bd76541f",
+    "web/src/lib/citations.ts": "76cbd92386218e486cf0c3f8f18d9cfae9c889d3b518e236f9c4ebc49ae54961",
+    "web/src/lib/fixtures.ts": "e8563423d5531b0e6009625e10f9e4bcd1b57d1949beb5f9568e6317353f30ff",
+    "web/next.config.mjs": "c279545cea9e05c256e33d863f9cc584bd66f4604d1be36c795f1211d06f4e5b",
+    "web/package-lock.json": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31",
+    "extras/ocr.lock": "bb403404c616fec94465e899e5a6400044b2029043a5db9f4fd924fa16df656e",
+    "models/ocr/manifest.json": "b4bcd879cef65f841418e78a202d60e3e6184c1894ec58d83090b5b7e55e09ee",
+    "requirements-postgres.txt": "1ca404b6ff74c06b0982732698f160515d7e7fce6c3248a456ea5ecbb881db58",
+    "app/main.py": "245cad8c18b16d18646aa6232afbf648b3f67a54da1de4692819e05de350ac21"
+  },
+  "comparison_to_decoder_checkpoint": {
+    "app/ingest/image_decode.py": "changed",
+    "app/ingest/image_ocr.py": "changed",
+    "app/ingest/document_parser.py": "changed",
+    "tests/unit/test_image_decode.py": "not_in_current_scope",
+    "tests/unit/test_ocr_models.py": "not_in_current_scope",
+    "scripts/check_image_child.py": "not_in_current_scope"
+  },
+  "baseline_available_for_other_paths": false,
+  "full_suite": {
+    "tests": 219,
+    "passed": 218,
+    "skipped": 1,
+    "seconds": 163.438,
+    "exit_code": 0
+  },
+  "after_full": "4 extra region/sweep cases passed; final lint-only simplifications covered by19 tests18pass1skip,1.443s. Image/PDF harness5/5; later docs/evidence edits do not alter app sources.",
+  "open_decisions": {
+    "Q-030": "new Vietnamese recognizer/dictionary required; not downloaded/executed",
+    "Q-029": "future VLM artifacts; not downloaded/executed"
+  }
+}

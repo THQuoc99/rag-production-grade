@@ -1,0 +1,13 @@
+{
+  "tests": 16,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "synthetic_only": true,
+  "ocr": "actual bounded child with approved Q-026 weights",
+  "converter": "actual pinned Q-028 container when enabled",
+  "transport": "ASGI",
+  "database": "temporary SQLite",
+  "storage": "in memory",
+  "production": false
+}

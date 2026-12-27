@@ -1,0 +1,265 @@
+{
+  "baseline": "No Git. T-008 manifest13sourcefiles matched before T-009. For other existing files no complete before hash exists; no claim of a full Git diff.",
+  "files": [
+    {
+      "path": "web/src/components/CanonicalExtracted.tsx",
+      "before": "b0f588b9db9060782d3e52b2f464af86309e191af2f23b36286ef85cbb7dde69",
+      "after": "1d7db2c8f3dfeee3b23e6073d17571db76fda0ac1ff17fbae7a13e61bc6c1413",
+      "status": "changed"
+    },
+    {
+      "path": "web/src/components/DocumentAction.tsx",
+      "before": "ed4b791aa689ed5b438ded0027005d0e878180c007cb1174dc80682d14e61888",
+      "after": "2fc05e9205b676d03436e3af3de286793926144a43d98fb3785a872687e8b4fc",
+      "status": "changed"
+    },
+    {
+      "path": "web/src/components/ui.tsx",
+      "before": "82c600179bbd5d2bbe82edbe67ac27b5706d795f5f912945f4b5c46bcae866ca",
+      "after": "82c600179bbd5d2bbe82edbe67ac27b5706d795f5f912945f4b5c46bcae866ca",
+      "status": "unchanged"
+    },
+    {
+      "path": "web/src/lib/api.ts",
+      "before": "b01d02da24dbcae0d5d7e4fc0527252ccc8b771eb1986a60d13453c99820e5eb",
+      "after": "b01d02da24dbcae0d5d7e4fc0527252ccc8b771eb1986a60d13453c99820e5eb",
+      "status": "unchanged"
+    },
+    {
+      "path": "web/src/app/jobs/page.tsx",
+      "before": "21da86a03c4169f707b7db89555e98a028a7a7d6abca4a1fd796d44a1a5ab693",
+      "after": "21da86a03c4169f707b7db89555e98a028a7a7d6abca4a1fd796d44a1a5ab693",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/knowledge.py",
+      "before": "b70315548c30c5189d5f4d8073ee9e3a933d54579d21a0aed842df98dd1460c7",
+      "after": "b70315548c30c5189d5f4d8073ee9e3a933d54579d21a0aed842df98dd1460c7",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/knowledge_files.py",
+      "before": "3b612ffc406871189eabb0219a79569011841ce237a838ae5cd937433ade6e5b",
+      "after": "17718751309912e2750900040bdf2a947370f28750fee7801269b39dcd6b8714",
+      "status": "changed"
+    },
+    {
+      "path": "app/db/canonical.py",
+      "before": "ef392aedc47183eeb0ac4279d138b5ef49653270139bd48b640ae9d5bab0b75b",
+      "after": "ef392aedc47183eeb0ac4279d138b5ef49653270139bd48b640ae9d5bab0b75b",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/db/knowledge.py",
+      "before": "179f4b7accd09c0d1f7623fe5b4f7de79908ae78efc59ba279e72cc5c98659da",
+      "after": "934fabf7f7b91c8b93c90601170f0a61cbab50b665cca4ef0b5cbc5c5706f9b8",
+      "status": "changed"
+    },
+    {
+      "path": "app/ingest/canonical.py",
+      "before": "436bb71b782050e69f1fff81ac39c9c637fafb4e9e4fc525f60a8098fed1a3a7",
+      "after": "06bf7b288a71b8523e120932b6841866867f32f41cabf99f2b0f4972820ef027",
+      "status": "changed"
+    },
+    {
+      "path": "app/ingest/document_formats.py",
+      "before": "ebb32cd4950d27e37fd55b58940efd524115a37f2f600e88d20caab6fd82247b",
+      "after": "31db179c16613fb910adf8ff76025c7f18a810ac3a2e8714a628957e7d4536dd",
+      "status": "changed"
+    },
+    {
+      "path": "app/ingest/document_pipeline.py",
+      "before": "688230b737e2fe0162ad20693643a096cb9ca6c2e4654d272904c7dc5d84b9e9",
+      "after": "149c15b31a381dbb5c5d21512e949cac25f84a38a03931b3a1ba91fc0f693f86",
+      "status": "changed"
+    },
+    {
+      "path": "app/ingest/document_processors.py",
+      "before": "9c4415dcb20090fc74f47b8172d5068a669c1a37a6bc08c99510b321473145c9",
+      "after": "5a14bc1f1538ca4f70f41aea12a9ef9fbd48484b71ca5d3be91cbebbc477c746",
+      "status": "changed"
+    },
+    {
+      "path": "app/ingest/text_decoding.py",
+      "before": null,
+      "after": "649a87e5558017247fc23b3876987a8095c40eb5b3853ee339e2816eef5782d7",
+      "status": "added"
+    },
+    {
+      "path": "app/ingest/markdown_reader.py",
+      "before": null,
+      "after": "40fc3a480b1a910f57234ef2cb977a7b6e04a49de17e5a42e2f807412c32e35c",
+      "status": "added"
+    },
+    {
+      "path": "app/db/native_text.py",
+      "before": null,
+      "after": "5d9e937bfb91d6910d1d91c426262df03ab7e9b4bb4ad06bceb49fa5bed5555f",
+      "status": "added"
+    },
+    {
+      "path": "app/ingest/txt.py",
+      "before": "not captured in T-008 manifest",
+      "after": "c96d9231d2cf9fa58a3a9fe5dfea3651e331fad8040c24204b904e2a217dbe41",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "app/ingest/parser_process.py",
+      "before": "not captured in T-008 manifest",
+      "after": "a1176f3737c9cc74bebae6140f02d48fba4acae64025d7b2f321ca3b7e74e41f",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "app/ingest/document_parser.py",
+      "before": "not captured in T-008 manifest",
+      "after": "1cd0dc0934cd3f3d28e926520fcd84ac1abe18e996dc8b690af8745c50df421f",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "app/ingest/document_errors.py",
+      "before": "not captured in T-008 manifest",
+      "after": "eeb17c294b51f8f003dea6e796c6a8b7facb82fbd402d57d9ea8fd34d99bf0f6",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "web/src/lib/textEncoding.ts",
+      "before": null,
+      "after": "14109419444d49caab1870d3955eb725afd60b662a63ee20c3c60104291e2fd2",
+      "status": "added"
+    },
+    {
+      "path": "web/src/components/TextFileInput.tsx",
+      "before": null,
+      "after": "763052dd2474f7324bc9e05e69c80494f27c8cce0d2cd7251f3ed2e1dbad84a4",
+      "status": "added"
+    },
+    {
+      "path": "requirements.txt",
+      "before": "not captured in T-008 manifest",
+      "after": "63e2b5d4211e4eb1cac5af06d35489c70e98652a01460346a77444015ab68a20",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "skill-lock.json",
+      "before": "not captured in T-008 manifest",
+      "after": "60b1f89603903dfa4febc1d25eafb3ed0f970ba334ba82bd467a61bf4e05da84",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "web/package.json",
+      "before": "not captured in T-008 manifest",
+      "after": "bca53c18e485a6f95f13d3a9773918acdae7cebd9391ce928a3a76222407a604",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "web/package-lock.json",
+      "before": "not captured in T-008 manifest",
+      "after": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "tests/integration/test_native_text.py",
+      "before": null,
+      "after": "8567cfa36845b9a411bdfdb755bce19916b85bc078c7c97ede18b4b2ee047f9c",
+      "status": "added"
+    },
+    {
+      "path": "tests/unit/test_document_reader.py",
+      "before": "not captured in T-008 manifest",
+      "after": "9fd8c32e08c8694d265a79b29d691f6c40493efd62fdd25dd6ae9b481b07f536",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "tests/unit/test_canonical.py",
+      "before": "not captured in T-008 manifest",
+      "after": "2d9d0c24964d9f6fdbd1bf6166c88e0d2309fcc621bfff8e661eb71199125bba",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": "web/tests/text-encoding.test.mjs",
+      "before": null,
+      "after": "7d7a3a2ccff065e921b6ec38bf65082cd422aae3226363aecfa76fea1dc8a242",
+      "status": "added"
+    },
+    {
+      "path": "scripts/check_documents.py",
+      "before": "not captured in T-008 manifest",
+      "after": "fe125e7cdca321ef454f456121d057d6623d47a65aebffc9be5216bbde1f3c4e",
+      "status": "current hash; scope reviewed"
+    },
+    {
+      "path": ".agents/skills/frontend-ui-engineering/LICENSE",
+      "before": null,
+      "after": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "status": "installed per Q-021"
+    },
+    {
+      "path": ".agents/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
+      "before": null,
+      "after": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+      "status": "installed per Q-021"
+    },
+    {
+      "path": ".agents/skills/frontend-ui-engineering/SKILL.md",
+      "before": null,
+      "after": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+      "status": "installed per Q-021"
+    }
+  ],
+  "preservedComparisons": [
+    {
+      "path": "web/package-lock.json",
+      "before": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31",
+      "after": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31",
+      "status": "unchanged"
+    },
+    {
+      "path": "web/package.json",
+      "before": "bca53c18e485a6f95f13d3a9773918acdae7cebd9391ce928a3a76222407a604",
+      "after": "bca53c18e485a6f95f13d3a9773918acdae7cebd9391ce928a3a76222407a604",
+      "status": "unchanged"
+    },
+    {
+      "path": "skill-lock.json",
+      "before": "44893228d1074683df37b2a9f8be06017e3f8488afc7313a6df60924c9a3a057",
+      "after": "60b1f89603903dfa4febc1d25eafb3ed0f970ba334ba82bd467a61bf4e05da84",
+      "status": "changed"
+    },
+    {
+      "path": "app/main.py",
+      "before": "245cad8c18b16d18646aa6232afbf648b3f67a54da1de4692819e05de350ac21",
+      "after": "245cad8c18b16d18646aa6232afbf648b3f67a54da1de4692819e05de350ac21",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/answers.py",
+      "before": "e15e7794305b0127bfbffea6c853f643cce358546e459024bf1ac2fed5d8156c",
+      "after": "e15e7794305b0127bfbffea6c853f643cce358546e459024bf1ac2fed5d8156c",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/deps.py",
+      "before": "199d9e0b7099bc1f6f955b4ee41ff66f17f9707cd764f43e312f8b0c12b3b3ac",
+      "after": "199d9e0b7099bc1f6f955b4ee41ff66f17f9707cd764f43e312f8b0c12b3b3ac",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/documents.py",
+      "before": "4c32b657590a2df1712d06811b404383e56a92bcaf55560f7de47166c532dab9",
+      "after": "4c32b657590a2df1712d06811b404383e56a92bcaf55560f7de47166c532dab9",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/__init__.py",
+      "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/core/types.py",
+      "before": "a3ae489b39719a35f30c7fe05d297e239f00fc970eb1700bb65b6536f4cb71f0",
+      "after": "a3ae489b39719a35f30c7fe05d297e239f00fc970eb1700bb65b6536f4cb71f0",
+      "status": "unchanged"
+    }
+  ]
+}

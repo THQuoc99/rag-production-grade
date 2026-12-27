@@ -1,0 +1,11 @@
+id,category,request,oracle
+B01,bug,Sửa trường hợp 25 phút sinh thêm phiên rỗng,"Chỉ có [25] và có test hồi quy"
+B02,bug,Từ chối giá trị true cho thời lượng,HTTP 422 và không tạo phiên
+B03,bug,Sửa lỗi gửi trùng khi bấm hai lần,Chỉ có một yêu cầu trong lúc chờ
+F01,feature,Chia 55 phút thành phiên tối đa 25 phút,"Đầu ra [25,25,5]"
+F02,feature,Hiện tổng số phiên,Số phiên khớp độ dài danh sách
+F03,feature,Cho phép thử lại khi mạng lỗi,Thử lại không làm mất số phút đã nhập
+R01,refactor,Tách logic chia phiên khỏi HTTP,Hàm thuần và dữ liệu trả về giữ nguyên
+R02,refactor,Đặt lời gọi API sau adapter,UI chỉ gọi adapter và test hợp đồng qua
+U01,ui,Hiện trạng thái đang xử lý,Ảnh trước và sau cùng nút gửi bị khóa khi chờ
+U02,ui,Hiện lỗi đầu vào trên màn hình hẹp,Thông báo đọc được và không tràn màn hình

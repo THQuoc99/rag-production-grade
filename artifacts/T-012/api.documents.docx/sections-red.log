@@ -1,0 +1,114 @@
+.venv\Scripts\python.exe : test_disabled_first_and_even_parts_do_not_become_searchable_text 
+(tests.unit.test_docx_sections.DocxSections.test_disabled_first_and_even_parts_do_not_become_searchable_text) ... FAIL
+At line:2 char:1
++ .venv\Scripts\python.exe -m unittest tests.unit.test_docx_sections -v ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_disabled_f..._text) ... FAIL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) ... 
+  test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) 
+(mode='duplicate') ... FAIL
+  test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) 
+(mode='invalid_boolean') ... FAIL
+test_inherited_header_and_footer_track_origin_and_overrides 
+(tests.unit.test_docx_sections.DocxSections.test_inherited_header_and_footer_track_origin_and_overrides) ... FAIL
+test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance 
+(tests.unit.test_docx_sections.DocxSections.test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance) 
+... FAIL
+
+======================================================================
+FAIL: test_disabled_first_and_even_parts_do_not_become_searchable_text 
+(tests.unit.test_docx_sections.DocxSections.test_disabled_first_and_even_parts_do_not_become_searchable_text)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_sections.py", line 56, in 
+test_disabled_first_and_even_parts_do_not_become_searchable_text
+    self.assertEqual({s['text'] for s in parsed['sources']},
+AssertionError: Items in the first set but not the second:
+'DisabledFirst'
+'DisabledEven'
+
+======================================================================
+FAIL: test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) 
+(mode='duplicate')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_sections.py", line 104, in 
+test_duplicate_variant_and_invalid_settings_are_rejected
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) 
+(mode='invalid_boolean')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_sections.py", line 104, in 
+test_duplicate_variant_and_invalid_settings_are_rejected
+    with self.assertRaises(Problem) as caught:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Problem not raised
+
+======================================================================
+FAIL: test_inherited_header_and_footer_track_origin_and_overrides 
+(tests.unit.test_docx_sections.DocxSections.test_inherited_header_and_footer_track_origin_and_overrides)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_sections.py", line 29, in 
+test_inherited_header_and_footer_track_origin_and_overrides
+    self.assertEqual(by_text['HeaderOne']['locator']['section_refs'], [
+AssertionError: Lists differ: [{'se[26 chars]ault'}] != [{'se[26 chars]ault', 'enabled_by_settings': True}, 
+{'section[81 chars]: 1}]
+
+First differing element 0:
+{'section': 1, 'variant': 'default'}
+{'section': 1, 'variant': 'default', 'enabled_by_settings': True}
+
+Second list contains 1 additional elements.
+First extra element 1:
+{'section': 2, 'variant': 'default', 'enabled_by_settings': True, 'inherited_from_section': 1}
+
+- [{'section': 1, 'variant': 'default'}]
++ [{'enabled_by_settings': True, 'section': 1, 'variant': 'default'},
++  {'enabled_by_settings': True,
++   'inherited_from_section': 1,
++   'section': 2,
++   'variant': 'default'}]
+
+======================================================================
+FAIL: test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance 
+(tests.unit.test_docx_sections.DocxSections.test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_sections.py", line 74, in 
+test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance
+    self.assertEqual(by_text['FirstOnlyLater']['locator']['section_refs'], [
+AssertionError: Lists differ: [{'se[24 chars]irst'}] != [{'se[24 chars]irst', 'enabled_by_settings': False}, 
+{'sectio[80 chars]: 1}]
+
+First differing element 0:
+{'section': 1, 'variant': 'first'}
+{'section': 1, 'variant': 'first', 'enabled_by_settings': False}
+
+Second list contains 1 additional elements.
+First extra element 1:
+{'section': 2, 'variant': 'first', 'enabled_by_settings': True, 'inherited_from_section': 1}
+
+- [{'section': 1, 'variant': 'first'}]
++ [{'enabled_by_settings': False, 'section': 1, 'variant': 'first'},
++  {'enabled_by_settings': True,
++   'inherited_from_section': 1,
++   'section': 2,
++   'variant': 'first'}]
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.029s
+
+FAILED (failures=5)

@@ -1,0 +1,25 @@
+test_corrupt_and_disallowed_formats (tests.unit.test_image_decode.ImageDecode.test_corrupt_and_disallowed_formats) ... ok
+test_exif_rotation_has_explicit_coordinate_space (tests.unit.test_image_decode.ImageDecode.test_exif_rotation_has_explicit_coordinate_space) ... ok
+test_multipage_and_frame_budget (tests.unit.test_image_decode.ImageDecode.test_multipage_and_frame_budget) ... ok
+test_pixel_limits_before_load (tests.unit.test_image_decode.ImageDecode.test_pixel_limits_before_load) ... ok
+test_signed_integer_mode_is_rejected_before_transform (tests.unit.test_image_decode.ImageDecode.test_signed_integer_mode_is_rejected_before_transform) ... ok
+test_supported_formats_return_bgr_bytes_without_paths (tests.unit.test_image_decode.ImageDecode.test_supported_formats_return_bgr_bytes_without_paths) ... ok
+test_transparent_black_pixels_are_composited_on_white (tests.unit.test_image_decode.ImageDecode.test_transparent_black_pixels_are_composited_on_white) ... ok
+test_missing_and_modified_models_fail_before_inference (tests.unit.test_ocr_models.ModelIntegrity.test_missing_and_modified_models_fail_before_inference) ... ok
+test_bounded_communication_roundtrips_child_output (tests.unit.test_doc_converter.DocConverter.test_bounded_communication_roundtrips_child_output) ... ok
+test_container_command_has_no_network_mounts_or_published_ports (tests.unit.test_doc_converter.DocConverter.test_container_command_has_no_network_mounts_or_published_ports) ... ok
+test_converter_output_limit_kills_child_before_unbounded_buffering (tests.unit.test_doc_converter.DocConverter.test_converter_output_limit_kills_child_before_unbounded_buffering) ... ok
+test_converter_timeout_kills_child_and_reaps_process (tests.unit.test_doc_converter.DocConverter.test_converter_timeout_kills_child_and_reaps_process) ... ok
+test_inspect_accepts_sanitized_real_synthetic_sandbox (tests.unit.test_doc_converter.DocConverter.test_inspect_accepts_sanitized_real_synthetic_sandbox) ... ok
+test_inspect_rejects_cpu_and_tmpfs_configuration_drift (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) ... ok
+test_inspect_rejects_mount_specs_and_unexpected_realized_mounts (tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) ... ok
+test_legacy_doc_extension_is_internal_only (tests.unit.test_doc_converter.DocConverter.test_legacy_doc_extension_is_internal_only) ... ok
+test_parser_parent_cleans_named_container_after_lease_loss (tests.unit.test_doc_converter.DocConverter.test_parser_parent_cleans_named_container_after_lease_loss) ... ok
+test_parser_records_conversion_provenance_and_original_format (tests.unit.test_doc_converter.DocConverter.test_parser_records_conversion_provenance_and_original_format) ... ok
+test_rejects_invalid_input_before_runtime_lookup (tests.unit.test_doc_converter.DocConverter.test_rejects_invalid_input_before_runtime_lookup) ... ok
+test_requires_a_pinned_image_before_running_docker (tests.unit.test_doc_converter.DocConverter.test_requires_a_pinned_image_before_running_docker) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.451s
+
+OK

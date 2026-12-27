@@ -1,0 +1,10 @@
+{
+  "tests": 21,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "synthetic_only": true,
+  "model": "actual approved Q-026 OCR in bounded child",
+  "transport": "ASGI / temporary SQLite / in-memory storage",
+  "production": false
+}

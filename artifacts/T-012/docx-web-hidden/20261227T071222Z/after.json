@@ -1,0 +1,26 @@
+﻿[
+    {
+        "path":  "app/ingest/docx_guards.py",
+        "sha256":  "CD4846B4811DC434FA1BF902CCC171D09D1820EB0A320E08CBFDD47F79634FFB"
+    },
+    {
+        "path":  "app/ingest/docx_structure.py",
+        "sha256":  "BF0ABBA77A07690D204AFBE4048B6C4A7661AF3F63069EBC42EC3A0F73617843"
+    },
+    {
+        "path":  "app/ingest/document_processors.py",
+        "sha256":  "508DB1329EB40E7A1A087C1CC8CD8A17EAC45F3EFF95ADBA45E45A589047280E"
+    },
+    {
+        "path":  "app/ingest/docx_images.py",
+        "sha256":  "65BDFEA4BA233CC6B52DCEA0F7174AE02B729F70FC1BA60732E8B6D2D8A7D55F"
+    },
+    {
+        "path":  "tests/unit/test_docx_fidelity.py",
+        "sha256":  "B732506EA380530EBD32EF543B9452B40AFFA462FE71C0815CF12B61D76D3C35"
+    },
+    {
+        "path":  "tests/integration/test_review.py",
+        "sha256":  "BFDC4901BCA2C56F540979EB06B1CAA5AF96BC55DDB26C4CBB4DBD93223D98FF"
+    }
+]

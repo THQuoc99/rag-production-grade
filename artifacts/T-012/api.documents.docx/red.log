@@ -1,0 +1,35 @@
+test_header_footer_and_list_source_roles_are_preserved (tests.unit.test_docx_structure.DocxStructure.test_header_footer_and_list_source_roles_are_preserved) ... FAIL
+test_merged_cells_have_unique_origin_spans_and_multiline_content (tests.unit.test_docx_structure.DocxStructure.test_merged_cells_have_unique_origin_spans_and_multiline_content) ... ERROR
+
+======================================================================
+ERROR: test_merged_cells_have_unique_origin_spans_and_multiline_content (tests.unit.test_docx_structure.DocxStructure.test_merged_cells_have_unique_origin_spans_and_multiline_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 25, in test_merged_cells_have_unique_origin_spans_and_multiline_content
+    parsed=extract("policy.docx",package(doc))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 369, in extract
+    return process(filename, raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 90, in extract
+    return selected.extract(raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 32, in extract
+    sources = self.read(decoded.text if decoded else raw)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 235, in _docx_sources
+    raise Problem(422, "unsupported_table")
+app.core.errors.Problem: unsupported_table
+
+======================================================================
+FAIL: test_header_footer_and_list_source_roles_are_preserved (tests.unit.test_docx_structure.DocxStructure.test_header_footer_and_list_source_roles_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 42, in test_header_footer_and_list_source_roles_are_preserved
+    self.assertIn("Internal document header",text)
+AssertionError: 'Internal document header' not found in 'Important first action\nImportant second action'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.707s
+
+FAILED (failures=1, errors=1)

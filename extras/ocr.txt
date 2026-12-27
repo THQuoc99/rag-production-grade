@@ -1,0 +1,5 @@
+# Q-026 CPU-only OCR roots; exact transitive wheel hashes: extras/ocr.lock
+rapidocr==3.10.1
+onnxruntime==1.32.0
+pypdfium2==5.16.0
+pillow==13.0.0

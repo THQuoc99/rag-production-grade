@@ -1,0 +1,100 @@
+[
+  {
+    "command": [
+      "ruff",
+      "check",
+      "app/ingest/pdf_text_trust.py",
+      "app/ingest/pdf_content.py",
+      "app/ingest/pdf_ocr.py",
+      "app/ingest/ocr_profile.py",
+      "tests/document_fixtures.py",
+      "tests/unit/test_pdf_text_trust.py",
+      "tests/unit/test_pdf_ocr.py",
+      "tests/integration/test_image_workflow.py",
+      "scripts/check_pdf_occlusion.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "black",
+      "--check",
+      "app/ingest/pdf_text_trust.py",
+      "app/ingest/pdf_content.py",
+      "app/ingest/pdf_ocr.py",
+      "app/ingest/ocr_profile.py",
+      "tests/document_fixtures.py",
+      "tests/unit/test_pdf_text_trust.py",
+      "tests/unit/test_pdf_ocr.py",
+      "tests/integration/test_image_workflow.py",
+      "scripts/check_pdf_occlusion.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.check_repo"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "intake"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "status"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/vibe.py",
+      "skills",
+      "audit"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/plan.py",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe",
+      "tools/plan.py",
+      "next"
+    ],
+    "exit_code": 0
+  }
+]

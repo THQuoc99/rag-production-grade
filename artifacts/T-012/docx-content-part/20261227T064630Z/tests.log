@@ -1,0 +1,1238 @@
+﻿python.exe : test_bad_json (tests.contracts.test_models.Contracts.test_bad_json) ... ok
+At line:2 char:647
++ ... ONUTF8='1'; & .venv\Scripts\python.exe -m unittest discover -s tests  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_bad_json (...ad_json) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_compatible_order_and_auth (tests.contracts.test_models.Contracts.test_compatible_order_and_auth) ... ok
+test_cross_encoder_order_and_size (tests.contracts.test_models.Contracts.test_cross_encoder_order_and_size) ... ok
+test_ollama_payload (tests.contracts.test_models.Contracts.test_ollama_payload) ... ok
+test_rate_limit_retryable (tests.contracts.test_models.Contracts.test_rate_limit_retryable) ... ok
+test_reject_corrupt_embedding (tests.contracts.test_models.Contracts.test_reject_corrupt_embedding) ... ok
+test_admin_rbac_unmeasured_dedup_and_evaluations 
+(tests.integration.test_admin.AdminMetrics.test_admin_rbac_unmeasured_dedup_and_evaluations) ... ok
+test_acl_and_revocation_while_reindexing (tests.integration.test_api.API.test_acl_and_revocation_while_reindexing) ... 
+Executing <Task finished name='Task-6' coro=<API.asyncSetUp() done, defined at 
+D:\cun\rag-fastapi\tests\integration\test_api.py:16> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.328 seconds
+ok
+test_auth_and_validation (tests.integration.test_api.API.test_auth_and_validation) ... Executing <Task finished 
+name='Task-13' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.265 seconds
+ok
+test_effective_dates_and_collection (tests.integration.test_api.API.test_effective_dates_and_collection) ... Executing 
+<Task finished name='Task-20' coro=<API.asyncSetUp() done, defined at 
+D:\cun\rag-fastapi\tests\integration\test_api.py:16> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.265 seconds
+ok
+test_external_ids_are_not_authority (tests.integration.test_api.API.test_external_ids_are_not_authority) ... Executing 
+<Task finished name='Task-27' coro=<API.asyncSetUp() done, defined at 
+D:\cun\rag-fastapi\tests\integration\test_api.py:16> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+ok
+test_extract_drops_diluted_match (tests.integration.test_api.API.test_extract_drops_diluted_match) ... Executing <Task 
+finished name='Task-34' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.265 seconds
+ok
+test_graph_cannot_cross_acl (tests.integration.test_api.API.test_graph_cannot_cross_acl) ... Executing <Task finished 
+name='Task-41' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+ok
+test_legacy_contract_during_documents_rollout 
+(tests.integration.test_api.API.test_legacy_contract_during_documents_rollout) ... Executing <Task finished 
+name='Task-48' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.265 seconds
+ok
+test_payload_limit_and_quota (tests.integration.test_api.API.test_payload_limit_and_quota) ... Executing <Task 
+finished name='Task-55' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.266 seconds
+ok
+test_revision_and_tombstone (tests.integration.test_api.API.test_revision_and_tombstone) ... Executing <Task finished 
+name='Task-62' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.266 seconds
+ok
+test_scoped_community (tests.integration.test_api.API.test_scoped_community) ... Executing <Task finished 
+name='Task-69' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.265 seconds
+ok
+test_sources_feedback_and_health (tests.integration.test_api.API.test_sources_feedback_and_health) ... Executing <Task 
+finished name='Task-76' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+ok
+test_stream_and_chat (tests.integration.test_api.API.test_stream_and_chat) ... Executing <Task finished name='Task-83' 
+coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.266 seconds
+ok
+test_upload_and_bad_file (tests.integration.test_api.API.test_upload_and_bad_file) ... Executing <Task finished 
+name='Task-91' coro=<API.asyncSetUp() done, defined at D:\cun\rag-fastapi\tests\integration\test_api.py:16> 
+result=None created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+ok
+test_lease_loss_during_quarantine_delete_stops_before_original 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original) 
+... Executing <Task pending name='Task-98' coro=<AssetLifecycle.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:54> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+Executing <Task pending name='Task-99' 
+coro=<AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:242> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+ok
+test_profile_mismatch_rejects_before_any_storage_deletion 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_profile_mismatch_rejects_before_any_storage_deletion) ... 
+Executing <Task pending name='Task-106' 
+coro=<AssetLifecycle.test_profile_mismatch_rejects_before_any_storage_deletion() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:19> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.110 seconds
+Executing <Task pending name='Task-106' 
+coro=<AssetLifecycle.test_profile_mismatch_rejects_before_any_storage_deletion() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:19> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_purge_removes_all_revision_assets_and_preserves_other_document (tests.integration.test_asset_lifecycle.AssetLifecy
+cle.test_purge_removes_all_revision_assets_and_preserves_other_document) ... Executing <Task pending name='Task-113' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:151> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+Executing <Task pending name='Task-113' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:160> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_stale_purge_owner_cannot_delete_objects 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_stale_purge_owner_cannot_delete_objects) ... Executing 
+<Task pending name='Task-121' coro=<AssetLifecycle.test_stale_purge_owner_cannot_delete_objects() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:219> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+ok
+test_storage_failure_keeps_manifest_and_new_worker_retries_purge (tests.integration.test_asset_lifecycle.AssetLifecycle
+.test_storage_failure_keeps_manifest_and_new_worker_retries_purge) ... Executing <Task pending name='Task-128' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:177> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+Executing <Task pending name='Task-128' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:177> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated (tests.integration.test_asset_lifecycle.AssetLife
+cycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated) ... Executing <Task pending 
+name='Task-135' coro=<AssetLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated() running 
+at D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:272> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.110 seconds
+Executing <Task pending name='Task-135' 
+coro=<AssetLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:272> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_additive_asset_migration_upgrades_and_repeats 
+(tests.integration.test_canonical.CanonicalDocuments.test_additive_asset_migration_upgrades_and_repeats) ... ok
+test_converted_asset_is_stored_separately_and_served_by_source_id (tests.integration.test_canonical.CanonicalDocuments.
+test_converted_asset_is_stored_separately_and_served_by_source_id) ... Executing <Task pending name='Task-149' 
+coro=<CanonicalDocuments.test_converted_asset_is_stored_separately_and_served_by_source_id() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:266> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+ok
+test_docx_formula_projection_reaches_authorized_canonical_source 
+(tests.integration.test_canonical.CanonicalDocuments.test_docx_formula_projection_reaches_authorized_canonical_source) 
+... Executing <Task pending name='Task-158' 
+coro=<CanonicalDocuments.test_docx_formula_projection_reaches_authorized_canonical_source() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:125> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.547 seconds
+ok
+test_docx_header_section_refs_reach_canonical_source 
+(tests.integration.test_canonical.CanonicalDocuments.test_docx_header_section_refs_reach_canonical_source) ... 
+Executing <Task pending name='Task-165' 
+coro=<CanonicalDocuments.test_docx_header_section_refs_reach_canonical_source() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:155> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.563 seconds
+ok
+test_invalid_snapshot_returns_safe_error 
+(tests.integration.test_canonical.CanonicalDocuments.test_invalid_snapshot_returns_safe_error) ... Executing <Task 
+pending name='Task-172' coro=<CanonicalDocuments.test_invalid_snapshot_returns_safe_error() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:232> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.328 seconds
+ok
+test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file (tests.integration.test_canonical.CanonicalDocumen
+ts.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file) ... Executing <Task pending name='Task-179' 
+coro=<CanonicalDocuments.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:212> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+Executing <Task pending name='Task-179' 
+coro=<CanonicalDocuments.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:223> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_snapshot_access_requires_current_management_scope 
+(tests.integration.test_canonical.CanonicalDocuments.test_snapshot_access_requires_current_management_scope) ... 
+Executing <Task pending name='Task-187' 
+coro=<CanonicalDocuments.test_snapshot_access_requires_current_management_scope() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:323> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_snapshot_roundtrip_all_formats_pagination_and_purge 
+(tests.integration.test_canonical.CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge) ... 
+Executing <Task pending name='Task-194' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-194' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+Executing <Task pending name='Task-194' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.547 seconds
+Executing <Task pending name='Task-194' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.719 seconds
+ok
+test_changed_heading_reembeds_only_its_section 
+(tests.integration.test_document_formats.DocumentFormats.test_changed_heading_reembeds_only_its_section) ... Executing 
+<Task pending name='Task-201' coro=<DocumentFormats.test_changed_heading_reembeds_only_its_section() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:361> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.406 seconds
+Executing <Task pending name='Task-201' coro=<DocumentFormats.test_changed_heading_reembeds_only_its_section() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:362> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.390 seconds
+ok
+test_effective_history_and_no_public_fallback 
+(tests.integration.test_document_formats.DocumentFormats.test_effective_history_and_no_public_fallback) ... Executing 
+<Task pending name='Task-208' coro=<DocumentFormats.test_effective_history_and_no_public_fallback() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:213> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-208' coro=<DocumentFormats.test_effective_history_and_no_public_fallback() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:223> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_failed_revision_preserves_original_idempotency_and_purge (tests.integration.test_document_formats.DocumentFormats.
+test_failed_revision_preserves_original_idempotency_and_purge) ... Executing <Task pending name='Task-215' 
+coro=<DocumentFormats.test_failed_revision_preserves_original_idempotency_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:255> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-215' 
+coro=<DocumentFormats.test_failed_revision_preserves_original_idempotency_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:265> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.485 seconds
+ok
+test_four_formats_roundtrip_sources_and_filter 
+(tests.integration.test_document_formats.DocumentFormats.test_four_formats_roundtrip_sources_and_filter) ... Executing 
+<Task pending name='Task-222' coro=<DocumentFormats.test_four_formats_roundtrip_sources_and_filter() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:76> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+Executing <Task pending name='Task-222' coro=<DocumentFormats.test_four_formats_roundtrip_sources_and_filter() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:76> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.422 seconds
+Executing <Task pending name='Task-222' coro=<DocumentFormats.test_four_formats_roundtrip_sources_and_filter() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:76> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.438 seconds
+Executing <Task pending name='Task-222' coro=<DocumentFormats.test_four_formats_roundtrip_sources_and_filter() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:76> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.547 seconds
+Executing <Task pending name='Task-222' coro=<DocumentFormats.test_four_formats_roundtrip_sources_and_filter() running 
+at D:\cun\rag-fastapi\tests\integration\test_document_formats.py:76> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.484 seconds
+ok
+test_mime_signature_limits_and_unsafe_docx 
+(tests.integration.test_document_formats.DocumentFormats.test_mime_signature_limits_and_unsafe_docx) ... Executing 
+<Task pending name='Task-231' coro=<DocumentFormats.test_mime_signature_limits_and_unsafe_docx() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:171> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.516 seconds
+Executing <Task pending name='Task-231' coro=<DocumentFormats.test_mime_signature_limits_and_unsafe_docx() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:171> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.485 seconds
+Executing <Task pending name='Task-231' coro=<DocumentFormats.test_mime_signature_limits_and_unsafe_docx() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:168> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.218 seconds
+Executing <Task pending name='Task-231' coro=<DocumentFormats.test_mime_signature_limits_and_unsafe_docx() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:171> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.485 seconds
+ok
+test_ocr_mixed_blank_encrypted_and_corrupt 
+(tests.integration.test_document_formats.DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt) ... Executing 
+<Task pending name='Task-238' coro=<DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:129> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.485 seconds
+Executing <Task pending name='Task-238' coro=<DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:129> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.485 seconds
+Executing <Task pending name='Task-238' coro=<DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:129> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.500 seconds
+Executing <Task pending name='Task-238' coro=<DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:129> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.500 seconds
+Executing <Task pending name='Task-238' coro=<DocumentFormats.test_ocr_mixed_blank_encrypted_and_corrupt() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:144> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.500 seconds
+ok
+test_pdf_table_rows_keep_headers_and_units 
+(tests.integration.test_document_formats.DocumentFormats.test_pdf_table_rows_keep_headers_and_units) ... Executing 
+<Task pending name='Task-245' coro=<DocumentFormats.test_pdf_table_rows_keep_headers_and_units() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:107> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.516 seconds
+ok
+test_reordered_pdf_reuses_vectors_and_updates_page_locators 
+(tests.integration.test_document_formats.DocumentFormats.test_reordered_pdf_reuses_vectors_and_updates_page_locators) 
+... Executing <Task pending name='Task-252' 
+coro=<DocumentFormats.test_reordered_pdf_reuses_vectors_and_updates_page_locators() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:336> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.500 seconds
+Executing <Task pending name='Task-252' 
+coro=<DocumentFormats.test_reordered_pdf_reuses_vectors_and_updates_page_locators() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:337> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.484 seconds
+ok
+test_reuse_97_of_100_and_title_changes 
+(tests.integration.test_document_formats.DocumentFormats.test_reuse_97_of_100_and_title_changes) ... Executing <Task 
+pending name='Task-259' coro=<DocumentFormats.test_reuse_97_of_100_and_title_changes() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:189> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.437 seconds
+Executing <Task pending name='Task-259' coro=<DocumentFormats.test_reuse_97_of_100_and_title_changes() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:193> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.391 seconds
+Executing <Task pending name='Task-259' coro=<DocumentFormats.test_reuse_97_of_100_and_title_changes() running at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:203> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.406 seconds
+ok
+test_stale_worker_cannot_publish_or_cache 
+(tests.integration.test_document_formats.DocumentFormats.test_stale_worker_cannot_publish_or_cache) ... Executing 
+<Task finished name='Task-266' coro=<DocumentFormats.test_stale_worker_cannot_publish_or_cache() done, defined at 
+D:\cun\rag-fastapi\tests\integration\test_document_formats.py:298> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+ok
+test_converted_doc_picture_preview_resolves_declared_derived_asset 
+(tests.integration.test_docx_images.DocxImages.test_converted_doc_picture_preview_resolves_declared_derived_asset) ... 
+skipped 'requires explicitly pinned Q-028 converter'
+test_cropped_out_text_never_enters_canonical_review_or_citation 
+(tests.integration.test_docx_images.DocxImages.test_cropped_out_text_never_enters_canonical_review_or_citation) ... 
+Executing <Task pending name='Task-280' 
+coro=<DocxImages.test_cropped_out_text_never_enters_canonical_review_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:195> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+Executing <Task pending name='Task-280' 
+coro=<DocxImages.test_cropped_out_text_never_enters_canonical_review_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:201> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.172 seconds
+ok
+test_embedded_uint16_png_keeps_normalization_through_citation 
+(tests.integration.test_docx_images.DocxImages.test_embedded_uint16_png_keeps_normalization_through_citation) ... 
+Executing <Task pending name='Task-288' 
+coro=<DocxImages.test_embedded_uint16_png_keeps_normalization_through_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:26> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.156 seconds
+Executing <Task pending name='Task-288' 
+coro=<DocxImages.test_embedded_uint16_png_keeps_normalization_through_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:30> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.156 seconds
+ok
+test_inline_picture_keeps_native_order_package_source_and_review 
+(tests.integration.test_docx_images.DocxImages.test_inline_picture_keeps_native_order_package_source_and_review) ... 
+Executing <Task pending name='Task-296' 
+coro=<DocxImages.test_inline_picture_keeps_native_order_package_source_and_review() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:331> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.157 seconds
+ok
+test_rotated_picture_uses_actual_ocr_polygons_in_picture_coordinates 
+(tests.integration.test_docx_images.DocxImages.test_rotated_picture_uses_actual_ocr_polygons_in_picture_coordinates) 
+... Executing <Task pending name='Task-304' 
+coro=<DocxImages.test_rotated_picture_uses_actual_ocr_polygons_in_picture_coordinates() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:100> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.641 seconds
+ok
+test_table_header_and_note_pictures_keep_part_context_and_visibility 
+(tests.integration.test_docx_images.DocxImages.test_table_header_and_note_pictures_keep_part_context_and_visibility) 
+... Executing <Task pending name='Task-312' 
+coro=<DocxImages.test_table_header_and_note_pictures_keep_part_context_and_visibility() running at 
+D:\cun\rag-fastapi\tests\integration\test_docx_images.py:289> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.296 seconds
+ok
+test_alpha_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_alpha_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-320' 
+coro=<ImageWorkflow.test_alpha_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:124> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.172 seconds
+ok
+test_clipped_only_pdf_fails_before_canonical_or_index 
+(tests.integration.test_image_workflow.ImageWorkflow.test_clipped_only_pdf_fails_before_canonical_or_index) ... 
+Executing <Task pending name='Task-328' coro=<ImageWorkflow.test_clipped_only_pdf_fails_before_canonical_or_index() 
+running at D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:163> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.625 seconds
+ok
+test_clipped_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_clipped_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-336' 
+coro=<ImageWorkflow.test_clipped_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:150> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.188 seconds
+ok
+test_codecs_and_tiff_frames_use_real_ocr 
+(tests.integration.test_image_workflow.ImageWorkflow.test_codecs_and_tiff_frames_use_real_ocr) ... Executing <Task 
+pending name='Task-344' coro=<ImageWorkflow.test_codecs_and_tiff_frames_use_real_ocr() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:506> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.703 seconds
+Executing <Task pending name='Task-344' coro=<ImageWorkflow.test_codecs_and_tiff_frames_use_real_ocr() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:506> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.859 seconds
+Executing <Task pending name='Task-344' coro=<ImageWorkflow.test_codecs_and_tiff_frames_use_real_ocr() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:506> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.859 seconds
+ok
+test_covered_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_covered_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-351' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:451> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.109 seconds
+Executing <Task pending name='Task-352' 
+coro=<ImageWorkflow.test_covered_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:141> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.406 seconds
+ok
+test_cropped_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_cropped_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-360' 
+coro=<ImageWorkflow.test_cropped_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:147> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.047 seconds
+ok
+test_duplicate_pdf_text_is_single_after_review_and_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_duplicate_pdf_text_is_single_after_review_and_citation) ... 
+Executing <Task pending name='Task-367' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:451> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.203 seconds
+Executing <Task pending name='Task-368' 
+coro=<ImageWorkflow.test_duplicate_pdf_text_is_single_after_review_and_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:185> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.141 seconds
+ok
+test_image_sweep_only_removes_expired_generated_orphans 
+(tests.integration.test_image_workflow.ImageWorkflow.test_image_sweep_only_removes_expired_generated_orphans) ... ok
+test_image_upload_requires_review_and_preserves_original 
+(tests.integration.test_image_workflow.ImageWorkflow.test_image_upload_requires_review_and_preserves_original) ... 
+Executing <Task pending name='Task-383' coro=<ImageWorkflow.test_image_upload_requires_review_and_preserves_original() 
+running at D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:369> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.687 seconds
+Executing <Task pending name='Task-383' coro=<ImageWorkflow.test_image_upload_requires_review_and_preserves_original() 
+running at D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:453> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.469 seconds
+ok
+test_invalid_image_never_gets_canonical_or_indexed 
+(tests.integration.test_image_workflow.ImageWorkflow.test_invalid_image_never_gets_canonical_or_indexed) ... Executing 
+<Task pending name='Task-391' coro=<ImageWorkflow.test_invalid_image_never_gets_canonical_or_indexed() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:539> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.453 seconds
+ok
+test_invisible_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_invisible_pdf_text_never_enters_review_index_or_citation) 
+... Executing <Task pending name='Task-399' 
+coro=<ImageWorkflow.test_invisible_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:121> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.172 seconds
+ok
+test_optional_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_optional_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-407' 
+coro=<ImageWorkflow.test_optional_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:130> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.265 seconds
+ok
+test_pdf_hybrid_review_preview_and_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_pdf_hybrid_review_preview_and_citation) ... Executing <Task 
+pending name='Task-415' coro=<ImageWorkflow.test_pdf_hybrid_review_preview_and_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:544> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.140 seconds
+Executing <Task pending name='Task-415' coro=<ImageWorkflow.test_pdf_hybrid_review_preview_and_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:557> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.109 seconds
+ok
+test_raster_covered_pdf_text_never_enters_review_index_or_citation (tests.integration.test_image_workflow.ImageWorkflow
+.test_raster_covered_pdf_text_never_enters_review_index_or_citation) ... Executing <Task pending name='Task-423' 
+coro=<ImageWorkflow.test_raster_covered_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:144> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.125 seconds
+ok
+test_uint16_png_has_normalized_sources_and_review_before_index 
+(tests.integration.test_image_workflow.ImageWorkflow.test_uint16_png_has_normalized_sources_and_review_before_index) 
+... Executing <Task pending name='Task-431' 
+coro=<ImageWorkflow.test_uint16_png_has_normalized_sources_and_review_before_index() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:20> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.812 seconds
+ok
+test_uint16_tiff_big_endian_white_zero_keeps_both_frames 
+(tests.integration.test_image_workflow.ImageWorkflow.test_uint16_tiff_big_endian_white_zero_keeps_both_frames) ... 
+Executing <Task pending name='Task-439' coro=<ImageWorkflow.test_uint16_tiff_big_endian_white_zero_keeps_both_frames() 
+running at D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:23> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.812 seconds
+ok
+test_white_pdf_text_never_enters_review_index_or_citation 
+(tests.integration.test_image_workflow.ImageWorkflow.test_white_pdf_text_never_enters_review_index_or_citation) ... 
+Executing <Task pending name='Task-447' 
+coro=<ImageWorkflow.test_white_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:127> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.500 seconds
+ok
+test_admin_and_revocation (tests.integration.test_knowledge.Knowledge.test_admin_and_revocation) ... ok
+test_denied_requests_and_storage (tests.integration.test_knowledge.Knowledge.test_denied_requests_and_storage) ... ok
+test_forgery_logout_expiry (tests.integration.test_knowledge.Knowledge.test_forgery_logout_expiry) ... ok
+test_identical_ids_and_it_scope (tests.integration.test_knowledge.Knowledge.test_identical_ids_and_it_scope) ... ok
+test_postgres_policy_without_app_predicates 
+(tests.integration.test_knowledge.Knowledge.test_postgres_policy_without_app_predicates) ... skipped 'requires 
+disposable PostgreSQL test DSNs'
+test_refuse_unrelated_database (tests.integration.test_knowledge.Knowledge.test_refuse_unrelated_database) ... ok
+test_site_scope (tests.integration.test_knowledge.Knowledge.test_site_scope) ... ok
+test_open_session_loses_search_after_revocation 
+(tests.integration.test_membership.ChatMembership.test_open_session_loses_search_after_revocation) ... ok
+test_denials_and_tenant (tests.integration.test_membership.Membership.test_denials_and_tenant) ... Executing <Task 
+finished name='Task-502' coro=<Membership.asyncSetUp() done, defined at 
+D:\cun\rag-fastapi\tests\integration\test_membership.py:8> result=None created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_grant_revoke_and_audit (tests.integration.test_membership.Membership.test_grant_revoke_and_audit) ... ok
+test_additive_migration_legacy_receipt_and_snapshot_unchanged 
+(tests.integration.test_native_text.NativeMigration.test_additive_migration_legacy_receipt_and_snapshot_unchanged) ... 
+Executing <Task pending name='Task-515' 
+coro=<NativeMigration.test_additive_migration_legacy_receipt_and_snapshot_unchanged() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:254> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_explicit_encodings_nfc_lf_and_download_charset 
+(tests.integration.test_native_text.NativeText.test_explicit_encodings_nfc_lf_and_download_charset) ... Executing 
+<Task pending name='Task-522' coro=<NativeText.test_explicit_encodings_nfc_lf_and_download_charset() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:166> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-522' coro=<NativeText.test_explicit_encodings_nfc_lf_and_download_charset() running 
+at D:\cun\rag-fastapi\tests\integration\test_native_text.py:166> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-522' coro=<NativeText.test_explicit_encodings_nfc_lf_and_download_charset() running 
+at D:\cun\rag-fastapi\tests\integration\test_native_text.py:166> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+Executing <Task pending name='Task-522' coro=<NativeText.test_explicit_encodings_nfc_lf_and_download_charset() running 
+at D:\cun\rag-fastapi\tests\integration\test_native_text.py:166> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_html_and_remote_images_remain_data_and_large_blocks_fail_atomically (tests.integration.test_native_text.NativeText
+.test_html_and_remote_images_remain_data_and_large_blocks_fail_atomically) ... Executing <Task pending name='Task-530' 
+coro=<NativeText.test_html_and_remote_images_remain_data_and_large_blocks_fail_atomically() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:206> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.391 seconds
+Executing <Task pending name='Task-530' 
+coro=<NativeText.test_html_and_remote_images_remain_data_and_large_blocks_fail_atomically() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:213> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_invalid_encoding_is_rejected_before_staging 
+(tests.integration.test_native_text.NativeText.test_invalid_encoding_is_rejected_before_staging) ... ok
+test_markdown_ast_preserves_structures_and_escaped_cells 
+(tests.integration.test_native_text.NativeText.test_markdown_ast_preserves_structures_and_escaped_cells) ... Executing 
+<Task pending name='Task-544' coro=<NativeText.test_markdown_ast_preserves_structures_and_escaped_cells() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:90> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_source_offsets_normalized_and_native_access_revocation 
+(tests.integration.test_native_text.NativeText.test_source_offsets_normalized_and_native_access_revocation) ... 
+Executing <Task pending name='Task-552' coro=<NativeText.test_source_offsets_normalized_and_native_access_revocation() 
+running at D:\cun\rag-fastapi\tests\integration\test_native_text.py:221> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_utf16_bom_preserves_original_and_canonical_unicode 
+(tests.integration.test_native_text.NativeText.test_utf16_bom_preserves_original_and_canonical_unicode) ... Executing 
+<Task pending name='Task-559' coro=<NativeText.test_utf16_bom_preserves_original_and_canonical_unicode() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:125> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.328 seconds
+ok
+test_effective_dates_history_and_unpublish 
+(tests.integration.test_publications.Publications.test_effective_dates_history_and_unpublish) ... ok
+test_t01_internal_search_publish_partial_and_revocation 
+(tests.integration.test_publications.Publications.test_t01_internal_search_publish_partial_and_revocation) ... ok
+test_missing_source_is_blocking_and_snapshot_is_not_rewritten 
+(tests.integration.test_quality.QualityReports.test_missing_source_is_blocking_and_snapshot_is_not_rewritten) ... 
+Executing <Task pending name='Task-576' 
+coro=<QualityReports.test_missing_source_is_blocking_and_snapshot_is_not_rewritten() running at 
+D:\cun\rag-fastapi\tests\integration\test_quality.py:32> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.343 seconds
+ok
+test_permission_revocation_tenant_and_invalid_snapshot 
+(tests.integration.test_quality.QualityReports.test_permission_revocation_tenant_and_invalid_snapshot) ... Executing 
+<Task pending name='Task-582' coro=<NativeFixture.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_native_text.py:34> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.188 seconds
+Executing <Task pending name='Task-583' coro=<QualityReports.test_permission_revocation_tenant_and_invalid_snapshot() 
+running at D:\cun\rag-fastapi\tests\integration\test_quality.py:57> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+ok
+test_quality_report_is_revision_bound_and_never_claims_accuracy 
+(tests.integration.test_quality.QualityReports.test_quality_report_is_revision_bound_and_never_claims_accuracy) ... 
+Executing <Task pending name='Task-590' 
+coro=<QualityReports.test_quality_report_is_revision_bound_and_never_claims_accuracy() running at 
+D:\cun\rag-fastapi\tests\integration\test_quality.py:9> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+ok
+test_unknown_query_and_large_page_rejected 
+(tests.integration.test_quality.QualityReports.test_unknown_query_and_large_page_rejected) ... Executing <Task pending 
+name='Task-597' coro=<QualityReports.test_unknown_query_and_large_page_rejected() running at 
+D:\cun\rag-fastapi\tests\integration\test_quality.py:81> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+ok
+test_approval_requires_explicit_review_and_current_revision 
+(tests.integration.test_review.ReviewWorkflow.test_approval_requires_explicit_review_and_current_revision) ... 
+Executing <Task pending name='Task-604' 
+coro=<ReviewWorkflow.test_approval_requires_explicit_review_and_current_revision() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:556> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_approved_event_indexes_corrected_revision_and_machine_is_immutable 
+(tests.integration.test_review.ReviewWorkflow.test_approved_event_indexes_corrected_revision_and_machine_is_immutable) 
+... Executing <Task pending name='Task-613' 
+coro=<ReviewWorkflow.test_approved_event_indexes_corrected_revision_and_machine_is_immutable() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:1219> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_converted_asset_survives_review_capture 
+(tests.integration.test_review.ReviewWorkflow.test_converted_asset_survives_review_capture) ... Executing <Task 
+pending name='Task-620' coro=<ReviewWorkflow.test_converted_asset_survives_review_capture() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:333> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+ok
+test_delete_while_waiting_review_never_activates_and_purges_content 
+(tests.integration.test_review.ReviewWorkflow.test_delete_while_waiting_review_never_activates_and_purges_content) ... 
+Executing <Task pending name='Task-627' 
+coro=<ReviewWorkflow.test_delete_while_waiting_review_never_activates_and_purges_content() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:1156> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+ok
+test_doc_converter_runs_through_worker_and_review_capture 
+(tests.integration.test_review.ReviewWorkflow.test_doc_converter_runs_through_worker_and_review_capture) ... skipped 
+'requires the explicitly pinned synthetic DOC sandbox'
+test_doc_converter_timeout_removes_started_sandbox 
+(tests.integration.test_review.ReviewWorkflow.test_doc_converter_timeout_removes_started_sandbox) ... skipped 
+'requires the explicitly pinned synthetic DOC sandbox'
+test_doc_vba_canary_requires_review_before_retrieval 
+(tests.integration.test_review.ReviewWorkflow.test_doc_vba_canary_requires_review_before_retrieval) ... skipped 
+'requires pinned synthetic DOC sandbox'
+test_docx_ambiguous_source_fails_without_index_or_file_exposure 
+(tests.integration.test_review.ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure) ... 
+Executing <Task pending name='Task-655' 
+coro=<ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:399> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.516 seconds
+Executing <Task pending name='Task-655' 
+coro=<ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:399> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.531 seconds
+Executing <Task pending name='Task-655' 
+coro=<ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:399> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.515 seconds
+Executing <Task pending name='Task-655' 
+coro=<ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:399> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.516 seconds
+ok
+test_docx_hyphenated_identifier_survives_review_and_index 
+(tests.integration.test_review.ReviewWorkflow.test_docx_hyphenated_identifier_survives_review_and_index) ... Executing 
+<Task pending name='Task-661' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:451> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.187 seconds
+Executing <Task pending name='Task-662' 
+coro=<ReviewWorkflow.test_docx_hyphenated_identifier_survives_review_and_index() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:436> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.563 seconds
+ok
+test_failed_correction_keeps_old_active_and_retry_reuses_machine 
+(tests.integration.test_review.ReviewWorkflow.test_failed_correction_keeps_old_active_and_retry_reuses_machine) ... 
+Executing <Task pending name='Task-669' 
+coro=<ReviewWorkflow.test_failed_correction_keeps_old_active_and_retry_reuses_machine() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:864> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.343 seconds
+ok
+test_hidden_math_stays_out_of_review_index_and_citations 
+(tests.integration.test_review.ReviewWorkflow.test_hidden_math_stays_out_of_review_index_and_citations) ... Executing 
+<Task pending name='Task-676' coro=<ReviewWorkflow.test_hidden_math_stays_out_of_review_index_and_citations() running 
+at D:\cun\rag-fastapi\tests\integration\test_review.py:38> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.515 seconds
+ok
+test_inventory_does_not_claim_pending_version_is_active 
+(tests.integration.test_review.ReviewWorkflow.test_inventory_does_not_claim_pending_version_is_active) ... Executing 
+<Task pending name='Task-683' coro=<ReviewWorkflow.test_inventory_does_not_claim_pending_version_is_active() running 
+at D:\cun\rag-fastapi\tests\integration\test_review.py:800> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_irrelevant_block_keeps_correction_until_explicit_reset 
+(tests.integration.test_review.ReviewWorkflow.test_irrelevant_block_keeps_correction_until_explicit_reset) ... 
+Executing <Task pending name='Task-690' 
+coro=<ReviewWorkflow.test_irrelevant_block_keeps_correction_until_explicit_reset() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:1085> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_large_correction_has_bounded_review_limit 
+(tests.integration.test_review.ReviewWorkflow.test_large_correction_has_bounded_review_limit) ... Executing <Task 
+pending name='Task-697' coro=<ReviewWorkflow.test_large_correction_has_bounded_review_limit() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:832> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_mandatory_ancestor_cannot_be_weakened_by_document_policy 
+(tests.integration.test_review.ReviewWorkflow.test_mandatory_ancestor_cannot_be_weakened_by_document_policy) ... 
+Executing <Task pending name='Task-704' 
+coro=<ReviewWorkflow.test_mandatory_ancestor_cannot_be_weakened_by_document_policy() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:932> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_missing_source_is_not_resolvable_or_indexable 
+(tests.integration.test_review.ReviewWorkflow.test_missing_source_is_not_resolvable_or_indexable) ... Executing <Task 
+pending name='Task-711' coro=<ReviewWorkflow.test_missing_source_is_not_resolvable_or_indexable() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:606> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_password_doc_fails_closed_and_removes_container 
+(tests.integration.test_review.ReviewWorkflow.test_password_doc_fails_closed_and_removes_container) ... skipped 
+'requires the explicitly pinned synthetic DOC sandbox'
+test_policy_change_invalidates_approval_and_existing_citation 
+(tests.integration.test_review.ReviewWorkflow.test_policy_change_invalidates_approval_and_existing_citation) ... 
+Executing <Task pending name='Task-725' 
+coro=<ReviewWorkflow.test_policy_change_invalidates_approval_and_existing_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:640> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_publication_is_pinned_and_correction_requires_republication 
+(tests.integration.test_review.ReviewWorkflow.test_publication_is_pinned_and_correction_requires_republication) ... 
+Executing <Task pending name='Task-731' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:451> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.203 seconds
+Executing <Task pending name='Task-732' 
+coro=<ReviewWorkflow.test_publication_is_pinned_and_correction_requires_republication() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:740> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.360 seconds
+ok
+test_rich_docx_preserves_source_roles_through_review_and_search 
+(tests.integration.test_review.ReviewWorkflow.test_rich_docx_preserves_source_roles_through_review_and_search) ... 
+Executing <Task pending name='Task-739' 
+coro=<ReviewWorkflow.test_rich_docx_preserves_source_roles_through_review_and_search() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:992> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.547 seconds
+ok
+test_save_idempotency_and_authorization_are_not_bypassed 
+(tests.integration.test_review.ReviewWorkflow.test_save_idempotency_and_authorization_are_not_bypassed) ... Executing 
+<Task pending name='Task-746' coro=<ReviewWorkflow.test_save_idempotency_and_authorization_are_not_bypassed() running 
+at D:\cun\rag-fastapi\tests\integration\test_review.py:578> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_stale_lease_cannot_activate_vectors 
+(tests.integration.test_review.ReviewWorkflow.test_stale_lease_cannot_activate_vectors) ... Executing <Task pending 
+name='Task-753' coro=<ReviewWorkflow.test_stale_lease_cannot_activate_vectors() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:1192> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.359 seconds
+ok
+test_suspend_resume_preserves_approval_event_and_blocks_search 
+(tests.integration.test_review.ReviewWorkflow.test_suspend_resume_preserves_approval_event_and_blocks_search) ... 
+Executing <Task pending name='Task-760' 
+coro=<ReviewWorkflow.test_suspend_resume_preserves_approval_event_and_blocks_search() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:696> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_unapproved_extraction_waits_without_embedding_or_active_chunks 
+(tests.integration.test_review.ReviewWorkflow.test_unapproved_extraction_waits_without_embedding_or_active_chunks) ... 
+Executing <Task pending name='Task-767' 
+coro=<ReviewWorkflow.test_unapproved_extraction_waits_without_embedding_or_active_chunks() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:475> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.344 seconds
+ok
+test_failed_replacement_and_integrity (tests.integration.test_txt.Txt.test_failed_replacement_and_integrity) ... ok
+test_lease_and_delete_in_flight (tests.integration.test_txt.Txt.test_lease_and_delete_in_flight) ... ok
+test_reject_before_enqueue (tests.integration.test_txt.Txt.test_reject_before_enqueue) ... ok
+test_replay_concurrent_writers (tests.integration.test_txt.Txt.test_replay_concurrent_writers) ... ok
+test_retry_budget_and_orphans (tests.integration.test_txt.Txt.test_retry_budget_and_orphans) ... Executing <Task 
+pending name='Task-806' coro=<Txt.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_txt.py:75> 
+cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.187 seconds
+ok
+test_rollback_and_revocation_during_storage 
+(tests.integration.test_txt.Txt.test_rollback_and_revocation_during_storage) ... ok
+test_roundtrip (tests.integration.test_txt.Txt.test_roundtrip) ... ok
+test_version_history_without_group_layer (tests.integration.test_txt.Txt.test_version_history_without_group_layer) ... 
+ok
+test_vi_image_pdf_docx_require_review_and_keep_profile_identity 
+(tests.integration.test_vi_ocr.VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity) ... 
+Executing <Task pending name='Task-837' 
+coro=<VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity() running at 
+D:\cun\rag-fastapi\tests\integration\test_vi_ocr.py:46> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 1.812 seconds
+Executing <Task pending name='Task-837' 
+coro=<VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity() running at 
+D:\cun\rag-fastapi\tests\integration\test_vi_ocr.py:46> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.171 seconds
+Executing <Task pending name='Task-837' 
+coro=<VietnameseOCR.test_vi_image_pdf_docx_require_review_and_keep_profile_identity() running at 
+D:\cun\rag-fastapi\tests\integration\test_vi_ocr.py:46> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 2.265 seconds
+ok
+test_checkpoint (tests.integration.test_worker.Jobs.test_checkpoint) ... ok
+test_concurrent_enqueues (tests.integration.test_worker.Jobs.test_concurrent_enqueues) ... ok
+test_delete_during_generation (tests.integration.test_worker.Jobs.test_delete_during_generation) ... ok
+test_delete_in_flight (tests.integration.test_worker.Jobs.test_delete_in_flight) ... ok
+test_invalid_fact_quarantine (tests.integration.test_worker.Jobs.test_invalid_fact_quarantine) ... ok
+test_lost_owner (tests.integration.test_worker.Jobs.test_lost_owner) ... ok
+test_migration_guard (tests.integration.test_worker.Jobs.test_migration_guard) ... ok
+test_retry_and_recovery (tests.integration.test_worker.Jobs.test_retry_and_recovery) ... ok
+test_unsupported_claim (tests.integration.test_worker.Jobs.test_unsupported_claim) ... ok
+test_ambiguous (tests.unit.test_agents.AgentRules.test_ambiguous) ... ok
+test_bounded_read (tests.unit.test_agents.AgentRules.test_bounded_read) ... ok
+test_confirmation_binding (tests.unit.test_agents.AgentRules.test_confirmation_binding) ... ok
+test_conflicting (tests.unit.test_agents.AgentRules.test_conflicting) ... ok
+test_benchmark (tests.unit.test_algorithms.Algorithms.test_benchmark) ... ok
+test_cache_scope (tests.unit.test_algorithms.Algorithms.test_cache_scope) ... ok
+test_diverse (tests.unit.test_algorithms.Algorithms.test_diverse) ... ok
+test_graph (tests.unit.test_algorithms.Algorithms.test_graph) ... ok
+test_holdout (tests.unit.test_algorithms.Algorithms.test_holdout) ... ok
+test_judge_position_bias (tests.unit.test_algorithms.Algorithms.test_judge_position_bias) ... ok
+test_late (tests.unit.test_algorithms.Algorithms.test_late) ... ok
+test_normalization (tests.unit.test_algorithms.Algorithms.test_normalization) ... ok
+test_offsets (tests.unit.test_algorithms.Algorithms.test_offsets) ... ok
+test_rewrite_guard (tests.unit.test_algorithms.Algorithms.test_rewrite_guard) ... ok
+test_rrf_unique (tests.unit.test_algorithms.Algorithms.test_rrf_unique) ... ok
+test_converted_source_rejects_unregistered_derived_asset 
+(tests.unit.test_canonical.CanonicalContract.test_converted_source_rejects_unregistered_derived_asset) ... ok
+test_converted_sources_point_to_separate_derived_asset 
+(tests.unit.test_canonical.CanonicalContract.test_converted_sources_point_to_separate_derived_asset) ... ok
+test_legacy_snapshot_without_encoding_and_new_format_constraints 
+(tests.unit.test_canonical.CanonicalContract.test_legacy_snapshot_without_encoding_and_new_format_constraints) ... ok
+test_registry_and_lossless_canonical_roundtrip 
+(tests.unit.test_canonical.CanonicalContract.test_registry_and_lossless_canonical_roundtrip) ... ok
+test_reject_duplicate_order_foreign_asset_and_fake_page 
+(tests.unit.test_canonical.CanonicalContract.test_reject_duplicate_order_foreign_asset_and_fake_page) ... ok
+test_bounded_communication_roundtrips_child_output 
+(tests.unit.test_doc_converter.DocConverter.test_bounded_communication_roundtrips_child_output) ... ok
+test_container_command_has_no_network_mounts_or_published_ports 
+(tests.unit.test_doc_converter.DocConverter.test_container_command_has_no_network_mounts_or_published_ports) ... ok
+test_converter_output_limit_kills_child_before_unbounded_buffering 
+(tests.unit.test_doc_converter.DocConverter.test_converter_output_limit_kills_child_before_unbounded_buffering) ... ok
+test_converter_timeout_kills_child_and_reaps_process 
+(tests.unit.test_doc_converter.DocConverter.test_converter_timeout_kills_child_and_reaps_process) ... ok
+test_inspect_accepts_sanitized_real_synthetic_sandbox 
+(tests.unit.test_doc_converter.DocConverter.test_inspect_accepts_sanitized_real_synthetic_sandbox) ... ok
+test_inspect_rejects_cpu_and_tmpfs_configuration_drift 
+(tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_cpu_and_tmpfs_configuration_drift) ... ok
+test_inspect_rejects_mount_specs_and_unexpected_realized_mounts 
+(tests.unit.test_doc_converter.DocConverter.test_inspect_rejects_mount_specs_and_unexpected_realized_mounts) ... ok
+test_legacy_doc_extension_is_internal_only 
+(tests.unit.test_doc_converter.DocConverter.test_legacy_doc_extension_is_internal_only) ... ok
+test_parser_parent_cleans_named_container_after_lease_loss 
+(tests.unit.test_doc_converter.DocConverter.test_parser_parent_cleans_named_container_after_lease_loss) ... ok
+test_parser_records_conversion_provenance_and_original_format 
+(tests.unit.test_doc_converter.DocConverter.test_parser_records_conversion_provenance_and_original_format) ... ok
+test_rejects_invalid_input_before_runtime_lookup 
+(tests.unit.test_doc_converter.DocConverter.test_rejects_invalid_input_before_runtime_lookup) ... ok
+test_requires_a_pinned_image_before_running_docker 
+(tests.unit.test_doc_converter.DocConverter.test_requires_a_pinned_image_before_running_docker) ... ok
+test_docx_merged_table_preserves_both_cell_values 
+(tests.unit.test_document_reader.DocumentReader.test_docx_merged_table_preserves_both_cell_values) ... ok
+test_isolation_timeout_and_lost_lease 
+(tests.unit.test_document_reader.DocumentReader.test_isolation_timeout_and_lost_lease) ... ok
+test_limits_and_no_truncated_document 
+(tests.unit.test_document_reader.DocumentReader.test_limits_and_no_truncated_document) ... ok
+test_markdown_heading_scopes_code_and_exact_offsets 
+(tests.unit.test_document_reader.DocumentReader.test_markdown_heading_scopes_code_and_exact_offsets) ... ok
+test_markdown_table_rows_and_code_are_not_cut 
+(tests.unit.test_document_reader.DocumentReader.test_markdown_table_rows_and_code_are_not_cut) ... ok
+test_markdown_unicode_separators_do_not_shift_source_lines 
+(tests.unit.test_document_reader.DocumentReader.test_markdown_unicode_separators_do_not_shift_source_lines) ... ok
+test_pdf_table_never_discards_multiline_text 
+(tests.unit.test_document_reader.DocumentReader.test_pdf_table_never_discards_multiline_text) ... ok
+test_profile_and_title_are_part_of_embedding_input 
+(tests.unit.test_document_reader.DocumentReader.test_profile_and_title_are_part_of_embedding_input) ... ok
+test_skipped_heading_levels_do_not_inherit_peers 
+(tests.unit.test_document_reader.DocumentReader.test_skipped_heading_levels_do_not_inherit_peers) ... ok
+test_alternate_branches_are_never_both_indexed_or_silently_dropped 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_alternate_branches_are_never_both_indexed_or_silently_dropped) ... ok
+test_font_encoded_symbols_are_not_silently_erased 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_font_encoded_symbols_are_not_silently_erased) ... ok
+test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden (tests.unit.test_docx_fidelity.DocxFidelity.
+test_hyphen_only_cached_field_is_visible_but_instruction_tokens_are_hidden) ... ok
+test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_hyphen_tokens_keep_identifiers_and_optional_hyphens_distinct) ... ok
+test_moved_content_and_property_revisions_require_explicit_resolution 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_moved_content_and_property_revisions_require_explicit_resolution) ... 
+ok
+test_unhandled_embedded_content_part_is_not_silently_omitted 
+(tests.unit.test_docx_fidelity.DocxFidelity.test_unhandled_embedded_content_part_is_not_silently_omitted) ... ok
+test_active_external_field_is_refused_even_in_nested_instruction 
+(tests.unit.test_docx_fields.DocxFields.test_active_external_field_is_refused_even_in_nested_instruction) ... ok
+test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages 
+(tests.unit.test_docx_fields.DocxFields.test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages) 
+... ok
+test_formula_in_hidden_field_instruction_has_no_visible_provenance 
+(tests.unit.test_docx_fields.DocxFields.test_formula_in_hidden_field_instruction_has_no_visible_provenance) ... ok
+test_missing_cache_and_unbalanced_field_are_explicit_errors 
+(tests.unit.test_docx_fields.DocxFields.test_missing_cache_and_unbalanced_field_are_explicit_errors) ... ok
+test_nested_instruction_result_does_not_leak_as_visible_text 
+(tests.unit.test_docx_fields.DocxFields.test_nested_instruction_result_does_not_leak_as_visible_text) ... ok
+test_simple_cached_field_retains_value_and_provenance 
+(tests.unit.test_docx_fields.DocxFields.test_simple_cached_field_retains_value_and_provenance) ... ok
+test_aggregate_picture_budget_is_checked_before_model 
+(tests.unit.test_docx_images.DocxPictures.test_aggregate_picture_budget_is_checked_before_model) ... ok
+test_arbitrary_rotation_has_white_canvas_and_legacy_profile_remains_readable (tests.unit.test_docx_images.DocxPictures.
+test_arbitrary_rotation_has_white_canvas_and_legacy_profile_remains_readable) ... ok
+test_crop_flip_and_rotation_have_explicit_metadata_and_bounded_preview 
+(tests.unit.test_docx_images.DocxPictures.test_crop_flip_and_rotation_have_explicit_metadata_and_bounded_preview) ... 
+ok
+test_embedded_tiff_frames_have_independent_pixel_sources 
+(tests.unit.test_docx_images.DocxPictures.test_embedded_tiff_frames_have_independent_pixel_sources) ... ok
+test_external_image_is_rejected_before_decode_or_network 
+(tests.unit.test_docx_images.DocxPictures.test_external_image_is_rejected_before_decode_or_network) ... ok
+test_hidden_picture_does_not_decode_or_initialize_engine 
+(tests.unit.test_docx_images.DocxPictures.test_hidden_picture_does_not_decode_or_initialize_engine) ... ok
+test_misplaced_blip_and_unspecified_fill_do_not_invent_a_visible_picture 
+(tests.unit.test_docx_images.DocxPictures.test_misplaced_blip_and_unspecified_fill_do_not_invent_a_visible_picture) 
+... ok
+test_native_profile_is_identical_without_pictures_and_default_rejects_them 
+(tests.unit.test_docx_images.DocxPictures.test_native_profile_is_identical_without_pictures_and_default_rejects_them) 
+... ok
+test_negative_crop_uses_white_padding_with_visible_source_bounds 
+(tests.unit.test_docx_images.DocxPictures.test_negative_crop_uses_white_padding_with_visible_source_bounds) ... ok
+test_rotation_expansion_budget_is_checked_before_allocating_canvas 
+(tests.unit.test_docx_images.DocxPictures.test_rotation_expansion_budget_is_checked_before_allocating_canvas) ... ok
+test_uint16_preview_checks_the_normalization_profile 
+(tests.unit.test_docx_images.DocxPictures.test_uint16_preview_checks_the_normalization_profile) ... ok
+test_unsupported_effect_rotation_and_crop_are_not_silently_ignored 
+(tests.unit.test_docx_images.DocxPictures.test_unsupported_effect_rotation_and_crop_are_not_silently_ignored) ... ok
+test_disabled_first_and_even_parts_do_not_become_searchable_text 
+(tests.unit.test_docx_sections.DocxSections.test_disabled_first_and_even_parts_do_not_become_searchable_text) ... ok
+test_duplicate_variant_and_invalid_settings_are_rejected 
+(tests.unit.test_docx_sections.DocxSections.test_duplicate_variant_and_invalid_settings_are_rejected) ... ok
+test_inherited_header_and_footer_track_origin_and_overrides 
+(tests.unit.test_docx_sections.DocxSections.test_inherited_header_and_footer_track_origin_and_overrides) ... ok
+test_legacy_section_reference_and_invalid_origin_contract 
+(tests.unit.test_docx_sections.DocxSections.test_legacy_section_reference_and_invalid_origin_contract) ... ok
+test_missing_settings_part_uses_defaults_without_creating_a_part 
+(tests.unit.test_docx_sections.DocxSections.test_missing_settings_part_uses_defaults_without_creating_a_part) ... ok
+test_repeated_section_metadata_is_bounded_before_output 
+(tests.unit.test_docx_sections.DocxSections.test_repeated_section_metadata_is_bounded_before_output) ... ok
+test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance 
+(tests.unit.test_docx_sections.DocxSections.test_variant_inherits_when_reenabled_and_blank_part_breaks_inheritance) 
+... ok
+test_common_omml_functions_limits_accents_and_bars_keep_markers 
+(tests.unit.test_docx_structure.DocxStructure.test_common_omml_functions_limits_accents_and_bars_keep_markers) ... ok
+test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values (tests.unit.test_docx_structure.DocxStructu
+re.test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values) ... ok
+test_direct_list_depth_overrides_inherited_style 
+(tests.unit.test_docx_structure.DocxStructure.test_direct_list_depth_overrides_inherited_style) ... ok
+test_display_and_inline_omml_formulas_keep_order_and_source_locations 
+(tests.unit.test_docx_structure.DocxStructure.test_display_and_inline_omml_formulas_keep_order_and_source_locations) 
+... ok
+test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference (tests.unit.test_docx_structure.DocxStru
+cture.test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference) ... ok
+test_explicitly_disabled_header_is_kept_as_data 
+(tests.unit.test_docx_structure.DocxStructure.test_explicitly_disabled_header_is_kept_as_data) ... ok
+test_footnotes_and_endnotes_keep_ids_and_anchor_relationships 
+(tests.unit.test_docx_structure.DocxStructure.test_footnotes_and_endnotes_keep_ids_and_anchor_relationships) ... ok
+test_formula_depth_and_node_limits_are_enforced 
+(tests.unit.test_docx_structure.DocxStructure.test_formula_depth_and_node_limits_are_enforced) ... ok
+test_formula_output_limit_is_enforced_while_building_projection 
+(tests.unit.test_docx_structure.DocxStructure.test_formula_output_limit_is_enforced_while_building_projection) ... ok
+test_header_footer_and_list_source_roles_are_preserved 
+(tests.unit.test_docx_structure.DocxStructure.test_header_footer_and_list_source_roles_are_preserved) ... ok
+test_header_source_records_section_and_reference_variant 
+(tests.unit.test_docx_structure.DocxStructure.test_header_source_records_section_and_reference_variant) ... ok
+test_header_with_only_blank_data_rows_is_not_lost 
+(tests.unit.test_docx_structure.DocxStructure.test_header_with_only_blank_data_rows_is_not_lost) ... ok
+test_hidden_only_formula_does_not_create_visible_source_or_provenance 
+(tests.unit.test_docx_structure.DocxStructure.test_hidden_only_formula_does_not_create_visible_source_or_provenance) 
+... ok
+test_hidden_radical_degree_is_not_added_to_linear_projection 
+(tests.unit.test_docx_structure.DocxStructure.test_hidden_radical_degree_is_not_added_to_linear_projection) ... ok
+test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded 
+(tests.unit.test_docx_structure.DocxStructure.test_invalid_phantom_boolean_is_rejected_and_hidden_input_is_bounded) 
+... ok
+test_merged_cells_have_unique_origin_spans_and_multiline_content 
+(tests.unit.test_docx_structure.DocxStructure.test_merged_cells_have_unique_origin_spans_and_multiline_content) ... ok
+test_metadata_sections_caption_pagebreak_and_hyperlink_are_grounded 
+(tests.unit.test_docx_structure.DocxStructure.test_metadata_sections_caption_pagebreak_and_hyperlink_are_grounded) ... 
+ok
+test_nary_delimiter_and_matrix_keep_structure_markers 
+(tests.unit.test_docx_structure.DocxStructure.test_nary_delimiter_and_matrix_keep_structure_markers) ... ok
+test_nested_table_metadata_stays_on_nested_source_row 
+(tests.unit.test_docx_structure.DocxStructure.test_nested_table_metadata_stays_on_nested_source_row) ... ok
+test_numbering_part_is_optional_and_reader_does_not_create_one 
+(tests.unit.test_docx_structure.DocxStructure.test_numbering_part_is_optional_and_reader_does_not_create_one) ... ok
+test_phantom_projection_matches_show_property_without_hidden_facts 
+(tests.unit.test_docx_structure.DocxStructure.test_phantom_projection_matches_show_property_without_hidden_facts) ... 
+ok
+test_pre_scripts_and_hidden_nary_bounds_project_as_displayed 
+(tests.unit.test_docx_structure.DocxStructure.test_pre_scripts_and_hidden_nary_bounds_project_as_displayed) ... ok
+test_unknown_omml_structure_fails_closed_instead_of_dropping_formula 
+(tests.unit.test_docx_structure.DocxStructure.test_unknown_omml_structure_fails_closed_instead_of_dropping_formula) 
+... ok
+test_vertical_merge_and_nested_table_preserve_values_without_duplicate_origin (tests.unit.test_docx_structure.DocxStruc
+ture.test_vertical_merge_and_nested_table_preserve_values_without_duplicate_origin) ... ok
+test_codec_compatibility_table_is_restored_after_success_and_failure 
+(tests.unit.test_image_decode.ImageDecode.test_codec_compatibility_table_is_restored_after_success_and_failure) ... ok
+test_corrupt_and_disallowed_formats (tests.unit.test_image_decode.ImageDecode.test_corrupt_and_disallowed_formats) ... 
+ok
+test_exif_rotation_has_explicit_coordinate_space 
+(tests.unit.test_image_decode.ImageDecode.test_exif_rotation_has_explicit_coordinate_space) ... ok
+test_multipage_and_frame_budget (tests.unit.test_image_decode.ImageDecode.test_multipage_and_frame_budget) ... ok
+test_pixel_limits_before_load (tests.unit.test_image_decode.ImageDecode.test_pixel_limits_before_load) ... ok
+test_signed_integer_mode_is_rejected_before_transform 
+(tests.unit.test_image_decode.ImageDecode.test_signed_integer_mode_is_rejected_before_transform) ... ok
+test_supported_formats_return_bgr_bytes_without_paths 
+(tests.unit.test_image_decode.ImageDecode.test_supported_formats_return_bgr_bytes_without_paths) ... ok
+test_transparent_black_pixels_are_composited_on_white 
+(tests.unit.test_image_decode.ImageDecode.test_transparent_black_pixels_are_composited_on_white) ... ok
+test_uint16_custom_transfer_is_rejected_and_8bit_payload_unchanged 
+(tests.unit.test_image_decode.ImageDecode.test_uint16_custom_transfer_is_rejected_and_8bit_payload_unchanged) ... ok
+test_uint16_orientation_frames_and_budget_before_transform 
+(tests.unit.test_image_decode.ImageDecode.test_uint16_orientation_frames_and_budget_before_transform) ... ok
+test_uint16_white_zero_and_compression_are_explicit 
+(tests.unit.test_image_decode.ImageDecode.test_uint16_white_zero_and_compression_are_explicit) ... ok
+test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order 
+(tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) ... ok
+test_missing_and_modified_models_fail_before_inference 
+(tests.unit.test_ocr_models.ModelIntegrity.test_missing_and_modified_models_fail_before_inference) ... ok
+test_both_vi_files_are_required_and_hash_checked 
+(tests.unit.test_ocr_profile.OCRProfile.test_both_vi_files_are_required_and_hash_checked) ... ok
+test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph 
+(tests.unit.test_ocr_profile.OCRProfile.test_decoder_rejects_same_size_reordered_dictionary_and_wrong_graph) ... ok
+test_install_manifest_matches_runtime_pins 
+(tests.unit.test_ocr_profile.OCRProfile.test_install_manifest_matches_runtime_pins) ... ok
+test_native_pdf_has_no_new_profile_or_model_load 
+(tests.unit.test_ocr_profile.OCRProfile.test_native_pdf_has_no_new_profile_or_model_load) ... ok
+test_profile_is_scoped_and_restored_after_error 
+(tests.unit.test_ocr_profile.OCRProfile.test_profile_is_scoped_and_restored_after_error) ... ok
+test_unknown_profiles_fail_before_process_or_database 
+(tests.unit.test_ocr_profile.OCRProfile.test_unknown_profiles_fail_before_process_or_database) ... ok
+test_blank_cropped_page_does_not_initialize_ocr_model 
+(tests.unit.test_pdf_ocr.HybridRouting.test_blank_cropped_page_does_not_initialize_ocr_model) ... ok
+test_broken_unicode_layer_falls_back_to_rendered_source 
+(tests.unit.test_pdf_ocr.HybridRouting.test_broken_unicode_layer_falls_back_to_rendered_source) ... ok
+test_covered_only_page_is_not_indexable_as_native 
+(tests.unit.test_pdf_ocr.HybridRouting.test_covered_only_page_is_not_indexable_as_native) ... ok
+test_covered_text_is_absent_from_rendered_ocr_and_sources 
+(tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) ... ok
+test_crop_only_page_is_not_indexable_as_native 
+(tests.unit.test_pdf_ocr.HybridRouting.test_crop_only_page_is_not_indexable_as_native) ... ok
+test_crop_with_visible_image_uses_only_rendered_pixels 
+(tests.unit.test_pdf_ocr.HybridRouting.test_crop_with_visible_image_uses_only_rendered_pixels) ... ok
+test_duplicate_position_uses_rendered_text_once 
+(tests.unit.test_pdf_ocr.HybridRouting.test_duplicate_position_uses_rendered_text_once) ... ok
+test_invisible_text_layer_is_not_retained_or_masked 
+(tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_layer_is_not_retained_or_masked) ... ok
+test_invisible_text_without_visible_content_is_not_indexable 
+(tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_without_visible_content_is_not_indexable) ... ok
+test_late_raster_cover_is_absent_from_actual_ocr 
+(tests.unit.test_pdf_ocr.HybridRouting.test_late_raster_cover_is_absent_from_actual_ocr) ... ok
+test_mixed_pdf_masks_native_and_retains_real_pdf_transform 
+(tests.unit.test_pdf_ocr.HybridRouting.test_mixed_pdf_masks_native_and_retains_real_pdf_transform) ... ok
+test_ocr_page_budget_fails_before_engine 
+(tests.unit.test_pdf_ocr.HybridRouting.test_ocr_page_budget_fails_before_engine) ... ok
+test_rotated_scan_and_missing_page (tests.unit.test_pdf_ocr.HybridRouting.test_rotated_scan_and_missing_page) ... ok
+test_transparent_white_and_disabled_optional_layers_use_visible_pixels 
+(tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) ... ok
+test_native_pdf_keeps_exact_reader_and_never_imports_ocr 
+(tests.unit.test_pdf_ocr.NativeRouting.test_native_pdf_keeps_exact_reader_and_never_imports_ocr) ... ok
+test_clipping_path_hides_text_without_contaminating_native_source 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_clipping_path_hides_text_without_contaminating_native_source) ... ok
+test_crop_geometry_disagreement_falls_back 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_crop_geometry_disagreement_falls_back) ... ok
+test_cropped_text_is_not_a_native_source 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_cropped_text_is_not_a_native_source) ... ok
+test_device_white_text_variants_are_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_white_text_variants_are_not_native) ... ok
+test_duplicate_text_at_same_position_falls_back 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_duplicate_text_at_same_position_falls_back) ... ok
+test_extractor_origin_and_renderer_disagreement_falls_back 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_extractor_origin_and_renderer_disagreement_falls_back) ... ok
+test_forms_inherit_fill_but_do_not_leak_fill_to_parent 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_forms_inherit_fill_but_do_not_leak_fill_to_parent) ... ok
+test_fragment_budget_falls_back_without_retaining_unbounded_positions 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_fragment_budget_falls_back_without_retaining_unbounded_positions) 
+... ok
+test_invalid_graphics_and_excessive_stack_fail_before_ocr 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_invalid_graphics_and_excessive_stack_fail_before_ocr) ... ok
+test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextT
+rust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) ... ok
+test_late_paint_geometry_disagreement_falls_back 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_paint_geometry_disagreement_falls_back) ... ok
+test_later_fill_cannot_make_covered_text_trusted 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) ... ok
+test_paint_chronology_survives_form_and_graphics_restores 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) ... ok
+test_text_outside_media_box_is_not_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_text_outside_media_box_is_not_native) ... ok
+test_transfer_function_and_blend_array_fall_back_without_hashing_objects 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) 
+... ok
+test_unused_transparency_and_opaque_state_keep_native 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_unused_transparency_and_opaque_state_keep_native) ... ok
+test_white_background_restore_keeps_exact_native_profile 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_white_background_restore_keeps_exact_native_profile) ... ok
+test_automatic_never_ignores_unmeasured_quality 
+(tests.unit.test_quality.QualityRules.test_automatic_never_ignores_unmeasured_quality) ... ok
+test_consistency_does_not_prove_source_accuracy 
+(tests.unit.test_quality.QualityRules.test_consistency_does_not_prove_source_accuracy) ... ok
+test_mandatory_cannot_be_weakened_by_any_descendant_mode 
+(tests.unit.test_quality.QualityRules.test_mandatory_cannot_be_weakened_by_any_descendant_mode) ... ok
+test_pass_cannot_hide_unverified_checks_or_unresolved_warning 
+(tests.unit.test_quality.QualityRules.test_pass_cannot_hide_unverified_checks_or_unresolved_warning) ... ok
+test_unicode_numbers_duplicate_and_missing_sources 
+(tests.unit.test_quality.QualityRules.test_unicode_numbers_duplicate_and_missing_sources) ... ok
+test_irrelevant_heading_is_not_left_in_served_child_context 
+(tests.unit.test_review_context.ReviewContext.test_irrelevant_heading_is_not_left_in_served_child_context) ... ok
+test_renamed_heading_updates_its_children_and_preserves_repeated_peer 
+(tests.unit.test_review_context.ReviewContext.test_renamed_heading_updates_its_children_and_preserves_repeated_peer) 
+... ok
+test_image_polygon_and_coordinate_system_must_match 
+(tests.unit.test_source_regions.RegionContract.test_image_polygon_and_coordinate_system_must_match) ... ok
+test_native_source_cannot_carry_fake_image_polygon 
+(tests.unit.test_source_regions.RegionContract.test_native_source_cannot_carry_fake_image_polygon) ... ok
+test_pdf_requires_real_finite_transform_and_no_image_frame 
+(tests.unit.test_source_regions.RegionContract.test_pdf_requires_real_finite_transform_and_no_image_frame) ... ok
+test_pixel_normalization_is_typed_and_restricted_to_decoded_bitmaps 
+(tests.unit.test_source_regions.RegionContract.test_pixel_normalization_is_typed_and_restricted_to_decoded_bitmaps) 
+... ok
+test_heading_and_nested_list_keep_markers_line_references_and_characters 
+(tests.unit.test_txt_structure.TxtStructure.test_heading_and_nested_list_keep_markers_line_references_and_characters) 
+... ok
+test_human_correction_recomputes_sentence_spans_without_mutating_machine 
+(tests.unit.test_txt_structure.TxtStructure.test_human_correction_recomputes_sentence_spans_without_mutating_machine) 
+... ok
+test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints (tests.unit.test_txt_structure.TxtStructur
+e.test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints) ... ok
+test_unicode_separator_does_not_invent_physical_lf_line 
+(tests.unit.test_txt_structure.TxtStructure.test_unicode_separator_does_not_invent_physical_lf_line) ... ok
+test_rejected_admissions_keep_each_run_evidence 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_rejected_admissions_keep_each_run_evidence) ... ok
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": true, "uncertainties_empty": true}
+test_scores_only_output_from_current_labeled_run 
+(tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTests.test_scores_only_output_from_current_labeled_run) ... ok
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": false, "unit_exact": true, "uncertainties_empty": true}
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": false, "uncertainties_empty": true}
+{"label": "chart-smoke-12345", "native_launcher_exit": 0, "stop_reason": null, "synthetic_only": true, "acceptance": false, "cold_sample_count": 1, "input_sha256": "4a24761f41f811f359b90a288f5cf03a7f2a39abc4bcb188ba302529fefad000", "gguf_headers": {}, "admission": {"available_physical": 2147483648, "available_commit": 4294967296, "run_id": "chart-smoke-12345", "gpu_free_mib": 4096, "admitted": true, "selected_device": "Vulkan1"}, "json_parsed": true, "numeric_exact": true, "title_exact": true, "unit_exact": true, "uncertainties_empty": false}
+test_wrong_title_unit_or_uncertainty_does_not_pass_grounding (tests.unit.test_vlm_benchmark.VlmBenchmarkBookkeepingTest
+s.test_wrong_title_unit_or_uncertainty_does_not_pass_grounding) ... ok
+
+----------------------------------------------------------------------
+Ran 297 tests in 203.105s
+
+OK (skipped=6)

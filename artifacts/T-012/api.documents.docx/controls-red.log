@@ -1,0 +1,23 @@
+test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values (tests.unit.test_docx_structure.DocxStructure.test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values) ... FAIL
+test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference (tests.unit.test_docx_structure.DocxStructure.test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference) ... FAIL
+
+======================================================================
+FAIL: test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values (tests.unit.test_docx_structure.DocxStructure.test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 183, in test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values
+    self.assertEqual(joined.count("ControlValue 975"),1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference (tests.unit.test_docx_structure.DocxStructure.test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_structure.py", line 193, in test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference
+    self.assertEqual(len(rows),2)
+AssertionError: 3 != 2
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.450s
+
+FAILED (failures=2)

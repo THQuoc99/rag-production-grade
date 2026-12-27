@@ -1,0 +1,17 @@
+Storage off, POST /v1/kbs/k02/documents 404
+POST /v1/session 200
+POST /v1/kbs/k02/documents 202
+POST /v1/kbs/k02/documents 202
+POST /v1/kbs/k02/documents 409
+GET /v1/jobs/{job} ready
+GET /v1/documents/{id}/versions/1/preview 200
+GET /v1/documents/{id}/versions/1/file 200
+Quarantine empty, preview [0,71), original bytes matched
+New MinIO container, same volume
+GET /v1/documents/{id}/versions/1/file 200
+SHA-256 cc1dbd43e01161d9eaaa53e28d8f22bc278162f81614fc8842d07df11c989637
+Unsigned GET 403
+DELETE /v1/session 204
+GET /v1/documents/{id}/versions/1/file 401
+Storage off, POST /v1/kbs/k02/documents 404
+Rollback check passed

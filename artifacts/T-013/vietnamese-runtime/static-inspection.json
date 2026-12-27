@@ -1,0 +1,87 @@
+{
+  "ir_version": 7,
+  "metadata": {},
+  "inputs": [
+    {
+      "name": "x",
+      "elem_type": 1,
+      "shape": [
+        "DynamicDimension.0",
+        3,
+        48,
+        "DynamicDimension.1"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "fetch_name_0",
+      "elem_type": 1,
+      "shape": [
+        "DynamicDimension.2",
+        "DynamicDimension.3",
+        928
+      ]
+    }
+  ],
+  "counts": {
+    "graphs": 1,
+    "op:Constant": 342,
+    "tensors": 342,
+    "op:Conv": 38,
+    "op:BatchNormalization": 6,
+    "op:Reshape": 50,
+    "op:Add": 112,
+    "op:Mul": 72,
+    "op:HardSwish": 28,
+    "op:GlobalAveragePool": 2,
+    "op:Relu": 2,
+    "op:HardSigmoid": 2,
+    "op:AveragePool": 1,
+    "op:Unsqueeze": 5,
+    "op:Squeeze": 9,
+    "op:Sigmoid": 7,
+    "op:Shape": 4,
+    "op:Slice": 8,
+    "op:Concat": 3,
+    "op:Transpose": 9,
+    "op:ReduceMean": 10,
+    "op:Sub": 5,
+    "op:Pow": 5,
+    "op:Sqrt": 5,
+    "op:Div": 5,
+    "op:MatMul": 13,
+    "op:Softmax": 3
+  },
+  "external_tensor_data": false,
+  "local_functions_or_training": false,
+  "standard_operator_domains_only": true,
+  "dictionary": {
+    "lines": 926,
+    "duplicates": 64,
+    "empty_lines": 0,
+    "space_lines": 0,
+    "required_present": {
+      "ệ": true,
+      "ồ": true,
+      "ề": true,
+      "ế": true,
+      "ọ": true,
+      "đ": true,
+      "ă": true,
+      "â": true,
+      "ê": true,
+      "ô": true,
+      "ơ": true,
+      "ư": true,
+      "Đ": true,
+      "Ă": true,
+      "Â": true,
+      "Ê": true,
+      "Ô": true,
+      "Ơ": true,
+      "Ư": true
+    }
+  },
+  "inference_run": false
+}

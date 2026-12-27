@@ -1,0 +1,22 @@
+{
+  "tests": 30,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 74.42200000000594,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/pdf_text_trust.py": "3822ad23b87350663eb0192fdcb54370568f5d71c9f3304aba45d4eeafb7946a",
+    "app/ingest/pdf_content.py": "b44f5af5b50e2f713c65d3ca8d7ea61d53e5caeec3bab911bea822fcabfb1847",
+    "app/ingest/pdf_ocr.py": "5ebbed285769fc9feb3b47b6cbbd6ed90079380f98329ea8a899636de90a8782",
+    "app/ingest/ocr_profile.py": "0318b46988d8e695aebdc7fb2159b8e720c9a5abd7ecc30346c70bb72a74326a",
+    "tests/document_fixtures.py": "9a39863256eab07f291bd96866babd663e7a9e62766e721fbe9bbbb36c9a7ebc",
+    "tests/unit/test_pdf_text_trust.py": "fe68ba7ca37a1848d6cad35934d77c3dd96c09ff2b1fe4baafefaf5b6f3296ad",
+    "tests/unit/test_pdf_ocr.py": "94a2bfcb2736aa95415b42f651cab5fdb0b9d0a538cc5c69b07b39fbb63160ee",
+    "tests/integration/test_image_workflow.py": "003cada58ca73e6b6b82dfd087a0c9817e7767dfebaab3102136872237bdfc62",
+    "scripts/check_pdf_occlusion.py": "9b6891b3cc225f3e8d07b9b05c6eea5a3429bf69d0bab6e6667526a407c87edd"
+  },
+  "data": "synthetic / ASGI / temporary SQLite / in-memory store",
+  "model": "actual approved Latin and Vietnamese OCR in bounded child",
+  "production": false
+}

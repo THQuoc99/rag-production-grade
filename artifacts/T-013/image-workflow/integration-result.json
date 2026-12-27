@@ -1,0 +1,12 @@
+{
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "data": "synthetic only",
+  "transport": "ASGI",
+  "database": "temporary SQLite",
+  "store": "in memory",
+  "model": "real approved RapidOCR/ONNX CPU child",
+  "production": false
+}

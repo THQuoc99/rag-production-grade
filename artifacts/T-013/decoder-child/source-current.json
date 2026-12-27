@@ -1,0 +1,21 @@
+{
+  "git_available": false,
+  "scope": "private decoder/OCR child checkpoint; no public image capability",
+  "full_suite": {
+    "tests": 210,
+    "passed": 209,
+    "skipped": 1,
+    "seconds": 97.212,
+    "exit_code": 0
+  },
+  "targeted": 20,
+  "decoder_model_final": 8,
+  "files": {
+    "app/ingest/image_decode.py": "377117f889724b73e733a2e76c5a9dd0934c6ea4761a4bd55afedbadf648139f",
+    "app/ingest/image_ocr.py": "5bdde3ff781637f4e2280a107ef41b6edd3eb71842fc3fc63b47aeaea756f058",
+    "app/ingest/document_parser.py": "268ba5480ed92ddceba7d00614fc858505e83303be42ea0ccf71349d0c5624b7",
+    "tests/unit/test_image_decode.py": "d964fa0c8ec8faa03d947ffd1e6cfbfdb68087b641f21beb4925140458fc0c33",
+    "tests/unit/test_ocr_models.py": "d17c926f98121e1bbab08fa67f57950b7b1830cca6162e60c72dccd081e70c43",
+    "scripts/check_image_child.py": "a16b34ff59c629363615f22929507a6176bf642a808b6b63d6d4755dcecd2c74"
+  }
+}

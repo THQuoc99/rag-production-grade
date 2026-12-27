@@ -1,0 +1,561 @@
+[
+  {
+    "mode": "lexical",
+    "k": 3,
+    "questions": 10,
+    "positives": 7,
+    "mean": {
+      "recall": 0.9285714285714286,
+      "precision": 0.38095238095238093,
+      "rr": 1.0,
+      "ndcg": 0.9447353132522084,
+      "all_sources": 0.8571428571428571
+    },
+    "abstention_on_negatives": 1,
+    "exact_source_set": 0.9,
+    "search_p95_ms": 6.32,
+    "cases": [
+      {
+        "id": "boundary-old",
+        "ranked": [
+          "return-early",
+          "care"
+        ],
+        "cited": [
+          "return-early"
+        ],
+        "gold": [
+          "return-early"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "boundary-new",
+        "ranked": [
+          "return-new",
+          "care"
+        ],
+        "cited": [
+          "return-new"
+        ],
+        "gold": [
+          "return-new"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "fold",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [
+          "fee"
+        ],
+        "gold": [
+          "fee"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "care",
+        "ranked": [
+          "care",
+          "return-new"
+        ],
+        "cited": [
+          "care"
+        ],
+        "gold": [
+          "care"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "code",
+        "ranked": [
+          "other"
+        ],
+        "cited": [
+          "other"
+        ],
+        "gold": [
+          "other"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "multi",
+        "ranked": [
+          "supplier",
+          "city",
+          "care"
+        ],
+        "cited": [
+          "city",
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "graph",
+        "ranked": [
+          "supplier"
+        ],
+        "cited": [
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": false
+      },
+      {
+        "id": "acl",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "absent",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "unsupported",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      }
+    ]
+  },
+  {
+    "mode": "dense",
+    "k": 3,
+    "questions": 10,
+    "positives": 7,
+    "mean": {
+      "recall": 0.9285714285714286,
+      "precision": 0.38095238095238093,
+      "rr": 1.0,
+      "ndcg": 0.9447353132522084,
+      "all_sources": 0.8571428571428571
+    },
+    "abstention_on_negatives": 1,
+    "exact_source_set": 0.9,
+    "search_p95_ms": 6.77,
+    "cases": [
+      {
+        "id": "boundary-old",
+        "ranked": [
+          "return-early"
+        ],
+        "cited": [
+          "return-early"
+        ],
+        "gold": [
+          "return-early"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "boundary-new",
+        "ranked": [
+          "return-new"
+        ],
+        "cited": [
+          "return-new"
+        ],
+        "gold": [
+          "return-new"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "fold",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [
+          "fee"
+        ],
+        "gold": [
+          "fee"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "care",
+        "ranked": [
+          "care",
+          "return-new"
+        ],
+        "cited": [
+          "care"
+        ],
+        "gold": [
+          "care"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "code",
+        "ranked": [
+          "other"
+        ],
+        "cited": [
+          "other"
+        ],
+        "gold": [
+          "other"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "multi",
+        "ranked": [
+          "supplier",
+          "city"
+        ],
+        "cited": [
+          "city",
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "graph",
+        "ranked": [
+          "supplier"
+        ],
+        "cited": [
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": false
+      },
+      {
+        "id": "acl",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "absent",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "unsupported",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "k": 3,
+    "questions": 10,
+    "positives": 7,
+    "mean": {
+      "recall": 0.9285714285714286,
+      "precision": 0.38095238095238093,
+      "rr": 1.0,
+      "ndcg": 0.9447353132522084,
+      "all_sources": 0.8571428571428571
+    },
+    "abstention_on_negatives": 1,
+    "exact_source_set": 0.9,
+    "search_p95_ms": 8.78,
+    "cases": [
+      {
+        "id": "boundary-old",
+        "ranked": [
+          "return-early",
+          "care"
+        ],
+        "cited": [
+          "return-early"
+        ],
+        "gold": [
+          "return-early"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "boundary-new",
+        "ranked": [
+          "return-new",
+          "care"
+        ],
+        "cited": [
+          "return-new"
+        ],
+        "gold": [
+          "return-new"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "fold",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [
+          "fee"
+        ],
+        "gold": [
+          "fee"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "care",
+        "ranked": [
+          "care",
+          "return-new"
+        ],
+        "cited": [
+          "care"
+        ],
+        "gold": [
+          "care"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "code",
+        "ranked": [
+          "other"
+        ],
+        "cited": [
+          "other"
+        ],
+        "gold": [
+          "other"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "multi",
+        "ranked": [
+          "supplier",
+          "city",
+          "care"
+        ],
+        "cited": [
+          "city",
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "graph",
+        "ranked": [
+          "supplier"
+        ],
+        "cited": [
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": false
+      },
+      {
+        "id": "acl",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "absent",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "unsupported",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      }
+    ]
+  },
+  {
+    "mode": "graph",
+    "k": 3,
+    "questions": 10,
+    "positives": 7,
+    "mean": {
+      "recall": 1.0,
+      "precision": 0.42857142857142855,
+      "rr": 1.0,
+      "ndcg": 1.0,
+      "all_sources": 1.0
+    },
+    "abstention_on_negatives": 1,
+    "exact_source_set": 1,
+    "search_p95_ms": 20.67,
+    "cases": [
+      {
+        "id": "boundary-old",
+        "ranked": [
+          "return-early",
+          "care"
+        ],
+        "cited": [
+          "return-early"
+        ],
+        "gold": [
+          "return-early"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "boundary-new",
+        "ranked": [
+          "return-new",
+          "care"
+        ],
+        "cited": [
+          "return-new"
+        ],
+        "gold": [
+          "return-new"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "fold",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [
+          "fee"
+        ],
+        "gold": [
+          "fee"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "care",
+        "ranked": [
+          "care",
+          "return-new"
+        ],
+        "cited": [
+          "care"
+        ],
+        "gold": [
+          "care"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "code",
+        "ranked": [
+          "other"
+        ],
+        "cited": [
+          "other"
+        ],
+        "gold": [
+          "other"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "multi",
+        "ranked": [
+          "supplier",
+          "city",
+          "care"
+        ],
+        "cited": [
+          "city",
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "graph",
+        "ranked": [
+          "supplier",
+          "city"
+        ],
+        "cited": [
+          "city",
+          "supplier"
+        ],
+        "gold": [
+          "city",
+          "supplier"
+        ],
+        "exact_sources": true
+      },
+      {
+        "id": "acl",
+        "ranked": [
+          "fee"
+        ],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "absent",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      },
+      {
+        "id": "unsupported",
+        "ranked": [],
+        "cited": [],
+        "gold": [],
+        "exact_sources": true
+      }
+    ]
+  }
+]

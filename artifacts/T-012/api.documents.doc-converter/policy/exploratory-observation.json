@@ -1,0 +1,37 @@
+{
+  "kernel_guards": {
+    "uid": 65532,
+    "no_new_privs": 1,
+    "effective_caps": 0
+  },
+  "cached_before_save": "CACHED_125_SYNTHETIC",
+  "hardened_load": "CACHED_125_SYNTHETIC\n",
+  "explicit_update_control": "UPDATED_999_SYNTHETIC\n",
+  "explicit_rebind_control": "UPDATED_999_SYNTHETIC\n",
+  "retained_file_link": {
+    "url": "file:///work/canary.txt",
+    "filter": ""
+  },
+  "section_names_after_doc_import": [
+    "WW1"
+  ],
+  "source_bytes": 9216,
+  "source_sha256": "f18ba2d48a9e0be68b7b45ccd5379cbd07e6bdc553dc8a20dda1bdbda66a1724",
+  "source_url": "file:///work/canary.txt",
+  "native_basic_loader": {
+    "format": "odt",
+    "library_present_after_reload": true,
+    "hardened_auto_macro_ran": false,
+    "positive_control_auto_macro_ran": false,
+    "positive_control_marker": null,
+    "direct_invocation_ran": true,
+    "direct_error_type": null,
+    "source_sha256": "0d120c39a73346bdd450f653757e400019fac1b3faaac2145b10f3b3967eba89",
+    "doc_vba_execution_tested": false
+  },
+  "image_id": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+  "fixture_script_sha256": "acb56e992d4106518e375d37134e99ded1977f0653b5c89ac64d186b70fb34a9",
+  "transport": "trusted fixture entrypoint; unchanged image bridge.Session",
+  "container_removed": true,
+  "synthetic_only": true
+}

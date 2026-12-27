@@ -1,0 +1,36 @@
+﻿python.exe : test_text_origin_inside_page_but_glyphs_spill_past_edge 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_text_origin_inside_page_but_glyphs_spill_past_edge) ... FAIL
+At line:2 char:101
++ ... ONUTF8='1'; & .venv\Scripts\python.exe -m unittest tests.unit.test_pd ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_text_origi..._edge) ... FAIL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+======================================================================
+FAIL: test_text_origin_inside_page_but_glyphs_spill_past_edge 
+(tests.unit.test_pdf_text_trust.PDFTextTrust.test_text_origin_inside_page_but_glyphs_spill_past_edge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 95, in 
+test_text_origin_inside_page_but_glyphs_spill_past_edge
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', 
+structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.098s
+
+FAILED (failures=1)

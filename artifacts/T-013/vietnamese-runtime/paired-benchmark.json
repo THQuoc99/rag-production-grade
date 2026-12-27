@@ -1,0 +1,604 @@
+{
+  "approval": "Q-030 only",
+  "synthetic_only": true,
+  "acceptance": false,
+  "application_profile_changed": false,
+  "warmup_per_child": 1,
+  "resource_limits": {
+    "memory_bytes": 1073741824,
+    "cpu_seconds": 30,
+    "wall_seconds": 40
+  },
+  "limits": [
+    "16 synthetic images; no holdout corpus",
+    "one measured pass per image/profile; not p95/p99",
+    "Job committed memory is not RSS",
+    "Python network block is not OS egress isolation"
+  ],
+  "summary": {
+    "latin": {
+      "vi": {
+        "samples": 8,
+        "edits": 50,
+        "characters": 300,
+        "cer": 0.16666666666666666
+      },
+      "en": {
+        "samples": 2,
+        "edits": 0,
+        "characters": 68,
+        "cer": 0.0
+      },
+      "number": {
+        "samples": 4,
+        "edits": 0,
+        "characters": 102,
+        "cer": 0.0
+      },
+      "identifier": {
+        "samples": 2,
+        "edits": 0,
+        "characters": 68,
+        "cer": 0.0
+      }
+    },
+    "vi": {
+      "vi": {
+        "samples": 8,
+        "edits": 1,
+        "characters": 300,
+        "cer": 0.0033333333333333335
+      },
+      "en": {
+        "samples": 2,
+        "edits": 0,
+        "characters": 68,
+        "cer": 0.0
+      },
+      "number": {
+        "samples": 4,
+        "edits": 0,
+        "characters": 102,
+        "cer": 0.0
+      },
+      "identifier": {
+        "samples": 2,
+        "edits": 0,
+        "characters": 68,
+        "cer": 0.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "alignment": {
+        "profile": "latin",
+        "input_shape": [
+          "DynamicDimension.0",
+          3,
+          "?",
+          "DynamicDimension.1"
+        ],
+        "output_shape": [
+          "DynamicDimension.0",
+          "Reshape_524_o0__d2",
+          504
+        ],
+        "dictionary_classes": 504,
+        "providers": [
+          "CPUExecutionProvider"
+        ]
+      },
+      "init_seconds": 2.938000000009197,
+      "records": [
+        {
+          "category": "vi",
+          "expected": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "actual": "Tài liu doanh nghip 125 triu dng.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.09300000000803266,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "03c9dddfe3c637ec4ebe89b4fcc59639b7a3f100ec5f1ee7ec99962757b9f92d",
+          "edits": 5,
+          "characters": 37,
+          "cer": 0.13513513513513514
+        },
+        {
+          "category": "vi",
+          "expected": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "actual": "Diu l, h thóng, ké hoach và quyn qun ly.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.10899999999674037,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "610b6b9f1c656f8b9f6783a63ebb233796c737b5605d85c6b19d084fc59cf89c",
+          "edits": 10,
+          "characters": 45,
+          "cer": 0.2222222222222222
+        },
+        {
+          "category": "vi",
+          "expected": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "actual": "Cng hòa xã hi chù ngha Vit Nam.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.07799999999406282,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "cb3279de4f187e4c06075f7a66cc3097f249af8922c9d7ac39d02cd9ecc0a96e",
+          "edits": 5,
+          "characters": 35,
+          "cer": 0.14285714285714285
+        },
+        {
+          "category": "en",
+          "expected": "Invoice INV-125. Payment 48 hours.",
+          "actual": "Invoice INV-125. Payment 48 hours.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.09399999999732245,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "e791bf00973d1a09c8e642c69dae55cc98701dcfeba3ba2638c2cfdf6babadd7",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "0123456789 9876543210",
+          "actual": "0123456789 9876543210",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.15600000000267755,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "e8a7d8fddf2a16f7e111a399882cca62c1af78c5476c8606d1622e81e8f17db4",
+          "edits": 0,
+          "characters": 21,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "1.250.000 VND 26/12/2026 08:45",
+          "actual": "1.250.000 VND 26/12/2026 08:45",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.21899999999732245,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "02d4d7cb21b0e9ec7abd36432ca68dabaa03a0470e4b2c900436380413d26d98",
+          "edits": 0,
+          "characters": 30,
+          "cer": 0.0
+        },
+        {
+          "category": "identifier",
+          "expected": "HD-2026-001 MST 0312345678 INV-125",
+          "actual": "HD-2026-001 MST 0312345678 INV-125",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.21899999999732245,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "fffeefa365d4f6a4b47889690819f6638521993615ccfd0d78d3dcdf36193a08",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Số tiền: 125.000 đồng. Thuế: 10%.",
+          "actual": "Só tièn: 125.000 dng. Thué: 10%.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.07799999999406282,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "4d3b5615fb51910ad5a1ef48088c0773a0f9c52e6baf20cb1553df78adde44b5",
+          "edits": 5,
+          "characters": 33,
+          "cer": 0.15151515151515152
+        }
+      ],
+      "wall_seconds": 6.406999999991967,
+      "peak_process_commit_bytes": 611815424,
+      "peak_job_commit_bytes": 613834752
+    },
+    {
+      "alignment": {
+        "profile": "vi",
+        "input_shape": [
+          "DynamicDimension.0",
+          3,
+          48,
+          "DynamicDimension.1"
+        ],
+        "output_shape": [
+          "DynamicDimension.2",
+          "DynamicDimension.3",
+          928
+        ],
+        "dictionary_classes": 928,
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "exact_ctc_order_verified": true,
+        "model_hashes": {
+          "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+          "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+        }
+      },
+      "init_seconds": 1.514999999999418,
+      "records": [
+        {
+          "category": "vi",
+          "expected": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "actual": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1880000000091968,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "03c9dddfe3c637ec4ebe89b4fcc59639b7a3f100ec5f1ee7ec99962757b9f92d",
+          "edits": 0,
+          "characters": 37,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "actual": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.28100000000267755,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "610b6b9f1c656f8b9f6783a63ebb233796c737b5605d85c6b19d084fc59cf89c",
+          "edits": 0,
+          "characters": 45,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "actual": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.17200000000593718,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "cb3279de4f187e4c06075f7a66cc3097f249af8922c9d7ac39d02cd9ecc0a96e",
+          "edits": 0,
+          "characters": 35,
+          "cer": 0.0
+        },
+        {
+          "category": "en",
+          "expected": "Invoice INV-125. Payment 48 hours.",
+          "actual": "Invoice INV-125. Payment 48 hours.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.17100000000209548,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "e791bf00973d1a09c8e642c69dae55cc98701dcfeba3ba2638c2cfdf6babadd7",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "0123456789 9876543210",
+          "actual": "0123456789 9876543210",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.17199999999138527,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "e8a7d8fddf2a16f7e111a399882cca62c1af78c5476c8606d1622e81e8f17db4",
+          "edits": 0,
+          "characters": 21,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "1.250.000 VND 26/12/2026 08:45",
+          "actual": "1.250.000 VND 26/12/2026 08:45",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1870000000053551,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "02d4d7cb21b0e9ec7abd36432ca68dabaa03a0470e4b2c900436380413d26d98",
+          "edits": 0,
+          "characters": 30,
+          "cer": 0.0
+        },
+        {
+          "category": "identifier",
+          "expected": "HD-2026-001 MST 0312345678 INV-125",
+          "actual": "HD-2026-001 MST 0312345678 INV-125",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.23399999999674037,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "fffeefa365d4f6a4b47889690819f6638521993615ccfd0d78d3dcdf36193a08",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Số tiền: 125.000 đồng. Thuế: 10%.",
+          "actual": "Số tiền: 125.000 đồng. Thuế: 10%.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1409999999887077,
+          "font": "arial.ttf",
+          "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+          "image_sha256": "4d3b5615fb51910ad5a1ef48088c0773a0f9c52e6baf20cb1553df78adde44b5",
+          "edits": 0,
+          "characters": 33,
+          "cer": 0.0
+        }
+      ],
+      "wall_seconds": 4.577999999994063,
+      "peak_process_commit_bytes": 612749312,
+      "peak_job_commit_bytes": 614768640
+    },
+    {
+      "alignment": {
+        "profile": "latin",
+        "input_shape": [
+          "DynamicDimension.0",
+          3,
+          "?",
+          "DynamicDimension.1"
+        ],
+        "output_shape": [
+          "DynamicDimension.0",
+          "Reshape_524_o0__d2",
+          504
+        ],
+        "dictionary_classes": 504,
+        "providers": [
+          "CPUExecutionProvider"
+        ]
+      },
+      "init_seconds": 1.2339999999967404,
+      "records": [
+        {
+          "category": "vi",
+          "expected": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "actual": "Tài liu doanh nghip 125 triu dōng.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.06199999999080319,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "9c8b7fc141fbe7d9e3cba7a62ed551b418e5a46ef483e004841242cc92ec4075",
+          "edits": 5,
+          "characters": 37,
+          "cer": 0.13513513513513514
+        },
+        {
+          "category": "vi",
+          "expected": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "actual": "Dièu l, h thóng, ké hoach và quyěn quán ly.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.09399999999732245,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "7aab83dd7f1f5dbfdb7d64214c6739fd99dae9359de1658935bda7a989074bcb",
+          "edits": 10,
+          "characters": 45,
+          "cer": 0.2222222222222222
+        },
+        {
+          "category": "vi",
+          "expected": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "actual": "Cng hòa xã hi chù ngha Vit Nam.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.07800000000861473,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "14ead45a110a21f56f1ff4732266b811e6884135c9a73ba03196a4c75afa6dfc",
+          "edits": 5,
+          "characters": 35,
+          "cer": 0.14285714285714285
+        },
+        {
+          "category": "en",
+          "expected": "Invoice INV-125. Payment 48 hours.",
+          "actual": "Invoice INV-125. Payment 48 hours.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.07799999999406282,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "9d5a78ea562275a5f7c8c2e73a6d9e6f77740e65be177782e0aa174bd83bcf5e",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "0123456789 9876543210",
+          "actual": "0123456789 9876543210",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.07800000000861473,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "fc7102f151e683758336d7cc34843506b3a0fb9d7432c6961fa922e39fa75f8c",
+          "edits": 0,
+          "characters": 21,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "1.250.000 VND 26/12/2026 08:45",
+          "actual": "1.250.000 VND 26/12/2026 08:45",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.125,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "81156da6daccd14cd7566427f016b3bece05cdb71543b85eecc5bbe5ee7dab35",
+          "edits": 0,
+          "characters": 30,
+          "cer": 0.0
+        },
+        {
+          "category": "identifier",
+          "expected": "HD-2026-001 MST 0312345678 INV-125",
+          "actual": "HD-2026-001 MST 0312345678 INV-125",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1409999999887077,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "740164f66da58cf5db0bbdf9ade96538633d3cd31b6355ab3aec38cfbe807806",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Số tiền: 125.000 đồng. Thuế: 10%.",
+          "actual": "Só tièn: 125.000 dng. Thué: 10%.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.09300000000803266,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "3869851830eaf7003ac9a98af919f0500ea6b39488203f36e1777466bda37b14",
+          "edits": 5,
+          "characters": 33,
+          "cer": 0.15151515151515152
+        }
+      ],
+      "wall_seconds": 3.375,
+      "peak_process_commit_bytes": 613158912,
+      "peak_job_commit_bytes": 615190528
+    },
+    {
+      "alignment": {
+        "profile": "vi",
+        "input_shape": [
+          "DynamicDimension.0",
+          3,
+          48,
+          "DynamicDimension.1"
+        ],
+        "output_shape": [
+          "DynamicDimension.2",
+          "DynamicDimension.3",
+          928
+        ],
+        "dictionary_classes": 928,
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "exact_ctc_order_verified": true,
+        "model_hashes": {
+          "ppocrv5_vi_rec.onnx": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3",
+          "vi_dict.txt": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+        }
+      },
+      "init_seconds": 1.264999999999418,
+      "records": [
+        {
+          "category": "vi",
+          "expected": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "actual": "Tài liệu doanh nghiệp 125 triệu đồng.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1880000000091968,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "9c8b7fc141fbe7d9e3cba7a62ed551b418e5a46ef483e004841242cc92ec4075",
+          "edits": 0,
+          "characters": 37,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "actual": "Điều lệ, hệ thống, kế hoạch và quyền quản lý.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.21899999999732245,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "7aab83dd7f1f5dbfdb7d64214c6739fd99dae9359de1658935bda7a989074bcb",
+          "edits": 0,
+          "characters": 45,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "actual": "Cộng hòa xã hội chủ nghĩa Việt Nam.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.1879999999946449,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "14ead45a110a21f56f1ff4732266b811e6884135c9a73ba03196a4c75afa6dfc",
+          "edits": 0,
+          "characters": 35,
+          "cer": 0.0
+        },
+        {
+          "category": "en",
+          "expected": "Invoice INV-125. Payment 48 hours.",
+          "actual": "Invoice INV-125. Payment 48 hours.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.28200000000651926,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "9d5a78ea562275a5f7c8c2e73a6d9e6f77740e65be177782e0aa174bd83bcf5e",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "0123456789 9876543210",
+          "actual": "0123456789 9876543210",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.21799999999348074,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "fc7102f151e683758336d7cc34843506b3a0fb9d7432c6961fa922e39fa75f8c",
+          "edits": 0,
+          "characters": 21,
+          "cer": 0.0
+        },
+        {
+          "category": "number",
+          "expected": "1.250.000 VND 26/12/2026 08:45",
+          "actual": "1.250.000 VND 26/12/2026 08:45",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.23500000000058208,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "81156da6daccd14cd7566427f016b3bece05cdb71543b85eecc5bbe5ee7dab35",
+          "edits": 0,
+          "characters": 30,
+          "cer": 0.0
+        },
+        {
+          "category": "identifier",
+          "expected": "HD-2026-001 MST 0312345678 INV-125",
+          "actual": "HD-2026-001 MST 0312345678 INV-125",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.6560000000026776,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "740164f66da58cf5db0bbdf9ade96538633d3cd31b6355ab3aec38cfbe807806",
+          "edits": 0,
+          "characters": 34,
+          "cer": 0.0
+        },
+        {
+          "category": "vi",
+          "expected": "Số tiền: 125.000 đồng. Thuế: 10%.",
+          "actual": "Số tiền: 125.000 đồng, Thuế: 10%.",
+          "detected_regions": 1,
+          "elapsed_seconds": 0.21799999999348074,
+          "font": "times.ttf",
+          "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+          "image_sha256": "3869851830eaf7003ac9a98af919f0500ea6b39488203f36e1777466bda37b14",
+          "edits": 1,
+          "characters": 33,
+          "cer": 0.030303030303030304
+        }
+      ],
+      "wall_seconds": 4.875,
+      "peak_process_commit_bytes": 613466112,
+      "peak_job_commit_bytes": 615497728
+    }
+  ]
+}

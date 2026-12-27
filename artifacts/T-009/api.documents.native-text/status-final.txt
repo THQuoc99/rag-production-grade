@@ -1,0 +1,53 @@
+Playbook 1.2 · Kit 1.6.0 · GĐ kiểm tra 0 · 8 luồng
+Nhóm chưa nối: typecheck, format, lint, imports, deadcode, test, vulnerability, license, e2e
+A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 0 câu đang mở
+Đã ghi nhận chốt phạm vi, không còn P0 mở. Đọc playbook/codebase-initialization.md.
+# Trạng thái để tiếp tục phiên sau
+
+| Trường | Giá trị hiện tại |
+|---|---|
+| Giai đoạn | Document Intelligence · T-009 đã triển khai, kiểm chứng, chờ duyệt; Q-021/Q-022 đã chốt |
+| SPEC đang dùng | [SPEC đối chiếu0.11](spec.md) và [Master mới](document-intelligence/MASTER_SPEC.md) |
+| Câu chờ trả lời | Không mở lại Q-021/Q-022: người dùng đã duyệt cài skill và triển khai T-009/ba dependency |
+| [Kế hoạch](roadmap.md) và [backlog](backlog.md) | 0.11 theoQ-021/Q-022 · M0–M3 đã nghiệm thu, T-006/T-007 chờ duyệt, T-008 hoàn tất, T-009 chờ duyệt, [plan DI](document-intelligence/IMPLEMENTATION_PLAN.md) |
+| Phạm vi đã duyệt và nguồn xác nhận | Q-001 giữ API1, Q-016/Q-017 năm vai trò và không gian, Q-019 native upload, Q-020 Master41 audit/task đầu/UI/shutdown; Q-021/Q-022 cài skill UI và T-009/ba dependency |
+| Task hiện tại | [T-009](tasks/T-009.md) · Chờ duyệt · [ADR-006](decisions/ADR-006-native-text.md) đã duyệt; T-008 hoàn tất checkpoint kỹ thuật theo Q-022 |
+| Nhánh hoặc bản mã | Không có Git trong thư mục làm việc. So SHA-256 các nguồn đã ghi nhận đầu phiên. Không có diff hoặc danh sách untracked từ Git |
+| Skill trong repo | Đã cài frontend-ui-engineering theo Q-021, audit 20/20; áp dụng cho UI T-009. [Review](../artifacts/skill-review/20261225/review.md) |
+| Người phụ trách | Chưa gán người review độc lập |
+| Việc tiếp theo | Người dùng review kết quả T-009; DI-02 còn DOC/converter cần đề xuất riêng, chưa tự mở hoặc triển khai task mới |
+| Trở ngại | Next dev CSSHMRbundle lỗi tại máy; production build/start đã kiểm. OCR/VLM/review/tokenizer/dataset/hạ tầng/review độc lập chưa đạt, vibe verify chưa nối lệnh |
+| SHA kiểm gần nhất và loại review | Không có Git; tự rà code/security, hash source ở artifact T-009. Full96ca95pass1skipDSN +1ca Unicode riêng đạt; web9/TypeScript/build, PG/MinIO12nhóm, browser8nhóm đạt |
+| Bàn giao phiên, hạn mức và lý do dừng | P24 bàn giao T-009 chờ duyệt; không tự nghiệm thu, mở phase mới hoặc shutdown. [Bằng chứng](../artifacts/T-009/api.documents.native-text/verification.md) |
+| Lần cập nhật | 25/12/2026 |
+
+## Bằng chứng chuyển giai đoạn
+
+| GĐ | Hồ sơ cần có | Trạng thái | Bằng chứng hoặc lý do chưa đạt |
+|---|---|---|---|
+| 0 | SPEC, sổ câu hỏi và xác nhận phạm vi | Đã xác nhận hướng | Q-000, Q-001 và Q-002. Kế hoạch 0.2 đã duyệt |
+| 1 | Khung, type, format, verify và CI | Chờ | — |
+| 2 | Kiểm tra chặn lỗi có chủ ý | Chờ | — |
+| 3 | Feature map và 3–5 E2E | Chờ | — |
+| 4 | Hướng dẫn, PR và eval cơ sở | Chờ | — |
+| 5 | Task nhỏ và tỷ lệ làm lại | Chờ | — |
+| 6 | Kiểm chứng và review | Chờ | — |
+| 7 | Phát hành và hoàn tác | Chờ | — |
+| 8 | Chỉ số ổn định và phân vùng công việc | Chờ | — |
+
+## Nhật ký các phiên trước
+
+- Starter v1.6, 19 skill khóa nội dung. T-001 hoàn tất theo Q-003. Giữ địa chỉ và hợp đồng API 1.0.
+- T-003 đã nghiệm thu theo Q-008 và hoàn tất kiểm tra Docker PostgreSQL + MinIO qua `scripts.check_txt`. Xem [bằng chứng](../artifacts/T-003/api.documents.txt/20261224/verification.md) và [cách chạy](txt-api.md).
+- T-005 đã triển khai và đạt 1/1 ca trong `tests.integration.test_admin` (61 ca toàn bộ: 60 đạt, 1 bỏ qua PG DSN). Xem [bằng chứng](../artifacts/T-005/api.documents.admin/20261224/verification.md).
+- Không có dữ liệu thật được chuyển. Chưa chạy CI từ xa, RLS PostgreSQL trực tiếp cho bảng T-004/T-005 hay model thật. Q-010 đã chốt nghiệm thu T-005.
+- T-006 kiểm trên Edge với dữ liệu minh họa và FastAPI riêng, SQLite tạm và kho trong bộ nhớ. Đã thử tạo chủ đề, nạp TXT, job, hỏi và mở nguồn ở hai kênh, thống kê, chặn quyền, thu hồi và hỏi lại.
+- Để mở bản minh họa khi không còn máy chủ, từ `web/` chạy `npm.cmd run dev` không đặt `DOCUMENTS_API_URL`. Để thử với API riêng, xem cấu hình trong [báo cáo](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md).
+- Khung đạt `vibe.py check`, `intake`, `skills audit`. `plan.py check` có sáu task hợp lệ, `next` không có ứng viên. Kiểm trực tiếp `scripts.check_repo` đạt. Không chạy lại toàn bộ kiểm thử backend đã có bằng chứng.
+- Q-014 tiếp tục T-006, bổ sung /spaces, đổi tên Kho và ẩn trường loại tài liệu. Thêm phân quyền minh họa theo bốn không gian. Phiên thật vẫn dùng quyền API. Chưa có thao tác cấp hoặc thu hồi thành viên qua UI.
+- Kiểm Q-014 đạt build 10/10, TypeScript, 4/4 test web, khung và kiểm repo. [Bằng chứng không gian](../artifacts/T-006/web.nextjs.ui/enterprise/spaces-verification.md). Bản minh họa mới chạy ở http://127.0.0.1:3000/spaces. Cấp/thu hồi thành viên thật chưa triển khai vì thiếu API.
+- Q-015 đã triển khai API/UI Thành viên với quyền quản trị riêng, CSRF, cách ly tenant, nhật ký và thu hồi tại lần gọi tiếp theo. Admin vận hành không có mục Không gian & quyền. Không chạy bootstrap trên DB thật. Chưa kiểm migration PostgreSQL mới trực tiếp, chưa có review độc lập.
+- Q-015 bản build mới đạt 10/10 trang tĩnh, TypeScript và 4/4 test web. Backend đã kiểm 63 ca trước khi thêm ca chat cuối (một bỏ qua PG), sau đó 3/3 ca membership đạt. Bản minh họa mới phục vụ trên cổng 3000. Chọn vai trò Quản lý truy cập để thao tác Thành viên, không chọn Quản trị vận hành.
+- Q-016 thay cách chọn vai trò Q-015. Đã bỏ vai trò riêng Quản lý truy cập và Ban điều hành, đưa tài liệu và Thành viên về IT doanh nghiệp. Kiểm build, TypeScript, 7/7 web, 9 backend và một ca PG bỏ qua, UI cấp/thu hồi và menu năm vai trò đều đạt. Không chạy bootstrap lên dữ liệu thật.
+- Q-017 đã bỏ lớp nhóm đọc và checkbox chat/lịch sử, chỉ còn checkbox Quản lý tài liệu. Thành viên có quyền cơ bản ngay khi thêm, bỏ quản lý vẫn giữ thành viên. Build, TypeScript, 7/7 web và 63/64 backend đạt (một PG bỏ qua), thử UI tải TXT không nhóm và chat/thu hồi đạt. Không đổi dữ liệu thật hoặc lockfile.
+- Q-018 hoàn tất hai đường Khách hàng/Nhân viên, overview.daily và select không gian trong modal tải mới. TypeScript/build, 9 ca API/TXT, 7 ca web, desktop/mobile và bàn phím đạt. Bản minh họa mới chạy trên cổng 3000. Chưa deploy, chưa kiểm lại upload proxy với backend thật trong lượt này.

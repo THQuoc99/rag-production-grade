@@ -1,0 +1,24 @@
+{
+  "label": "devices",
+  "command": [
+    "D:\\cun\\rag-fastapi\\tools\\vlm-q029\\b13718\\llama-mtmd-cli.exe",
+    "--list-devices"
+  ],
+  "native_launcher_exit": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 1.9060000000026776,
+  "limits": {
+    "memory_bytes": 2147483648,
+    "cpu_seconds": 90,
+    "wall_seconds": 40,
+    "output_bytes_per_stream": 4194304
+  },
+  "metrics": {
+    "peak_process_commit_bytes": 63107072,
+    "peak_job_commit_bytes": 79757312,
+    "minimum_available_physical": 649437184,
+    "minimum_available_commit": 4344049664
+  },
+  "stop_sample": null,
+  "scope": "local synthetic dev; Windows Job is not OS network/filesystem isolation"
+}

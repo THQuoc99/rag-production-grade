@@ -1,0 +1,21 @@
+test_converted_doc_picture_preview_resolves_declared_derived_asset (tests.integration.test_docx_images.DocxImages.test_converted_doc_picture_preview_resolves_declared_derived_asset) ... ok
+test_cropped_out_text_never_enters_canonical_review_or_citation (tests.integration.test_docx_images.DocxImages.test_cropped_out_text_never_enters_canonical_review_or_citation) ... ok
+test_inline_picture_keeps_native_order_package_source_and_review (tests.integration.test_docx_images.DocxImages.test_inline_picture_keeps_native_order_package_source_and_review) ... ok
+test_rotated_picture_uses_actual_ocr_polygons_in_picture_coordinates (tests.integration.test_docx_images.DocxImages.test_rotated_picture_uses_actual_ocr_polygons_in_picture_coordinates) ... ok
+test_table_header_and_note_pictures_keep_part_context_and_visibility (tests.integration.test_docx_images.DocxImages.test_table_header_and_note_pictures_keep_part_context_and_visibility) ... ok
+test_aggregate_picture_budget_is_checked_before_model (tests.unit.test_docx_images.DocxPictures.test_aggregate_picture_budget_is_checked_before_model) ... ok
+test_arbitrary_rotation_has_white_canvas_and_legacy_profile_remains_readable (tests.unit.test_docx_images.DocxPictures.test_arbitrary_rotation_has_white_canvas_and_legacy_profile_remains_readable) ... ok
+test_crop_flip_and_rotation_have_explicit_metadata_and_bounded_preview (tests.unit.test_docx_images.DocxPictures.test_crop_flip_and_rotation_have_explicit_metadata_and_bounded_preview) ... ok
+test_embedded_tiff_frames_have_independent_pixel_sources (tests.unit.test_docx_images.DocxPictures.test_embedded_tiff_frames_have_independent_pixel_sources) ... ok
+test_external_image_is_rejected_before_decode_or_network (tests.unit.test_docx_images.DocxPictures.test_external_image_is_rejected_before_decode_or_network) ... ok
+test_hidden_picture_does_not_decode_or_initialize_engine (tests.unit.test_docx_images.DocxPictures.test_hidden_picture_does_not_decode_or_initialize_engine) ... ok
+test_misplaced_blip_and_unspecified_fill_do_not_invent_a_visible_picture (tests.unit.test_docx_images.DocxPictures.test_misplaced_blip_and_unspecified_fill_do_not_invent_a_visible_picture) ... ok
+test_native_profile_is_identical_without_pictures_and_default_rejects_them (tests.unit.test_docx_images.DocxPictures.test_native_profile_is_identical_without_pictures_and_default_rejects_them) ... ok
+test_negative_crop_uses_white_padding_with_visible_source_bounds (tests.unit.test_docx_images.DocxPictures.test_negative_crop_uses_white_padding_with_visible_source_bounds) ... ok
+test_rotation_expansion_budget_is_checked_before_allocating_canvas (tests.unit.test_docx_images.DocxPictures.test_rotation_expansion_budget_is_checked_before_allocating_canvas) ... ok
+test_unsupported_effect_rotation_and_crop_are_not_silently_ignored (tests.unit.test_docx_images.DocxPictures.test_unsupported_effect_rotation_and_crop_are_not_silently_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 44.852s
+
+OK

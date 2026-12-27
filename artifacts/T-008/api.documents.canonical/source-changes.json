@@ -1,0 +1,118 @@
+{
+  "baseline": "Before Q-020 / DI-01, after T-007 pending changes. No Git available.",
+  "scope": "app Python, web/src, web root JSON/config, skill-lock. Tests/scripts separately listed in verification; not in original hash baseline.",
+  "sourceChanges": [
+    {
+      "path": "web/src/components/CanonicalExtracted.tsx",
+      "before": null,
+      "after": "b0f588b9db9060782d3e52b2f464af86309e191af2f23b36286ef85cbb7dde69"
+    },
+    {
+      "path": "web/src/components/DocumentAction.tsx",
+      "before": "1abb62347aaf26a9c61833f7d70424f18b77226d1e09c916f73676b064338f4a",
+      "after": "ed4b791aa689ed5b438ded0027005d0e878180c007cb1174dc80682d14e61888"
+    },
+    {
+      "path": "web/src/components/ui.tsx",
+      "before": "5c679a635b9d41854f00c2d2b180fabc9ab795443aa3d309ba6f1bad523ab3cb",
+      "after": "82c600179bbd5d2bbe82edbe67ac27b5706d795f5f912945f4b5c46bcae866ca"
+    },
+    {
+      "path": "web/src/lib/api.ts",
+      "before": "3ec8737adb8e3e3c477d583f6de5b37328a072ebb539ca34a5c368a3fc22c993",
+      "after": "b01d02da24dbcae0d5d7e4fc0527252ccc8b771eb1986a60d13453c99820e5eb"
+    },
+    {
+      "path": "web/src/app/jobs/page.tsx",
+      "before": "080b9f05c8e01be648780c0a4a20f717e1def21ee90d33d958e9c8799cc46eb6",
+      "after": "21da86a03c4169f707b7db89555e98a028a7a7d6abca4a1fd796d44a1a5ab693"
+    },
+    {
+      "path": "app/knowledge.py",
+      "before": "95a2223d9a53f933ecd2104ca379758ae577c4621c63fd7c9e8781007d59c529",
+      "after": "b70315548c30c5189d5f4d8073ee9e3a933d54579d21a0aed842df98dd1460c7"
+    },
+    {
+      "path": "app/api/knowledge_files.py",
+      "before": "bbd70d94e59867da1895ff3f649c0d7647fdf184e6643310b3fd6ba4374a1218",
+      "after": "3b612ffc406871189eabb0219a79569011841ce237a838ae5cd937433ade6e5b"
+    },
+    {
+      "path": "app/db/canonical.py",
+      "before": null,
+      "after": "ef392aedc47183eeb0ac4279d138b5ef49653270139bd48b640ae9d5bab0b75b"
+    },
+    {
+      "path": "app/db/knowledge.py",
+      "before": "5ed42076788f1167f203943cc9b82a13f10b4657d6f64338fd1e9c889044ea45",
+      "after": "179f4b7accd09c0d1f7623fe5b4f7de79908ae78efc59ba279e72cc5c98659da"
+    },
+    {
+      "path": "app/ingest/canonical.py",
+      "before": null,
+      "after": "436bb71b782050e69f1fff81ac39c9c637fafb4e9e4fc525f60a8098fed1a3a7"
+    },
+    {
+      "path": "app/ingest/document_formats.py",
+      "before": "6832e8564a7d3d0efab0be978bd083dce1c3960fbb2e7b4864cf8c157998aab3",
+      "after": "ebb32cd4950d27e37fd55b58940efd524115a37f2f600e88d20caab6fd82247b"
+    },
+    {
+      "path": "app/ingest/document_pipeline.py",
+      "before": "08a44120322d5db0f3d87179adf6fbd32b43bbb752f66f85e0ca80776f9e4cbe",
+      "after": "688230b737e2fe0162ad20693643a096cb9ca6c2e4654d272904c7dc5d84b9e9"
+    },
+    {
+      "path": "app/ingest/document_processors.py",
+      "before": null,
+      "after": "9c4415dcb20090fc74f47b8172d5068a669c1a37a6bc08c99510b321473145c9"
+    }
+  ],
+  "preserved": [
+    {
+      "path": "web/package-lock.json",
+      "unchanged": true,
+      "sha256": "d8d05b643f43233082b5998ddd33eac9552b9a029f02b641ff5e33639deb8b31"
+    },
+    {
+      "path": "web/package.json",
+      "unchanged": true,
+      "sha256": "bca53c18e485a6f95f13d3a9773918acdae7cebd9391ce928a3a76222407a604"
+    },
+    {
+      "path": "skill-lock.json",
+      "unchanged": true,
+      "sha256": "44893228d1074683df37b2a9f8be06017e3f8488afc7313a6df60924c9a3a057"
+    },
+    {
+      "path": "app/main.py",
+      "unchanged": true,
+      "sha256": "245cad8c18b16d18646aa6232afbf648b3f67a54da1de4692819e05de350ac21"
+    },
+    {
+      "path": "app/api/answers.py",
+      "unchanged": true,
+      "sha256": "e15e7794305b0127bfbffea6c853f643cce358546e459024bf1ac2fed5d8156c"
+    },
+    {
+      "path": "app/api/deps.py",
+      "unchanged": true,
+      "sha256": "199d9e0b7099bc1f6f955b4ee41ff66f17f9707cd764f43e312f8b0c12b3b3ac"
+    },
+    {
+      "path": "app/api/documents.py",
+      "unchanged": true,
+      "sha256": "4c32b657590a2df1712d06811b404383e56a92bcaf55560f7de47166c532dab9"
+    },
+    {
+      "path": "app/api/__init__.py",
+      "unchanged": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "app/core/types.py",
+      "unchanged": true,
+      "sha256": "a3ae489b39719a35f30c7fe05d297e239f00fc970eb1700bb65b6536f4cb71f0"
+    }
+  ]
+}

@@ -1,0 +1,4498 @@
+Get:1 https://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 https://security.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:3 https://security.debian.org/debian-security trixie-security/main amd64 Packages [322 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 Packages [9,679 kB]
+Fetched 10.2 MB in 2s (4,986 kB/s)
+Reading package lists...
+
+__PLAN__
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  adduser base-passwd debconf dirmngr dpkg fontconfig fontconfig-config
+  fonts-opensymbol gcc-14-base gnupg gnupg-l10n gpg gpg-agent gpgconf gpgsm
+  init-system-helpers libabsl20240722 libabw-0.1-1 libacl1 libargon2-1
+  libassuan9 libatomic1 libattr1 libaudit-common libaudit1 libblkid1
+  libboost-iostreams1.83.0 libboost-locale1.83.0 libboost-thread1.83.0
+  libbrotli1 libbsd0 libbz2-1.0 libc6 libcairo2 libcap-ng0 libcap2
+  libclucene-contribs1t64 libclucene-core1t64 libcmis-0.6-6t64 libcom-err2
+  libcrypt1 libcurl3t64-gnutls libcurl4t64 libdb5.3t64 libdconf1
+  libdebconfclient0 libdeflate0 libe-book-0.1-1 libeot0 libepubgen-0.1-1
+  libetonyek-0.1-1 libexpat1 libexttextcat-2.0-0 libexttextcat-data libffi8
+  libfontconfig1 libfreetype6 libgcc-s1 libgcrypt20 libglib2.0-0t64 libgmp10
+  libgnutls30t64 libgpg-error0 libgpgme11t64 libgpgmepp6t64 libgraphite2-3
+  libgssapi-krb5-2 libharfbuzz-icu0 libharfbuzz-subset0 libharfbuzz0b
+  libhogweed6t64 libhunspell-1.7-0 libhyphen0 libicu76 libidn2-0 libjbig0
+  libjpeg62-turbo libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libksba8
+  liblangtag-common liblangtag1 liblcms2-2 libldap2 liblerc4 libltdl7 liblzma5
+  libmd0 libmd4c0 libmhash2 libmount1 libmwaw-0.3-3 libmythes-1.2-0
+  libncursesw6 libnettle8t64 libnghttp2-14 libnghttp3-9 libngtcp2-16
+  libngtcp2-crypto-gnutls8 libnpth0t64 libnspr4 libnss3 libnumbertext-1.0-0
+  libnumbertext-data libodfgen-0.1-1 libopenjp2-7 libp11-kit0 libpam-modules
+  libpam-modules-bin libpam0g libpcre2-8-0 libpixman-1-0 libpng16-16t64
+  libpoppler147 libproc2-0 libpsl5t64 libpython3-stdlib libpython3.13
+  libpython3.13-minimal libpython3.13-stdlib libraptor2-0 librasqal3t64
+  librdf0t64 libreadline8t64 libreoffice-base-core libreoffice-common
+  libreoffice-core-nogui libreoffice-style-colibre libreoffice-uiconfig-common
+  librevenge-0.0-0 librtmp1 libsasl2-2 libsasl2-modules-db libselinux1
+  libsemanage-common libsemanage2 libsepol2 libsharpyuv0 libsqlite3-0
+  libssh2-1t64 libssl3t64 libstaroffice-0.0-0 libstdc++6 libsystemd0
+  libtasn1-6 libtext-charwidth-perl libtext-wrapi18n-perl libtiff6 libtinfo6
+  libunistring5 libuno-cppu3t64 libuno-cppuhelpergcc3-3t64
+  libuno-purpenvhelpergcc3-3t64 libuno-sal3t64 libuno-salhelpergcc3-3t64
+  libuuid1 libwebp7 libwpd-0.10-10 libwpg-0.3-3 libwps-0.4-4 libx11-6
+  libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6 libxext6
+  libxml2 libxmlsec1t64 libxmlsec1t64-nss libxrender1 libxslt1.1 libyajl2
+  libzstd1 libzxcvbn0 login.defs media-types netbase openssl-provider-legacy
+  passwd perl-base pinentry-curses procps python3 python3-minimal python3.13
+  python3.13-minimal readline-common sensible-utils tar tzdata ucf
+  uno-libs-private ure zlib1g
+Suggested packages:
+  liblocale-gettext-perl perl cron quota debconf-doc debconf-kde-helper
+  debconf-utils libgtk3-perl libnet-ldap-perl libterm-readline-gnu-perl
+  whiptail | dialog dbus-user-session libpam-systemd pinentry-gnome3 tor apt
+  debsig-verify gpg-wks-server parcimonie xloadimage scdaemon tpm2daemon
+  glibc-doc libc-l10n locales libnss-nis libnss-nisplus rng-tools
+  low-memory-monitor gnutls-bin krb5-doc krb5-user liblcms2-utils
+  cryptsetup-bin libpam-doc raptor2-utils rasqal-utils librdf-storage-mysql
+  librdf-storage-postgresql librdf-storage-sqlite librdf-storage-virtuoso
+  redland-utils libreoffice-base access2base-doc python3-scriptforge
+  fonts-crosextra-caladea fonts-crosextra-carlito libreoffice-java-common
+  default-jre | java-runtime | java8-runtime | jre liblz4-1 uuid-runtime
+  pinentry-doc python3-doc python3-tk python3-venv python3.13-venv
+  python3.13-doc binutils binfmt-support readline-doc bzip2 ncompress xz-utils
+  tar-scripts tar-doc
+Recommended packages:
+  apt | apt-utils debconf-i18n fonts-liberation-sans-narrow gnupg-utils
+  gpg-wks-client gpgv ca-certificates libglib2.0-data shared-mime-info
+  xdg-user-dirs libgpg-error-l10n hunspell-en-us | hunspell-dictionary
+  | myspell-dictionary krb5-locales libldap-common libgpm2 poppler-data
+  publicsuffix xdg-utils apparmor libpaper-utils libreoffice-math-nogui
+  libsasl2-modules psmisc linux-sysctl-defaults
+The following NEW packages will be installed:
+  adduser base-passwd debconf dirmngr dpkg fontconfig fontconfig-config
+  fonts-liberation fonts-opensymbol gcc-14-base gnupg gnupg-l10n gpg gpg-agent
+  gpgconf gpgsm init-system-helpers libabsl20240722 libabw-0.1-1 libacl1
+  libargon2-1 libassuan9 libatomic1 libattr1 libaudit-common libaudit1
+  libblkid1 libboost-iostreams1.83.0 libboost-locale1.83.0
+  libboost-thread1.83.0 libbrotli1 libbsd0 libbz2-1.0 libc6 libcairo2
+  libcap-ng0 libcap2 libclucene-contribs1t64 libclucene-core1t64
+  libcmis-0.6-6t64 libcom-err2 libcrypt1 libcurl3t64-gnutls libcurl4t64
+  libdb5.3t64 libdconf1 libdebconfclient0 libdeflate0 libe-book-0.1-1 libeot0
+  libepubgen-0.1-1 libetonyek-0.1-1 libexpat1 libexttextcat-2.0-0
+  libexttextcat-data libffi8 libfontconfig1 libfreetype6 libgcc-s1 libgcrypt20
+  libglib2.0-0t64 libgmp10 libgnutls30t64 libgpg-error0 libgpgme11t64
+  libgpgmepp6t64 libgraphite2-3 libgssapi-krb5-2 libharfbuzz-icu0
+  libharfbuzz-subset0 libharfbuzz0b libhogweed6t64 libhunspell-1.7-0
+  libhyphen0 libicu76 libidn2-0 libjbig0 libjpeg62-turbo libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libksba8 liblangtag-common
+  liblangtag1 liblcms2-2 libldap2 liblerc4 libltdl7 liblzma5 libmd0 libmd4c0
+  libmhash2 libmount1 libmwaw-0.3-3 libmythes-1.2-0 libncursesw6 libnettle8t64
+  libnghttp2-14 libnghttp3-9 libngtcp2-16 libngtcp2-crypto-gnutls8 libnpth0t64
+  libnspr4 libnss3 libnumbertext-1.0-0 libnumbertext-data libodfgen-0.1-1
+  libopenjp2-7 libp11-kit0 libpam-modules libpam-modules-bin libpam0g
+  libpcre2-8-0 libpixman-1-0 libpng16-16t64 libpoppler147 libproc2-0
+  libpsl5t64 libpython3-stdlib libpython3.13 libpython3.13-minimal
+  libpython3.13-stdlib libraptor2-0 librasqal3t64 librdf0t64 libreadline8t64
+  libreoffice-base-core libreoffice-common libreoffice-core-nogui
+  libreoffice-style-colibre libreoffice-uiconfig-common
+  libreoffice-writer-nogui librevenge-0.0-0 librtmp1 libsasl2-2
+  libsasl2-modules-db libselinux1 libsemanage-common libsemanage2 libsepol2
+  libsharpyuv0 libsqlite3-0 libssh2-1t64 libssl3t64 libstaroffice-0.0-0
+  libstdc++6 libsystemd0 libtasn1-6 libtext-charwidth-perl
+  libtext-wrapi18n-perl libtiff6 libtinfo6 libunistring5 libuno-cppu3t64
+  libuno-cppuhelpergcc3-3t64 libuno-purpenvhelpergcc3-3t64 libuno-sal3t64
+  libuno-salhelpergcc3-3t64 libuuid1 libwebp7 libwpd-0.10-10 libwpg-0.3-3
+  libwps-0.4-4 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1
+  libxdmcp6 libxext6 libxml2 libxmlsec1t64 libxmlsec1t64-nss libxrender1
+  libxslt1.1 libyajl2 libzstd1 libzxcvbn0 login.defs media-types netbase
+  openssl-provider-legacy passwd perl-base pinentry-curses procps python3
+  python3-minimal python3-uno python3.13 python3.13-minimal readline-common
+  sensible-utils tar tzdata ucf uno-libs-private ure zlib1g
+0 upgraded, 201 newly installed, 0 to remove and 0 not upgraded.
+Inst gcc-14-base (14.2.0-19 Debian:13.8/stable [amd64])
+Conf gcc-14-base (14.2.0-19 Debian:13.8/stable [amd64])
+Inst libc6 (2.41-12+deb13u6 Debian-Security:13/stable-security [amd64]) []
+Inst libgcc-s1 (14.2.0-19 Debian:13.8/stable [amd64])
+Conf libgcc-s1 (14.2.0-19 Debian:13.8/stable [amd64])
+Conf libc6 (2.41-12+deb13u6 Debian-Security:13/stable-security [amd64])
+Inst libbz2-1.0 (1.0.8-6 Debian:13.8/stable [amd64])
+Conf libbz2-1.0 (1.0.8-6 Debian:13.8/stable [amd64])
+Inst liblzma5 (5.8.1-1+deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf liblzma5 (5.8.1-1+deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libmd0 (1.1.0-2+b1 Debian:13.8/stable [amd64])
+Conf libmd0 (1.1.0-2+b1 Debian:13.8/stable [amd64])
+Inst libpcre2-8-0 (10.46-1~deb13u3 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libpcre2-8-0 (10.46-1~deb13u3 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libselinux1 (3.8.1-1 Debian:13.8/stable [amd64])
+Conf libselinux1 (3.8.1-1 Debian:13.8/stable [amd64])
+Inst libzstd1 (1.5.7+dfsg-1+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libzstd1 (1.5.7+dfsg-1+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst zlib1g (1:1.3.dfsg+really1.3.1-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf zlib1g (1:1.3.dfsg+really1.3.1-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libacl1 (2.3.2-2+b1 Debian:13.8/stable [amd64])
+Conf libacl1 (2.3.2-2+b1 Debian:13.8/stable [amd64])
+Inst tar (1.35+dfsg-3.1 Debian:13.8/stable [amd64])
+Conf tar (1.35+dfsg-3.1 Debian:13.8/stable [amd64])
+Inst dpkg (1.22.22 Debian:13.8/stable [amd64])
+Conf dpkg (1.22.22 Debian:13.8/stable [amd64])
+Inst libcrypt1 (1:4.4.38-1 Debian:13.8/stable [amd64])
+Conf libcrypt1 (1:4.4.38-1 Debian:13.8/stable [amd64])
+Inst perl-base (5.40.1-6+deb13u1 Debian:13.8/stable [amd64])
+Conf perl-base (5.40.1-6+deb13u1 Debian:13.8/stable [amd64])
+Inst libdebconfclient0 (0.280 Debian:13.8/stable [amd64])
+Conf libdebconfclient0 (0.280 Debian:13.8/stable [amd64])
+Inst base-passwd (3.6.7 Debian:13.8/stable [amd64])
+Conf base-passwd (3.6.7 Debian:13.8/stable [amd64])
+Inst init-system-helpers (1.69~deb13u1 Debian:13.8/stable [all])
+Conf init-system-helpers (1.69~deb13u1 Debian:13.8/stable [all])
+Inst libaudit-common (1:4.0.2-2+deb13u1 Debian:13.8/stable [all])
+Inst libcap-ng0 (0.8.5-4+b1 Debian:13.8/stable [amd64])
+Inst libaudit1 (1:4.0.2-2+deb13u1 Debian:13.8/stable [amd64])
+Inst libdb5.3t64 (5.3.28+dfsg2-9 Debian:13.8/stable [amd64])
+Inst debconf (1.5.91 Debian:13.8/stable [all])
+Inst libpam0g (1.7.0-5 Debian:13.8/stable [amd64])
+Inst libcap2 (1:2.75-10+deb13u1+b3 Debian:13.8/stable [amd64])
+Inst libsystemd0 (257.13-1~deb13u1 Debian:13.8/stable [amd64])
+Inst libpam-modules-bin (1.7.0-5 Debian:13.8/stable [amd64])
+Conf libaudit-common (1:4.0.2-2+deb13u1 Debian:13.8/stable [all])
+Conf libcap-ng0 (0.8.5-4+b1 Debian:13.8/stable [amd64])
+Conf libaudit1 (1:4.0.2-2+deb13u1 Debian:13.8/stable [amd64])
+Conf libdb5.3t64 (5.3.28+dfsg2-9 Debian:13.8/stable [amd64])
+Conf debconf (1.5.91 Debian:13.8/stable [all])
+Conf libpam0g (1.7.0-5 Debian:13.8/stable [amd64])
+Conf libcap2 (1:2.75-10+deb13u1+b3 Debian:13.8/stable [amd64])
+Conf libsystemd0 (257.13-1~deb13u1 Debian:13.8/stable [amd64])
+Conf libpam-modules-bin (1.7.0-5 Debian:13.8/stable [amd64])
+Inst libpam-modules (1.7.0-5 Debian:13.8/stable [amd64])
+Inst libexpat1 (2.9.0-1~deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst openssl-provider-legacy (3.5.10-1~deb13u1 Debian-Security:13/stable-security [amd64]) []
+Inst libssl3t64 (3.5.10-1~deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libpython3.13-minimal (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Inst python3.13-minimal (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Conf openssl-provider-legacy (3.5.10-1~deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libssl3t64 (3.5.10-1~deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libpython3.13-minimal (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Conf libexpat1 (2.9.0-1~deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf python3.13-minimal (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Inst python3-minimal (3.13.5-1 Debian:13.8/stable [amd64])
+Inst media-types (13.0.0 Debian:13.8/stable [all])
+Inst netbase (6.5 Debian:13.8/stable [all])
+Inst tzdata (2026f-0+deb13u1 Debian:13.8/stable [all])
+Inst libffi8 (3.4.8-2 Debian:13.8/stable [amd64])
+Inst libtinfo6 (6.5+20250216-2 Debian:13.8/stable [amd64])
+Inst libncursesw6 (6.5+20250216-2 Debian:13.8/stable [amd64])
+Inst readline-common (8.2-6 Debian:13.8/stable [all])
+Inst libreadline8t64 (8.2-6 Debian:13.8/stable [amd64])
+Inst libsqlite3-0 (3.46.1-7+deb13u2 Debian:13.8/stable [amd64])
+Inst libuuid1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libpython3.13-stdlib (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Inst python3.13 (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Inst libpython3-stdlib (3.13.5-1 Debian:13.8/stable [amd64])
+Conf python3-minimal (3.13.5-1 Debian:13.8/stable [amd64])
+Inst python3 (3.13.5-1 Debian:13.8/stable [amd64])
+Inst login.defs (1:4.17.5-0+deb13u1 Debian-Security:13/stable-security [all])
+Inst libattr1 (1:2.5.2-3 Debian:13.8/stable [amd64])
+Inst libbsd0 (0.12.2-2 Debian:13.8/stable [amd64])
+Inst libsemanage-common (3.8.1-1 Debian:13.8/stable [all])
+Inst libsepol2 (3.8.1-1 Debian:13.8/stable [amd64])
+Inst libsemanage2 (3.8.1-1 Debian:13.8/stable [amd64])
+Inst passwd (1:4.17.5-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst adduser (3.152 Debian:13.8/stable [all])
+Inst libproc2-0 (2:4.0.4-9 Debian:13.8/stable [amd64])
+Inst procps (2:4.0.4-9 Debian:13.8/stable [amd64])
+Inst sensible-utils (0.0.25 Debian:13.8/stable [all])
+Inst libtext-charwidth-perl (0.04-11+b4 Debian:13.8/stable [amd64])
+Inst libtext-wrapi18n-perl (0.06-10 Debian:13.8/stable [all])
+Inst ucf (3.0052 Debian:13.8/stable [all])
+Inst libgpg-error0 (1.51-4 Debian:13.8/stable [amd64])
+Inst libassuan9 (3.0.2-2 Debian:13.8/stable [amd64])
+Inst libgcrypt20 (1.11.0-7+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst gpgconf (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Inst libgmp10 (2:6.3.0+dfsg-3 Debian:13.8/stable [amd64])
+Inst libnettle8t64 (3.10.1-1 Debian:13.8/stable [amd64])
+Inst libhogweed6t64 (3.10.1-1 Debian:13.8/stable [amd64])
+Inst libunistring5 (1.3-2 Debian:13.8/stable [amd64])
+Inst libidn2-0 (2.3.8-2 Debian:13.8/stable [amd64])
+Inst libp11-kit0 (0.25.5-3 Debian:13.8/stable [amd64])
+Inst libtasn1-6 (4.20.0-2+deb13u1 Debian:13.8/stable [amd64])
+Inst libgnutls30t64 (3.8.9-3+deb13u4 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libksba8 (1.6.7-2+b1 Debian:13.8/stable [amd64])
+Inst libsasl2-modules-db (2.1.28+dfsg1-9 Debian:13.8/stable [amd64])
+Inst libsasl2-2 (2.1.28+dfsg1-9 Debian:13.8/stable [amd64])
+Inst libldap2 (2.6.10+dfsg-1 Debian:13.8/stable [amd64])
+Inst libnpth0t64 (1.8-3 Debian:13.8/stable [amd64])
+Inst dirmngr (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Inst libbrotli1 (1.1.0-2+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libpng16-16t64 (1.6.48-1+deb13u6 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libfreetype6 (2.13.3+dfsg-1+deb13u2 Debian:13.8/stable [amd64])
+Inst fonts-liberation (1:2.1.5-3 Debian:13.8/stable [all])
+Inst fontconfig-config (2.15.0-2.3 Debian:13.8/stable [amd64])
+Inst libfontconfig1 (2.15.0-2.3 Debian:13.8/stable [amd64])
+Inst fontconfig (2.15.0-2.3 Debian:13.8/stable [amd64])
+Inst fonts-opensymbol (4:102.12+LibO26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Inst gnupg-l10n (2.4.7-21+deb13u1 Debian:13.8/stable [all])
+Inst gpg (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Inst pinentry-curses (1.3.1-2 Debian:13.8/stable [amd64])
+Inst gpg-agent (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Inst gpgsm (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Inst gnupg (2.4.7-21+deb13u1 Debian:13.8/stable [all])
+Inst libstdc++6 (14.2.0-19 Debian:13.8/stable [amd64])
+Inst libabsl20240722 (20240722.0-4 Debian:13.8/stable [amd64])
+Inst librevenge-0.0-0 (0.0.5-3+b2 Debian:13.8/stable [amd64])
+Inst libxml2 (2.12.7+dfsg+really2.9.14-2.1+deb13u3 Debian:13.8/stable [amd64])
+Inst libabw-0.1-1 (0.1.3-1+b2 Debian:13.8/stable [amd64])
+Inst libargon2-1 (0~20190702+dfsg-4+b2 Debian:13.8/stable [amd64])
+Inst libatomic1 (14.2.0-19 Debian:13.8/stable [amd64])
+Inst libblkid1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libboost-iostreams1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Inst libboost-thread1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Inst libicu76 (76.1-4 Debian:13.8/stable [amd64])
+Inst libboost-locale1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Inst libpixman-1-0 (0.44.0-3 Debian:13.8/stable [amd64])
+Inst libxau6 (1:1.0.11-1 Debian:13.8/stable [amd64])
+Inst libxdmcp6 (1:1.1.5-1 Debian:13.8/stable [amd64])
+Inst libxcb1 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Inst libx11-data (2:1.8.12-1 Debian:13.8/stable [all])
+Inst libx11-6 (2:1.8.12-1 Debian:13.8/stable [amd64])
+Inst libxcb-render0 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Inst libxcb-shm0 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Inst libxext6 (2:1.3.4-1+b3 Debian:13.8/stable [amd64])
+Inst libxrender1 (1:0.9.12-1 Debian:13.8/stable [amd64])
+Inst libcairo2 (1.18.4-1+b1 Debian:13.8/stable [amd64])
+Inst libclucene-core1t64 (2.3.3.4+dfsg-1.2+b1 Debian:13.8/stable [amd64])
+Inst libclucene-contribs1t64 (2.3.3.4+dfsg-1.2+b1 Debian:13.8/stable [amd64])
+Inst libkrb5support0 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Inst libcom-err2 (1.47.2-3+b12 Debian:13.8/stable [amd64])
+Inst libk5crypto3 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Inst libkeyutils1 (1.6.3-6 Debian:13.8/stable [amd64])
+Inst libkrb5-3 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Inst libgssapi-krb5-2 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Inst libnghttp2-14 (1.64.0-1.1+deb13u2 Debian:13.8/stable [amd64])
+Inst libnghttp3-9 (1.8.0-1 Debian:13.8/stable [amd64])
+Inst libpsl5t64 (0.21.2-1.1+b1 Debian:13.8/stable [amd64])
+Inst librtmp1 (2.4+20151223.gitfa8646d.1-2+b5 Debian:13.8/stable [amd64])
+Inst libssh2-1t64 (1.11.1-1+deb13u2 Debian:13.8/stable [amd64])
+Inst libcurl4t64 (8.14.1-2+deb13u7 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libcmis-0.6-6t64 (0.6.2-2.1+b1 Debian:13.8/stable [amd64])
+Inst libngtcp2-16 (1.11.0-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libngtcp2-crypto-gnutls8 (1.11.0-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libcurl3t64-gnutls (8.14.1-2+deb13u7 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libmount1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libglib2.0-0t64 (2.84.4-3~deb13u5 Debian:13.8/stable [amd64])
+Inst libdconf1 (0.40.0-5 Debian:13.8/stable [amd64])
+Inst libdeflate0 (1.23-2 Debian:13.8/stable [amd64])
+Inst liblangtag-common (0.6.7-1 Debian:13.8/stable [all])
+Inst liblangtag1 (0.6.7-1+b2 Debian:13.8/stable [amd64])
+Inst libe-book-0.1-1 (0.1.3-2+b4 Debian:13.8/stable [amd64])
+Inst libeot0 (0.01-5+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libepubgen-0.1-1 (0.1.1-1+b2 Debian:13.8/stable [amd64])
+Inst libetonyek-0.1-1 (0.1.12-1 Debian:13.8/stable [amd64])
+Inst libexttextcat-data (3.4.7-1 Debian:13.8/stable [all])
+Inst libexttextcat-2.0-0 (3.4.7-1+b1 Debian:13.8/stable [amd64])
+Inst libgpgme11t64 (1.24.2-3+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libgpgmepp6t64 (1.24.2-3+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libgraphite2-3 (1.3.14-2+deb13u1 Debian:13.8/stable [amd64])
+Inst libharfbuzz0b (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Inst libharfbuzz-icu0 (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Inst libharfbuzz-subset0 (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Inst libhunspell-1.7-0 (1.7.2+really1.7.2-10+b4 Debian:13.8/stable [amd64])
+Inst libhyphen0 (2.8.8-7+b2 Debian:13.8/stable [amd64])
+Inst libjbig0 (2.1-6.1+b2 Debian:13.8/stable [amd64])
+Inst libjpeg62-turbo (1:2.1.5-4 Debian:13.8/stable [amd64])
+Inst liblcms2-2 (2.16-2+deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst liblerc4 (4.0.0+ds-5 Debian:13.8/stable [amd64])
+Inst libltdl7 (2.5.4-4 Debian:13.8/stable [amd64])
+Inst libmd4c0 (0.5.2-2+b1 Debian:13.8/stable [amd64])
+Inst libmhash2 (0.9.9.9-10 Debian:13.8/stable [amd64])
+Inst libmwaw-0.3-3 (0.3.22-1+b2 Debian:13.8/stable [amd64])
+Inst libmythes-1.2-0 (2:1.2.5-1+b2 Debian:13.8/stable [amd64])
+Inst libnspr4 (2:4.36-1 Debian:13.8/stable [amd64])
+Inst libnss3 (2:3.110-1+deb13u5 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libnumbertext-data (1.0.11-4 Debian:13.8/stable [all])
+Inst libnumbertext-1.0-0 (1.0.11-4+b2 Debian:13.8/stable [amd64])
+Inst libodfgen-0.1-1 (0.1.8-2+b2 Debian:13.8/stable [amd64])
+Inst libopenjp2-7 (2.5.3-2.1~deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libsharpyuv0 (1.5.0-0.1 Debian:13.8/stable [amd64])
+Inst libwebp7 (1.5.0-0.1 Debian:13.8/stable [amd64])
+Inst libtiff6 (4.7.0-3+deb13u3 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Inst libpoppler147 (25.03.0-5+deb13u4 Debian:13.8/stable [amd64])
+Inst libpython3.13 (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Inst libxslt1.1 (1.1.35-1.2+deb13u3 Debian:13.8/stable [amd64])
+Inst libyajl2 (2.1.0-5+b2 Debian:13.8/stable [amd64])
+Inst libraptor2-0 (2.0.16-6 Debian:13.8/stable [amd64])
+Inst librasqal3t64 (0.9.33-2.1+b2 Debian:13.8/stable [amd64])
+Inst librdf0t64 (1.0.17-4+b1 Debian:13.8/stable [amd64])
+Inst libreoffice-style-colibre (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Inst libreoffice-uiconfig-common (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Inst libuno-sal3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libuno-salhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libuno-cppu3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst uno-libs-private (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libuno-cppuhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libuno-purpenvhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst ure (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libreoffice-common (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Inst libxmlsec1t64 (1.2.41-1+b1 Debian:13.8/stable [amd64])
+Inst libxmlsec1t64-nss (1.2.41-1+b1 Debian:13.8/stable [amd64])
+Inst libzxcvbn0 (2.5+dfsg-2+b2 Debian:13.8/stable [amd64])
+Inst libreoffice-core-nogui (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libreoffice-base-core (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst libstaroffice-0.0-0 (0.0.7-1+b2 Debian:13.8/stable [amd64])
+Inst libwpd-0.10-10 (0.10.3-2+b2 Debian:13.8/stable [amd64])
+Inst libwpg-0.3-3 (0.3.4-3+b2 Debian:13.8/stable [amd64])
+Inst libwps-0.4-4 (0.4.14-2+b2 Debian:13.8/stable [amd64])
+Inst libreoffice-writer-nogui (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Inst python3-uno (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libpam-modules (1.7.0-5 Debian:13.8/stable [amd64])
+Conf media-types (13.0.0 Debian:13.8/stable [all])
+Conf netbase (6.5 Debian:13.8/stable [all])
+Conf tzdata (2026f-0+deb13u1 Debian:13.8/stable [all])
+Conf libffi8 (3.4.8-2 Debian:13.8/stable [amd64])
+Conf libtinfo6 (6.5+20250216-2 Debian:13.8/stable [amd64])
+Conf libncursesw6 (6.5+20250216-2 Debian:13.8/stable [amd64])
+Conf readline-common (8.2-6 Debian:13.8/stable [all])
+Conf libreadline8t64 (8.2-6 Debian:13.8/stable [amd64])
+Conf libsqlite3-0 (3.46.1-7+deb13u2 Debian:13.8/stable [amd64])
+Conf libuuid1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libpython3.13-stdlib (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Conf python3.13 (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Conf libpython3-stdlib (3.13.5-1 Debian:13.8/stable [amd64])
+Conf python3 (3.13.5-1 Debian:13.8/stable [amd64])
+Conf login.defs (1:4.17.5-0+deb13u1 Debian-Security:13/stable-security [all])
+Conf libattr1 (1:2.5.2-3 Debian:13.8/stable [amd64])
+Conf libbsd0 (0.12.2-2 Debian:13.8/stable [amd64])
+Conf libsemanage-common (3.8.1-1 Debian:13.8/stable [all])
+Conf libsepol2 (3.8.1-1 Debian:13.8/stable [amd64])
+Conf libsemanage2 (3.8.1-1 Debian:13.8/stable [amd64])
+Conf passwd (1:4.17.5-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf adduser (3.152 Debian:13.8/stable [all])
+Conf libproc2-0 (2:4.0.4-9 Debian:13.8/stable [amd64])
+Conf procps (2:4.0.4-9 Debian:13.8/stable [amd64])
+Conf sensible-utils (0.0.25 Debian:13.8/stable [all])
+Conf libtext-charwidth-perl (0.04-11+b4 Debian:13.8/stable [amd64])
+Conf libtext-wrapi18n-perl (0.06-10 Debian:13.8/stable [all])
+Conf ucf (3.0052 Debian:13.8/stable [all])
+Conf libgpg-error0 (1.51-4 Debian:13.8/stable [amd64])
+Conf libassuan9 (3.0.2-2 Debian:13.8/stable [amd64])
+Conf libgcrypt20 (1.11.0-7+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf gpgconf (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Conf libgmp10 (2:6.3.0+dfsg-3 Debian:13.8/stable [amd64])
+Conf libnettle8t64 (3.10.1-1 Debian:13.8/stable [amd64])
+Conf libhogweed6t64 (3.10.1-1 Debian:13.8/stable [amd64])
+Conf libunistring5 (1.3-2 Debian:13.8/stable [amd64])
+Conf libidn2-0 (2.3.8-2 Debian:13.8/stable [amd64])
+Conf libp11-kit0 (0.25.5-3 Debian:13.8/stable [amd64])
+Conf libtasn1-6 (4.20.0-2+deb13u1 Debian:13.8/stable [amd64])
+Conf libgnutls30t64 (3.8.9-3+deb13u4 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libksba8 (1.6.7-2+b1 Debian:13.8/stable [amd64])
+Conf libsasl2-modules-db (2.1.28+dfsg1-9 Debian:13.8/stable [amd64])
+Conf libsasl2-2 (2.1.28+dfsg1-9 Debian:13.8/stable [amd64])
+Conf libldap2 (2.6.10+dfsg-1 Debian:13.8/stable [amd64])
+Conf libnpth0t64 (1.8-3 Debian:13.8/stable [amd64])
+Conf dirmngr (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Conf libbrotli1 (1.1.0-2+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libpng16-16t64 (1.6.48-1+deb13u6 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libfreetype6 (2.13.3+dfsg-1+deb13u2 Debian:13.8/stable [amd64])
+Conf fonts-liberation (1:2.1.5-3 Debian:13.8/stable [all])
+Conf fontconfig-config (2.15.0-2.3 Debian:13.8/stable [amd64])
+Conf libfontconfig1 (2.15.0-2.3 Debian:13.8/stable [amd64])
+Conf fontconfig (2.15.0-2.3 Debian:13.8/stable [amd64])
+Conf fonts-opensymbol (4:102.12+LibO26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Conf gnupg-l10n (2.4.7-21+deb13u1 Debian:13.8/stable [all])
+Conf gpg (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Conf pinentry-curses (1.3.1-2 Debian:13.8/stable [amd64])
+Conf gpg-agent (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Conf gpgsm (2.4.7-21+deb13u1+b5 Debian:13.8/stable [amd64])
+Conf gnupg (2.4.7-21+deb13u1 Debian:13.8/stable [all])
+Conf libstdc++6 (14.2.0-19 Debian:13.8/stable [amd64])
+Conf libabsl20240722 (20240722.0-4 Debian:13.8/stable [amd64])
+Conf librevenge-0.0-0 (0.0.5-3+b2 Debian:13.8/stable [amd64])
+Conf libxml2 (2.12.7+dfsg+really2.9.14-2.1+deb13u3 Debian:13.8/stable [amd64])
+Conf libabw-0.1-1 (0.1.3-1+b2 Debian:13.8/stable [amd64])
+Conf libargon2-1 (0~20190702+dfsg-4+b2 Debian:13.8/stable [amd64])
+Conf libatomic1 (14.2.0-19 Debian:13.8/stable [amd64])
+Conf libblkid1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libboost-iostreams1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Conf libboost-thread1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Conf libicu76 (76.1-4 Debian:13.8/stable [amd64])
+Conf libboost-locale1.83.0 (1.83.0-4.2 Debian:13.8/stable [amd64])
+Conf libpixman-1-0 (0.44.0-3 Debian:13.8/stable [amd64])
+Conf libxau6 (1:1.0.11-1 Debian:13.8/stable [amd64])
+Conf libxdmcp6 (1:1.1.5-1 Debian:13.8/stable [amd64])
+Conf libxcb1 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Conf libx11-data (2:1.8.12-1 Debian:13.8/stable [all])
+Conf libx11-6 (2:1.8.12-1 Debian:13.8/stable [amd64])
+Conf libxcb-render0 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Conf libxcb-shm0 (1.17.0-2+b1 Debian:13.8/stable [amd64])
+Conf libxext6 (2:1.3.4-1+b3 Debian:13.8/stable [amd64])
+Conf libxrender1 (1:0.9.12-1 Debian:13.8/stable [amd64])
+Conf libcairo2 (1.18.4-1+b1 Debian:13.8/stable [amd64])
+Conf libclucene-core1t64 (2.3.3.4+dfsg-1.2+b1 Debian:13.8/stable [amd64])
+Conf libclucene-contribs1t64 (2.3.3.4+dfsg-1.2+b1 Debian:13.8/stable [amd64])
+Conf libkrb5support0 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Conf libcom-err2 (1.47.2-3+b12 Debian:13.8/stable [amd64])
+Conf libk5crypto3 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Conf libkeyutils1 (1.6.3-6 Debian:13.8/stable [amd64])
+Conf libkrb5-3 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Conf libgssapi-krb5-2 (1.21.3-5+deb13u2 Debian-Security:13/stable-security [amd64])
+Conf libnghttp2-14 (1.64.0-1.1+deb13u2 Debian:13.8/stable [amd64])
+Conf libnghttp3-9 (1.8.0-1 Debian:13.8/stable [amd64])
+Conf libpsl5t64 (0.21.2-1.1+b1 Debian:13.8/stable [amd64])
+Conf librtmp1 (2.4+20151223.gitfa8646d.1-2+b5 Debian:13.8/stable [amd64])
+Conf libssh2-1t64 (1.11.1-1+deb13u2 Debian:13.8/stable [amd64])
+Conf libcurl4t64 (8.14.1-2+deb13u7 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libcmis-0.6-6t64 (0.6.2-2.1+b1 Debian:13.8/stable [amd64])
+Conf libngtcp2-16 (1.11.0-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libngtcp2-crypto-gnutls8 (1.11.0-1+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libcurl3t64-gnutls (8.14.1-2+deb13u7 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libmount1 (2.41.5-0+deb13u1 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libglib2.0-0t64 (2.84.4-3~deb13u5 Debian:13.8/stable [amd64])
+Conf libdconf1 (0.40.0-5 Debian:13.8/stable [amd64])
+Conf libdeflate0 (1.23-2 Debian:13.8/stable [amd64])
+Conf liblangtag-common (0.6.7-1 Debian:13.8/stable [all])
+Conf liblangtag1 (0.6.7-1+b2 Debian:13.8/stable [amd64])
+Conf libe-book-0.1-1 (0.1.3-2+b4 Debian:13.8/stable [amd64])
+Conf libeot0 (0.01-5+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libepubgen-0.1-1 (0.1.1-1+b2 Debian:13.8/stable [amd64])
+Conf libetonyek-0.1-1 (0.1.12-1 Debian:13.8/stable [amd64])
+Conf libexttextcat-data (3.4.7-1 Debian:13.8/stable [all])
+Conf libexttextcat-2.0-0 (3.4.7-1+b1 Debian:13.8/stable [amd64])
+Conf libgpgme11t64 (1.24.2-3+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libgpgmepp6t64 (1.24.2-3+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libgraphite2-3 (1.3.14-2+deb13u1 Debian:13.8/stable [amd64])
+Conf libharfbuzz0b (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Conf libharfbuzz-icu0 (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Conf libharfbuzz-subset0 (10.2.0-1+deb13u1 Debian:13.8/stable [amd64])
+Conf libhunspell-1.7-0 (1.7.2+really1.7.2-10+b4 Debian:13.8/stable [amd64])
+Conf libhyphen0 (2.8.8-7+b2 Debian:13.8/stable [amd64])
+Conf libjbig0 (2.1-6.1+b2 Debian:13.8/stable [amd64])
+Conf libjpeg62-turbo (1:2.1.5-4 Debian:13.8/stable [amd64])
+Conf liblcms2-2 (2.16-2+deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf liblerc4 (4.0.0+ds-5 Debian:13.8/stable [amd64])
+Conf libltdl7 (2.5.4-4 Debian:13.8/stable [amd64])
+Conf libmd4c0 (0.5.2-2+b1 Debian:13.8/stable [amd64])
+Conf libmhash2 (0.9.9.9-10 Debian:13.8/stable [amd64])
+Conf libmwaw-0.3-3 (0.3.22-1+b2 Debian:13.8/stable [amd64])
+Conf libmythes-1.2-0 (2:1.2.5-1+b2 Debian:13.8/stable [amd64])
+Conf libnspr4 (2:4.36-1 Debian:13.8/stable [amd64])
+Conf libnss3 (2:3.110-1+deb13u5 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libnumbertext-data (1.0.11-4 Debian:13.8/stable [all])
+Conf libnumbertext-1.0-0 (1.0.11-4+b2 Debian:13.8/stable [amd64])
+Conf libodfgen-0.1-1 (0.1.8-2+b2 Debian:13.8/stable [amd64])
+Conf libopenjp2-7 (2.5.3-2.1~deb13u2 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libsharpyuv0 (1.5.0-0.1 Debian:13.8/stable [amd64])
+Conf libwebp7 (1.5.0-0.1 Debian:13.8/stable [amd64])
+Conf libtiff6 (4.7.0-3+deb13u3 Debian:13.8/stable, Debian-Security:13/stable-security [amd64])
+Conf libpoppler147 (25.03.0-5+deb13u4 Debian:13.8/stable [amd64])
+Conf libpython3.13 (3.13.5-2+deb13u5 Debian:13.8/stable [amd64])
+Conf libxslt1.1 (1.1.35-1.2+deb13u3 Debian:13.8/stable [amd64])
+Conf libyajl2 (2.1.0-5+b2 Debian:13.8/stable [amd64])
+Conf libraptor2-0 (2.0.16-6 Debian:13.8/stable [amd64])
+Conf librasqal3t64 (0.9.33-2.1+b2 Debian:13.8/stable [amd64])
+Conf librdf0t64 (1.0.17-4+b1 Debian:13.8/stable [amd64])
+Conf libreoffice-style-colibre (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Conf libreoffice-uiconfig-common (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Conf libuno-sal3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libuno-salhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libuno-cppu3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf uno-libs-private (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libuno-cppuhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libuno-purpenvhelpergcc3-3t64 (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf ure (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libreoffice-common (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [all])
+Conf libxmlsec1t64 (1.2.41-1+b1 Debian:13.8/stable [amd64])
+Conf libxmlsec1t64-nss (1.2.41-1+b1 Debian:13.8/stable [amd64])
+Conf libzxcvbn0 (2.5+dfsg-2+b2 Debian:13.8/stable [amd64])
+Conf libreoffice-core-nogui (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libreoffice-base-core (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf libstaroffice-0.0-0 (0.0.7-1+b2 Debian:13.8/stable [amd64])
+Conf libwpd-0.10-10 (0.10.3-2+b2 Debian:13.8/stable [amd64])
+Conf libwpg-0.3-3 (0.3.4-3+b2 Debian:13.8/stable [amd64])
+Conf libwps-0.4-4 (0.4.14-2+b2 Debian:13.8/stable [amd64])
+Conf libreoffice-writer-nogui (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+Conf python3-uno (4:26.8.3.1-0+deb13u1 Debian-Security:13/stable-security [amd64])
+
+__METADATA__
+Package: gcc-14-base
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 112
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: amd64
+Breaks: gnat (<< 7)
+Description: GCC, the GNU Compiler Collection (base package)
+Description-md5: b6e93638a6d08ea7a18929d7cf078e5d
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/gcc-14-base_14.2.0-19_amd64.deb
+Size: 49432
+MD5sum: 8c82dcf89447f04e600379a1a1871f3b
+SHA256: 5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6
+
+Package: libc6
+Source: glibc
+Version: 2.41-12+deb13u6
+Installed-Size: 13225
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Architecture: amd64
+Replaces: libc6-amd64
+Depends: libgcc-s1
+Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis, libnss-nisplus
+Breaks: base-files (<< 13.3~), chrony (<< 4.2-3~), dhcpcd (<< 1:10.1.0-7~), fakechroot (<< 2.19-3.5), firefox (<< 91~), firefox-esr (<< 91~), gnumach-image-1.8-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-486-dbg (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486-dbg (<< 2:1.8+git20210923~), hurd (<< 1:0.9.git20220301-2), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.41), locales-all (<< 2.41), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.41), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-iptables (<< 1.0.0-2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), tinydns (<< 1:1.05-14), uwsgi-plugin-pypy3 (<< 0.0.2+b1), valgrind (<< 1:3.19.0-1~)
+Description: GNU C Library: Shared libraries
+Description-md5: fc3001b0b90a1c8e6690b283a619d57f
+Homepage: https://www.gnu.org/software/libc/libc.html
+Multi-Arch: same
+Recommends: libidn2-0 (>= 2.0.5~)
+Section: libs
+Priority: optional
+Filename: pool/updates/main/g/glibc/libc6_2.41-12+deb13u6_amd64.deb
+Size: 2852508
+SHA256: e9bb3497fa0def62266ef6300d07ce830ef52d52922352723417d3719ef87f0e
+
+Package: libgcc-s1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 197
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: amd64
+Replaces: libgcc1 (<< 1:10)
+Provides: libgcc1 (= 1:14.2.0-19)
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.35)
+Description: GCC support library
+Description-md5: bbd60d723e97d8e06c04228ee4c76f10
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Important: yes
+Protected: yes
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libgcc-s1_14.2.0-19_amd64.deb
+Size: 72772
+MD5sum: 6064bfcea6a7553d15ef00ca9d3e8df3
+SHA256: 3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150
+
+Package: libbz2-1.0
+Source: bzip2
+Version: 1.0.8-6
+Installed-Size: 96
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.4)
+Description: high-quality block-sorting file compressor library - runtime
+Description-md5: 88cb63f2e4d8cedcf07307314fc3c3d3
+Multi-Arch: same
+Homepage: https://sourceware.org/bzip2/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/b/bzip2/libbz2-1.0_1.0.8-6_amd64.deb
+Size: 37912
+MD5sum: 9b894973cee72ed70062492ef177bb5e
+SHA256: cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310
+
+Package: liblzma5
+Source: xz-utils
+Version: 5.8.1-1+deb13u2
+Installed-Size: 435
+Maintainer: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Breaks: liblzma2 (<< 5.1.1alpha+20110809-3~)
+Description: XZ-format compression library
+Description-md5: 0ceca09eb4ab99863be3578fa55e7d2b
+Multi-Arch: same
+Homepage: https://tukaani.org/xz/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/x/xz-utils/liblzma5_5.8.1-1+deb13u2_amd64.deb
+Size: 309696
+MD5sum: 9badbd9749f3f453814081e53573bb4b
+SHA256: b38acab30f295bf1066a6632e31cbd0a1980f2924b38040cda131d5dea5384ec
+
+Package: libmd0
+Source: libmd (1.1.0-2)
+Version: 1.1.0-2+b1
+Installed-Size: 94
+Maintainer: Guillem Jover <guillem@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.33)
+Description: message digest functions from BSD systems - shared library
+Description-md5: 9f178d99a8400fec0a8ae1aa28518f9b
+Multi-Arch: same
+Homepage: https://www.hadrons.org/software/libmd/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libm/libmd/libmd0_1.1.0-2+b1_amd64.deb
+Size: 36272
+MD5sum: b19d4b4209fcbc0a387d8563f7b50e27
+SHA256: 7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44
+
+Package: libpcre2-8-0
+Source: pcre2
+Version: 10.46-1~deb13u3
+Installed-Size: 774
+Maintainer: Matthew Vernon <matthew@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Description: New Perl Compatible Regular Expression Library- 8 bit runtime files
+Description-md5: c7a3d45ed09bfb032aada6998b70c4e1
+Multi-Arch: same
+Homepage: https://github.com/PCRE2Project/pcre2
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/pcre2/libpcre2-8-0_10.46-1~deb13u3_amd64.deb
+Size: 299148
+MD5sum: d0965255b85d2c4fe4e97f4c3f3ca8b1
+SHA256: e226f661d918f04daf38cdbc4806b7ed7d6ef95c7eb0ade692fc350e31970040
+
+Package: libselinux1
+Source: libselinux
+Version: 3.8.1-1
+Installed-Size: 229
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libpcre2-8-0 (>= 10.22)
+Description: SELinux runtime shared libraries
+Description-md5: 90f6e1cb06c527bc3fc11ec6f969c59c
+Multi-Arch: same
+Homepage: https://github.com/SELinuxProject
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libselinux/libselinux1_3.8.1-1_amd64.deb
+Size: 84680
+MD5sum: 6f70ae12d588cad7039e43c24449cc13
+SHA256: 68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5
+
+Package: libzstd1
+Source: libzstd
+Version: 1.5.7+dfsg-1+deb13u1
+Installed-Size: 847
+Maintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Description: fast lossless compression algorithm
+Description-md5: 5529781042229a3d4fc1e69daa94d736
+Homepage: https://github.com/facebook/zstd
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libz/libzstd/libzstd1_1.5.7+dfsg-1+deb13u1_amd64.deb
+Size: 304140
+SHA256: 23a6f8a774d5dceda5f759b4ecdcdd652dfbefbf8271912e6a7ab0ee3250dc75
+
+Package: zlib1g
+Source: zlib
+Version: 1:1.3.dfsg+really1.3.1-1+deb13u1
+Installed-Size: 172
+Maintainer: Mark Brown <broonie@debian.org>
+Architecture: amd64
+Provides: libz1
+Depends: libc6 (>= 2.14)
+Conflicts: zlib1 (<= 1:1.0.4-7)
+Breaks: libxml2 (<< 2.7.6.dfsg-2), texlive-binaries (<< 2023.20230311.66589-8)
+Description: compression library - runtime
+Description-md5: 567f396aeeb2b2b63295099aed237057
+Multi-Arch: same
+Homepage: http://zlib.net/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb
+Size: 88720
+MD5sum: 6c51ada7eb3cee56eb17db4689a030ac
+SHA256: 8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb
+
+Package: libacl1
+Source: acl (2.3.2-2)
+Version: 2.3.2-2+b1
+Installed-Size: 74
+Maintainer: Guillem Jover <guillem@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: access control list - shared library
+Description-md5: 819a4a0833dcbd5db23e4a5fd341c3aa
+Multi-Arch: same
+Homepage: https://savannah.nongnu.org/projects/acl/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/a/acl/libacl1_2.3.2-2+b1_amd64.deb
+Size: 32860
+MD5sum: e9a3f4f9c1e4b225066d5102567f2fe6
+SHA256: 08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d
+
+Package: tar
+Version: 1.35+dfsg-3.1
+Essential: yes
+Installed-Size: 3085
+Maintainer: Janos Lenart <ocsi@debian.org>
+Architecture: amd64
+Replaces: cpio (<< 2.4.2-39)
+Pre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: bzip2, ncompress, xz-utils, tar-scripts, tar-doc
+Conflicts: cpio (<= 2.4.2-38)
+Breaks: dpkg-dev (<< 1.14.26)
+Description: GNU version of the tar archiving utility
+Description-md5: 48033bf96442788d1f697785773ad9bb
+Multi-Arch: foreign
+Homepage: https://www.gnu.org/software/tar/
+Tag: admin::backup, admin::file-distribution, devel::packaging,
+ implemented-in::c, interface::commandline, role::program,
+ scope::utility, suite::gnu, use::storing, works-with-format::tar,
+ works-with::archive, works-with::file
+Section: utils
+Priority: required
+Filename: pool/main/t/tar/tar_1.35+dfsg-3.1_amd64.deb
+Size: 814968
+MD5sum: 31ebc19d9c4c1c57b1f337f3618588a9
+SHA256: 214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de
+
+Package: dpkg
+Version: 1.22.22
+Essential: yes
+Installed-Size: 6587
+Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>
+Architecture: amd64
+Depends: tar (>= 1.28-1)
+Pre-Depends: libbz2-1.0, libc6 (>= 2.38), liblzma5 (>= 5.4.0), libmd0 (>= 0.0.0), libselinux1 (>= 3.1~), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Suggests: apt, debsig-verify
+Breaks: libapt-pkg5.0 (<< 1.7~b), lsb-base (<< 10.2019031300)
+Description: Debian package management system
+Description-md5: 2f156c6a30cc39895ad3487111e8c190
+Multi-Arch: foreign
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Tag: admin::package-management, devel::lang:perl, devel::library,
+ implemented-in::c, implemented-in::perl, interface::commandline,
+ role::devel-lib, role::program, scope::utility, suite::debian,
+ use::configuring, works-with::software:package
+Section: admin
+Priority: required
+Filename: pool/main/d/dpkg/dpkg_1.22.22_amd64.deb
+Size: 1537216
+MD5sum: 5f21fa24ba8ab8547bd70787875a7a2c
+SHA256: 3e800c6d75e8e709007ed1c356e5fa8509a75c1694fb0a1183709abc9cfdc1f3
+
+Package: libcrypt1
+Source: libxcrypt
+Version: 1:4.4.38-1
+Installed-Size: 234
+Maintainer: Marco d'Itri <md@linux.it>
+Architecture: amd64
+Replaces: libc6 (<< 2.29-4)
+Depends: libc6 (>= 2.38)
+Conflicts: libpam0g (<< 1.4.0-10)
+Description: libcrypt shared library
+Description-md5: deac8c9adc422e925bdaf6bffdd3e875
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxcrypt/libcrypt1_4.4.38-1_amd64.deb
+Size: 90072
+MD5sum: 37526873776d5dc3c39768419fe62192
+SHA256: 0ebc144d662e3197982d1bf3a7b8b35ca845e54c68811de0328b1f0d7c67585c
+
+Package: perl-base
+Source: perl
+Version: 5.40.1-6+deb13u1
+Essential: yes
+Installed-Size: 7815
+Maintainer: Niko Tyni <ntyni@debian.org>
+Architecture: amd64
+Replaces: libfile-path-perl (<< 2.18), libfile-temp-perl (<< 0.2311), libio-socket-ip-perl (<< 0.42), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.038), libxsloader-perl (<< 0.32), perl (<< 5.10.1-12), perl-modules (<< 5.20.1-3)
+Provides: libfile-path-perl (= 2.18), libfile-temp-perl (= 0.2311), libio-socket-ip-perl (= 0.42), libscalar-list-utils-perl (= 1:1.63), libsocket-perl (= 2.038), libxsloader-perl (= 0.32), perlapi-5.40.0, perlapi-5.40.1
+Pre-Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0)
+Suggests: perl, sensible-utils
+Conflicts: defoma (<< 0.11.12), doc-base (<< 0.10.3), mono-gac (<< 2.10.8.1-3), safe-rm (<< 0.8), update-inetd (<< 4.41)
+Breaks: amanda-common (<< 1:3.3.9-2), backuppc (<< 4.4.0-7~), bucardo (<< 5.5.0-1.1), debconf (<< 1.5.61), dh-haskell (<< 0.3), duck (<< 0.14.1), intltool (<< 0.51.0-4), kio-perldoc (<< 20.04.1-1), latexml (<< 0.8.4-2), libdevel-mat-dumper-perl (<< 0.42-3), libencode-arabic-perl (<< 14.2-2), libexception-class-perl (<< 1.42), libfile-path-perl (<< 2.18), libfile-spec-perl (<< 3.9100), libfile-temp-perl (<< 0.2311), libgnupg-interface-perl (<< 1.02-4), libio-socket-ip-perl (<< 0.42), liblexical-failure-perl (<< 0.001000), libmp3-tag-perl (<< 1.13-1.2), libnumber-format-perl (<< 1.76), libsbuild-perl (<< 0.67.0-1), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.038), libur-perl (<< 0.470+ds-3), libxsloader-perl (<< 0.32), mailagent (<< 1:3.1-81-2), perl (<< 5.40.1~), perl-modules (<< 5.40.1~), pod2pdf (<< 0.42-5.1), slic3r (<< 1.2.9+dfsg-6.1), slic3r-prusa (<< 1.37.0+dfsg-1.1), texinfo (<< 6.1.0.dfsg.1-8)
+Description: minimal Perl system
+Description-md5: 71551f199284cd26b0352827389f8b4b
+Homepage: https://dev.perl.org/perl5/
+Tag: devel::interpreter, devel::lang:perl, devel::library, implemented-in::c,
+ implemented-in::perl, interface::commandline, role::devel-lib,
+ role::program, role::shared-lib
+Section: perl
+Priority: required
+Filename: pool/main/p/perl/perl-base_5.40.1-6+deb13u1_amd64.deb
+Size: 1666320
+MD5sum: bb99bd2a5be201fd258fe19ca8d9f6ce
+SHA256: b795464137a0f4d443fc9284f4b93e883fb83883cb533adf300ac660807a352a
+
+Package: libdebconfclient0
+Source: cdebconf
+Version: 0.280
+Installed-Size: 38
+Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: Debian Configuration Management System (C-implementation library)
+Description-md5: b6846d950dc3d5d61a275932cc66b18d
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/c/cdebconf/libdebconfclient0_0.280_amd64.deb
+Size: 10632
+MD5sum: 0eec698fd18895d578b63d64216aeb3e
+SHA256: 25acadc8b394bc86d05df16e70975e523f8f839a7d8d6d5e22c1cafdcef741aa
+
+Package: base-passwd
+Version: 3.6.7
+Essential: yes
+Installed-Size: 272
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: base
+Depends: libc6 (>= 2.34), libdebconfclient0 (>= 0.145), libselinux1 (>= 3.1~)
+Recommends: debconf (>= 0.5) | debconf-2.0
+Description: Debian base system master password and group files
+Description-md5: aad0cc52ee72b2469af5552851e49f03
+Multi-Arch: foreign
+Tag: admin::configuring, admin::user-management, implemented-in::c,
+ interface::commandline, role::app-data, role::program, scope::utility,
+ security::authentication, suite::debian, use::login
+Section: admin
+Priority: required
+Filename: pool/main/b/base-passwd/base-passwd_3.6.7_amd64.deb
+Size: 53712
+MD5sum: f7e42367f9aa329b83c4aecd865c8bc4
+SHA256: cf31c6956ab5f65815d9d9ea1615c4f78ecd2893c31119658248a4756cee83e7
+
+Package: init-system-helpers
+Version: 1.69~deb13u1
+Essential: yes
+Installed-Size: 133
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Architecture: all
+Description: helper tools for all init systems
+Description-md5: facafbf6c4b9fd95c34e95938629ecef
+Multi-Arch: foreign
+Tag: admin::boot, implemented-in::perl, role::program
+Section: admin
+Priority: required
+Filename: pool/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1_all.deb
+Size: 39360
+MD5sum: 48f451739effa45774b7b78d51671fdb
+SHA256: addf78073e1cbc5a5508937e11d2571055e29835e00ee8fab52a66775649378f
+
+Package: libaudit-common
+Source: audit
+Version: 1:4.0.2-2+deb13u1
+Installed-Size: 25
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Architecture: all
+Description: Dynamic library for security auditing - common files
+Description-md5: f1e698fe58902299a06c8f79f079ac9a
+Multi-Arch: foreign
+Homepage: https://people.redhat.com/sgrubb/audit/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/a/audit/libaudit-common_4.0.2-2+deb13u1_all.deb
+Size: 12812
+MD5sum: 1b9fe3a7575e5c8d76e58dad50fd6628
+SHA256: b9d32e5ff04fd747aacb7d6b3ebbbbf734ddefb2f1695f0b1b2a4b5e51b1052e
+
+Package: libcap-ng0
+Source: libcap-ng (0.8.5-4)
+Version: 0.8.5-4+b1
+Installed-Size: 66
+Maintainer: Håvard F. Aasen <havard.f.aasen@pfft.no>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: alternate POSIX capabilities library
+Description-md5: 43e332337e845c9ae5422001e67a1209
+Multi-Arch: same
+Homepage: https://people.redhat.com/sgrubb/libcap-ng
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libc/libcap-ng/libcap-ng0_0.8.5-4+b1_amd64.deb
+Size: 17584
+MD5sum: e04dd4fde0a940901b89f48ce9a85056
+SHA256: 20a9e4b0619a3eb2566338223bed135dde5a601eaa2f8fdd5f20b94506addcac
+
+Package: libaudit1
+Source: audit
+Version: 1:4.0.2-2+deb13u1
+Installed-Size: 198
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Architecture: amd64
+Depends: libaudit-common (>= 1:4.0.2-2+deb13u1), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9)
+Description: Dynamic library for security auditing
+Description-md5: ec521af3cbcca51c5a26a117f114a9b5
+Multi-Arch: same
+Homepage: https://people.redhat.com/sgrubb/audit/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/a/audit/libaudit1_4.0.2-2+deb13u1_amd64.deb
+Size: 57680
+MD5sum: d2670c7cc7ad9e3693b67d53a9e88239
+SHA256: 3d1dd3f031a56f01b747e2acc0e14575212580e6fa63d800c44cb0a31f1edfd7
+
+Package: libdb5.3t64
+Source: db5.3
+Version: 5.3.28+dfsg2-9
+Installed-Size: 1854
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Architecture: amd64
+Replaces: libdb5.3
+Provides: libdb5.3 (= 5.3.28+dfsg2-9)
+Depends: libc6 (>= 2.38)
+Breaks: libdb5.3 (<< 5.3.28+dfsg2-9)
+Description: Berkeley v5.3 Database Libraries [runtime]
+Description-md5: 6cef0d1fc062f09a5c2c1209dc807be1
+Multi-Arch: same
+Homepage: http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html
+Section: libs
+Priority: optional
+Filename: pool/main/d/db5.3/libdb5.3t64_5.3.28+dfsg2-9_amd64.deb
+Size: 703676
+MD5sum: e1e13d06a827146d302556533c22d9af
+SHA256: 18d02510ee78b67e4504ba050176797a200ff24214a7cd318082ab60ad7bf3fc
+
+Package: debconf
+Version: 1.5.91
+Installed-Size: 497
+Maintainer: Debconf Developers <debconf-devel@lists.alioth.debian.org>
+Architecture: all
+Replaces: debconf-tiny
+Provides: debconf-2.0
+Recommends: apt (>= 2.9.11~) | apt-utils, debconf-i18n
+Suggests: debconf-doc, debconf-kde-helper, debconf-utils, libgtk3-perl, libnet-ldap-perl, libterm-readline-gnu-perl, perl, whiptail | dialog
+Conflicts: debconf-tiny, whiptail-utf8 (<= 0.50.17-13)
+Description: Debian configuration management system
+Description-md5: 85b82bf406dfc9a635114f44ab7fb66d
+Multi-Arch: foreign
+Tag: admin::configuring, implemented-in::perl, interface::commandline,
+ interface::graphical, interface::text-mode, interface::x11,
+ role::program, scope::utility, suite::debian, uitoolkit::TODO,
+ uitoolkit::gtk, uitoolkit::ncurses, uitoolkit::qt, use::configuring,
+ x11::application
+Section: admin
+Priority: required
+Filename: pool/main/d/debconf/debconf_1.5.91_all.deb
+Size: 121088
+MD5sum: 19f464db8fc065dfbca92198ee28f058
+SHA256: 1ddc7e6c5925f748eefb7ca811d98e049f18c158bb21fbc7e122262ce6011e49
+
+Package: libpam0g
+Source: pam
+Version: 1.7.0-5
+Installed-Size: 194
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Replaces: libpam0g-util, libpam0t64 (<< 1.5.3-5)
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0
+Suggests: libpam-doc
+Breaks: libpam0t64 (<< 1.5.3-5)
+Description: Pluggable Authentication Modules library
+Description-md5: af00a40029e1e1d2ad04c042c3b18095
+Multi-Arch: same
+Homepage: http://www.linux-pam.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/pam/libpam0g_1.7.0-5_amd64.deb
+Size: 69880
+MD5sum: 85eb956ec02cc01d4db1534a0c3a6dcd
+SHA256: 4f5bde27d8df2de6ea8990319b42d9974f56a3ba9907ce7296fd0f8964fc9fb1
+
+Package: libcap2
+Source: libcap2 (1:2.75-10+deb13u1)
+Version: 1:2.75-10+deb13u1+b3
+Installed-Size: 92
+Maintainer: Christian Kastner <ckk@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: POSIX 1003.1e capabilities (library)
+Description-md5: cd474c07928607f123b20712016d716e
+Multi-Arch: same
+Homepage: https://sites.google.com/site/fullycapable/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libc/libcap2/libcap2_2.75-10+deb13u1+b3_amd64.deb
+Size: 28988
+MD5sum: 8764a93629039e2357a3163c36de58e2
+SHA256: 89fc4d34fc7a28ad6f0fcd0c561ab253b9dedf6f77f5a000b47c276c8295bf67
+
+Package: libsystemd0
+Source: systemd
+Version: 257.13-1~deb13u1
+Installed-Size: 1223
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Recommends: libzstd1
+Suggests: libgcrypt20, liblz4-1, liblzma5
+Description: systemd utility library
+Description-md5: 9afc42993cf4bce87281097b6b9586c9
+Multi-Arch: same
+Homepage: https://systemd.io
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/s/systemd/libsystemd0_257.13-1~deb13u1_amd64.deb
+Size: 454648
+MD5sum: d0c6b2615647d5f983b761695566bf51
+SHA256: ab0d4127b5e46e6f8c015a1db15a62ba9ae274cdefa150083adf90ada0600ea1
+
+Package: libpam-modules-bin
+Source: pam
+Version: 1.7.0-5
+Installed-Size: 206
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Replaces: libpam-modules (<< 1.5.2-5~)
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsystemd0 (>= 254)
+Description: Pluggable Authentication Modules for PAM - helper binaries
+Description-md5: 25d278fc7450d5202a9a137f71302e58
+Multi-Arch: foreign
+Homepage: http://www.linux-pam.org/
+Tag: admin::login, admin::user-management, implemented-in::c, protocol::ldap,
+ role::plugin, role::program, role::shared-lib,
+ security::authentication, use::login
+Section: admin
+Priority: required
+Filename: pool/main/p/pam/libpam-modules-bin_1.7.0-5_amd64.deb
+Size: 49116
+MD5sum: a6c7ea0cf7c66828445774c7c3c7ccc8
+SHA256: cc72066d008444317738e8e931d6131b301466b4e2dd5ef5baa75fb1a45d61a7
+
+Package: libpam-modules
+Source: pam
+Version: 1.7.0-5
+Installed-Size: 923
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Replaces: libpam-umask, libpam0g-util
+Provides: libpam-mkhomedir, libpam-motd, libpam-umask
+Pre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libdb5.3t64, libpam0g (>= 1.4.1), libselinux1 (>= 3.1~), libsystemd0 (>= 254), debconf (>= 0.5) | debconf-2.0, libpam-modules-bin (= 1.7.0-5)
+Conflicts: libpam-mkhomedir, libpam-motd, libpam-umask
+Description: Pluggable Authentication Modules for PAM
+Description-md5: 234b9429528430ead853cc8bbe97ffb4
+Multi-Arch: same
+Homepage: http://www.linux-pam.org/
+Tag: implemented-in::c, role::plugin, security::authentication
+Section: admin
+Priority: required
+Filename: pool/main/p/pam/libpam-modules_1.7.0-5_amd64.deb
+Size: 178696
+MD5sum: e23fe049a9c98324298ccc072ef40372
+SHA256: 9679ade117f8775ac0471f48a92652ab8e8dcda4e2ff06de75158cded9cfd83c
+
+Package: libexpat1
+Source: expat
+Version: 2.9.0-1~deb13u1
+Installed-Size: 427
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Architecture: amd64
+Pre-Depends: libc6 (>= 2.36)
+Description: XML parsing C library - runtime library
+Description-md5: 969a775adb36dbfb73b9d7ef67f13bd6
+Multi-Arch: same
+Homepage: https://libexpat.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/e/expat/libexpat1_2.9.0-1~deb13u1_amd64.deb
+Size: 125744
+MD5sum: bd8a27aab82e93501bb2028635c540cb
+SHA256: feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832
+
+Package: openssl-provider-legacy
+Source: openssl
+Version: 3.5.10-1~deb13u1
+Installed-Size: 433
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Architecture: amd64
+Replaces: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Depends: libc6 (>= 2.14), libssl3t64 (>= 3.0.3)
+Breaks: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Description: Secure Sockets Layer toolkit - cryptographic utility
+Description-md5: 6ae6f8ddd6448e07b5d86dc9b813dddd
+Homepage: https://openssl-library.org
+Multi-Arch: foreign
+Section: utils
+Priority: optional
+Filename: pool/updates/main/o/openssl/openssl-provider-legacy_3.5.10-1~deb13u1_amd64.deb
+Size: 325656
+SHA256: 15c713d20c7a6793d71cd1fc701410d4dd263ca4dd993361387dce1d48bb0bda
+
+Package: libssl3t64
+Source: openssl
+Version: 3.5.10-1~deb13u1
+Installed-Size: 8132
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Architecture: amd64
+Replaces: libssl3
+Provides: libssl3 (= 3.5.10-1~deb13u1)
+Depends: libc6 (>= 2.38), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), openssl-provider-legacy
+Breaks: freeradius (<< 3.2.7+dfsg-1+deb13u1), libssl3 (<< 3.5.10-1~deb13u1), openssh-client (<< 1:9.4p1), openssh-server (<< 1:9.4p1), python3-m2crypto (<< 0.38.0-4)
+Description: Secure Sockets Layer toolkit - shared libraries
+Description-md5: 88547c6206c7fbc4fcc7d09ce100d210
+Homepage: https://openssl-library.org
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/o/openssl/libssl3t64_3.5.10-1~deb13u1_amd64.deb
+Size: 2472404
+SHA256: 0637cf06d62cb22ef7b285b2e9b43a2ad6c27efcd6cc477e4b17115ded573031
+
+Package: libpython3.13-minimal
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 5452
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Replaces: libpython3.13-stdlib (<< 3.13.1-3~)
+Depends: libc6 (>= 2.14), libssl3t64 (>= 3.4.0)
+Recommends: libpython3.13-stdlib
+Conflicts: binfmt-support (<< 1.1.2)
+Breaks: libpython3.13-stdlib (<< 3.13.1-3~)
+Description: Minimal subset of the Python language (version 3.13)
+Description-md5: 27c5988c4d00dbac20f8472c2133a9c6
+Multi-Arch: same
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb
+Size: 863168
+MD5sum: 07f90aacf69496edd838cda5cb8e9c52
+SHA256: a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49
+
+Package: python3.13-minimal
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 6768
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Depends: libpython3.13-minimal (= 3.13.5-2+deb13u5), libexpat1 (>= 2.6.0), zlib1g (>= 1:1.2.0)
+Pre-Depends: libc6 (>= 2.38)
+Recommends: python3.13
+Suggests: binfmt-support
+Conflicts: binfmt-support (<< 1.1.2)
+Description: Minimal subset of the Python language (version 3.13)
+Description-md5: 685ad02ad5817a3f5556dd073b0ac237
+Multi-Arch: allowed
+Cnf-Visible-Pkgname: python3.13
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_amd64.deb
+Size: 2224552
+MD5sum: 4508ece04bd19c67ca9bde8c3a457a98
+SHA256: c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073
+
+Package: python3-minimal
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 112
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Depends: dpkg (>= 1.13.20)
+Pre-Depends: python3.13-minimal (>= 3.13.5-1~)
+Description: minimal subset of the Python language (default python3 version)
+Description-md5: 4d8f3e7631367b29d782a89023d03be4
+Multi-Arch: allowed
+Homepage: https://www.python.org/
+Cnf-Visible-Pkgname: python3
+Tag: devel::interpreter, devel::lang:python, devel::library,
+ implemented-in::c, implemented-in::python, role::devel-lib,
+ role::program, role::shared-lib
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/python3-minimal_3.13.5-1_amd64.deb
+Size: 27248
+MD5sum: 5acbb619c9e67bed95260f0bde46458e
+SHA256: a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615
+
+Package: media-types
+Version: 13.0.0
+Installed-Size: 98
+Maintainer: Mime-Support Packagers <team+debian-mimesupport-packagers@tracker.debian.org>
+Architecture: all
+Replaces: mime-support (<< 3.65)
+Breaks: mime-support (<< 3.65)
+Description: List of standard media types and their usual file extension
+Description-md5: 1f316b51a44bfe33091e9f103c610fa4
+Multi-Arch: foreign
+Section: net
+Priority: standard
+Filename: pool/main/m/media-types/media-types_13.0.0_all.deb
+Size: 29336
+MD5sum: 3d78beccf2775d0b95c2fbd174ab20d8
+SHA256: 0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e
+
+Package: netbase
+Version: 6.5
+Installed-Size: 35
+Maintainer: Marco d'Itri <md@linux.it>
+Architecture: all
+Replaces: ebtables (<< 2.0.11-2)
+Breaks: ebtables (<< 2.0.11-2)
+Description: Basic TCP/IP networking system
+Description-md5: 0067051a6900632d08b20b289ccd8331
+Multi-Arch: foreign
+Tag: network::configuration, role::app-data, suite::debian
+Section: admin
+Priority: important
+Filename: pool/main/n/netbase/netbase_6.5_all.deb
+Size: 12436
+MD5sum: fd96ad393ce05e5bb055165dd214150d
+SHA256: 76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e
+
+Package: tzdata
+Version: 2026f-0+deb13u1
+Installed-Size: 1360
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Architecture: all
+Replaces: tzdata-legacy (= 2023c-8), tzdata-legacy (= 2023c-9)
+Provides: tzdata-trixie
+Depends: debconf (>= 0.5) | debconf-2.0
+Breaks: tzdata-legacy (= 2023c-8), tzdata-legacy (= 2023c-9)
+Description: time zone and daylight-saving time data
+Description-md5: a77a3cc9a67658dd7cfdc6547391b8f8
+Multi-Arch: foreign
+Homepage: https://www.iana.org/time-zones
+Tag: role::app-data, use::timekeeping
+Section: localization
+Priority: required
+Filename: pool/main/t/tzdata/tzdata_2026f-0+deb13u1_all.deb
+Size: 267528
+MD5sum: 8e63158e853a273a594efaccda39d716
+SHA256: 2c1c561091402883430d0d47c57a3c0aa00b44afc8a6239265065a87211a5c11
+
+Package: libffi8
+Source: libffi
+Version: 3.4.8-2
+Installed-Size: 72
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: amd64
+Replaces: libffi8ubuntu1 (<< 3.4.2-1)
+Provides: libffi8ubuntu1 (= 3.4.8-2)
+Depends: libc6 (>= 2.34)
+Breaks: libffi8ubuntu1 (<< 3.4.2-1)
+Description: Foreign Function Interface library runtime
+Description-md5: aa11fa9e12227fc9a1de7b2cb193c270
+Multi-Arch: same
+Homepage: https://sourceware.org/libffi/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libf/libffi/libffi8_3.4.8-2_amd64.deb
+Size: 24144
+MD5sum: acf30e8b2efe35ce199554f6493f3791
+SHA256: 0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68
+
+Package: libtinfo6
+Source: ncurses
+Version: 6.5+20250216-2
+Installed-Size: 569
+Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Breaks: tmux (<< 3.3a-4)
+Description: shared low-level terminfo library for terminal handling
+Description-md5: f681846d99e5156a0882bb53c35d3244
+Multi-Arch: same
+Homepage: https://invisible-island.net/ncurses/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/n/ncurses/libtinfo6_6.5+20250216-2_amd64.deb
+Size: 348380
+MD5sum: 29b1dca7fda2ed82e943e059bea53fec
+SHA256: 8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10
+
+Package: libncursesw6
+Source: ncurses
+Version: 6.5+20250216-2
+Installed-Size: 419
+Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Architecture: amd64
+Depends: libtinfo6 (= 6.5+20250216-2), libc6 (>= 2.34)
+Recommends: libgpm2
+Description: shared libraries for terminal handling (wide character support)
+Description-md5: 1a69a793355bf1fff9186f00b71dd14a
+Multi-Arch: same
+Homepage: https://invisible-island.net/ncurses/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/n/ncurses/libncursesw6_6.5+20250216-2_amd64.deb
+Size: 135484
+MD5sum: 66fceca527187dbbfd8341fded0d77a4
+SHA256: 47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7
+
+Package: readline-common
+Source: readline
+Version: 8.2-6
+Installed-Size: 89
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: all
+Replaces: libreadline-common, libreadline4 (<< 4.3-16), libreadline5 (<< 5.0-11)
+Suggests: readline-doc
+Conflicts: libreadline-common, libreadline5 (<< 5.0-11)
+Description: GNU readline and history libraries, common files
+Description-md5: c8e28b105311ffa41fe6e8f86c041f82
+Multi-Arch: foreign
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Tag: interface::commandline, role::app-data, role::program, suite::gnu
+Section: utils
+Priority: important
+Filename: pool/main/r/readline/readline-common_8.2-6_all.deb
+Size: 69360
+MD5sum: 699adc544b8b12ad493f3b410ad4e4af
+SHA256: f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9
+
+Package: libreadline8t64
+Source: readline
+Version: 8.2-6
+Installed-Size: 485
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Replaces: libreadline8
+Provides: libreadline8 (= 8.2-6)
+Depends: readline-common, libc6 (>= 2.38), libtinfo6 (>= 6)
+Breaks: libreadline8 (<< 8.2-6)
+Description: GNU readline and history libraries, run-time libraries
+Description-md5: 02109af5819248ca867891090079f329
+Multi-Arch: same
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Section: libs
+Priority: optional
+Filename: pool/main/r/readline/libreadline8t64_8.2-6_amd64.deb
+Size: 168832
+MD5sum: 24c1a54df91ac48e0fb79b953bffe460
+SHA256: eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967
+
+Package: libsqlite3-0
+Source: sqlite3
+Version: 3.46.1-7+deb13u2
+Installed-Size: 1834
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Breaks: crowdsec (<< 1.4), python-migrate (<< 0.11.0-4~), python3-migrate (<< 0.11.0-4~)
+Description: SQLite 3 shared library
+Description-md5: 701b171ca60f3c96227ee4783a35419c
+Multi-Arch: same
+Homepage: https://www.sqlite.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/s/sqlite3/libsqlite3-0_3.46.1-7+deb13u2_amd64.deb
+Size: 914584
+MD5sum: f021f81878005f699f41dfab9ceb02ed
+SHA256: 0a459adaffd901109f7811ab65f58e7a957b4907d05539cf3d1184efdcde0468
+
+Package: libuuid1
+Source: util-linux
+Version: 2.41.5-0+deb13u1
+Installed-Size: 98
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Architecture: amd64
+Replaces: libuuid1t64
+Provides: libuuid1t64 (= 2.41.5-0+deb13u1)
+Depends: libc6 (>= 2.38)
+Suggests: uuid-runtime
+Breaks: libuuid1t64 (<< 2.41.5-0+deb13u1)
+Description: Universally Unique ID library
+Description-md5: f31dd3d34d42a99fedd60c9fb7d79469
+Multi-Arch: same
+Homepage: https://github.com/util-linux/util-linux
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_amd64.deb
+Size: 37848
+MD5sum: 87b68890f48dbdfc6fa15ce4686506a8
+SHA256: c1bf4c4c3ff48c57fabf93307dfb56996b60cfa33927afc4158b5db36fb2721e
+
+Package: libpython3.13-stdlib
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 8898
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Depends: libpython3.13-minimal (= 3.13.5-2+deb13u5), media-types | mime-support, netbase, tzdata, libbz2-1.0, libc6 (>= 2.38), libdb5.3t64, libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libreadline8t64 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libtinfo6 (>= 6), libuuid1 (>= 2.20.1)
+Description: Interactive high-level object-oriented language (standard library, version 3.13)
+Description-md5: b20ac751fde01674620d7f262bf60415
+Multi-Arch: same
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb
+Size: 1958624
+MD5sum: 2e3d96f420241785ab8ea582a14d63b2
+SHA256: db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84
+
+Package: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 830
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Depends: python3.13-minimal (= 3.13.5-2+deb13u5), libpython3.13-stdlib (= 3.13.5-2+deb13u5), media-types | mime-support, tzdata
+Recommends: ca-certificates
+Suggests: python3.13-venv, python3.13-doc, binutils
+Breaks: python3-all (<< 3.6.5~rc1-1), python3-dev (<< 3.6.5~rc1-1), python3-venv (<< 3.6.5-2)
+Description: Interactive high-level object-oriented language (version 3.13)
+Description-md5: 0c72d00e5340087b9f805f3bd4ae9c7f
+Multi-Arch: allowed
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_amd64.deb
+Size: 757492
+MD5sum: 9b38106f21f851553cdf1e19925c9bc7
+SHA256: 460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d
+
+Package: libpython3-stdlib
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 28
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Depends: libpython3.13-stdlib (>= 3.13.5-1~)
+Description: interactive high-level object-oriented language (default python3 version)
+Description-md5: ef3000f6654c3dc376204f793112b14a
+Multi-Arch: same
+Homepage: https://www.python.org/
+Tag: role::metapackage
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_amd64.deb
+Size: 10180
+MD5sum: 1a62d5a7546d4924a3de7de3dfbfa323
+SHA256: 7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f
+
+Package: python3
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 83
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Replaces: python3-minimal (<< 3.1.2-2)
+Provides: python3-profiler, python3-supported-max (= 3.13), python3-supported-min (= 3.13)
+Depends: python3.13 (>= 3.13.5-1~), libpython3-stdlib (= 3.13.5-1)
+Pre-Depends: python3-minimal (= 3.13.5-1)
+Suggests: python3-doc (>= 3.13.5-1), python3-tk (>= 3.13.5-1~), python3-venv (>= 3.13.5-1)
+Conflicts: python3-distutils
+Description: interactive high-level object-oriented language (default python3 version)
+Description-md5: 502b4ee6378cd2f757ac37ef533462d6
+Multi-Arch: allowed
+Homepage: https://www.python.org/
+Tag: devel::interpreter, devel::lang:python, devel::library,
+ implemented-in::c, implemented-in::python, role::devel-lib,
+ role::program, role::shared-lib
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/python3_3.13.5-1_amd64.deb
+Size: 28244
+MD5sum: fb41f849989ec17a43fa35f6cf3e43f3
+SHA256: c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0
+
+Package: login.defs
+Source: shadow
+Version: 1:4.17.5-0+deb13u1
+Installed-Size: 214
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Architecture: all
+Replaces: login (<< 1:4.16.0-2~)
+Description: system user management configuration
+Description-md5: 4085dc032cb3ecfa269c4c2c2b85249c
+Homepage: https://github.com/shadow-maint/shadow
+Multi-Arch: foreign
+Section: admin
+Priority: required
+Filename: pool/updates/main/s/shadow/login.defs_4.17.5-0+deb13u1_all.deb
+Size: 186252
+SHA256: 3fb067d6e9491eb88024ed12f2356394c1ae60e6da50291830ec9bccb28bd798
+
+Package: libattr1
+Source: attr
+Version: 1:2.5.2-3
+Installed-Size: 60
+Maintainer: Guillem Jover <guillem@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.4)
+Description: extended attribute handling - shared library
+Description-md5: d4aef101ff5430158eae72e808000f6c
+Multi-Arch: same
+Homepage: https://savannah.nongnu.org/projects/attr/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/a/attr/libattr1_2.5.2-3_amd64.deb
+Size: 22876
+MD5sum: 2c3100a9dc9aae8ec609dcbfd62e5ace
+SHA256: 606b5ee12ea2786be607a17f40c1fb5e65c76ceaff66665bdf8f8c6c1b71d1fb
+
+Package: libbsd0
+Source: libbsd
+Version: 0.12.2-2
+Installed-Size: 214
+Maintainer: Guillem Jover <guillem@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libmd0 (>= 1.0.3-2)
+Description: utility functions from BSD systems - shared library
+Description-md5: 85853962ecf54d2af43ee57974a0c0ed
+Multi-Arch: same
+Homepage: https://libbsd.freedesktop.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libb/libbsd/libbsd0_0.12.2-2_amd64.deb
+Size: 130968
+MD5sum: e3b9d9c161b809d77b9a08134304a58a
+SHA256: e5a85986fa6bec3307ab1bc860736b478b331882bc45e17675a7bdf88eecb43a
+
+Package: libsemanage-common
+Source: libsemanage
+Version: 3.8.1-1
+Installed-Size: 21
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Architecture: all
+Description: Common files for SELinux policy management libraries
+Description-md5: c7a0a093650c85e838f42492add9b46b
+Multi-Arch: foreign
+Homepage: https://selinuxproject.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libsemanage/libsemanage-common_3.8.1-1_all.deb
+Size: 7812
+MD5sum: e27a7f67a7f2d8a78ccc5d7ff402a103
+SHA256: 65375d886749c236bd1da4d9990b7c2469d2fe66019a28e5614f6814376d3dcb
+
+Package: libsepol2
+Source: libsepol
+Version: 3.8.1-1
+Installed-Size: 835
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: SELinux library for manipulating binary security policies
+Description-md5: d569fae7efa3328b3d40879b104d9a63
+Multi-Arch: same
+Homepage: https://selinuxproject.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libsepol/libsepol2_3.8.1-1_amd64.deb
+Size: 295588
+MD5sum: ff21bab0f78f4fa6728a412fbfb9bbad
+SHA256: 3595d2d3a6d24695e7953f4f00cdfe6974c9242d9a8dfee8998e77fbf7b2ba09
+
+Package: libsemanage2
+Source: libsemanage
+Version: 3.8.1-1
+Installed-Size: 313
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libsemanage-common (>= 3.8.1-1), libaudit1 (>= 1:2.2.1), libbz2-1.0, libc6 (>= 2.38), libselinux1 (>= 3.8.1), libsepol2 (>= 3.8.1)
+Description: SELinux policy management library
+Description-md5: 8998b538051f37f69c5f1bf9a005fa56
+Multi-Arch: same
+Homepage: https://selinuxproject.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libsemanage/libsemanage2_3.8.1-1_amd64.deb
+Size: 95284
+MD5sum: bd188a7d6b4067f02d8b916431c7d16e
+SHA256: f97da7505d17ad3bdd8fc56302256df7e158e5e0d8b02cb766654199cbc406a9
+
+Package: passwd
+Source: shadow
+Version: 1:4.17.5-0+deb13u1
+Installed-Size: 4756
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: login (<< 1:4.16.0-2~)
+Depends: base-passwd (>= 3.6.4), libpam-modules, login.defs, libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.44), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.11.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.32)
+Description: change and administer password and group data
+Description-md5: 5bbd70e421ed3367a8299e53bd7afed4
+Homepage: https://github.com/shadow-maint/shadow
+Multi-Arch: foreign
+Recommends: sensible-utils
+Section: admin
+Priority: required
+Filename: pool/updates/main/s/shadow/passwd_4.17.5-0+deb13u1_amd64.deb
+Size: 1227048
+SHA256: 35deae8ce611c865bc9fc88120d9e4eaa93e001324a1db8403adfec280ce693b
+
+Package: adduser
+Version: 3.152
+Installed-Size: 428
+Maintainer: Debian Adduser Developers <adduser@packages.debian.org>
+Architecture: all
+Depends: passwd (>= 1:4.17.2-5)
+Suggests: liblocale-gettext-perl, perl, cron, quota
+Description: add and remove users and groups
+Description-md5: a5681e7bad8d90695043c6eab9784701
+Multi-Arch: foreign
+Tag: admin::user-management, implemented-in::perl, interface::commandline,
+ role::program, scope::utility, suite::debian
+Section: admin
+Priority: important
+Filename: pool/main/a/adduser/adduser_3.152_all.deb
+Size: 190932
+MD5sum: 3e2aa9bed1bdede835f08a225c5de673
+SHA256: e50984d2e1ef6300e3fd51303839842189a077b10cb5cadff1923df10c61c493
+
+Package: libproc2-0
+Source: procps
+Version: 2:4.0.4-9
+Installed-Size: 237
+Maintainer: Craig Small <csmall@debian.org>
+Architecture: amd64
+Replaces: procps (<< 1:3.3.2-1)
+Depends: libc6 (>= 2.38), libsystemd0
+Description: library for accessing process information from /proc
+Description-md5: ec32c9801e27f2d28cc3c9ffc3567539
+Multi-Arch: same
+Homepage: https://gitlab.com/procps-ng/procps
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/procps/libproc2-0_4.0.4-9_amd64.deb
+Size: 65596
+MD5sum: c446e0ae1fbcab149c5b386d3a680e79
+SHA256: c9d61caab1b2ddfc3f17edb95be31b9809fcb2daf27d853dff615bc4ebd08b4b
+
+Package: procps
+Version: 2:4.0.4-9
+Installed-Size: 2395
+Maintainer: Craig Small <csmall@debian.org>
+Architecture: amd64
+Replaces: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)
+Provides: watch
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libproc2-0 (>= 2:4.0.4), libsystemd0 (>= 254), libtinfo6 (>= 6), init-system-helpers (>= 1.29~)
+Recommends: psmisc, linux-sysctl-defaults
+Breaks: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)
+Description: /proc file system utilities
+Description-md5: 943f3288c1aaa379fca73a3ff1a35278
+Multi-Arch: foreign
+Homepage: https://gitlab.com/procps-ng/procps
+Tag: admin::monitoring, implemented-in::c, interface::commandline,
+ interface::text-mode, role::program, scope::utility,
+ uitoolkit::ncurses, use::checking, use::monitor,
+ works-with::software:running
+Section: admin
+Priority: important
+Filename: pool/main/p/procps/procps_4.0.4-9_amd64.deb
+Size: 882088
+MD5sum: 7171002cf30cd38ddcd985332786d2e2
+SHA256: 4db90bb6776772fc52585d6b1fbfc52ec2a85480e1b4363b743fbb2ffa2a5375
+
+Package: sensible-utils
+Version: 0.0.25
+Installed-Size: 63
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Architecture: all
+Description: Utilities for sensible alternative selection
+Description-md5: 0cae32d4822230d3085b3b32b05a416c
+Multi-Arch: foreign
+Tag: implemented-in::shell, role::program, suite::debian
+Section: utils
+Priority: important
+Filename: pool/main/s/sensible-utils/sensible-utils_0.0.25_all.deb
+Size: 24992
+MD5sum: 1bc74983fca8bf2f6df6f871bca29d13
+SHA256: 873a9b73c3478cc3148cdbf5cc2084949a0a8e4fa16131d1cbc895d2f1f3470e
+
+Package: libtext-charwidth-perl
+Source: libtext-charwidth-perl (0.04-11)
+Version: 0.04-11+b4
+Installed-Size: 42
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.4), perl-base (>= 5.40.0-6), perlapi-5.40.0
+Description: get display widths of characters on the terminal
+Description-md5: 30483f9a76c70cf6313cecc3a60f2a13
+Multi-Arch: same
+Homepage: https://metacpan.org/release/Text-CharWidth
+Tag: devel::lang:perl, devel::library, implemented-in::c,
+ implemented-in::perl, role::devel-lib, role::program,
+ use::text-formatting, works-with-format::plaintext, works-with::text
+Section: perl
+Priority: optional
+Filename: pool/main/libt/libtext-charwidth-perl/libtext-charwidth-perl_0.04-11+b4_amd64.deb
+Size: 9476
+MD5sum: 646e425e08efc5adaf3d34ba44412f75
+SHA256: 3a1d44df306e0252e8a16df07eba457bc9f2ef736ee890a1c35ffdfd548eafa0
+
+Package: libtext-wrapi18n-perl
+Version: 0.06-10
+Installed-Size: 26
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Architecture: all
+Depends: libtext-charwidth-perl
+Description: internationalized substitute of Text::Wrap
+Description-md5: 6444c64be001648094335df7a6b952d0
+Homepage: https://metacpan.org/release/Text-WrapI18N
+Tag: devel::lang:perl, devel::library, implemented-in::perl, role::devel-lib,
+ role::program, use::text-formatting, works-with::text
+Section: perl
+Priority: optional
+Filename: pool/main/libt/libtext-wrapi18n-perl/libtext-wrapi18n-perl_0.06-10_all.deb
+Size: 8808
+MD5sum: b57a11d040f8e9055f8f2e83ed3dd70b
+SHA256: 17f98c7c09af8ac3bdbfd5a5dad32f3f51c71b02cdfc411366f49092a395de85
+
+Package: ucf
+Version: 3.0052
+Installed-Size: 148
+Maintainer: Mark Hindley <leepen@debian.org>
+Architecture: all
+Depends: debconf (>= 0.5) | debconf-2.0, libtext-wrapi18n-perl, procps, sensible-utils
+Description: Update Configuration File(s): preserve user changes to config files
+Description-md5: 83e3ff2859524c831253d938da348878
+Multi-Arch: foreign
+Tag: admin::configuring, devel::packaging, implemented-in::shell,
+ interface::commandline, role::program, scope::utility, suite::debian,
+ use::configuring
+Section: utils
+Priority: standard
+Filename: pool/main/u/ucf/ucf_3.0052_all.deb
+Size: 43296
+MD5sum: 8d0a4645c9d089fbe2cb5fd9c6d8e14c
+SHA256: ab5a6d5a621ad07034ce29d0c2587e6e267ecd2975458b2c8a7d0ada77dcb95b
+
+Package: libgpg-error0
+Source: libgpg-error
+Version: 1.51-4
+Installed-Size: 208
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Recommends: libgpg-error-l10n
+Description: GnuPG development runtime library
+Description-md5: 25a68a249e16424360132bea187a6d2b
+Multi-Arch: same
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libg/libgpg-error/libgpg-error0_1.51-4_amd64.deb
+Size: 82108
+MD5sum: 6421456dd84b8f477ec14ff504b3a7c4
+SHA256: 22b95570fd41c113ef6f5651563b4d748292844baab1278a46eb940c1dec2322
+
+Package: libassuan9
+Source: libassuan
+Version: 3.0.2-2
+Installed-Size: 136
+Maintainer: Debian GnuPG-Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.33)
+Description: IPC library for the GnuPG components
+Description-md5: dd1c4727a9c86656f6d8382c59b404ca
+Multi-Arch: same
+Homepage: https://www.gnupg.org/related_software/libassuan/index.html
+Section: libs
+Priority: optional
+Filename: pool/main/liba/libassuan/libassuan9_3.0.2-2_amd64.deb
+Size: 61520
+MD5sum: 905ecd7eec31cabebdf750f5bf6670f0
+SHA256: 9d78ef8f016e7f24b5e20d1ce91939fe0f1f897e5f9059793201e930ded7eb8e
+
+Package: libgcrypt20
+Version: 1.11.0-7+deb13u1
+Installed-Size: 1999
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.50)
+Suggests: rng-tools
+Description: LGPL Crypto library - runtime library
+Description-md5: 98bb5dd0ae9e4cb030e532a58cd590be
+Multi-Arch: same
+Homepage: https://gnupg.org/software/libgcrypt/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libg/libgcrypt20/libgcrypt20_1.11.0-7+deb13u1_amd64.deb
+Size: 843104
+MD5sum: a6c779cfdca3327232966a8d9bdad748
+SHA256: f0eb41f8cb40896e0822e9ab65611e8383c12b721c76c54764f744abb4a8c247
+
+Package: gpgconf
+Source: gnupg2 (2.4.7-21+deb13u1)
+Version: 2.4.7-21+deb13u1+b5
+Installed-Size: 371
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)
+Depends: libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libgpg-error0 (>= 1.48), libreadline8t64 (>= 6.0)
+Breaks: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)
+Description: GNU privacy guard - core configuration utilities
+Description-md5: a54470fd043c15b13d18d29306678637
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::c, role::program, security::authentication,
+ security::cryptography, security::privacy
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/gpgconf_2.4.7-21+deb13u1+b5_amd64.deb
+Size: 128880
+MD5sum: 46a4a0bcc5e0e435aaefd02180316da8
+SHA256: 14668f3f4847d2544bdff03c2ca8dbdd2fe0ad1bc7ded00941db291954c60f1b
+
+Package: libgmp10
+Source: gmp
+Version: 2:6.3.0+dfsg-3
+Installed-Size: 882
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Breaks: postgresql-pgmp (<< 1.0.3-1)
+Description: Multiprecision arithmetic library
+Description-md5: cf6b3a218331a8f680398794acac47a0
+Multi-Arch: same
+Homepage: https://gmplib.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gmp/libgmp10_6.3.0+dfsg-3_amd64.deb
+Size: 560220
+MD5sum: 3f1bfa704b2effe9fe6d7ea1f8776c26
+SHA256: d0d0265eb01770f17afd0f7c8c0622f80479dcfbbe13653a0debeec61464e622
+
+Package: libnettle8t64
+Source: nettle
+Version: 3.10.1-1
+Installed-Size: 560
+Maintainer: Magnus Holmgren <holmgren@debian.org>
+Architecture: amd64
+Replaces: libnettle8
+Provides: libnettle8 (= 3.10.1-1)
+Depends: libc6 (>= 2.17)
+Breaks: libnettle8 (<< 3.10.1-1)
+Description: low level cryptographic library (symmetric and one-way cryptos)
+Description-md5: 9dcb77a61a93b06eb5b005f9c8c509a4
+Multi-Arch: same
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Section: libs
+Priority: optional
+Filename: pool/main/n/nettle/libnettle8t64_3.10.1-1_amd64.deb
+Size: 305436
+MD5sum: 3cb9ab304fc612e62f2caeaacdfb38d9
+SHA256: 1b03d4a9cd9c8143ba50fe6396f36937e901a317d492d179f4596862c1731cfe
+
+Package: libhogweed6t64
+Source: nettle
+Version: 3.10.1-1
+Installed-Size: 483
+Maintainer: Magnus Holmgren <holmgren@debian.org>
+Architecture: amd64
+Replaces: libhogweed6
+Provides: libhogweed6 (= 3.10.1-1)
+Depends: libc6 (>= 2.14), libgmp10 (>= 2:6.3.0+dfsg), libnettle8t64
+Breaks: libhogweed6 (<< 3.10.1-1)
+Description: low level cryptographic library (public-key cryptos)
+Description-md5: 2a20554eaadbd355079396956d5d3edb
+Multi-Arch: same
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Section: libs
+Priority: optional
+Filename: pool/main/n/nettle/libhogweed6t64_3.10.1-1_amd64.deb
+Size: 335240
+MD5sum: 51e773a48a28fddd423e2f298671f75b
+SHA256: b059ed155115ac09da295322de48ee1ed58ef5fa45edcc9e12ff0e94636ef25f
+
+Package: libunistring5
+Source: libunistring
+Version: 1.3-2
+Installed-Size: 2092
+Maintainer: Jörg Frings-Fürst <debian@jff.email>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Description: Unicode string library for C
+Description-md5: b202dbec3da512fe5ff554ac46cd2451
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/libunistring/
+Section: libs
+Priority: optional
+Filename: pool/main/libu/libunistring/libunistring5_1.3-2_amd64.deb
+Size: 476768
+MD5sum: 954d362e7a674be8969e0c223782de72
+SHA256: 6dd3490bef06ea1096f32d10766b7e016cf579bfae8451d1b7df15ce05b8aa46
+
+Package: libidn2-0
+Source: libidn2
+Version: 2.3.8-2
+Installed-Size: 446
+Maintainer: Debian Libidn team <help-libidn@gnu.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libunistring5 (>= 1.1)
+Description: Internationalized domain names (IDNA2008/TR46) library
+Description-md5: 6db3016f9ad1788327b1e04cd1c8616e
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libi/libidn2/libidn2-0_2.3.8-2_amd64.deb
+Size: 109096
+MD5sum: c12f652b328832486b6992d355e52c29
+SHA256: 90b039bcdc4578f8e1c4935adf8dbb525e36a164deefdbbb8c45bac347d48278
+
+Package: libp11-kit0
+Source: p11-kit
+Version: 0.25.5-3
+Installed-Size: 1882
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Description: library for loading and coordinating access to PKCS#11 modules - runtime
+Description-md5: 35d0359f0f7422b8380df1a478394459
+Multi-Arch: same
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/p11-kit/libp11-kit0_0.25.5-3_amd64.deb
+Size: 425240
+MD5sum: d27fc7a8b7a7baac77b087b96d69d143
+SHA256: 784bf2063e166c8bc851a32623b74ebd85c499043a9d57c5bbd64fa63447f45a
+
+Package: libtasn1-6
+Version: 4.20.0-2+deb13u1
+Installed-Size: 122
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: Manage ASN.1 structures (runtime)
+Description-md5: 535058cbce5722d1c5d399c0854dd71f
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/libtasn1/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1_amd64.deb
+Size: 50112
+MD5sum: 0dee8d137e0d8bbc8a57e721c13a5f66
+SHA256: 23fec6e06583ce2bad9b2c04c9b485e90440e259b1abf8677cd80d3ce60831ad
+
+Package: libgnutls30t64
+Source: gnutls28
+Version: 3.8.9-3+deb13u4
+Installed-Size: 3504
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libgnutls30
+Provides: libgnutls30 (= 3.8.9-3+deb13u4)
+Depends: libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libhogweed6t64 (>= 3.10), libidn2-0 (>= 2.0.0), libnettle8t64 (>= 3.10), libp11-kit0 (>= 0.25.1), libtasn1-6 (>= 4.14), libunistring5 (>= 1.1)
+Suggests: gnutls-bin
+Breaks: libgnutls30 (<< 3.8.9-3+deb13u4)
+Description: GNU TLS library - main runtime library
+Description-md5: 62280ac2a597a21eda709c611a5c0008
+Multi-Arch: same
+Homepage: https://www.gnutls.org/
+Section: libs
+Priority: optional
+Filename: pool/main/g/gnutls28/libgnutls30t64_3.8.9-3+deb13u4_amd64.deb
+Size: 1469024
+MD5sum: ce391a9ff4974eba985481ee3eaf34a5
+SHA256: 18a8bdfd91c7e3bcb01719d55a2b56849c7160b34f1f52b1c4fdfdd41bf1352b
+
+Package: libksba8
+Source: libksba (1.6.7-2)
+Version: 1.6.7-2+b1
+Installed-Size: 330
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.46)
+Description: X.509 and CMS support library
+Description-md5: a4cabffec0ec5429f0f14bf49f0459c6
+Multi-Arch: same
+Homepage: https://www.gnupg.org/related_software/libksba/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libk/libksba/libksba8_1.6.7-2+b1_amd64.deb
+Size: 136048
+MD5sum: c3c403d168dc06715353eea1d3604f0c
+SHA256: 45bc1bfaf41a5e1136b1c1f58c495a950888da33a617de24202f3568e45b9572
+
+Package: libsasl2-modules-db
+Source: cyrus-sasl2
+Version: 2.1.28+dfsg1-9
+Installed-Size: 70
+Maintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libdb5.3t64
+Description: Cyrus SASL - pluggable authentication modules (DB)
+Description-md5: c4f2723280fa2cd92e5cd59c13f3ab2b
+Multi-Arch: same
+Homepage: https://www.cyrusimap.org/sasl/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/c/cyrus-sasl2/libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb
+Size: 19768
+MD5sum: 697b55318a5683646f3f4c637576f3f3
+SHA256: a5c38659fbd62c33c6d9bfa2be43e75a572d1818531aad32dd74d0a58cc4bd19
+
+Package: libsasl2-2
+Source: cyrus-sasl2
+Version: 2.1.28+dfsg1-9
+Installed-Size: 156
+Maintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>
+Architecture: amd64
+Replaces: libsasl2
+Depends: libsasl2-modules-db (>= 2.1.28+dfsg1-9), libc6 (>= 2.38), libssl3t64 (>= 3.0.0)
+Recommends: libsasl2-modules (>= 2.1.28+dfsg1-9)
+Description: Cyrus SASL - authentication abstraction library
+Description-md5: d811c9b198bbabf125251a777e13f648
+Multi-Arch: same
+Homepage: https://www.cyrusimap.org/sasl/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/c/cyrus-sasl2/libsasl2-2_2.1.28+dfsg1-9_amd64.deb
+Size: 57512
+MD5sum: 35ad5deb812b880a16b7ae25bbfcc6b9
+SHA256: 66e49d7ae026811b49a0050f18b0325960a2625ffd1ff60d91b7844a815fa9d2
+
+Package: libldap2
+Source: openldap
+Version: 2.6.10+dfsg-1
+Installed-Size: 576
+Maintainer: Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libsasl2-2 (>= 2.1.28+dfsg1), libssl3t64 (>= 3.0.0)
+Recommends: libldap-common
+Description: OpenLDAP libraries
+Description-md5: 198db781f85a21d6d3c302c304d6e0fb
+Multi-Arch: same
+Homepage: https://www.openldap.org/
+Section: libs
+Priority: optional
+Filename: pool/main/o/openldap/libldap2_2.6.10+dfsg-1_amd64.deb
+Size: 193576
+MD5sum: fdbf173c3f3056406044b3dedc2c1617
+SHA256: 60069e4a550ca890113fa89d3001417781b18e146ec5d637d31e368dec9909bd
+
+Package: libnpth0t64
+Source: npth
+Version: 1.8-3
+Installed-Size: 57
+Maintainer: Eric Dorland <eric@debian.org>
+Architecture: amd64
+Replaces: libnpth0
+Provides: libnpth0 (= 1.8-3)
+Depends: libc6 (>= 2.34)
+Breaks: libnpth0 (<< 1.8-3)
+Description: replacement for GNU Pth using system threads
+Description-md5: e400e57d74199d823c78062edee27015
+Multi-Arch: same
+Homepage: https://www.gnupg.org/
+Section: libs
+Priority: optional
+Filename: pool/main/n/npth/libnpth0t64_1.8-3_amd64.deb
+Size: 23248
+MD5sum: b4b8799e53138b6d860f78e5b57cdf04
+SHA256: 37d489976ef91ca0165a7789a7a7ac5923ee3cfadf316ac3e87582e15d0523d7
+
+Package: dirmngr
+Source: gnupg2 (2.4.7-21+deb13u1)
+Version: 2.4.7-21+deb13u1+b5
+Installed-Size: 967
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: adduser, gpgconf (= 2.4.7-21+deb13u1+b5), init-system-helpers (>= 1.52), libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libgnutls30t64 (>= 3.8.1), libgpg-error0 (>= 1.49), libksba8 (>= 1.6.3), libldap2 (>= 2.6.2), libnpth0t64 (>= 1.8)
+Recommends: gnupg (= 2.4.7-21+deb13u1)
+Suggests: dbus-user-session, libpam-systemd, pinentry-gnome3, tor
+Enhances: gpg, gpgsm, squid
+Description: GNU privacy guard - network certificate management service
+Description-md5: 98983bb8fc50acb110a75a76f975cbdb
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::c, interface::daemon, network::server, protocol::ldap,
+ role::program, security::cryptography, use::downloading, works-with::db
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/dirmngr_2.4.7-21+deb13u1+b5_amd64.deb
+Size: 383892
+MD5sum: 23dc5d22da3cd1aaeace4b755374606c
+SHA256: 385b4689f43678dbd097ada002ec19733179777ac2a6c0229ae292cae17f0833
+
+Package: libbrotli1
+Source: brotli
+Version: 1.1.0-2+deb13u1
+Installed-Size: 865
+Maintainer: Tomasz Buchert <tomasz@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.29)
+Description: library implementing brotli encoder and decoder (shared libraries)
+Description-md5: 907235dad2acd28ce4f1a8b4e1a35321
+Multi-Arch: same
+Homepage: https://github.com/google/brotli
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/b/brotli/libbrotli1_1.1.0-2+deb13u1_amd64.deb
+Size: 303640
+MD5sum: 9737b755e49c8074b58c97ac137205e4
+SHA256: db46824c60fee46aff3cc0be3e5f736bc606cae669b1fb17516a41e8073251a9
+
+Package: libpng16-16t64
+Source: libpng1.6
+Version: 1.6.48-1+deb13u6
+Installed-Size: 444
+Maintainer: Maintainers of libpng1.6 packages <libpng1.6@packages.debian.org>
+Architecture: amd64
+Replaces: libpng16-16
+Provides: libpng16-16 (= 1.6.48-1+deb13u6)
+Depends: libc6 (>= 2.29), zlib1g (>= 1:1.2.3.4)
+Breaks: libpng16-16 (<< 1.6.48-1+deb13u6)
+Description: PNG library - runtime (version 1.6)
+Description-md5: d5a985e94f8651ba49089e3bee0eb18f
+Multi-Arch: same
+Homepage: http://libpng.org/pub/png/libpng.html
+Section: libs
+Priority: optional
+Filename: pool/main/libp/libpng1.6/libpng16-16t64_1.6.48-1+deb13u6_amd64.deb
+Size: 283368
+MD5sum: 1c23fe6862365c4720efe4dcb4f0fecb
+SHA256: 0f8034d1c2547760430c81e8d87e5d6acd533a3493c80cf76dbecd0343b6773c
+
+Package: libfreetype6
+Source: freetype
+Version: 2.13.3+dfsg-1+deb13u2
+Installed-Size: 963
+Maintainer: Hugh McMaster <hmc@debian.org>
+Architecture: amd64
+Depends: libbrotli1 (>= 0.6.0), libbz2-1.0, libc6 (>= 2.33), libpng16-16t64 (>= 1.6.46), zlib1g (>= 1:1.1.4)
+Description: FreeType 2 font engine, shared library files
+Description-md5: a1e3ee2cc4e84cd6907bcd99545e0796
+Multi-Arch: same
+Homepage: https://freetype.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/f/freetype/libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb
+Size: 452256
+MD5sum: 18a7d096d2308d71db47e103ac7f6359
+SHA256: b57a449c874f2cc126a48149daa27b8d1a8935fbf1609ccfe28ca1610d00ee29
+
+Package: fonts-liberation
+Version: 1:2.1.5-3
+Installed-Size: 4287
+Maintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>
+Architecture: all
+Replaces: fonts-liberation2 (<< 1:2.1.5-2~)
+Recommends: fonts-liberation-sans-narrow
+Breaks: fonts-liberation2 (<< 1:2.1.5-2~)
+Description: fonts with the same metrics as Times, Arial and Courier
+Description-md5: 89e98fef893c4b82706d2132d7f2e06a
+Multi-Arch: foreign
+Homepage: https://github.com/liberationfonts
+Tag: made-of::font, role::data, x11::font
+Section: fonts
+Priority: optional
+Filename: pool/main/f/fonts-liberation/fonts-liberation_2.1.5-3_all.deb
+Size: 1475396
+MD5sum: 0639b33e3d9ddfc254c724d9e7c09472
+SHA256: 3d5c47480067b9615f6bf9b0eda6eefcab9d837af609827015445e8e759b5b8c
+
+Package: fontconfig-config
+Source: fontconfig
+Version: 2.15.0-2.3
+Installed-Size: 533
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: debconf (>= 0.5) | debconf-2.0, fonts-dejavu-core | fonts-liberation | fonts-croscore | fonts-freefont-otf | fonts-freefont-ttf | fonts-urw-base35 | fonts-texgyre | fonts-noto-core
+Breaks: libfontconfig1 (<< 2.13.0)
+Description: generic font configuration library - configuration
+Description-md5: 2e2f2fdd3e4ff822be010c67693043db
+Multi-Arch: foreign
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Tag: made-of::xml, role::app-data, works-with::font
+Section: fonts
+Priority: optional
+Filename: pool/main/f/fontconfig/fontconfig-config_2.15.0-2.3_amd64.deb
+Size: 318308
+MD5sum: 95f8ab94549d523b1a2739afefe99757
+SHA256: 0475c00d02660c07a15085051818625331bb502e053242106aaaa1f2ddb41225
+
+Package: libfontconfig1
+Source: fontconfig
+Version: 2.15.0-2.3
+Installed-Size: 592
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Provides: libfontconfig
+Depends: libc6 (>= 2.38), libexpat1 (>= 2.0.1), libfreetype6 (>= 2.9.1), fontconfig-config (>= 2.15.0-2.3)
+Breaks: xpdf (<= 3.03-11)
+Description: generic font configuration library - runtime
+Description-md5: 79e15bc25852b501452288a133d57a43
+Multi-Arch: same
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/f/fontconfig/libfontconfig1_2.15.0-2.3_amd64.deb
+Size: 391576
+MD5sum: 51964bf406139551c59047e6cbdd4940
+SHA256: 7ae91ec59857cc8e375eb2bdd371a4a69daea38f7787d06d474a847867d852b1
+
+Package: fontconfig
+Version: 2.15.0-2.3
+Installed-Size: 681
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libfontconfig1 (>= 2.13.0), libfreetype6 (>= 2.2.1), fontconfig-config
+Description: generic font configuration library - support binaries
+Description-md5: 4c47f79299a983151349c73c189cb29a
+Multi-Arch: foreign
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Tag: implemented-in::c, interface::commandline, role::program,
+ scope::utility, works-with::font
+Section: fonts
+Priority: optional
+Filename: pool/main/f/fontconfig/fontconfig_2.15.0-2.3_amd64.deb
+Size: 463312
+MD5sum: c186e7685a219328fd50e7370038d2c5
+SHA256: 09794b188e042c90b4a89fcb5afeb276bc231b74ddf8a3efbbc7dfb6f0eac4cb
+
+Package: fonts-opensymbol
+Source: libreoffice (4:26.8.3.1-0+deb13u1)
+Version: 4:102.12+LibO26.8.3.1-0+deb13u1
+Installed-Size: 290
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Replaces: ttf-opensymbol
+Provides: ttf-opensymbol
+Description: OpenSymbol TrueType font
+Description-md5: c976ef54f80faf44d726a46723d3fbd0
+Homepage: http://www.libreoffice.org
+Multi-Arch: foreign
+Recommends: fontconfig
+Section: fonts
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/fonts-opensymbol_102.12+LibO26.8.3.1-0+deb13u1_all.deb
+Size: 136036
+SHA256: 62431ba54a49824c31627ca624827a91f08059e378f870f94350ae792085bb47
+
+Package: gnupg-l10n
+Source: gnupg2
+Version: 2.4.7-21+deb13u1
+Installed-Size: 5010
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: all
+Enhances: dirmngr, gpg, gpg-agent
+Description: GNU privacy guard - localization files
+Description-md5: 7fad035451f503be001479931e85b925
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Section: localization
+Priority: optional
+Filename: pool/main/g/gnupg2/gnupg-l10n_2.4.7-21+deb13u1_all.deb
+Size: 748620
+MD5sum: d6916f3a15c7ff13faacf22effe2f806
+SHA256: 65c0b5b06123f81f08cfa9b0be313cbc9cf6255c550d70eabd8b175ce8928a35
+
+Package: gpg
+Source: gnupg2 (2.4.7-21+deb13u1)
+Version: 2.4.7-21+deb13u1+b5
+Installed-Size: 1594
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: gnupg (<< 2.1.21-4), keyboxd (<< 2.4.7-4)
+Provides: keyboxd (= 2.4.7-21+deb13u1+b5)
+Depends: gpgconf (= 2.4.7-21+deb13u1+b5), init-system-helpers (>= 1.52), libassuan9 (>= 2.5.1), libbz2-1.0, libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libgpg-error0 (>= 1.49), libksba8 (>= 1.6.3), libnpth0t64 (>= 1.2), libreadline8t64 (>= 6.0), libsqlite3-0 (>= 3.14.0), zlib1g (>= 1:1.1.4)
+Recommends: gnupg (= 2.4.7-21+deb13u1)
+Breaks: gnupg (<< 2.1.21-4), keyboxd (<< 2.4.7-4)
+Description: GNU Privacy Guard -- minimalist public key operations
+Description-md5: 072a12509de7421dfcbf41d8921ce986
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::c, role::program, security::cryptography,
+ security::integrity, security::privacy
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/gpg_2.4.7-21+deb13u1+b5_amd64.deb
+Size: 636212
+MD5sum: 6beac91b3dc64c703fab9cde63a81ecb
+SHA256: 3aeedf3d223e5e6aff08f03227af6ce308f4317472609f383350fd2ec20d33ae
+
+Package: pinentry-curses
+Source: pinentry
+Version: 1.3.1-2
+Installed-Size: 150
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Provides: pinentry
+Depends: libassuan9 (>= 2.0.1), libc6 (>= 2.38), libgpg-error0 (>= 1.14), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Suggests: pinentry-doc
+Enhances: gnupg-agent
+Description: curses-based PIN or pass-phrase entry dialog for GnuPG
+Description-md5: 40c3b46e5e326523fcd237c6508519bf
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/related_software/pinentry/
+Tag: implemented-in::c, interface::text-mode, role::program, scope::utility,
+ security::authentication, uitoolkit::ncurses
+Section: utils
+Priority: optional
+Filename: pool/main/p/pinentry/pinentry-curses_1.3.1-2_amd64.deb
+Size: 86388
+MD5sum: ee9c1be603c92f77ac0f735154d013de
+SHA256: aed82cd9cc92b8a37f1332f951737f549595a3126aa609e632f9205d95405efc
+
+Package: gpg-agent
+Source: gnupg2 (2.4.7-21+deb13u1)
+Version: 2.4.7-21+deb13u1+b5
+Installed-Size: 899
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: gnupg-agent (<< 2.1.21-4)
+Provides: gnupg-agent
+Depends: gpgconf (= 2.4.7-21+deb13u1+b5), pinentry-curses | pinentry, init-system-helpers (>= 1.52), libassuan9 (>= 2.5.1), libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libgpg-error0 (>= 1.49), libnpth0t64 (>= 1.2)
+Recommends: gnupg (= 2.4.7-21+deb13u1)
+Suggests: dbus-user-session, libpam-systemd, pinentry-gnome3, scdaemon, tpm2daemon
+Breaks: gnupg-agent (<< 2.1.21-4)
+Description: GNU privacy guard - cryptographic agent
+Description-md5: 6c5c3942a5ec2e08c337466bd44b6cde
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::TODO, role::program, security::cryptography,
+ security::privacy
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/gpg-agent_2.4.7-21+deb13u1+b5_amd64.deb
+Size: 271000
+MD5sum: 737fbf02be327c55998ef05e31a0956f
+SHA256: ebc440c05dd5c5ba35f0b0035d7653866ce26c47c826ffbb5a3440773f28da03
+
+Package: gpgsm
+Source: gnupg2 (2.4.7-21+deb13u1)
+Version: 2.4.7-21+deb13u1+b5
+Installed-Size: 664
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Depends: gpgconf (= 2.4.7-21+deb13u1+b5), libassuan9 (>= 2.5.0), libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libgpg-error0 (>= 1.49), libksba8 (>= 1.6.3), libnpth0t64 (>= 1.2), libreadline8t64 (>= 6.0)
+Recommends: gnupg (= 2.4.7-21+deb13u1)
+Description: GNU privacy guard - S/MIME version
+Description-md5: d09741caa0bbe13153a4e4c54325393d
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::c, interface::commandline, role::program,
+ scope::utility, security::cryptography, suite::gnu, works-with::file,
+ works-with::text
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/gpgsm_2.4.7-21+deb13u1+b5_amd64.deb
+Size: 275832
+MD5sum: 5fc539253456c4adf99372d04323c2b9
+SHA256: 092f4675a1810ca7b51a1d53595f9e0c3ab65210c15805749e91030769e2301b
+
+Package: gnupg
+Source: gnupg2
+Version: 2.4.7-21+deb13u1
+Installed-Size: 468
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: all
+Depends: dirmngr (<< 2.4.7-21+deb13u1.1~), dirmngr (>= 2.4.7-21+deb13u1), gnupg-l10n (= 2.4.7-21+deb13u1), gpg (<< 2.4.7-21+deb13u1.1~), gpg (>= 2.4.7-21+deb13u1), gpg-agent (<< 2.4.7-21+deb13u1.1~), gpg-agent (>= 2.4.7-21+deb13u1), gpgsm (<< 2.4.7-21+deb13u1.1~), gpgsm (>= 2.4.7-21+deb13u1)
+Recommends: gnupg-utils (<< 2.4.7-21+deb13u1.1~), gnupg-utils (>= 2.4.7-21+deb13u1), gpg-wks-client (<< 2.4.7-21+deb13u1.1~), gpg-wks-client (>= 2.4.7-21+deb13u1), gpgv (<< 2.4.7-21+deb13u1.1~), gpgv (>= 2.4.7-21+deb13u1)
+Suggests: gpg-wks-server (<< 2.4.7-21+deb13u1.1~), gpg-wks-server (>= 2.4.7-21+deb13u1), parcimonie, xloadimage
+Breaks: debsig-verify (<< 0.15), dirmngr (<< 2.4.7-21+deb13u1), libgnupg-interface-perl (<< 0.52-3), libgnupg-perl (<= 0.19-1), libmail-gnupg-perl (<= 0.22-1), monkeysphere (<< 0.38~), php-crypt-gpg (<= 1.4.1-1), python-apt (<= 1.1.0~beta4), python-gnupg (<< 0.3.8-3), python3-apt (<= 1.1.0~beta4)
+Description: GNU privacy guard - a free PGP replacement
+Description-md5: 2421c574774486effdededa540cfb1c7
+Multi-Arch: foreign
+Homepage: https://www.gnupg.org/
+Tag: implemented-in::c, interface::commandline, mail::TODO, role::program,
+ role::shared-lib, scope::utility, security::authentication,
+ security::cryptography, security::privacy, suite::gnu, use::checking,
+ use::dialing, use::login, works-with-format::plaintext,
+ works-with-format::zip, works-with::file, works-with::text
+Section: utils
+Priority: optional
+Filename: pool/main/g/gnupg2/gnupg_2.4.7-21+deb13u1_all.deb
+Size: 417112
+MD5sum: e82a3393bd5bfe5db1fc9b3920c39609
+SHA256: e68f0fd24a7a62f1112ae3e442564e134f21040492f11d1aefa7b18de93ebf6e
+
+Package: libstdc++6
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 3019
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: amd64
+Replaces: libstdc++6-14-dbg (<< 4.9.0-3)
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
+Conflicts: scim (<< 1.4.2-1)
+Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
+Description: GNU Standard C++ Library v3
+Description-md5: 724ab84919e0e220afb960e36463914d
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libstdc++6_14.2.0-19_amd64.deb
+Size: 713628
+MD5sum: 8954f7d89eb15031f88e9f3047be059e
+SHA256: ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0
+
+Package: libabsl20240722
+Source: abseil
+Version: 20240722.0-4
+Installed-Size: 2561
+Maintainer: Benjamin Barenblat <bbaren@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libstdc++6 (>= 13.1)
+Description: extensions to the C++ standard library
+Description-md5: 0c12eff1a67912071e9fcce1a2b03a41
+Multi-Arch: same
+Homepage: https://abseil.io/
+Section: libs
+Priority: optional
+Filename: pool/main/a/abseil/libabsl20240722_20240722.0-4_amd64.deb
+Size: 491548
+MD5sum: 5407414647aace5e70314f16ff0aeb99
+SHA256: 78c6d7692890990a27cb1d5bbd95b7bfe47a4183ffafec5b30f689f9b58ec6f7
+
+Package: librevenge-0.0-0
+Source: librevenge (0.0.5-3)
+Version: 0.0.5-3+b2
+Installed-Size: 872
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Description: Base Library for writing document interface filters
+Description-md5: 15b190ead8d65eef02799dcf7cb9bd53
+Multi-Arch: same
+Homepage: http://sourceforge.net/p/libwpd/wiki/librevenge/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libr/librevenge/librevenge-0.0-0_0.0.5-3+b2_amd64.deb
+Size: 295176
+MD5sum: 60d84535a2ed2d3536f6c85a0637b242
+SHA256: ffd9f02a7d86a68a9cedae8c789012b903bc724389f09790e3c2bf4102d46d35
+
+Package: libxml2
+Version: 2.12.7+dfsg+really2.9.14-2.1+deb13u3
+Installed-Size: 1916
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.2.3.4)
+Conflicts: w3c-dtd-xhtml
+Description: GNOME XML library
+Description-md5: 6771e66f557fa0f71e6955303e1d8f8d
+Multi-Arch: same
+Homepage: http://xmlsoft.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb
+Size: 699724
+MD5sum: 381b30ad5e8669318c82153f776a0e40
+SHA256: e0c6b63ce4602a036a526f60fe5e6c1586710688058d98fc1001b9b3147b7efd
+
+Package: libabw-0.1-1
+Source: libabw (0.1.3-1)
+Version: 0.1.3-1+b2
+Installed-Size: 367
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 13.1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Description: library for reading and writing AbiWord(tm) documents
+Description-md5: 6394afd2610d8032f25ab082ed80e1d4
+Multi-Arch: same
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libabw
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/liba/libabw/libabw-0.1-1_0.1.3-1+b2_amd64.deb
+Size: 123632
+MD5sum: ea5bc3b81a7c7365979dca93bdb624b0
+SHA256: 97fc7fe0b773f24badadf000bbe297d1af08f03cda3e96f07599da8e0eecabc6
+
+Package: libargon2-1
+Source: argon2 (0~20190702+dfsg-4)
+Version: 0~20190702+dfsg-4+b2
+Installed-Size: 58
+Maintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Breaks: cryptsetup-initramfs (<< 2:2.6.1-2)
+Description: memory-hard hashing function - runtime library
+Description-md5: ba6f90a8ea69fe69c76dcab5eb045ea6
+Multi-Arch: same
+Homepage: https://github.com/P-H-C/phc-winner-argon2
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/a/argon2/libargon2-1_0~20190702+dfsg-4+b2_amd64.deb
+Size: 21432
+MD5sum: f40677c8297ab5d7d04f481c7940fda2
+SHA256: a54a6640be69c29c1e43b14ee464484a6f20e33fe73200c02949cfeb03228547
+
+Package: libatomic1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 45
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: amd64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.14)
+Description: support library providing __atomic built-in functions
+Description-md5: 16938852526fc26bdbcb46c18435ed08
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libatomic1_14.2.0-19_amd64.deb
+Size: 9308
+MD5sum: ac6daa5a9f8809b24584507f08e54de5
+SHA256: 212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05
+
+Package: libblkid1
+Source: util-linux
+Version: 2.41.5-0+deb13u1
+Installed-Size: 453
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: block device ID library
+Description-md5: a511054d3223ae05280eebc8f3e2c80e
+Multi-Arch: same
+Homepage: https://github.com/util-linux/util-linux
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/u/util-linux/libblkid1_2.41.5-0+deb13u1_amd64.deb
+Size: 171612
+MD5sum: 8bdc45b361418b313d25d691aeb84cd0
+SHA256: 81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f
+
+Package: libboost-iostreams1.83.0
+Source: boost1.83
+Version: 1.83.0-4.2
+Installed-Size: 2243
+Maintainer: Debian Boost Team <team+boost@tracker.debian.org>
+Architecture: amd64
+Depends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblzma5 (>= 5.2.2), libstdc++6 (>= 5.2), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Description: Boost.Iostreams Library
+Description-md5: 3c388d3a296c3c5ceb93d6073902d96e
+Multi-Arch: same
+Homepage: http://www.boost.org/libs/iostreams/
+Section: libs
+Priority: optional
+Filename: pool/main/b/boost1.83/libboost-iostreams1.83.0_1.83.0-4.2_amd64.deb
+Size: 253636
+MD5sum: 6a76a396ba787f779edc9101b5c7c82c
+SHA256: 65db6c6900a35c44a23e680aa9f5b93ce6fd51c6b18eb74f64cecbd824077386
+
+Package: libboost-thread1.83.0
+Source: boost1.83
+Version: 1.83.0-4.2
+Installed-Size: 2283
+Maintainer: Debian Boost Team <team+boost@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Description: portable C++ multi-threading
+Description-md5: d19954bb99722597efd2b9b392158287
+Multi-Arch: same
+Homepage: http://www.boost.org/libs/thread/
+Section: libs
+Priority: optional
+Filename: pool/main/b/boost1.83/libboost-thread1.83.0_1.83.0-4.2_amd64.deb
+Size: 269544
+MD5sum: 91022e719737a2bffd2fb8eba55e2805
+SHA256: 00d3ec4fa47bb2bab1afa3ef5cd354e1afd47eacf08bb7db6c4092218008ebbb
+
+Package: libicu76
+Source: icu
+Version: 76.1-4
+Installed-Size: 37371
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Architecture: amd64
+Replaces: libiculx63 (<< 63.1-5)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Breaks: libiculx63 (<< 63.1-5), openttd (<< 1.8.0-2~)
+Description: International Components for Unicode
+Description-md5: ea5cc55770d8f276c67880d90115d206
+Multi-Arch: same
+Homepage: https://icu.unicode.org/
+Section: libs
+Priority: optional
+Filename: pool/main/i/icu/libicu76_76.1-4_amd64.deb
+Size: 9722072
+MD5sum: 0108420129712229eade1cc128d04675
+SHA256: c1bf762996de9ecba9b9d871e4928a8090f023a3e9e7fa3240b3d90f892a01dc
+
+Package: libboost-locale1.83.0
+Source: boost1.83
+Version: 1.83.0-4.2
+Installed-Size: 3055
+Maintainer: Debian Boost Team <team+boost@tracker.debian.org>
+Architecture: amd64
+Depends: libboost-thread1.83.0 (>= 1.83.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 13.1)
+Description: C++ facilities for localization
+Description-md5: 38eb5c1dcd3b37527a010d985b7c8018
+Multi-Arch: same
+Homepage: http://www.boost.org/libs/locale/
+Section: libs
+Priority: optional
+Filename: pool/main/b/boost1.83/libboost-locale1.83.0_1.83.0-4.2_amd64.deb
+Size: 472572
+MD5sum: aae2a7ebc53b4da73d6b48478e1c8121
+SHA256: 789910787b4effef1f6d54422bfbafa55f315d261528b8079def49d6ea53c931
+
+Package: libpixman-1-0
+Source: pixman
+Version: 0.44.0-3
+Installed-Size: 715
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.29)
+Description: pixel-manipulation library for X and cairo
+Description-md5: 7e3f88ca19f9f065eee2d857d76692bb
+Multi-Arch: same
+Homepage: http://pixman.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/pixman/libpixman-1-0_0.44.0-3_amd64.deb
+Size: 247888
+MD5sum: 7e728eb855d27c47d9b26600f8d9fc7c
+SHA256: 3862c87596f6b4b60fc916395fd69aa10af28a875a8e5c081a8cf30ddd120bd6
+
+Package: libxau6
+Source: libxau
+Version: 1:1.0.11-1
+Installed-Size: 42
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.33)
+Description: X11 authorisation library
+Description-md5: 45583edc98c86e2c2a0970bdba4713c3
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxau/libxau6_1.0.11-1_amd64.deb
+Size: 20392
+MD5sum: 4aec39848ed84d35bdd168928d7a37a5
+SHA256: 689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f
+
+Package: libxdmcp6
+Source: libxdmcp
+Version: 1:1.1.5-1
+Installed-Size: 59
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.36)
+Description: X11 Display Manager Control Protocol library
+Description-md5: 8dde158f93c2ba8c8601f31a8f006b2b
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_amd64.deb
+Size: 27756
+MD5sum: 94f9ea6d11adfdd4fa1469e8648f08ff
+SHA256: 0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b
+
+Package: libxcb1
+Source: libxcb (1.17.0-2)
+Version: 1.17.0-2+b1
+Installed-Size: 301
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libxau6 (>= 1:1.0.9), libxdmcp6
+Description: X C Binding
+Description-md5: 93568dcb3007e5182147ac40c36650aa
+Multi-Arch: same
+Homepage: https://xcb.freedesktop.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_amd64.deb
+Size: 144340
+MD5sum: ab87e347ccb5ae730863b6989ea47b34
+SHA256: 5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b
+
+Package: libx11-data
+Source: libx11
+Version: 2:1.8.12-1
+Installed-Size: 1576
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: all
+Description: X11 client-side library
+Description-md5: 81164f2e1ff7b227f1b710491521fdab
+Multi-Arch: foreign
+Tag: role::app-data, x11::library
+Section: x11
+Priority: optional
+Filename: pool/main/libx/libx11/libx11-data_1.8.12-1_all.deb
+Size: 343072
+MD5sum: 1c54a8670f2640f5cf999c5da9d5f88c
+SHA256: c54f87069888f80ba4da586da6147d74c7598ccdd8b90906dbc4271fa414c738
+
+Package: libx11-6
+Source: libx11
+Version: 2:1.8.12-1
+Installed-Size: 1638
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libxcb1 (>= 1.11.1), libx11-data
+Breaks: libx11-xcb1 (<< 2:1.7.0-2)
+Description: X11 client-side library
+Description-md5: 0a0b5a32a2fcdcc685c7f4b7dd731798
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libx11/libx11-6_1.8.12-1_amd64.deb
+Size: 815292
+MD5sum: 723fec07f977145e0ed2c6ff8048a69d
+SHA256: b5a3fd3bf8c8fd0364bfb9bea00dcba7fc301229bd02dded084632d31f5b0fb3
+
+Package: libxcb-render0
+Source: libxcb (1.17.0-2)
+Version: 1.17.0-2+b1
+Installed-Size: 181
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libxcb1 (>= 1.8)
+Description: X C Binding, render extension
+Description-md5: c5db612729adbe8a95b5f304a1c0e60b
+Multi-Arch: same
+Homepage: https://xcb.freedesktop.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxcb/libxcb-render0_1.17.0-2+b1_amd64.deb
+Size: 115100
+MD5sum: 0a56f7419e9492e35132dea644873a13
+SHA256: 7f6e36978e0f70a590fbad4042a692c70b50ca7cbcdc53fa7e9d9ab87933acc6
+
+Package: libxcb-shm0
+Source: libxcb (1.17.0-2)
+Version: 1.17.0-2+b1
+Installed-Size: 127
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.4), libxcb1 (>= 1.12)
+Description: X C Binding, shm extension
+Description-md5: efe15210cc4fe778d9092348500e1a77
+Multi-Arch: same
+Homepage: https://xcb.freedesktop.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxcb/libxcb-shm0_1.17.0-2+b1_amd64.deb
+Size: 105284
+MD5sum: 2cd4bb649ed04718953d9edee0746d09
+SHA256: d1777a813f484e89f3dcaadd1d5f2b1a13e9313b6bf70eded16d8ce743208fef
+
+Package: libxext6
+Source: libxext (2:1.3.4-1)
+Version: 2:1.3.4-1+b3
+Installed-Size: 129
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libx11-6 (>= 2:1.6.0)
+Description: X11 miscellaneous extension library
+Description-md5: 5c72cf7a13b0990666898813406a2a89
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxext/libxext6_1.3.4-1+b3_amd64.deb
+Size: 50448
+MD5sum: 5c21b254e638c96f172728b5fb816ef8
+SHA256: fc618ec40465e5ce48622606299cb47833efc3fb235ba15543b81f850722f443
+
+Package: libxrender1
+Source: libxrender
+Version: 1:0.9.12-1
+Installed-Size: 72
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libx11-6 (>= 2:1.6.0)
+Description: X Rendering Extension client library
+Description-md5: 2f3ba8b961b0e447d4a057ca46b769c7
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxrender/libxrender1_0.9.12-1_amd64.deb
+Size: 27896
+MD5sum: ac7b3037243f273fda29a1d78fef7eec
+SHA256: 9d042dfd5e613be1e02e6ddd0c5c4adef19c5eb08f6db838c2eba672c496dca4
+
+Package: libcairo2
+Source: cairo (1.18.4-1)
+Version: 1.18.4-1+b1
+Installed-Size: 1391
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libpixman-1-0 (>= 0.40.0), libpng16-16t64 (>= 1.6.46), libx11-6, libxcb-render0, libxcb-shm0, libxcb1 (>= 1.6), libxext6, libxrender1, zlib1g (>= 1:1.1.4)
+Description: Cairo 2D vector graphics library
+Description-md5: e2ef28df05b26dc2de1ac1f3a201f234
+Multi-Arch: same
+Homepage: https://cairographics.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/c/cairo/libcairo2_1.18.4-1+b1_amd64.deb
+Size: 537556
+MD5sum: 33a0a47234f9b4a0d7c91b29d01d6db2
+SHA256: 01390b049661e4cc8bd39cef78b41c2587d4035619d3b00d6c7846f43d80bbba
+
+Package: libclucene-core1t64
+Source: clucene-core (2.3.3.4+dfsg-1.2)
+Version: 2.3.3.4+dfsg-1.2+b1
+Installed-Size: 1898
+Maintainer: Fathi Boudra <fabo@debian.org>
+Architecture: amd64
+Replaces: libclucene-core1, libclucene-core1v5
+Provides: libclucene-core1v5 (= 2.3.3.4+dfsg-1.2+b1)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Conflicts: libclucene-core1
+Breaks: libclucene-core1v5 (<< 2.3.3.4+dfsg-1.2)
+Description: core library for full-featured text search engine (runtime)
+Description-md5: 444089d45d353e1cb29acf147817805d
+Multi-Arch: same
+Homepage: http://clucene.sourceforge.net
+Section: libs
+Priority: optional
+Filename: pool/main/c/clucene-core/libclucene-core1t64_2.3.3.4+dfsg-1.2+b1_amd64.deb
+Size: 512272
+MD5sum: e8f798d7dd55731b803870defefc9558
+SHA256: b02d2e355eb528c5989673284b599d24470e735405ab88dea8b415f0deccbc81
+
+Package: libclucene-contribs1t64
+Source: clucene-core (2.3.3.4+dfsg-1.2)
+Version: 2.3.3.4+dfsg-1.2+b1
+Installed-Size: 418
+Maintainer: Fathi Boudra <fabo@debian.org>
+Architecture: amd64
+Replaces: libclucene-contribs1, libclucene-contribs1v5
+Provides: libclucene-contribs1v5 (= 2.3.3.4+dfsg-1.2+b1)
+Depends: libc6 (>= 2.27), libclucene-core1t64 (>= 2.3.3.4+dfsg), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)
+Conflicts: libclucene-contribs1
+Breaks: libclucene-contribs1v5 (<< 2.3.3.4+dfsg-1.2)
+Description: language specific text analyzers (runtime)
+Description-md5: b8f105fe2b28a7ca61f9fa1429c94c84
+Multi-Arch: same
+Homepage: http://clucene.sourceforge.net
+Section: libs
+Priority: optional
+Filename: pool/main/c/clucene-core/libclucene-contribs1t64_2.3.3.4+dfsg-1.2+b1_amd64.deb
+Size: 84372
+MD5sum: d02e8f40e827f909fc5e58a9ca2f6762
+SHA256: 7ec73a0d85db45c6d2933b65a363be19e3128de44c37cc9f0bc7c08c07d744a0
+
+Package: libkrb5support0
+Source: krb5
+Version: 1.21.3-5+deb13u2
+Installed-Size: 137
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Breaks: krb5-admin-server (<< 1.20.1-4~), krb5-kdc (<< 1.20.1-4~), krb5-pkinit (<< 1.20.1-4~), krb5-user (<< 1.20.1-4~), libgssapi-krb5-2 (<< 1.20), libk5crypto3 (<< 1.20.1-4~), libkadm5clnt-mit9 (<< 1.13~alpha1-1), libkadm5srv-mit12 (<< 1.20.1-4~), libkadm5srv-mit9 (<< 1.13~alpha1-1), libkdb5-10t64 (<< 1.20.1-4~), libkdb5-8 (<< 1.16), libkrb5-3 (<< 1.20.1-4~)
+Description: MIT Kerberos runtime libraries - Support library
+Description-md5: 4f3abf66dd7bfd20406fc400a05b0693
+Homepage: https://web.mit.edu/kerberos/
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/k/krb5/libkrb5support0_1.21.3-5+deb13u2_amd64.deb
+Size: 33960
+SHA256: b4e2515f3d5ebda994498cee895d7ba3942ac9182570087acbd1638df2b8acf4
+
+Package: libcom-err2
+Source: e2fsprogs (1.47.2-3)
+Version: 1.47.2-3+b12
+Installed-Size: 64
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Architecture: amd64
+Replaces: libcom-err2t64, libcomerr2 (<< 1.43.9-1~)
+Provides: libcom-err2t64 (= 1.47.2-3+b12), libcomerr2 (= 1.47.2-3+b12)
+Depends: libc6 (>= 2.38)
+Breaks: libcom-err2t64 (<< 1.47.0-2.4~exp1~), libcomerr2 (<< 1.43.9-1~)
+Description: common error description library
+Description-md5: 5611f795c9947cfb9a2980a01506a1b9
+Multi-Arch: same
+Homepage: http://e2fsprogs.sourceforge.net
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/e/e2fsprogs/libcom-err2_1.47.2-3+b12_amd64.deb
+Size: 25036
+MD5sum: 273bb4a18c17c3ebc1eeda75cf1211fe
+SHA256: bd43e020b8fed399db3eebf098111f10fba4c436fff99ccad72cc7e27c9764ec
+
+Package: libk5crypto3
+Source: krb5
+Version: 1.21.3-5+deb13u2
+Installed-Size: 266
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libkrb5support0 (= 1.21.3-5+deb13u2)
+Suggests: krb5-doc, krb5-user
+Breaks: libgssapi-krb5-2 (<= 1.18~), libkrb5-3 (<= 1.18~)
+Description: MIT Kerberos runtime libraries - Crypto Library
+Description-md5: 4b107bcb8481fee0b8b11744a386a6b0
+Homepage: https://web.mit.edu/kerberos/
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/k/krb5/libk5crypto3_1.21.3-5+deb13u2_amd64.deb
+Size: 82028
+SHA256: 782e113c8186a413b422ff2bf989874f9a5496002fd6f0ca05bd136eaca4b8b3
+
+Package: libkeyutils1
+Source: keyutils
+Version: 1.6.3-6
+Installed-Size: 41
+Maintainer: Christian Kastner <ckk@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: Linux Key Management Utilities (library)
+Description-md5: 5c4d88a0a818e5ef897f2a9fa5c3ac2d
+Multi-Arch: same
+Homepage: https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/k/keyutils/libkeyutils1_1.6.3-6_amd64.deb
+Size: 9456
+MD5sum: d94a241f2f7ab7edf5b6fb049fde8380
+SHA256: 0b11ad17be0300b63ad4eeb4c6450fed24d34b7b740f23e5363dcb29ee6d5eba
+
+Package: libkrb5-3
+Source: krb5
+Version: 1.21.3-5+deb13u2
+Installed-Size: 1074
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Depends: libkrb5support0 (= 1.21.3-5+deb13u2), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkeyutils1 (>= 1.5.9), libssl3t64 (>= 3.0.0)
+Suggests: krb5-doc, krb5-user
+Breaks: libapache2-mod-auth-kerb (<= 5.4-2.4)
+Description: MIT Kerberos runtime libraries
+Description-md5: 07bb931a85fb24c6a0ef0f62a94bb26c
+Homepage: https://web.mit.edu/kerberos/
+Multi-Arch: same
+Recommends: krb5-locales
+Section: libs
+Priority: optional
+Filename: pool/updates/main/k/krb5/libkrb5-3_1.21.3-5+deb13u2_amd64.deb
+Size: 328056
+SHA256: cf58784dc2160fbab7968edbfa8a789c7149b5c81ae2e8300286f98763c4d92d
+
+Package: libgssapi-krb5-2
+Source: krb5
+Version: 1.21.3-5+deb13u2
+Installed-Size: 434
+Maintainer: Sam Hartman <hartmans@debian.org>
+Architecture: amd64
+Depends: libkrb5-3 (= 1.21.3-5+deb13u2), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkrb5support0 (= 1.21.3-5+deb13u2)
+Suggests: krb5-doc, krb5-user
+Description: MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+Description-md5: 2dd7fe357b29d0ba6727171c01f0301c
+Homepage: https://web.mit.edu/kerberos/
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/k/krb5/libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb
+Size: 139256
+SHA256: 92e4d11b61d702ae5bcb4293c9af69625ea1cd62aac0d87db9b0344217d749be
+
+Package: libnghttp2-14
+Source: nghttp2
+Version: 1.64.0-1.1+deb13u2
+Installed-Size: 229
+Maintainer: Tomasz Buchert <tomasz@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.17)
+Description: library implementing HTTP/2 protocol (shared library)
+Description-md5: e959c1ba3df5439ba338e7e50ed40e05
+Multi-Arch: same
+Homepage: https://nghttp2.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/n/nghttp2/libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb
+Size: 75412
+MD5sum: 9bff9eb50bb122ae529c997744fab5ab
+SHA256: a5c10b427f9dc625754a9f323b07f2a76932a10161888e6e040c8f9448c13f05
+
+Package: libnghttp3-9
+Source: nghttp3
+Version: 1.8.0-1
+Installed-Size: 201
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: HTTP/3 library with QUIC and QPACK (library)
+Description-md5: 122144adc62606797e67b0254dda32e4
+Multi-Arch: same
+Homepage: https://github.com/ngtcp2/nghttp3
+Section: libs
+Priority: optional
+Filename: pool/main/n/nghttp3/libnghttp3-9_1.8.0-1_amd64.deb
+Size: 67656
+MD5sum: 6b1f90e4153530a76878e9fde0244c66
+SHA256: 388e4c33b72829cbf0d098afdc8539fa5ba7458eddb077f5538fdb4d5538716b
+
+Package: libpsl5t64
+Source: libpsl (0.21.2-1.1)
+Version: 0.21.2-1.1+b1
+Installed-Size: 100
+Maintainer: Tim Rühsen <tim.ruehsen@gmx.de>
+Architecture: amd64
+Replaces: libpsl5
+Provides: libpsl5 (= 0.21.2-1.1+b1)
+Depends: libidn2-0 (>= 0.16), libc6 (>= 2.33), libunistring5 (>= 1.1)
+Recommends: publicsuffix (>= 20150507)
+Breaks: libpsl5 (<< 0.21.2-1.1)
+Description: Library for Public Suffix List (shared libraries)
+Description-md5: 737acdacc0f014d042db24cf175d47b8
+Multi-Arch: same
+Homepage: https://github.com/rockdaboot/libpsl
+Section: libs
+Priority: optional
+Filename: pool/main/libp/libpsl/libpsl5t64_0.21.2-1.1+b1_amd64.deb
+Size: 57188
+MD5sum: 09aa06d971ce5ff6d02b452c0e1f15f9
+SHA256: 59d42bb1f9ebc0d1776fe616efb08a7a8568b05982e00f70b03c63863db768ab
+
+Package: librtmp1
+Source: rtmpdump (2.4+20151223.gitfa8646d.1-2)
+Version: 2.4+20151223.gitfa8646d.1-2+b5
+Installed-Size: 144
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34), libgmp10 (>= 2:6.3.0+dfsg), libgnutls30t64 (>= 3.8.1), libhogweed6t64, libnettle8t64, zlib1g (>= 1:1.1.4)
+Description: toolkit for RTMP streams (shared library)
+Description-md5: 2b2db094819fcb2c640b40d2367fbd10
+Multi-Arch: same
+Homepage: http://rtmpdump.mplayerhq.hu/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/r/rtmpdump/librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb
+Size: 58840
+MD5sum: 355aeaaf937d70dcc873a458f6244c6e
+SHA256: 93baa2004cbe6c8721b9e81beed078612540aef120970b4751305c51c6697368
+
+Package: libssh2-1t64
+Source: libssh2
+Version: 1.11.1-1+deb13u2
+Installed-Size: 441
+Maintainer: Nicolas Mora <babelouest@debian.org>
+Architecture: amd64
+Replaces: libssh2-1
+Provides: libssh2-1 (= 1.11.1-1+deb13u2)
+Depends: libc6 (>= 2.25), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
+Breaks: libssh2-1 (<< 1.11.1-1+deb13u2)
+Description: SSH2 client-side library
+Description-md5: a72806365acab9f7b0057c7e13cb7b14
+Multi-Arch: same
+Homepage: https://libssh2.org/
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libssh2/libssh2-1t64_1.11.1-1+deb13u2_amd64.deb
+Size: 245240
+MD5sum: be952cf8c3cec0f7f280602d4ed8650a
+SHA256: dbb1024c192d4d292b7cfa902b96076cfe81b56a5eed4fb28da36e8bf543e49a
+
+Package: libcurl4t64
+Source: curl
+Version: 8.14.1-2+deb13u7
+Installed-Size: 1013
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Architecture: amd64
+Replaces: libcurl3, libcurl4
+Provides: libcurl4 (= 8.14.1-2+deb13u7)
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnghttp2-14 (>= 1.50.0), libnghttp3-9 (>= 0.15.0), libpsl5t64 (>= 0.16.0), librtmp1 (>= 2.3), libssh2-1t64 (>= 1.11.1), libssl3t64 (>= 3.3.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: ca-certificates
+Conflicts: libcurl3
+Breaks: libcurl4 (<< 8.14.1-2+deb13u7)
+Description: easy-to-use client-side URL transfer library (OpenSSL flavour)
+Description-md5: f1c7f18aba2d8ab7a7e32acea1dc61e7
+Multi-Arch: same
+Homepage: https://curl.se/
+Section: libs
+Priority: optional
+Filename: pool/main/c/curl/libcurl4t64_8.14.1-2+deb13u7_amd64.deb
+Size: 391640
+MD5sum: 8b8f269811a5d52b768649ac61316829
+SHA256: 4f89bd3e7a33bbd8f7422817a8a8e2233c9e194fda9c331e33bf98705f525bfc
+
+Package: libcmis-0.6-6t64
+Source: libcmis (0.6.2-2.1)
+Version: 0.6.2-2.1+b1
+Installed-Size: 1612
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libcmis-0.6-6
+Provides: libcmis-0.6-6 (= 0.6.2-2.1+b1)
+Depends: libc6 (>= 2.25), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libxml2 (>= 2.7.4)
+Breaks: libcmis-0.6-6 (<< 0.6.2-2.1)
+Description: CMIS protocol client library
+Description-md5: c7b001f67d1ca4701cfd8217d9b07e59
+Homepage: https://github.com/tdf/libcmis
+Section: libs
+Priority: optional
+Filename: pool/main/libc/libcmis/libcmis-0.6-6t64_0.6.2-2.1+b1_amd64.deb
+Size: 442248
+MD5sum: eccb07543fdafb86f5acd15947a984cb
+SHA256: 650ee757c434ff21f6037a1d6ddfaae39e2b1bc548bf53128c0bd8df4a6ad0ee
+
+Package: libngtcp2-16
+Source: ngtcp2
+Version: 1.11.0-1+deb13u1
+Installed-Size: 335
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.25)
+Description: implementation of QUIC protocol (library)
+Description-md5: 56db2111df33e922517e5625b3bbfef6
+Multi-Arch: same
+Homepage: https://github.com/ngtcp2/ngtcp2
+Section: libs
+Priority: optional
+Filename: pool/main/n/ngtcp2/libngtcp2-16_1.11.0-1+deb13u1_amd64.deb
+Size: 131904
+MD5sum: 73c7dc70b69796219facc3d77a092303
+SHA256: 627eec81ebbd48c4e6091f5cd9dc5070b792b7075000eed60ab08c7daa961caf
+
+Package: libngtcp2-crypto-gnutls8
+Source: ngtcp2
+Version: 1.11.0-1+deb13u1
+Installed-Size: 80
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libgnutls30t64 (>= 3.8.2), libngtcp2-16 (>= 1.1.0)
+Description: implementation of QUIC protocol (library)
+Description-md5: 56db2111df33e922517e5625b3bbfef6
+Multi-Arch: same
+Homepage: https://github.com/ngtcp2/ngtcp2
+Section: libs
+Priority: optional
+Filename: pool/main/n/ngtcp2/libngtcp2-crypto-gnutls8_1.11.0-1+deb13u1_amd64.deb
+Size: 29524
+MD5sum: 085da7b6511e5afdbbd1b33f59054431
+SHA256: 2a7f109c0c4db6a800e4661c5e5e34e1f1f83c8162482276183d1ada9da7c96c
+
+Package: libcurl3t64-gnutls
+Source: curl
+Version: 8.14.1-2+deb13u7
+Installed-Size: 997
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Architecture: amd64
+Replaces: libcurl3-gnutls
+Provides: libcurl3-gnutls (= 8.14.1-2+deb13u7)
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgnutls30t64 (>= 3.8.6), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnettle8t64, libnghttp2-14 (>= 1.50.0), libnghttp3-9 (>= 0.15.0), libngtcp2-16 (>= 1.1.0), libngtcp2-crypto-gnutls8 (>= 1.1.0), libpsl5t64 (>= 0.16.0), librtmp1 (>= 2.3), libssh2-1t64 (>= 1.11.1), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: ca-certificates
+Breaks: libcurl3-gnutls (<< 8.14.1-2+deb13u7)
+Description: easy-to-use client-side URL transfer library (GnuTLS flavour)
+Description-md5: 785baf29d91f9f781677a7f569940052
+Multi-Arch: same
+Homepage: https://curl.se/
+Section: libs
+Priority: optional
+Filename: pool/main/c/curl/libcurl3t64-gnutls_8.14.1-2+deb13u7_amd64.deb
+Size: 384636
+MD5sum: 2236f74408884d9554a0c8e49008b2be
+SHA256: 9475c591b338b81859ee6d06bf2a9fbb01b52f184c235afa7f6e7f1652136e55
+
+Package: libmount1
+Source: util-linux
+Version: 2.41.5-0+deb13u1
+Installed-Size: 565
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Architecture: amd64
+Depends: libblkid1 (= 2.41.5-0+deb13u1), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: cryptsetup-bin
+Description: device mounting library
+Description-md5: 7e446c44302ff94779f1434f2e05d553
+Multi-Arch: same
+Homepage: https://github.com/util-linux/util-linux
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/u/util-linux/libmount1_2.41.5-0+deb13u1_amd64.deb
+Size: 210408
+MD5sum: 500d02c8f4124c4db836522bcf0ee901
+SHA256: 6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05
+
+Package: libglib2.0-0t64
+Source: glib2.0
+Version: 2.84.4-3~deb13u5
+Installed-Size: 4449
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libglib2.0-0 (<< 2.80.0-7~)
+Provides: libgio-2.0-0 (= 2.84.4-3~deb13u5), libglib-2.0-0 (= 2.84.4-3~deb13u5), libglib2.0-0 (= 2.84.4-3~deb13u5), libgmodule-2.0-0 (= 2.84.4-3~deb13u5), libgobject-2.0-0 (= 2.84.4-3~deb13u5), libgthread-2.0-0 (= 2.84.4-3~deb13u5)
+Depends: libatomic1 (>= 4.8), libc6 (>= 2.38), libffi8 (>= 3.4), libmount1 (>= 2.40~rc2), libpcre2-8-0 (>= 10.22), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.2)
+Recommends: libglib2.0-data, shared-mime-info, xdg-user-dirs
+Suggests: low-memory-monitor
+Breaks: glib-networking-tests (<< 2.70.0~), gnome-keyring (<< 40.0-3~), gnome-shell (<< 44.9-2~), libedataserver-1.2-26 (<< 3.44.3-2~), libgladeui-2-6 (<< 3.22.2), libglib2.0-0 (<< 2.80.0-7~), libsoup2.4-tests (<< 2.72.0-3~)
+Description: GLib library of C routines
+Description-md5: f44de6293be1aa02cd13d73f591580a9
+Multi-Arch: same
+Homepage: https://gitlab.gnome.org/GNOME/glib
+Section: libs
+Priority: optional
+Filename: pool/main/g/glib2.0/libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb
+Size: 1521120
+MD5sum: 6db85a1a1278c564c400ac1bcfccb37f
+SHA256: e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2
+
+Package: libdconf1
+Source: dconf
+Version: 0.40.0-5
+Installed-Size: 112
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.80.0)
+Description: simple configuration storage system - runtime library
+Description-md5: 468650903e334e192e00b3ec386e4f42
+Multi-Arch: same
+Homepage: https://wiki.gnome.org/Projects/dconf
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/d/dconf/libdconf1_0.40.0-5_amd64.deb
+Size: 41796
+MD5sum: a4f7205e9b5f3b3a0b1db28ff45f717b
+SHA256: 6e7f670e1cf493ae8f60dea52f5a4aef56605d5b06d921113d7c2a2800ff5af1
+
+Package: libdeflate0
+Source: libdeflate
+Version: 1.23-2
+Installed-Size: 102
+Maintainer: Deflate Team <libdeflate@packages.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: fast, whole-buffer DEFLATE-based compression and decompression
+Description-md5: 373b239ab8f9fcc2fc0b385bc6409d67
+Multi-Arch: same
+Homepage: https://github.com/ebiggers/libdeflate
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libd/libdeflate/libdeflate0_1.23-2_amd64.deb
+Size: 47344
+MD5sum: 7c4b5c0d85726d2d9475d48d3587c775
+SHA256: 5fe37fb79d53f5c91da6ba3ac4c1a8453e1f2b1ff0e0ea45189c5338bbfdbf82
+
+Package: liblangtag-common
+Source: liblangtag
+Version: 0.6.7-1
+Installed-Size: 2177
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Description: library to access tags for identifying languages -- data
+Description-md5: d284b0ecd26d3bedca03439178f37ff3
+Multi-Arch: foreign
+Homepage: http://tagoh.bitbucket.org/liblangtag/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libl/liblangtag/liblangtag-common_0.6.7-1_all.deb
+Size: 190556
+MD5sum: f6874f8d88099673cd2bf51c86aa49b7
+SHA256: 8ed9f3b81754d8ebef0ef828e577ee2593f5d867710f1173f48f70beb8428061
+
+Package: liblangtag1
+Source: liblangtag (0.6.7-1)
+Version: 0.6.7-1+b2
+Installed-Size: 186
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libxml2 (>= 2.7.4), liblangtag-common (= 0.6.7-1)
+Description: library to access tags for identifying languages
+Description-md5: 363d6863355004f2e559029fcd7828e4
+Multi-Arch: same
+Homepage: http://tagoh.bitbucket.org/liblangtag/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libl/liblangtag/liblangtag1_0.6.7-1+b2_amd64.deb
+Size: 51168
+MD5sum: 8c2e381adafe7d87f9dfb7bc558e6a88
+SHA256: b39985380d5921b3231e166b1101361f24656a63104065fedc590db77c8a2259
+
+Package: libe-book-0.1-1
+Source: libe-book (0.1.3-2)
+Version: 0.1.3-2+b4
+Installed-Size: 671
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), liblangtag1 (>= 0.5.0), librevenge-0.0-0, libstdc++6 (>= 13.1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Description: library for reading and converting various  e-book formats
+Description-md5: 65b21f20e2d6463733919ac27705cd81
+Multi-Arch: same
+Homepage: http://www.freedesktop.org/wiki/Software/libe-book
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libe/libe-book/libe-book-0.1-1_0.1.3-2+b4_amd64.deb
+Size: 205264
+MD5sum: 3b3925f96f6e092472eb95f0375a2155
+SHA256: f97e6c597ed7ff0991e7595fcda330f6a9ecabdc453c287fa616d058502c21b1
+
+Package: libeot0
+Source: libeot
+Version: 0.01-5+deb13u1
+Installed-Size: 91
+Maintainer: Debian Fonts Task Force <pkg-fonts-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: Library for parsing/converting Embedded OpenType files
+Description-md5: 6a4404dbab218e6bd57044daf033072f
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libe/libeot/libeot0_0.01-5+deb13u1_amd64.deb
+Size: 27132
+SHA256: 889ffc62dbbf56cf455f2b223178c9a37defb821ade2d9f5ac3a1e7ae5463253
+
+Package: libepubgen-0.1-1
+Source: libepubgen (0.1.1-1)
+Version: 0.1.1-1+b2
+Installed-Size: 496
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 11)
+Description: EPUB generator library
+Description-md5: a219b39569aa9992caa465365e82cd3c
+Multi-Arch: same
+Homepage: http://libepubgen.sourceforge.net
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libe/libepubgen/libepubgen-0.1-1_0.1.1-1+b2_amd64.deb
+Size: 156140
+MD5sum: 8adabd6424f6e36e9e417753bf6d29db
+SHA256: 30b36b265dcd1d12ba82cc1bcabbfe608111ff51fc8f977d415f43fc3e2fef6b
+
+Package: libetonyek-0.1-1
+Source: libetonyek
+Version: 0.1.12-1
+Installed-Size: 3225
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), liblangtag1 (>= 0.5.0), librevenge-0.0-0, libstdc++6 (>= 13.1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Description: library for reading and converting Apple Keynote presentations
+Description-md5: aa4e781ec3d88b604e3fe5244feb23ab
+Multi-Arch: same
+Homepage: http://www.freedesktop.org/wiki/Software/libetonyek
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libe/libetonyek/libetonyek-0.1-1_0.1.12-1_amd64.deb
+Size: 840380
+MD5sum: 7e53034b29d76582cb9d040c9bba6b78
+SHA256: 335c1b980ce133ff7727f6947ce8ce54e73ff18976d0fbba6596909b3056204e
+
+Package: libexttextcat-data
+Source: libexttextcat
+Version: 3.4.7-1
+Installed-Size: 538
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Description: Language detection library - data files
+Description-md5: 802fd422bbb588f984f1e9b26b172645
+Multi-Arch: foreign
+Homepage: https://wiki.documentfoundation.org/Libexttextcat
+Section: text
+Priority: optional
+Filename: pool/main/libe/libexttextcat/libexttextcat-data_3.4.7-1_all.deb
+Size: 175944
+MD5sum: f79e28f3adf21eb1de64f585b4eb11ee
+SHA256: da52fe38e350c55ca35e90eaecb8a43bc91c19c40d1dd6bb01c126027163a912
+
+Package: libexttextcat-2.0-0
+Source: libexttextcat (3.4.7-1)
+Version: 3.4.7-1+b1
+Installed-Size: 49
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14), libexttextcat-data (= 3.4.7-1)
+Description: Language detection library
+Description-md5: 04a1291bb513c381f16767f28c35d0df
+Multi-Arch: same
+Homepage: https://wiki.documentfoundation.org/Libexttextcat
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libe/libexttextcat/libexttextcat-2.0-0_3.4.7-1+b1_amd64.deb
+Size: 14260
+MD5sum: 93377ba87d850ef6030d91338e4e249d
+SHA256: 6169774f5de01272c23dcd6980e72da33021c27fe8e4b01b53fb92eadcb3f0bc
+
+Package: libgpgme11t64
+Source: gpgme1.0
+Version: 1.24.2-3+deb13u1
+Installed-Size: 593
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libgpgme11
+Provides: libgpgme11 (= 1.24.2-3+deb13u1)
+Depends: gnupg (>= 2.1.21-4) | gpg, libassuan9 (>= 2.4.2), libc6 (>= 2.38), libgpg-error0 (>= 1.50)
+Breaks: libgpgme11 (<< 1.24.2-3+deb13u1)
+Description: GPGME - GnuPG Made Easy (library)
+Description-md5: 7305da3bebc903cedb7fa94da8ad1fbf
+Homepage: https://gnupg.org/software/gpgme/
+Multi-Arch: same
+Recommends: dirmngr, gpg-agent, gpg-wks-client, gpgsm
+Section: libs
+Priority: optional
+Filename: pool/updates/main/g/gpgme1.0/libgpgme11t64_1.24.2-3+deb13u1_amd64.deb
+Size: 345644
+SHA256: a3d10819eb2210a377676976544c605a16723461ce5613489ee2d2128e3ed853
+
+Package: libgpgmepp6t64
+Source: gpgme1.0
+Version: 1.24.2-3+deb13u1
+Installed-Size: 690
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libgpgmepp6
+Provides: libgpgmepp6 (= 1.24.2-3+deb13u1)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgpgme11t64 (>= 1.24.1), libstdc++6 (>= 13.1)
+Breaks: libgpgmepp6 (<< 1.24.2-3+deb13u1)
+Description: C++ wrapper library for GPGME
+Description-md5: 7fbc01c53deefdc640d685b90a21c0b4
+Homepage: https://gnupg.org/software/gpgme/
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/updates/main/g/gpgme1.0/libgpgmepp6t64_1.24.2-3+deb13u1_amd64.deb
+Size: 340920
+SHA256: c7ca6dae0f926a6d8424550b5924629ffc52b4a99c17964ba02464702ff4274a
+
+Package: libgraphite2-3
+Source: graphite2
+Version: 1.3.14-2+deb13u1
+Installed-Size: 191
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libgraphite2-2.0.0
+Provides: libgraphite2-2.0.0
+Depends: libc6 (>= 2.14)
+Breaks: libgraphite2-2.0.0 (<< 1.2.0)
+Description: Font rendering engine for Complex Scripts -- library
+Description-md5: 68d1591bf212ce8230272a42a5738b72
+Multi-Arch: same
+Homepage: https://graphite.sil.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/graphite2/libgraphite2-3_1.3.14-2+deb13u1_amd64.deb
+Size: 75172
+MD5sum: 88afc62ee0e94eedec7c371d167f596a
+SHA256: 1769ba3ed3c1fc75b7fbe02678e32aa24391205813eceef4e1e3500015d12ee3
+
+Package: libharfbuzz0b
+Source: harfbuzz
+Version: 10.2.0-1+deb13u1
+Installed-Size: 1346
+Maintainer: أحمد المحمودي (Ahmed El-Mahmoudy) <aelmahmoudy@users.sourceforge.net>
+Architecture: amd64
+Replaces: libharfbuzz0, libharfbuzz0a
+Depends: libc6 (>= 2.38), libfreetype6 (>= 2.11.1), libglib2.0-0t64 (>= 2.32.0), libgraphite2-3 (>= 1.2.2)
+Conflicts: libharfbuzz0, libharfbuzz0a
+Description: OpenType text shaping engine (shared library)
+Description-md5: c01a2a5a6349f465ee349884ac4d8667
+Multi-Arch: same
+Homepage: https://harfbuzz.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/h/harfbuzz/libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb
+Size: 478952
+MD5sum: 322bb1f99d1f8c25a0a5e1092d10ad85
+SHA256: 932165b933e5eb633293afe984a983ebe89cb27c923ce7208626f1da6c0c7941
+
+Package: libharfbuzz-icu0
+Source: harfbuzz
+Version: 10.2.0-1+deb13u1
+Installed-Size: 61
+Maintainer: أحمد المحمودي (Ahmed El-Mahmoudy) <aelmahmoudy@users.sourceforge.net>
+Architecture: amd64
+Depends: libc6 (>= 2.4), libharfbuzz0b (>= 0.9.4), libicu76 (>= 76.1-1~)
+Description: OpenType text shaping engine ICU backend
+Description-md5: d96c32b3b2f8939f63da61e3c683d71f
+Multi-Arch: same
+Homepage: https://harfbuzz.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/h/harfbuzz/libharfbuzz-icu0_10.2.0-1+deb13u1_amd64.deb
+Size: 15452
+MD5sum: fc8494eb43ae921fadf6b09296e0bc23
+SHA256: 0b45d951629e98673c0da73b2bcd0886a467d833bb3b7499892a168f247165d2
+
+Package: libharfbuzz-subset0
+Source: harfbuzz
+Version: 10.2.0-1+deb13u1
+Installed-Size: 1511
+Maintainer: أحمد المحمودي (Ahmed El-Mahmoudy) <aelmahmoudy@users.sourceforge.net>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libharfbuzz0b (>= 2.2.0)
+Description: OpenType text shaping engine (subset library)
+Description-md5: 906074fc68a899e18b6e25ef76cf5985
+Multi-Arch: same
+Homepage: https://harfbuzz.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/h/harfbuzz/libharfbuzz-subset0_10.2.0-1+deb13u1_amd64.deb
+Size: 559548
+MD5sum: 3ac54bf81e26ade237e5a841630016a2
+SHA256: 2d0de8588408af221927b372c3c8d439d638a0a8abb549660ed5813ab529e6bc
+
+Package: libhunspell-1.7-0
+Source: hunspell (1.7.2+really1.7.2-10)
+Version: 1.7.2+really1.7.2-10+b4
+Installed-Size: 856
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Recommends: hunspell-en-us | hunspell-dictionary | myspell-dictionary
+Conflicts: openoffice.org-core (= 2.2.0~rc2-1)
+Breaks: hunspell (<< 1.7.2+really1.7.2), r-cran-hunspell (<= 3.0.2+dfsg-1)
+Description: spell checker and morphological analyzer (shared library)
+Description-md5: cd5cd2fd85fe0d5a33a798cf7034cf92
+Multi-Arch: same
+Homepage: https://hunspell.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/h/hunspell/libhunspell-1.7-0_1.7.2+really1.7.2-10+b4_amd64.deb
+Size: 236980
+MD5sum: d597b0f23a9c65fd2e441bd9fc619722
+SHA256: a9427e5220e71f8c04c6c0f87826c6fef98e2bab6994a87d6d82e8a120790ecf
+
+Package: libhyphen0
+Source: hyphen (2.8.8-7)
+Version: 2.8.8-7+b2
+Installed-Size: 81
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: ALTLinux hyphenation library - shared library
+Description-md5: bb218ffba1389cf37f660faeb909cdbc
+Multi-Arch: same
+Homepage: https://github.com/hunspell/hyphen
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/h/hyphen/libhyphen0_2.8.8-7+b2_amd64.deb
+Size: 30664
+MD5sum: 11c82a753289306e7a2956a51002eebd
+SHA256: fa9dca7b8cf1381fd52800c44a385c5725a78a88bd705f7c39b1046a5293435e
+
+Package: libjbig0
+Source: jbigkit (2.1-6.1)
+Version: 2.1-6.1+b2
+Installed-Size: 85
+Maintainer: Michael van der Kolff <mvanderkolff@gmail.com>
+Architecture: amd64
+Depends: libc6 (>= 2.4)
+Description: JBIGkit libraries
+Description-md5: dff3510ff69e0a9b07a69c345f0aedb3
+Multi-Arch: same
+Homepage: http://www.cl.cam.ac.uk/~mgk25/jbigkit/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/j/jbigkit/libjbig0_2.1-6.1+b2_amd64.deb
+Size: 32116
+MD5sum: 590134f899b900c7c9f8f87cf750ea63
+SHA256: 95cbc44561651e1b3385454df08e8f2efe84498f6963a85259be2cc2fe798709
+
+Package: libjpeg62-turbo
+Source: libjpeg-turbo
+Version: 1:2.1.5-4
+Installed-Size: 694
+Maintainer: Ondřej Surý <ondrej@debian.org>
+Architecture: amd64
+Replaces: libjpeg62
+Provides: libjpeg62 (= 1:2.1.5-4)
+Depends: libc6 (>= 2.14)
+Conflicts: libjpeg62
+Description: libjpeg-turbo JPEG runtime library
+Description-md5: 08e0ce6ce076575f3375631f6f960ebe
+Multi-Arch: same
+Homepage: https://www.libjpeg-turbo.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-4_amd64.deb
+Size: 168152
+MD5sum: 529794778276370a5b4830dbd8481747
+SHA256: 5504299ad0e3c0a9ca9f962a68a650a040db52f9f416a109e74df48d55601d3f
+
+Package: liblcms2-2
+Source: lcms2
+Version: 2.16-2+deb13u2
+Installed-Size: 454
+Maintainer: Thomas Weber <tweber@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.29)
+Suggests: liblcms2-utils
+Description: Little CMS 2 color management library
+Description-md5: f14b0f581e9d68c55f05903d2bbecb4c
+Multi-Arch: same
+Homepage: http://www.littlecms.com/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/l/lcms2/liblcms2-2_2.16-2+deb13u2_amd64.deb
+Size: 160264
+MD5sum: 263113687b91aafa4e934fa16d91291b
+SHA256: 32e53c2002ccea8c60c02779bea0ba49ac132fef702988a30d64af79b6617806
+
+Package: liblerc4
+Source: lerc
+Version: 4.0.0+ds-5
+Installed-Size: 603
+Maintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)
+Description: Limited Error Raster Compression library
+Description-md5: 5d684b36383e3a33fd039e4883c20f1f
+Multi-Arch: same
+Homepage: https://github.com/Esri/lerc
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/l/lerc/liblerc4_4.0.0+ds-5_amd64.deb
+Size: 182976
+MD5sum: 8c5933a75125eed15b466c16bf201bfa
+SHA256: 2e0c13c0ddbde12968c2c713c2e0474a5b78e90d5216031256a725e8c76aa31c
+
+Package: libltdl7
+Source: libtool
+Version: 2.5.4-4
+Installed-Size: 447
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: System independent dlopen wrapper for GNU libtool
+Description-md5: 52e45b791bdc69939d2238401cd6f7fe
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/libtool/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libt/libtool/libltdl7_2.5.4-4_amd64.deb
+Size: 415648
+MD5sum: 74f1031b3bb67ba2d0395689fb05d7b0
+SHA256: ab38167fc5aba8d133309fa98ca0a8b4e8b3c31588214ea70803a2bf3c6aa5ba
+
+Package: libmd4c0
+Source: md4c (0.5.2-2)
+Version: 0.5.2-2+b1
+Installed-Size: 116
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: Markdown for C
+Description-md5: b1a7a354ebf1c0e39e45738f2bc87adf
+Multi-Arch: same
+Homepage: https://github.com/mity/md4c
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/m/md4c/libmd4c0_0.5.2-2+b1_amd64.deb
+Size: 48968
+MD5sum: caeae92239c7bf29f11944557c6eb5f2
+SHA256: 0bd88d7ce2bda0626836267c02beb1ddf89e99eae26bd5c717ce5601faa075a9
+
+Package: libmhash2
+Source: mhash
+Version: 0.9.9.9-10
+Installed-Size: 199
+Maintainer: Barak A. Pearlmutter <bap@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: Library for cryptographic hashing and message authentication
+Description-md5: 9dc72d6d0af87ec3a9ba2e0c3ea2f30f
+Multi-Arch: same
+Homepage: https://mhash.sourceforge.net/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/m/mhash/libmhash2_0.9.9.9-10_amd64.deb
+Size: 92436
+MD5sum: 4aaa2d6d74f57621aaf3d7f48a4d3909
+SHA256: dee230ca116f5bf8728988f66a0d1e55571fd61baedc40bca32ca2ce65a7b8f0
+
+Package: libmwaw-0.3-3
+Source: libmwaw (0.3.22-1)
+Version: 0.3.22-1+b2
+Installed-Size: 9008
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 14), zlib1g (>= 1:1.1.4)
+Description: import library for some old Mac text documents
+Description-md5: 1e64db7eb95a692651556640a5314376
+Multi-Arch: same
+Homepage: http://sourceforge.net/projects/libmwaw
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libm/libmwaw/libmwaw-0.3-3_0.3.22-1+b2_amd64.deb
+Size: 2839816
+MD5sum: 71d1a77020123760a77cec0d179e007e
+SHA256: c9dd28b15703d4bda59ff634922cdfaecfea046b222e0c0ef57470d244f40fbe
+
+Package: libmythes-1.2-0
+Source: mythes (2:1.2.5-1)
+Version: 2:1.2.5-1+b2
+Installed-Size: 35
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Description: simple thesaurus library
+Description-md5: 16a9ee1d619f9c9c1ab20353031fb583
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/m/mythes/libmythes-1.2-0_1.2.5-1+b2_amd64.deb
+Size: 10824
+MD5sum: 42c5c00f2d493cea3d16801658f4722e
+SHA256: 0bb8a93fac6f42aa8a2c0970d80bce5a36766912b2117f50c94e116568ebe7e7
+
+Package: libnspr4
+Source: nspr
+Version: 2:4.36-1
+Installed-Size: 321
+Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38)
+Description: NetScape Portable Runtime Library
+Description-md5: 3e33845d0ce10a75ffbe5d271b638f2f
+Multi-Arch: same
+Homepage: http://www.mozilla.org/projects/nspr/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/n/nspr/libnspr4_4.36-1_amd64.deb
+Size: 109800
+MD5sum: dc825d7a7868119890f38608de1b5e21
+SHA256: 87fc2039ee89cff2b8010fa9535706b1def40031acfc52bf12197dcb3cb7b064
+
+Package: libnss3
+Source: nss
+Version: 2:3.110-1+deb13u5
+Installed-Size: 4479
+Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34), libnspr4 (>= 2:4.34), libsqlite3-0 (>= 3.5.9)
+Description: Network Security Service libraries
+Description-md5: 8cae15b3c3c4e609abb7935ebf0d0f66
+Multi-Arch: same
+Homepage: https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/n/nss/libnss3_3.110-1+deb13u5_amd64.deb
+Size: 1392784
+MD5sum: 33e3f69e286c92365b758566bf099e66
+SHA256: 7059839165c39e734ff59c712fde83ef5ea01328872819dfbabd1c08e75f3116
+
+Package: libnumbertext-data
+Source: libnumbertext
+Version: 1.0.11-4
+Installed-Size: 308
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Description: Number to number name and money text conversion library -- data files
+Description-md5: 4a3c6c068a6e286614bd70df53f6d2eb
+Multi-Arch: foreign
+Homepage: https://numbertext.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libn/libnumbertext/libnumbertext-data_1.0.11-4_all.deb
+Size: 70424
+MD5sum: 56869c3b948211c728c5ea66539252e3
+SHA256: 3d11ce427e22a8f7e9272f917f68c0413a0e5e4c66a7fa530e257069fcb4c5e1
+
+Package: libnumbertext-1.0-0
+Source: libnumbertext (1.0.11-4)
+Version: 1.0.11-4+b2
+Installed-Size: 393
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libnumbertext-data
+Description: Number to number name and money text conversion library
+Description-md5: 55c946971de3c67f249d3001ddb1e26e
+Multi-Arch: same
+Homepage: https://numbertext.github.io/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libn/libnumbertext/libnumbertext-1.0-0_1.0.11-4+b2_amd64.deb
+Size: 109064
+MD5sum: f56f37b379214e09a2ed7dc4f682e1e9
+SHA256: 7c55b355af32e5211d4b4cf1bd2ad00e342980cd816aeee15b153062d3e8b434
+
+Package: libodfgen-0.1-1
+Source: libodfgen (0.1.8-2)
+Version: 0.1.8-2+b2
+Installed-Size: 1011
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 11), libxml2 (>= 2.7.4)
+Description: library to generate ODF documents
+Description-md5: eac99639636802acda5480df00e7905c
+Multi-Arch: same
+Homepage: https://sourceforge.net/p/libwpd/wiki/libodfgen/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libo/libodfgen/libodfgen-0.1-1_0.1.8-2+b2_amd64.deb
+Size: 312584
+MD5sum: 918a4451e190d0d6424d971ff0b11f15
+SHA256: 37b734370aff96ef61f8b654ef73c6ec3a34034aa1972dae419053189ed58397
+
+Package: libopenjp2-7
+Source: openjpeg2
+Version: 2.5.3-2.1~deb13u2
+Installed-Size: 532
+Maintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34)
+Description: JPEG 2000 image compression/decompression library
+Description-md5: bebeaaa50dd1a5685a0f67da93d3ac4b
+Multi-Arch: same
+Homepage: https://www.openjpeg.org
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/o/openjpeg2/libopenjp2-7_2.5.3-2.1~deb13u2_amd64.deb
+Size: 204616
+MD5sum: 07e72f2421f5a7f6692e7ca04b879709
+SHA256: 7ddf6360e8845853ba3c9cfaefc2ad6b92b2627eb8564a257f5f2a4c857f8748
+
+Package: libsharpyuv0
+Source: libwebp
+Version: 1.5.0-0.1
+Installed-Size: 143
+Maintainer: Jeff Breidenbach <jab@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.29)
+Description: Library for sharp RGB to YUV conversion
+Description-md5: a3388b47645039ad6afa51ff467fbbdf
+Multi-Arch: same
+Homepage: https://developers.google.com/speed/webp/
+Section: libs
+Priority: optional
+Filename: pool/main/libw/libwebp/libsharpyuv0_1.5.0-0.1_amd64.deb
+Size: 115612
+MD5sum: 438d9fd296a1102dfa7f001641d8857a
+SHA256: 51934833d909588f7761fd84362114e90d8d2d38af57edf5df5c4a705e037547
+
+Package: libwebp7
+Source: libwebp
+Version: 1.5.0-0.1
+Installed-Size: 631
+Maintainer: Jeff Breidenbach <jab@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.34), libsharpyuv0 (>= 1.5.0)
+Description: Lossy compression of digital photographic images (shared library)
+Description-md5: f7caf1c6574d3708bf423cfd975e9f19
+Multi-Arch: same
+Homepage: https://developers.google.com/speed/webp/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libw/libwebp/libwebp7_1.5.0-0.1_amd64.deb
+Size: 317856
+MD5sum: bf682e1e438b4927c3807cad4ca6c1a9
+SHA256: c749744b04abdd1426b0c7718e516362c03a557c5151662092d6d4f2cef6e7c1
+
+Package: libtiff6
+Source: tiff
+Version: 4.7.0-3+deb13u3
+Installed-Size: 766
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.33), libdeflate0 (>= 1.0), libjbig0 (>= 2.0), libjpeg62-turbo (>= 1.3.1), liblerc4 (>= 3.0), liblzma5 (>= 5.1.1alpha+20120614), libwebp7 (>= 1.5.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Breaks: libimager-perl (<< 1.022+dfsg)
+Description: Tag Image File Format (TIFF) library
+Description-md5: bdf182da5cc17db1c9eb4ccb03647efc
+Multi-Arch: same
+Homepage: https://libtiff.gitlab.io/libtiff/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/t/tiff/libtiff6_4.7.0-3+deb13u3_amd64.deb
+Size: 345492
+MD5sum: 22c223cc85d0ec5c73daf59cf1a9b928
+SHA256: 6bb2038f36817ae1ee6d33df03917b21835dcc2e0f3e3e80a71390e83c171173
+
+Package: libpoppler147
+Source: poppler
+Version: 25.03.0-5+deb13u4
+Installed-Size: 4858
+Maintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libcurl3t64-gnutls (>= 7.16.2), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgpgmepp6t64 (>= 1.24.2), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libopenjp2-7 (>= 2.0.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4)
+Recommends: poppler-data
+Suggests: gpgsm (>= 2.2.42)
+Description: PDF rendering library
+Description-md5: 74b6b371a9886bca4fc2c2761b5a2fec
+Multi-Arch: same
+Homepage: https://poppler.freedesktop.org/
+Section: libs
+Priority: optional
+Filename: pool/main/p/poppler/libpoppler147_25.03.0-5+deb13u4_amd64.deb
+Size: 2036064
+MD5sum: 85a124f7fd20122d5eb5f2a30a75a051
+SHA256: 2466115f6d92266415f53c5fb88348d980710880bae888d96d6e3cc3a0a1ed3b
+
+Package: libpython3.13
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 7416
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: amd64
+Replaces: libpython3.13
+Depends: libpython3.13-stdlib (= 3.13.5-2+deb13u5), libc6 (>= 2.38), libexpat1 (>= 2.6.0), zlib1g (>= 1:1.2.0)
+Description: Shared Python runtime library (version 3.13)
+Description-md5: 224ea7f5b8eefb634a475d030583a368
+Multi-Arch: same
+Section: libs
+Priority: optional
+Filename: pool/main/p/python3.13/libpython3.13_3.13.5-2+deb13u5_amd64.deb
+Size: 2159760
+MD5sum: 727b32fb128af3357610092463191572
+SHA256: aa4cdb7e15f5f445ab268160d428518a4daf2a086ee3e6ea30f6082785236dea
+
+Package: libxslt1.1
+Source: libxslt
+Version: 1.1.35-1.2+deb13u3
+Installed-Size: 497
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcrypt20 (>= 1.11.0), libxml2 (>= 2.9.0)
+Description: XSLT 1.0 processing library - runtime library
+Description-md5: a00a78b7d528f023d0297a93b37a3a68
+Multi-Arch: same
+Homepage: https://gitlab.gnome.org/GNOME/libxslt/-/wikis/home
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libx/libxslt/libxslt1.1_1.1.35-1.2+deb13u3_amd64.deb
+Size: 233128
+MD5sum: b51d6b912a7c65c7a0d7eda2cffa7881
+SHA256: c8e5a745ca3afaa079b01e0c00d80a241101d1ab840407fcd4bb423de3326160
+
+Package: libyajl2
+Source: yajl (2.1.0-5)
+Version: 2.1.0-5+b2
+Installed-Size: 67
+Maintainer: John Stamp <jstamp@users.sourceforge.net>
+Architecture: amd64
+Depends: libc6 (>= 2.14)
+Description: Yet Another JSON Library
+Description-md5: d040c8eddc66c15eddb5e7a364fc9e23
+Multi-Arch: same
+Homepage: https://lloyd.github.io/yajl/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/y/yajl/libyajl2_2.1.0-5+b2_amd64.deb
+Size: 23340
+MD5sum: 673d40591d089485358604ae174ef5d2
+SHA256: 98497e30d6672298111b74e59890b3232b947abe4ecf04e39f480413b755e4f5
+
+Package: libraptor2-0
+Source: raptor2
+Version: 2.0.16-6
+Installed-Size: 493
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.33), libcurl4t64 (>= 7.16.2), libicu76 (>= 76.1-1~), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4)
+Suggests: raptor2-utils
+Description: Raptor 2 RDF syntax library
+Description-md5: 773b7033cc26603ac6f60fb8d1885e8a
+Multi-Arch: same
+Homepage: https://librdf.org/raptor/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/r/raptor2/libraptor2-0_2.0.16-6_amd64.deb
+Size: 176844
+MD5sum: 14912d436fc1f2d174a3bd37050e140d
+SHA256: 793ba88f9bf9e2a7e16d980a06865e686fbceafaabbeb322e83c5fa4049dc087
+
+Package: librasqal3t64
+Source: rasqal (0.9.33-2.1)
+Version: 0.9.33-2.1+b2
+Installed-Size: 537
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Architecture: amd64
+Replaces: librasqal3
+Provides: librasqal3 (= 0.9.33-2.1+b2)
+Depends: libc6 (>= 2.14), libgmp10 (>= 2:6.3.0+dfsg), libmhash2 (>= 0.9.9.9), libraptor2-0 (>= 2.0.15)
+Suggests: rasqal-utils
+Breaks: librasqal3 (<< 0.9.33-2.1)
+Description: Rasqal RDF query library
+Description-md5: 2bb81e38d7099ee8ca034f8f70fd1e01
+Multi-Arch: same
+Homepage: https://librdf.org/rasqal/
+Section: libs
+Priority: optional
+Filename: pool/main/r/rasqal/librasqal3t64_0.9.33-2.1+b2_amd64.deb
+Size: 190772
+MD5sum: 9e30dc83e22f685e4182c1f43935bfa4
+SHA256: 9d3b3ea9901d57d50dcd9c0335bba3f0ae95bfba11cb2a5331f1c9b40591ea9f
+
+Package: librdf0t64
+Source: redland (1.0.17-4)
+Version: 1.0.17-4+b1
+Installed-Size: 296
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Architecture: amd64
+Replaces: librdf0
+Provides: librdf0 (= 1.0.17-4+b1)
+Depends: libc6 (>= 2.14), libdb5.3t64, libltdl7 (>= 2.4.7), libraptor2-0 (>= 2.0.15), librasqal3t64 (>= 0.9.31)
+Suggests: librdf-storage-mysql, librdf-storage-postgresql, librdf-storage-sqlite, librdf-storage-virtuoso, redland-utils
+Breaks: librdf0 (<< 1.0.17-4)
+Description: Redland Resource Description Framework (RDF) library
+Description-md5: 8df36c881ba51cb293c533fb7cfa9486
+Multi-Arch: same
+Homepage: http://librdf.org/
+Section: libs
+Priority: optional
+Filename: pool/main/r/redland/librdf0t64_1.0.17-4+b1_amd64.deb
+Size: 106632
+MD5sum: d25c79bce174ba519c3cdd85383c32fc
+SHA256: d41105f9fed3fea6a0edb6d13dddb9f6fb3fdd611fb38ab23227ccf482596cd7
+
+Package: libreoffice-style-colibre
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 11795
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Provides: libreoffice-style
+Description: office productivity suite -- colibre symbol style
+Description-md5: 32f69eb782a3e2c24c14038e98222fbe
+Homepage: http://www.libreoffice.org
+Enhances: libreoffice-core
+Recommends: libreoffice-common
+Section: editors
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-style-colibre_26.8.3.1-0+deb13u1_all.deb
+Size: 7371736
+SHA256: 44698fe5fce9d4e9875006934b7780002a5deb670415b068168708afb7a02cc0
+
+Package: libreoffice-uiconfig-common
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 8441
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Replaces: libreoffice-common (<< 4:7.6.0~beta1)
+Breaks: libreoffice-common (<< 4:7.6.0~beta1)
+Description: UI data ("config") for LibreOffice ("common" set)
+Description-md5: ea2326bf2b60442848fc54ce303cbf6c
+Homepage: http://www.libreoffice.org
+Section: misc
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-uiconfig-common_26.8.3.1-0+deb13u1_all.deb
+Size: 397976
+SHA256: 423432753d9de227faac37e366406fa15ef0df2116b6e676c41da7b2c8ee5c9b
+
+Package: libuno-sal3t64
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 518
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libuno-sal3, uno-libs3, ure (<< 5.0.0~rc2-1)
+Provides: libreoffice-sal-private-abi (= 26.8.3), libuno-sal3 (= 4:26.8.3.1-0+deb13u1)
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13), zlib1g (>= 1:1.1.4)
+Breaks: libreoffice-core (<< 1:4.3.0~), libuno-sal3 (<< 4:26.8.3.1-0+deb13u1), uno-libs3
+Description: LibreOffice UNO runtime environment -- SAL public library
+Description-md5: a722cbe3a15024d19e85b1a6414d583a
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libuno-sal3t64_26.8.3.1-0+deb13u1_amd64.deb
+Size: 219592
+SHA256: cf8b6ddebdc71ede0886f049009b97e61977a7cb1c9342bbd1b72802dd310be6
+
+Package: libuno-salhelpergcc3-3t64
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 128
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libuno-salhelpergcc3-3, uno-libs3, ure (<< 5.0.0~rc2-1)
+Provides: libreoffice-salhelper-private-abi (= 26.8.3), libuno-salhelpergcc3-3 (= 4:26.8.3.1-0+deb13u1)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 12), libuno-sal3t64 (>= 1.8.0)
+Breaks: libreoffice-core (<< 1:4.3.0~), libuno-salhelpergcc3-3 (<< 4:26.8.3.1-0+deb13u1), uno-libs3
+Description: LibreOffice UNO runtime environment -- SAL helpers for C++ library
+Description-md5: a180d9b4db7a3bcc2f68a7c3250456c8
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libuno-salhelpergcc3-3t64_26.8.3.1-0+deb13u1_amd64.deb
+Size: 62748
+SHA256: d7cbfb5a1c37c1d45837d0a8f126d2977812c7817be5de9f73432b78630279b4
+
+Package: libuno-cppu3t64
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 277
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libuno-cppu3, uno-libs3, ure (<< 5.0.0~rc2-1)
+Provides: libuno-cppu3 (= 4:26.8.3.1-0+deb13u1)
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.3), libstdc++6 (>= 12), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 1.4.0)
+Breaks: libreoffice-core (<< 1:4.3.0~), libuno-cppu3 (<< 4:26.8.3.1-0+deb13u1), uno-libs3
+Description: LibreOffice UNO runtime environment -- CPPU public library
+Description-md5: 0775b20a656f30e0dc0529445a3b2e06
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libuno-cppu3t64_26.8.3.1-0+deb13u1_amd64.deb
+Size: 127188
+SHA256: dbb0c315686a75e04b701bedd855844dad96fbb590580f8e5480cb8dc08907d5
+
+Package: uno-libs-private
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 700
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: uno-libs3
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3t64 (>= 3.6), libuno-sal3t64 (>= 5.3.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
+Breaks: libreoffice-core (<< 4:7.5.0~), libreoffice-core-nogui (<< 4:7.5.0~), libuno-cppuhelpergcc3-3 (<< 4:7.5.0~), uno-libs3
+Description: LibreOffice UNO runtime environment -- private libraries used by public ones
+Description-md5: e2b126a07040410322c2e32e97809c88
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/uno-libs-private_26.8.3.1-0+deb13u1_amd64.deb
+Size: 247056
+SHA256: c06d9d5cdb91c91bafddf6e90d2a9d016ff7e1e452b7040664eb05250f8bb6b2
+
+Package: libuno-cppuhelpergcc3-3t64
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 1069
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libuno-cppuhelpergcc3-3, uno-libs3, ure (<< 5.0.0~rc2-1)
+Provides: libuno-cppuhelpergcc3-3 (= 4:26.8.3.1-0+deb13u1)
+Depends: uno-libs-private (= 4:26.8.3.1-0+deb13u1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
+Breaks: libreoffice-core (<< 1:4.3.0~), libuno-cppuhelpergcc3-3 (<< 4:26.8.3.1-0+deb13u1), uno-libs3
+Description: LibreOffice UNO runtime environment -- CPPU helper library
+Description-md5: d7128bdb2e6050f1c9dde4fdafb9f411
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libuno-cppuhelpergcc3-3t64_26.8.3.1-0+deb13u1_amd64.deb
+Size: 327060
+SHA256: e4ae12a7f8e3cf7ceffed18b88048879cc1387efddf553216d52c6d226b4b400
+
+Package: libuno-purpenvhelpergcc3-3t64
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 111
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libuno-purpenvhelpergcc3-3, uno-libs3, ure (<< 5.0.0~rc2-1)
+Provides: libuno-purpenvhelpergcc3-3 (= 4:26.8.3.1-0+deb13u1)
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5), libuno-cppu3t64 (>= 1.4.0), libuno-sal3t64 (>= 1.4.0)
+Breaks: libreoffice-core (<< 1:4.3.0~), libuno-purpenvhelpergcc3-3 (<< 4:26.8.3.1-0+deb13u1), uno-libs3
+Description: LibreOffice UNO runtime environment -- "purpose environment" helper
+Description-md5: 1ccb141cee929bfd1997ad58ed2f4bd0
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libuno-purpenvhelpergcc3-3t64_26.8.3.1-0+deb13u1_amd64.deb
+Size: 59392
+SHA256: 27b5dedcc01ca457653acff8ce92b4962954e5b62f7c217e4313690af7e370ac
+
+Package: ure
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 4342
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:5.3.0~beta1~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)
+Depends: uno-libs-private (= 4:26.8.3.1-0+deb13u1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu76 (>= 76.1-1~), liblangtag1 (>= 0.4.0), libreoffice-sal-private-abi (= 26.8.3), libstdc++6 (>= 14), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-purpenvhelpergcc3-3t64 (>= 3.6), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libxml2 (>= 2.7.4)
+Breaks: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:7.4.0~), libreoffice-core-nogui (<< 1:7.4.0~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)
+Description: LibreOffice UNO runtime environment
+Description-md5: 91a81b0bbfc8236cc5518400be4807d1
+Homepage: http://www.libreoffice.org
+Section: libs
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/ure_26.8.3.1-0+deb13u1_amd64.deb
+Size: 1267212
+SHA256: efe1aee8d189d473dd74fb1afdc0dad1fc832efa325f112fe95d1fcc6a5a6fca
+
+Package: libreoffice-common
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 47368
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: all
+Replaces: libreoffice-base (<< 1:6.4.0~beta1-2~), libreoffice-pdfimport (<< 1:5.4~), openclipart-libreoffice (<= 1:0.18+dfsg-17)
+Provides: libreoffice-access2base, libreoffice-l10n-en-us
+Depends: libreoffice-style-colibre, libreoffice-uiconfig-common (= 4:26.8.3.1-0+deb13u1), ure, ucf, libnumbertext-data
+Suggests: access2base-doc, libreoffice-style, python3-scriptforge
+Conflicts: broffice, libreoffice-base (<< 4:25.2.1~rc1-3~), libreoffice-base-nogui (<< 4:25.2.1~rc1-3~), libreoffice-calc (<< 4:25.2.1~rc1-3~), libreoffice-calc-nogui (<< 4:25.2.1~rc1-3~), libreoffice-draw (<< 4:25.2.1~rc1-3~), libreoffice-draw-nogui (<< 4:25.2.1~rc1-3~), libreoffice-evolution (<< 4:25.2.1~rc1-3~), libreoffice-filter-mobiledev, libreoffice-gnome (<< 4:25.2.1~rc1-3~), libreoffice-impress (<< 4:25.2.1~rc1-3~), libreoffice-impress-nogui (<< 4:25.2.1~rc1-3~), libreoffice-l10n (<< 7.0), libreoffice-l10n-4.3, libreoffice-l10n-4.4, libreoffice-librelogo (<< 4:25.2.1~rc1-3~), libreoffice-math (<< 4:25.2.1~rc1-3~), libreoffice-math-nogui (<< 4:25.2.1~rc1-3~), libreoffice-report-builder (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-firebird (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-mysql (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-postgresql (<< 4:25.2.1~rc1-3~), libreoffice-wiki-publisher (<< 1.2.0+LibO5.4.0~rc2), libreoffice-writer (<< 4:25.2.1~rc1-3~), libreoffice-writer-nogui (<< 4:25.2.1~rc1-3~), openoffice.org-unbundled, python3-uno (<< 1:7.0.0~alpha~)
+Breaks: libreoffice-base (<< 1:6.4.0~beta1-2~), libreoffice-core (>= 4:27.2~), libreoffice-core (<< 4:26.8~), libreoffice-core-nogui (>= 4:27.2~), libreoffice-core-nogui (<< 4:26.8~), libreoffice-evolution (<< 4:25.2.1~rc1-3~), libreoffice-gnome (<< 4:25.2.1~rc1-3~), libreoffice-help (<< 5.4), libreoffice-help-5.2, libreoffice-l10n (<< 7.0), libreoffice-librelogo (<< 4:25.2.1~rc1-3~), libreoffice-report-builder (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-firebird (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-hsqldb (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-mysql (<< 4:25.2.1~rc1-3~), libreoffice-sdbc-postgresql (<< 4:25.2.1~rc1-3~), libreoffice-style-andromeda (<< 4:26.8~), libreoffice-style-crystal (>= 4:27.2~), libreoffice-style-crystal (<< 4:26.8~), libreoffice-style-galaxy (>= 4:27.2~), libreoffice-style-galaxy (<< 4:26.8~), libreoffice-style-hicontrast (>= 4:27.2~), libreoffice-style-hicontrast (<< 4:26.8~), libreoffice-style-tango, libreoffice-writer2latex (<< 1.0.2-9), libreoffice-writer2xhtml (<< 1.0.2-9), openclipart-libreoffice (<= 1:0.18+dfsg-17), python3-uno (<< 4:25.2.1~rc1-3~)
+Description: office productivity suite -- arch-independent files
+Description-md5: 304f06193ef91a740410572ff1db7174
+Homepage: http://www.libreoffice.org
+Recommends: poppler-data, xdg-utils, fonts-liberation (>= 1:2) | ttf-mscorefonts-installer, apparmor, python3-uno, libexttextcat-data
+Section: editors
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-common_26.8.3.1-0+deb13u1_all.deb
+Size: 21652268
+SHA256: 395562d4d523a6f812ebfbb133e1cf22bd54653146e7c0482c02b1ebf6efd98b
+
+Package: libxmlsec1t64
+Source: xmlsec1 (1.2.41-1)
+Version: 1.2.41-1+b1
+Installed-Size: 531
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libxmlsec1
+Provides: libxmlsec1 (= 1.2.41-1+b1)
+Depends: libc6 (>= 2.14), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)
+Breaks: libxmlsec1 (<< 1.2.41-1)
+Description: XML security library
+Description-md5: 62646b37b26c7e3af663dfd0df5fdba3
+Multi-Arch: same
+Homepage: https://www.aleksey.com/xmlsec/
+Section: libs
+Priority: optional
+Filename: pool/main/x/xmlsec1/libxmlsec1t64_1.2.41-1+b1_amd64.deb
+Size: 154912
+MD5sum: beb0b1bd65938273346bf404e2a65665
+SHA256: bb5fdbea42a51b86b9105dff2d3ee656ee59cbb6d09f411c0b064659e429db21
+
+Package: libxmlsec1t64-nss
+Source: xmlsec1 (1.2.41-1)
+Version: 1.2.41-1+b1
+Installed-Size: 238
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Architecture: amd64
+Replaces: libxmlsec1-nss
+Provides: libxmlsec1-nss (= 1.2.41-1+b1)
+Depends: libc6 (>= 2.14), libnspr4 (>= 2:4.10.9), libnss3 (>= 2:3.72-2), libxml2 (>= 2.7.4), libxmlsec1t64 (>= 1.2.35)
+Breaks: libxmlsec1-nss (<< 1.2.41-1)
+Description: Nss engine for the XML security library
+Description-md5: 4a7c7b1a82c79304c0f1e08a371b2d99
+Multi-Arch: same
+Homepage: https://www.aleksey.com/xmlsec/
+Section: libs
+Priority: optional
+Filename: pool/main/x/xmlsec1/libxmlsec1t64-nss_1.2.41-1+b1_amd64.deb
+Size: 65980
+MD5sum: 4b6e869563e745bbe93dc558f14896ec
+SHA256: 17f936486ac308ae649fcb07f50594c426cd05e04998c12d057976c9ace41a6a
+
+Package: libzxcvbn0
+Source: zxcvbn-c (2.5+dfsg-2)
+Version: 2.5+dfsg-2+b2
+Installed-Size: 1473
+Maintainer: Sean Whitton <spwhitton@spwhitton.name>
+Architecture: amd64
+Depends: libc6 (>= 2.29)
+Description: password strength estimation library
+Description-md5: 05da0f13107ca7dd4bd43745b7ee5401
+Multi-Arch: same
+Homepage: https://github.com/tsyrogit/zxcvbn-c
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/z/zxcvbn-c/libzxcvbn0_2.5+dfsg-2+b2_amd64.deb
+Size: 859604
+MD5sum: 1b6a112c9da303c40d98160a26f63140
+SHA256: 7b7cfa06f02436b628e8c8a561d6bcf33debeaf25ff30bf48e761600e475282d
+
+Package: libreoffice-core-nogui
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 116497
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libreoffice-avmedia-backend-gstreamer, libreoffice-common (<< 1:6.3.0~rc1~), libreoffice-core, libreoffice-pdfimport (<< 1:5.4~)
+Provides: libreoffice-bundled
+Depends: fontconfig, fonts-opensymbol (>= 2:102.12), libreoffice-common (>> 4:26.8.3.1), uno-libs-private (>= 4:7.5.0~), ure (>= 1:7.4.0~), libabsl20240722 (>= 20240722.0-1), libargon2-1 (>= 0~20171227), libboost-iostreams1.83.0 (>= 1.83.0), libboost-locale1.83.0 (>= 1.83.0), libc6 (>= 2.38), libcairo2 (>= 1.17.8), libclucene-contribs1t64 (>= 2.3.3.4+dfsg), libclucene-core1t64 (>= 2.3.3.4+dfsg), libcmis-0.6-6t64 (>= 0.6.1), libcurl4t64 (>= 7.68.0), libdconf1 (>= 0.40), libeot0, libexpat1 (>= 2.9.0), libexttextcat-2.0-0 (>= 2.2-8), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.32.0), libgpgmepp6t64 (>= 1.24.2), libgraphite2-3 (>= 1.2.2), libharfbuzz-icu0 (>= 8.3.0), libharfbuzz-subset0 (>= 9.0.0), libharfbuzz0b (>= 8.3.0), libhunspell-1.7-0, libhyphen0 (>= 2.7.1), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libldap2 (>= 2.6.2), libmythes-1.2-0, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libnumbertext-1.0-0, libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libpoppler147 (>= 25.03.0), libraptor2-0 (>= 2.0.15), librdf0t64 (>= 1.0.17), libreoffice-sal-private-abi (= 26.8.3), libreoffice-salhelper-private-abi (= 26.8.3), librevenge-0.0-0, libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 4:25.8.0~), libwebp7 (>= 1.5.0), libxml2 (>= 2.7.4), libxmlsec1t64 (>= 1.2.35), libxmlsec1t64-nss (>= 1.2.31), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.5), libzxcvbn0 (>= 0.20150103), zlib1g (>= 1:1.2.0)
+Conflicts: libreoffice-avmedia-backend-vlc, libreoffice-core, libreoffice-filter-binfilter, libreoffice-mysql-connector (<< 1:6.2.0~)
+Breaks: browser-plugin-libreoffice, libreoffice-avmedia-backend-gstreamer (<< 4:26.8.3.1-0+deb13u1), libreoffice-base (<< 4:26.8.3.1-0+deb13u1), libreoffice-calc, libreoffice-common (<< 1:5.4.1), libreoffice-dev (<< 4:26.8.3.1-0+deb13u1), libreoffice-draw (<< 4:26.8.3.1-0+deb13u1), libreoffice-evolution (<< 4:26.8.3.1-0+deb13u1), libreoffice-gnome (<< 4:26.8.3.1-0+deb13u1), libreoffice-gtk2, libreoffice-gtk3, libreoffice-impress (<< 4:26.8.3.1-0+deb13u1), libreoffice-kde4, libreoffice-kde5, libreoffice-kf5, libreoffice-officebean (<< 4:26.8.3.1-0+deb13u1), libreoffice-pdfimport (<< 1:5.4~), libreoffice-qt5, libreoffice-writer (<< 4:26.8.3.1-0+deb13u1)
+Description: office productivity suite -- arch-dependent files (no GUI variant)
+Description-md5: d16e9871c20b5b5c8f38d6d74c8dfe8e
+Homepage: http://www.libreoffice.org
+Built-Using: rustc (= 1.85.1+dfsg1-1+deb13u1)
+Recommends: libpaper-utils
+Static-Built-Using: rustc (= 1.85.1+dfsg1-1+deb13u1)
+Section: editors
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-core-nogui_26.8.3.1-0+deb13u1_amd64.deb
+Size: 30550828
+SHA256: 20199bfff0b24f1e47c4fb17395e9295b7b3772e766cc94e8da9b690b50711f8
+
+Package: libreoffice-base-core
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 2839
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libreoffice-base-drivers (<< 1:6.1.1~rc1-2)
+Depends: libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1), libc6 (>= 2.32), libgcc-s1 (>= 3.4), libreoffice-sal-private-abi (= 26.8.3), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Suggests: libreoffice-base
+Description: office productivity suite -- shared library
+Description-md5: 00dfbbe7bf584af5cd6d0ee0f5695390
+Homepage: http://www.libreoffice.org
+Section: editors
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-base-core_26.8.3.1-0+deb13u1_amd64.deb
+Size: 808640
+SHA256: 6a8e2c79d433f082961c24cab76193748a5d950241908f3bcbe5ad9c2a1c6d1b
+
+Package: libstaroffice-0.0-0
+Source: libstaroffice (0.0.7-1)
+Version: 0.0.7-1+b2
+Installed-Size: 2572
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Description: Import filter library to import all StarOffice documents
+Description-md5: cc71e387d997e7b4619feb6bbb483927
+Multi-Arch: same
+Homepage: https://github.com/fosnola/libstaroffice
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libs/libstaroffice/libstaroffice-0.0-0_0.0.7-1+b2_amd64.deb
+Size: 735280
+MD5sum: 07f38264d533a50a661922a12b155446
+SHA256: 22f3ec03f1143ba33fe35d5580e1074760b831d3e8edd2589df23f5f8327df16
+
+Package: libwpd-0.10-10
+Source: libwpd (0.10.3-2)
+Version: 0.10.3-2+b2
+Installed-Size: 798
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libwpd0, libwpd2, libwpd3, libwpd4, libwpd5, libwpd6, libwpd8
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 13.1)
+Conflicts: libwpd0, libwpd2, libwpd3, libwpd4, libwpd5, libwpd6, libwpd8
+Description: Library for handling WordPerfect documents (shared library)
+Description-md5: bf448ed5c2edad9a49b78d12811df68b
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libw/libwpd/libwpd-0.10-10_0.10.3-2+b2_amd64.deb
+Size: 262988
+MD5sum: 5aa8a40e28397e15072ed514c62274af
+SHA256: a657efb4aa21da98bec42979755609bec01b4f896280488e76d07706c71e32b0
+
+Package: libwpg-0.3-3
+Source: libwpg (0.3.4-3)
+Version: 0.3.4-3+b2
+Installed-Size: 193
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 11), libwpd-0.10-10
+Description: WordPerfect graphics import/convert library (shared library)
+Description-md5: 949317ac413d8c69a842abf41daafc58
+Multi-Arch: same
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libw/libwpg/libwpg-0.3-3_0.3.4-3+b2_amd64.deb
+Size: 81328
+MD5sum: 72d0a207c906bec7bd1825a94143cfe9
+SHA256: 1cf2ef9b79563b1d13dc31e81aee09b81e180767f53868223fb42a446504d909
+
+Package: libwps-0.4-4
+Source: libwps (0.4.14-2)
+Version: 0.4.14-2+b2
+Installed-Size: 2552
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), librevenge-0.0-0, libstdc++6 (>= 13.1)
+Description: Works text file format import filter library (shared library)
+Description-md5: 9fd8eeeb0a21a535283abbb4019b13b8
+Multi-Arch: same
+Homepage: https://sourceforge.net/projects/libwps/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/libw/libwps/libwps-0.4-4_0.4.14-2+b2_amd64.deb
+Size: 912788
+MD5sum: 53a7666dd5ad997bdc5ace4115540579
+SHA256: 9e5bdd4e0be21ddf35ffc50e7ba3924cbe2119f4fd8b0969a1cb23a09da7bb67
+
+Package: libreoffice-writer-nogui
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 30766
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-writer
+Depends: libreoffice-base-core (= 4:26.8.3.1-0+deb13u1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1), libabw-0.1-1, libc6 (>= 2.38), libe-book-0.1-1, libepubgen-0.1-1, libetonyek-0.1-1, libgcc-s1 (>= 3.3.1), libicu76 (>= 76.1-1~), libmd4c0 (>= 0.2.7), libmwaw-0.3-3, libodfgen-0.1-1, libreoffice-sal-private-abi (= 26.8.3), librevenge-0.0-0, libstaroffice-0.0-0, libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libwpd-0.10-10, libwpg-0.3-3, libwps-0.4-4, libxml2 (>= 2.7.4), uno-libs-private, zlib1g (>= 1:1.1.4)
+Suggests: fonts-crosextra-caladea, fonts-crosextra-carlito, libreoffice-base, libreoffice-java-common (>= 4:26.8.3.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
+Conflicts: libreoffice-writer
+Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
+Description: office productivity suite -- word processor (no GUI variant)
+Description-md5: 963dc225bb14f9e5974345a7995f16a7
+Homepage: http://www.libreoffice.org
+Recommends: libreoffice-math-nogui
+Section: editors
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/libreoffice-writer-nogui_26.8.3.1-0+deb13u1_amd64.deb
+Size: 9362148
+SHA256: f9e8758d50de0764adb0d0aa8624a56165d776aa3303f09e4e84b3cf4042e8f8
+
+Package: python3-uno
+Source: libreoffice
+Version: 4:26.8.3.1-0+deb13u1
+Installed-Size: 519
+Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
+Architecture: amd64
+Replaces: libreoffice-common (<< 1:4.4.0~beta2), libreoffice-core (= 1:4.3.0~beta1-1)
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1), python3:any, python3 (<< 3.14), python3 (>= 3.13~), python3.13, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.13 (>= 3.13.0~rc3), libreoffice-sal-private-abi (= 26.8.3), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 5.4.0~alpha), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), uno-libs-private
+Conflicts: python-uno
+Description: Python-UNO bridge
+Description-md5: f4a55d75b607baa049506ff436442fb6
+Homepage: http://udk.openoffice.org/python/python-bridge.html
+Enhances: libreoffice
+Section: python
+Priority: optional
+Filename: pool/updates/main/libr/libreoffice/python3-uno_26.8.3.1-0+deb13u1_amd64.deb
+Size: 183104
+SHA256: 0103bc61f3a773c8b79f87b2b003f198eb0475e6f9b9208da7550f7c82f3d037
+

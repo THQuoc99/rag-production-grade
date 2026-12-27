@@ -1,0 +1,18 @@
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "-m", "scripts.check_repo"], "exit_code": 0}
+54 lessons, local links, 15 API paths, authentication and canonical JSON Schema checked
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/vibe.py", "check"], "exit_code": 0}
+OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.
+OK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 13 luồng dự án.
+Đây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.
+
+{"command": ["D:\\cun\\rag-fastapi\\.venv\\Scripts\\python.exe", "tools/plan.py", "check"], "exit_code": 0}
+Bảng hợp lệ về cấu trúc · 18 task. Chưa xác minh quyền, AC hoặc bằng chứng.
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\ruff.EXE", "check", "--select", "F", "app/ingest/image_decode.py", "app/ingest/image_ocr.py", "app/ingest/document_parser.py", "tests/unit/test_image_decode.py", "tests/unit/test_ocr_models.py", "scripts/check_image_child.py"], "exit_code": 0}
+All checks passed!
+
+{"command": ["D:\\APP\\Python\\Python312\\Scripts\\black.EXE", "--check", "app/ingest/image_decode.py", "app/ingest/image_ocr.py", "app/ingest/document_parser.py", "tests/unit/test_image_decode.py", "tests/unit/test_ocr_models.py", "scripts/check_image_child.py"], "exit_code": 0}
+All done! \u2728 \U0001f370 \u2728
+6 files would be left unchanged.
+

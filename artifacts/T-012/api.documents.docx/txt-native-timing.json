@@ -1,0 +1,8 @@
+{
+  "scope": "single native TXT annotation run; concurrent test services; not OCR/model/production latency",
+  "characters": 1000000,
+  "seconds": 0.4201,
+  "source_count": 1,
+  "sentences": 10000,
+  "reader": "documents-text-v3/nfc-lf-u15.0.0/utf-8"
+}

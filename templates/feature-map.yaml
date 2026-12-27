@@ -1,0 +1,14 @@
+[
+  {
+    "id": "settings.profile.avatar",
+    "name": "Đổi ảnh đại diện",
+    "reach": "Mở app → Cài đặt → Hồ sơ → chọn ảnh đại diện",
+    "expect": [
+      "JPG hoặc PNG dưới 5 MB hiển thị ngay, không cần tải lại.",
+      "File quá giới hạn hiển thị lỗi và giữ ảnh cũ."
+    ],
+    "evidence": ["screenshot:before_after", "video:flow", "log:upload_request"],
+    "verify_cmd": "pnpm e2e -- --grep avatar",
+    "owner": "team-profile"
+  }
+]

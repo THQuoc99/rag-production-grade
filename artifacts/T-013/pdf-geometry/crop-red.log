@@ -1,0 +1,26 @@
+test_cropped_text_is_not_a_native_source (tests.unit.test_pdf_text_trust.PDFTextTrust.test_cropped_text_is_not_a_native_source) ... FAIL
+
+======================================================================
+FAIL: test_cropped_text_is_not_a_native_source (tests.unit.test_pdf_text_trust.PDFTextTrust.test_cropped_text_is_not_a_native_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 100, in test_cropped_text_is_not_a_native_source
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='HIDDEN-C[101 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='HIDDEN-CANARY-999', locator={'kind': 'page', 'page': 1}, path=['HIDDEN-CANARY-999'], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='HIDDEN-CANARY-999',
+-         locator={'kind': 'page', 'page': 1},
+-         path=['HIDDEN-CANARY-999'],
+-         kind='page',
+-         structure=None)]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.192s
+
+FAILED (failures=1)

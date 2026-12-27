@@ -1,0 +1,19 @@
+﻿.venv\Scripts\python.exe : Executing <Task pending name='Task-1' coro=<ReviewWorkflow.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_review.py:459> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.156 seconds
+At line:2 char:22
++ ... ONUTF8='1'; .venv\Scripts\python.exe -m unittest tests.unit.test_pdf_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Executing <Task...k 0.156 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Executing <Task pending name='Task-2' 
+coro=<ImageWorkflow.test_near_white_pdf_text_never_enters_review_index_or_citation() running at 
+D:\cun\rag-fastapi\tests\integration\test_image_workflow.py:130> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 3.312 seconds
+----------------------------------------------------------------------
+Ran 17 tests in 55.771s
+
+OK

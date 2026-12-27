@@ -1,0 +1,5 @@
+PASS No horizontal overflow at 320/768/1024/1440; four screenshots
+PASS Real UI correction -> resolve -> explicit approval -> worker indexing -> active revision 3
+PASS Persisted audit history rendered
+PASS Keyboard Tab reaches an interactive control; full screen-reader audit remains unverified
+PASS No uncaught browser runtime exception

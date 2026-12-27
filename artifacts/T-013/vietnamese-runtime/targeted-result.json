@@ -1,0 +1,25 @@
+{
+  "tests": 8,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 18.313000000009197,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/ocr_profile.py": "0318b46988d8e695aebdc7fb2159b8e720c9a5abd7ecc30346c70bb72a74326a",
+    "app/ingest/image_ocr.py": "eb0d30cefe484c51606f855a5de52de968f716973284fe8143ccb929131dae0e",
+    "app/ingest/document_parser.py": "a9dbaa3ff849516fc90f675b9d17a1bbbefc1e2bb4426a99a5b001c3b534b747",
+    "app/ingest/parser_process.py": "71f7fcc1f89a7c3fc879554c440fbd4fd4df7fff900e4ee90183860bf5f97ff2",
+    "app/ingest/pdf_ocr.py": "6f6eabdcab1b395d3c0467d0f8d017293cc65a46c824b7f95d088e420cb8a931",
+    "app/ingest/docx_images.py": "d1da19b2d4605351eecf2a71514fd0a303f11d0c4b83ec215da16fc368943dd1",
+    "app/ingest/txt_worker.py": "7a878f26f82c60be87556dab095707e11106c599ade4ae2c985225056e0c63ea",
+    "app/ingest/document_pipeline.py": "ec264f5450c19d29b50e6177902a3fc964cb6e7a70875c0ac7f0430f2d4da865",
+    "scripts/install_vi_ocr_models.py": "574970f876dc783da6686771d792798d11102b886570609b451b7aefe7a7bdb5",
+    "scripts/inspect_vi_ocr_models.py": "766a8c965d86e0b3dc322568106769ac96a905c92da8981e6afbf871e7e57f8b",
+    "scripts/benchmark_vi_ocr.py": "5d4928c710e184511d15364126a3e511033a901200f29f76c0a66f1f667fa4bb",
+    "scripts/check_vi_ocr.py": "bcb16723bb6fd8538ae7a027d85ec54e57e536a5579df5093da6a54811094be7",
+    "tests/unit/test_ocr_profile.py": "6fd9511180c0ff9fcc1a73799de657e141d09ddb029a1e894d0403c7349f3e31",
+    "tests/integration/test_vi_ocr.py": "fca4161887c87c487255c304e1666bbd042f50c9ce781b9c04c30f3d0c04343d"
+  },
+  "scope": "synthetic ASGI/SQLite/in-memory, real Q-030 child; no production acceptance"
+}

@@ -1,0 +1,4 @@
+{"op":"upsert","document_id":"supplier","revision":1,"document":{"revision":1,"title":"Xưởng sản xuất","text":"Xưởng Sen cung cấp chỉ MX-17.","facts":[{"subject":"Xưởng Sen","predicate":"cung cấp","object":"MX-17"}]}}
+{"op":"upsert","document_id":"city","revision":1,"document":{"revision":1,"title":"Nơi sản xuất","text":"Xưởng Sen đặt tại Huế.","facts":[{"subject":"Xưởng Sen","predicate":"đặt tại","object":"Huế"}]}}
+{"op":"upsert","document_id":"internal","revision":1,"document":{"revision":1,"title":"Dự toán","groups":["finance"],"text":"Giá vốn nội bộ là 60.000 đồng."}}
+{"op":"delete","document_id":"internal","revision":2}

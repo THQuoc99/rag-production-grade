@@ -1,0 +1,11 @@
+{
+  "app/ingest/pdf_content.py": "b44f5af5b50e2f713c65d3ca8d7ea61d53e5caeec3bab911bea822fcabfb1847",
+  "app/ingest/pdf_text_trust.py": "05c0dec168c4ed02dfec075d8117052ea70266a745341b13899924b1ee0e4fb2",
+  "app/ingest/pdf_ocr.py": "ed5e08f85d9f4eee33e8d99f4adf92171244e1dd605dcde0e64d9fdad2410083",
+  "app/ingest/document_formats.py": "223e7e068733c6c9907ec21004440c47977634b5fcfb671a4c5be11e69d2cbe8",
+  "tests/document_fixtures.py": "f719ebe1de43a502969aaf9aa0530f5e8e8ac3f9d9e1d8a53736facc91d36623",
+  "tests/unit/test_pdf_ocr.py": "f49beb706be2e4d72faa66f755f2e974f75148e925b82261bef502ac25a390cb",
+  "tests/unit/test_pdf_text_trust.py": "78cf143a697a9cdb42b1b04ca676bd9b0d3a29a80412797dcd04693107237ef7",
+  "tests/integration/test_image_workflow.py": "12c413551e961fba41fc56c10f9258e81d2de4de6ac193f30aaa0f2ba8f51282",
+  "scripts/check_pdf_layer_quality.py": "95de8a73f76faaded73f7c1be85e3d3de679e5cbac9fc90ff02523d64a153cb5"
+}

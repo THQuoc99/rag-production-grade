@@ -1,0 +1,20 @@
+{
+  "operation": "doc_to_docx",
+  "engine": "LibreOffice 26.8.3.1 680(Build:1)",
+  "profile": "uno-word97-docx-v1",
+  "source_sha256": "87f19b9ccec8e4be92abed76212db118e7a5b9c300bde5b515a07d1d4ad460fa",
+  "output_sha256": "0c8dc2bc9ce90dcfb783f7783c38e9546c1a64dc4a2ecb455de05da5a38e4444",
+  "output_bytes": 5401,
+  "requested_macro_policy": "NEVER_EXECUTE",
+  "requested_update_policy": "NO_UPDATE",
+  "elapsed_seconds": 0.946,
+  "cgroup_peak_bytes_before_output": 90013696,
+  "warnings": [
+    "conversion_requires_source_comparison"
+  ],
+  "kernel_guards": {
+    "uid": 65532,
+    "no_new_privs": 1,
+    "effective_caps": 0
+  }
+}

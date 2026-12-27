@@ -1,0 +1,60 @@
+{
+  "source_changes": [
+    {
+      "path": "app/knowledge.py",
+      "before": "b70315548c30c5189d5f4d8073ee9e3a933d54579d21a0aed842df98dd1460c7",
+      "after": "312c3efdd3f69570faff98f48dcc28e39a01ba43aff6038eb8c5ba6d86e2c486"
+    },
+    {
+      "path": "app/api/knowledge_files.py",
+      "before": "17718751309912e2750900040bdf2a947370f28750fee7801269b39dcd6b8714",
+      "after": "d624b26c9e1a1994bdc31fc336a488c337ff4d8851c9662ae706f45b270584eb"
+    },
+    {
+      "path": "app/ingest/quality.py",
+      "before": null,
+      "after": "af479e1a070efd61229133dbc624770a708b8707b300ff64e0d1fccfb35ac0ff"
+    },
+    {
+      "path": "app/services/document_quality.py",
+      "before": null,
+      "after": "10e3878bf05fbe683f9929e6b0a7cfe1c3a81aebb3338f3b5c5caa8cc1aefcfa"
+    },
+    {
+      "path": "tests/unit/test_quality.py",
+      "before": null,
+      "after": "780b7ef19a5fdcdbfe5625a04da5e7a1ccb0d24100ec9633daa644b11801ae31"
+    },
+    {
+      "path": "tests/integration/test_quality.py",
+      "before": null,
+      "after": "1b7754f86b6474ae6b4406735917a3c400a322dd1983f011b3864baec450adb1"
+    },
+    {
+      "path": "scripts/check_quality.py",
+      "before": null,
+      "after": "9190d5a884071f6fb91d3430aaa304e5c6c43290b8322230d70c8118993e088a"
+    },
+    {
+      "path": "scripts/check_quality_pg.py",
+      "before": null,
+      "after": "3c081f96f05299040ada2abf29caad063a960e0cffe0619ccfe3b37d22d2f237"
+    },
+    {
+      "path": "scripts/check_documents.py",
+      "before": "not captured in goal baseline; T009 manifest retains prior hash",
+      "after": "6e2222d281265d8f2e269a447bda6d7c873747fc8b65bbfb0d19b4d8165d2546"
+    }
+  ],
+  "protected_unchanged": {
+    "app/main.py": true,
+    "app/api/answers.py": true,
+    "app/api/deps.py": true,
+    "app/api/documents.py": true,
+    "app/core/types.py": true,
+    "requirements.txt": true,
+    "skill-lock.json": true,
+    "web/package-lock.json": true
+  },
+  "note": "No Git; before hash inventory108paths. Only intended quality app routes/helper/rules and test harness changed."
+}

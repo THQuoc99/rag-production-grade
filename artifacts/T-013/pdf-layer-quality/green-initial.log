@@ -1,0 +1,13 @@
+test_broken_unicode_layer_falls_back_to_rendered_source (tests.unit.test_pdf_ocr.HybridRouting.test_broken_unicode_layer_falls_back_to_rendered_source) ... ok
+test_invisible_text_layer_is_not_retained_or_masked (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_layer_is_not_retained_or_masked) ... ok
+test_invisible_text_without_visible_content_is_not_indexable (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_without_visible_content_is_not_indexable) ... ok
+test_mixed_pdf_masks_native_and_retains_real_pdf_transform (tests.unit.test_pdf_ocr.HybridRouting.test_mixed_pdf_masks_native_and_retains_real_pdf_transform) ... ok
+test_ocr_page_budget_fails_before_engine (tests.unit.test_pdf_ocr.HybridRouting.test_ocr_page_budget_fails_before_engine) ... ok
+test_rotated_scan_and_missing_page (tests.unit.test_pdf_ocr.HybridRouting.test_rotated_scan_and_missing_page) ... ok
+test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) ... ok
+test_native_pdf_keeps_exact_reader_and_never_imports_ocr (tests.unit.test_pdf_ocr.NativeRouting.test_native_pdf_keeps_exact_reader_and_never_imports_ocr) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 78.598s
+
+OK

@@ -1,0 +1,74 @@
+# Trạng thái để tiếp tục phiên sau
+
+**T-012/T-013 · 27/12/2026:** Picture profile DOCX v6 nay giữ thứ tự chữ–ảnh–chữ trong ô bảng, ID duy nhất qua nhiều đoạn và không bỏ ảnh ở ô tiếp nối gộp dọc. Ca API/worker OCR thật và hồi quy PDF hybrid qua review/citation đạt 40/40; T-013 không đổi reader trong lượt này. [Bằng chứng](../artifacts/T-012/docx-table-order/verification.md). T-012/T-013 vẫn Đang làm; full converter/corpus/production còn thiếu, Q-027/Q-031/Q-032 vẫn mở.
+
+**Q-034 · 27/12/2026:** Người dùng đã nghiệm thu riêng checkpoint kỹ thuật T-006 (UI doanh nghiệp) và T-007 (backend upload cơ bản). Hai task chuyển Hoàn tất; [quyết định](questions.md) và [bằng chứng T-006](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md), [T-007](../artifacts/T-007/api.documents.formats/verification.md). Không cấp quyền deploy hoặc xác nhận production-ready; T-012/T-013/Master tiếp tục mở. Các đoạn “chờ duyệt” ở checkpoint lịch sử bên dưới phản ánh thời điểm trước Q-034.
+
+**T-013 · giới hạn PDF OCR, 27/12/2026:** Đã xác nhận cap 8 trang/12 triệu pixel là giới hạn child, không tự nâng khi RAM trống khoảng 429 MiB. Thêm remediation cụ thể cho job lỗi; PDF giả 9 trang qua API/worker failed đúng mã và không tạo canonical. Targeted2/2, module PDF OCR15/15, Black/Ruff đạt. [Bằng chứng](../artifacts/T-013/pdf-ocr-budget/verification.md). T-016 cần page-level checkpoint/retry để hỗ trợ PDF dài; T-013/T-016/Master còn mở. Q-027/Q-031/Q-032 chưa trả lời, không hỏi lại.
+
+**T-013 hybrid-v9 · 27/12/2026:** Near-white PDF text Gray/RGB/CMYK từng được native tin dù PDFium scale1 render trắng; nay fallback raster, ca xám nhìn thấy giữ native. Targeted17/17 gồm OCR thật/ASGI review→approved citation và blank no-model; backend không converter305/299đạt/6skip, 6 SHA khớp, Black/Ruff đạt. [Bằng chứng](../artifacts/T-013/pdf-near-white/verification.md). API 1.0 native không đổi; T-013/Master vẫn mở, Q-027/Q-031/Q-032 chờ. Full converter Q-028 và corpus chưa kiểm trên v9.
+
+**T-012 DOCX web view visibility · 27/12/2026:** `w:webHidden` trực tiếp/style đang dùng nay bị chặn do nguồn khác nhau giữa web và paginated view; style không dùng vẫn hợp lệ. Native v9/pictures v5; targeted55/55, backend không converter303/297đạt/6skip, 6 SHA khớp, Black/Ruff đạt. [Bằng chứng](../artifacts/T-012/docx-web-hidden/verification.md). T-012/T-013/Master vẫn mở. RAM đo lượt này 813 MiB dưới admission VLM 1 GiB, Docker dừng; Q-027/Q-031/Q-032 vẫn chờ. Không dùng dữ liệu thật hoặc shutdown.
+
+**T-012 DOCX hidden text · 27/12/2026:** Guard `w:vanish` trực tiếp/style đang dùng trước canonical, giữ style ẩn không dùng hợp lệ. Reader native v8/pictures v4; targeted 54/54, backend không converter 302 ca (296 đạt, 6 skip), 6 SHA nguồn khớp, Black/Ruff đạt bằng bản global. [Bằng chứng](../artifacts/T-012/docx-hidden-text/verification.md). T-012/Master vẫn mở; Q-027/Q-031/Q-032 vẫn chờ, không tự đóng ứng dụng người dùng hay dùng dữ liệu thật.
+
+**T-013 hybrid-v8 · 27/12/2026:** PDF có gốc chữ trong trang nhưng glyph tràn mép từng bị giữ nguyên toàn chuỗi pypdf. Đã audit PDFium bounds cho mọi trang có chữ trong OCR opt-in, fallback OCR khi vượt mép/không rõ và tăng reader identity v8; targeted **38/38** gồm OCR thật/ASGI review→approved citation. Backend không converter **299/293đạt/6skip**, 0 lỗi và 10 fingerprint khớp; [RED/GREEN và phép đo 100 trang giả](../artifacts/T-013/pdf-edge/verification.md). Docker converter/corpus/production chưa kiểm. Các số v7 bên dưới là checkpoint trước, T-013/Master vẫn mở.
+
+**T-012 checkpoint 27/12/2026:** DOCX `w:contentPart` chưa hỗ trợ từng bị bỏ qua khi tài liệu vẫn có đoạn chữ khác; nay fail-closed trước canonical, reader native v7/pictures v3 tách cache. Unit49/49, ASGI+fidelity8/8, backend không converter **297/291đạt/6skip**, 5 SHA nguồn khớp; [bằng chứng](../artifacts/T-012/docx-content-part/verification.md). T-012 còn mở; snapshot cũ không tự sửa, Docker converter/corpus/production chưa được chứng minh bằng lượt này.
+
+**Cập nhật 27/12/2026 · T-013 hybrid-v7:** đã phát hiện pypdf trích chữ bị clipping path `W`/`W*` che trên raster PDFium. Reader hybrid nay fallback OCR bảo thủ, giữ trạng thái `q`/`Q` và Form; targeted **36/36** gồm OCR thật, ASGI review→approved search/citation và ca trắng không tải model. Hồi quy backend v7 **296 ca: 290 đạt, 6 skip đúng provider/DSN, 0 lỗi**, fingerprint 10 file khớp; [bằng chứng](../artifacts/T-013/pdf-crop/verification.md). Full backend với Docker converter, corpus và production chưa kiểm; API 1.0 native vẫn còn trích được chữ bị clip. T-013/T-014/Master còn mở, nên điều kiện Q-033 shutdown chưa đạt.
+
+| Trường | Giá trị hiện tại |
+|---|---|
+| Giai đoạn | T-012 ảnh nhúng DOC/DOCX và T-013 PDF hybrid đã end-to-end dev; T-014 chuẩn bị runtime VLM Q-029. Các task còn mở, Master chưa hoàn tất. |
+| SPEC đang dùng | [SPEC đối chiếu0.13](spec.md), [Master](document-intelligence/MASTER_SPEC.md), [Remaining plan](document-intelligence/REMAINING_PLAN.md) |
+| Câu chờ trả lời | Q-029/Q-030 đã CHỐT. Q-027 Office XSLT, Q-031 giải phóng RAM và Q-032 corpus/ground truth còn MỞ; không hỏi lại các câu đã gửi. Q-033 chỉ cho phép shutdown sau khi Master hoàn tất và kiểm đủ. |
+| [Kế hoạch](roadmap.md) và [backlog](backlog.md) | 18 task; T-001–011 Hoàn tất theo phạm vi checkpoint đã nghiệm thu (T-006/T-007: Q-034); T-012/T-013 Đang làm, T-014–018 Nháp. T-014 có chuẩn bị runtime độc lập. |
+| Phạm vi đã duyệt và nguồn xác nhận | Q-001 API1; Q-016/017 vai trò/không gian; Q-021/022 skillUI+3parserdeps; Q-023 nghiệm thuT009; Q-024 triển khai toàn Master còn lại; Q-025 localruntime tối ưu |
+| Task hiện tại | T-012 picture v6 sửa thứ tự ảnh trong ô bảng, ID segment duy nhất và giữ ảnh ở ô gộp dọc; hồi quy DOCX/PDF tập trung 40/40. T-013 hybrid-v9 giữ nguyên, ca API/worker→review/preview/citation dùng chung OCR đạt. Full converter Q-028, corpus và production chưa kiểm; T-014 còn Nháp, VLM chưa sinh output. |
+| Nhánh hoặc bản mã | Git hiện có tại project root, nhánh `master` chưa commit. `git status` cuối lượt: 5.044 file staged, 8 file có thay đổi working tree và 1 artifact chưa theo dõi; không stage/commit thêm trong lượt này. Trạng thái “không Git” của checkpoint trước là lịch sử và không còn đúng. Chưa có baseline commit để đối chiếu toàn repo. |
+| Skill trong repo | frontend-ui-engineering theo Q-021; audit20/20. Lượt này áp dụng các skill implement/tests/verify/code/security/repo và UI đã có; không thêm skill/stack/lockfile. [Nhật ký P17](skill-audit.md). |
+| Người phụ trách | Chưa gán người review độc lập |
+| Việc tiếp theo | T-013 cần full v9 với converter Q-028 pin khi Docker+OCR có đủ RAM, rồi tiếp corpus/edge/ngưỡng PDF. Benchmark VLM cùng artifact khi RAM vật lý trống≥1GiB và commit trống≥3GiB; harness gắn log/admission/report theo cùng run ID. Chưa coi T-013/T-014 hoặc Master hoàn tất. |
+| Trở ngại | Actual OCR v9 đã chạy trên ca near-white+ảnh; Docker Desktop trước giảm RAM trống còn62MiB nên lượt full converter chưa an toàn. PDF v9 chưa chứng minh mọi màu/hiển thị/redaction; default native vẫn trích được chữ bị phủ. Corpus/ngưỡng enterprise/OS sandbox còn thiếu; Q-027 Office XSLT còn MỞ. |
+| Kiểm gần nhất và loại review | Picture v6: scoped 40/40 gồm unit DOCX và API/worker OCR DOCX/PDF; Black/Ruff, `scripts.check_repo`, vibe/plan đạt. Chưa chạy full backend sau picture v6 hoặc full converter hybrid v9. Tự review, chưa PG-S3/browser/CI/độc lập/production mới. [Bằng chứng](../artifacts/T-012/docx-table-order/verification.md); các checkpoint hybrid v9 và full v5 ở trên là lịch sử. |
+| Bàn giao phiên, hạn mức và lý do dừng | Q-029 đã CHỐT và đúng3artifact đã cài local cho dev; inference chưa đạt admission để tiếp tục. T-013/T-014/Master vẫn mở. Q-033 shutdown có điều kiện chưa đạt. Không thêm package/skill/lockfile, không dữ liệu thật/commit/push/deploy. |
+| Lần cập nhật | 27/12/2026 |
+
+## Bằng chứng chuyển giai đoạn
+
+| GĐ | Hồ sơ cần có | Trạng thái | Bằng chứng hoặc lý do chưa đạt |
+|---|---|---|---|
+| 0 | SPEC, sổ câu hỏi và xác nhận phạm vi | Đã xác nhận hướng | Q-000, Q-001 và Q-002. Kế hoạch 0.2 đã duyệt |
+| 1 | Khung, type, format, verify và CI | Chờ | — |
+| 2 | Kiểm tra chặn lỗi có chủ ý | Chờ | — |
+| 3 | Feature map và 3–5 E2E | Chờ | — |
+| 4 | Hướng dẫn, PR và eval cơ sở | Chờ | — |
+| 5 | Task nhỏ và tỷ lệ làm lại | Chờ | — |
+| 6 | Kiểm chứng và review | Chờ | — |
+| 7 | Phát hành và hoàn tác | Chờ | — |
+| 8 | Chỉ số ổn định và phân vùng công việc | Chờ | — |
+
+## Nhật ký các phiên trước
+
+- Starter v1.6, 19 skill khóa nội dung. T-001 hoàn tất theo Q-003. Giữ địa chỉ và hợp đồng API 1.0.
+- T-003 đã nghiệm thu theo Q-008 và hoàn tất kiểm tra Docker PostgreSQL + MinIO qua `scripts.check_txt`. Xem [bằng chứng](../artifacts/T-003/api.documents.txt/20261224/verification.md) và [cách chạy](txt-api.md).
+- T-005 đã triển khai và đạt 1/1 ca trong `tests.integration.test_admin` (61 ca toàn bộ: 60 đạt, 1 bỏ qua PG DSN). Xem [bằng chứng](../artifacts/T-005/api.documents.admin/20261224/verification.md).
+- Không có dữ liệu thật được chuyển. Chưa chạy CI từ xa, RLS PostgreSQL trực tiếp cho bảng T-004/T-005 hay model thật. Q-010 đã chốt nghiệm thu T-005.
+- T-006 kiểm trên Edge với dữ liệu minh họa và FastAPI riêng, SQLite tạm và kho trong bộ nhớ. Đã thử tạo chủ đề, nạp TXT, job, hỏi và mở nguồn ở hai kênh, thống kê, chặn quyền, thu hồi và hỏi lại.
+- Để mở bản minh họa khi không còn máy chủ, từ `web/` chạy `npm.cmd run dev` không đặt `DOCUMENTS_API_URL`. Để thử với API riêng, xem cấu hình trong [báo cáo](../artifacts/T-006/web.nextjs.ui/enterprise/verification.md).
+- Khung đạt `vibe.py check`, `intake`, `skills audit`. `plan.py check` có sáu task hợp lệ, `next` không có ứng viên. Kiểm trực tiếp `scripts.check_repo` đạt. Không chạy lại toàn bộ kiểm thử backend đã có bằng chứng.
+- Q-014 tiếp tục T-006, bổ sung /spaces, đổi tên Kho và ẩn trường loại tài liệu. Thêm phân quyền minh họa theo bốn không gian. Phiên thật vẫn dùng quyền API. Chưa có thao tác cấp hoặc thu hồi thành viên qua UI.
+- Kiểm Q-014 đạt build 10/10, TypeScript, 4/4 test web, khung và kiểm repo. [Bằng chứng không gian](../artifacts/T-006/web.nextjs.ui/enterprise/spaces-verification.md). Bản minh họa mới chạy ở http://127.0.0.1:3000/spaces. Cấp/thu hồi thành viên thật chưa triển khai vì thiếu API.
+- Q-015 đã triển khai API/UI Thành viên với quyền quản trị riêng, CSRF, cách ly tenant, nhật ký và thu hồi tại lần gọi tiếp theo. Admin vận hành không có mục Không gian & quyền. Không chạy bootstrap trên DB thật. Chưa kiểm migration PostgreSQL mới trực tiếp, chưa có review độc lập.
+- Q-015 bản build mới đạt 10/10 trang tĩnh, TypeScript và 4/4 test web. Backend đã kiểm 63 ca trước khi thêm ca chat cuối (một bỏ qua PG), sau đó 3/3 ca membership đạt. Bản minh họa mới phục vụ trên cổng 3000. Chọn vai trò Quản lý truy cập để thao tác Thành viên, không chọn Quản trị vận hành.
+- Q-016 thay cách chọn vai trò Q-015. Đã bỏ vai trò riêng Quản lý truy cập và Ban điều hành, đưa tài liệu và Thành viên về IT doanh nghiệp. Kiểm build, TypeScript, 7/7 web, 9 backend và một ca PG bỏ qua, UI cấp/thu hồi và menu năm vai trò đều đạt. Không chạy bootstrap lên dữ liệu thật.
+- Q-017 đã bỏ lớp nhóm đọc và checkbox chat/lịch sử, chỉ còn checkbox Quản lý tài liệu. Thành viên có quyền cơ bản ngay khi thêm, bỏ quản lý vẫn giữ thành viên. Build, TypeScript, 7/7 web và 63/64 backend đạt (một PG bỏ qua), thử UI tải TXT không nhóm và chat/thu hồi đạt. Không đổi dữ liệu thật hoặc lockfile.
+- Q-018 hoàn tất hai đường Khách hàng/Nhân viên, overview.daily và select không gian trong modal tải mới. TypeScript/build, 9 ca API/TXT, 7 ca web, desktop/mobile và bàn phím đạt. Bản minh họa mới chạy trên cổng 3000. Chưa deploy, chưa kiểm lại upload proxy với backend thật trong lượt này.
+
+
+
+
+
+
+

@@ -1,0 +1,215 @@
+test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) ... 
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'f') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'F') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'f*') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'B') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'B*') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'b') ... FAIL
+  test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'b*') ... FAIL
+test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) ... 
+  test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) (form=b'%PDF-1.3\n%\xe2\xe3\xcf\xd3\n1 0 obj\n<<\n/Pro') ... FAIL
+  test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) (form=b'%PDF-1.3\n%\xe2\xe3\xcf\xd3\n1 0 obj\n<<\n/Pro') ... FAIL
+test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) ... 
+  test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) (nested=False) ... FAIL
+  test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) (nested=True) ... FAIL
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'f')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'F')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'f*')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'B')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'B*')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) (operator=b'b*')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 74, in test_later_fill_cannot_make_covered_text_trusted
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) (form=b'%PDF-1.3\n%\xe2\xe3\xcf\xd3\n1 0 obj\n<<\n/Pro')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 85, in test_paint_chronology_survives_form_and_graphics_restores
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [77 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) (form=b'%PDF-1.3\n%\xe2\xe3\xcf\xd3\n1 0 obj\n<<\n/Pro')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_text_trust.py", line 85, in test_paint_chronology_survives_form_and_graphics_restores
+    self.assertEqual(sources, [])
+AssertionError: Lists differ: [Source(source_id='page_1', text='VISIBLE [79 chars]one)] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Source(source_id='page_1', text='VISIBLE 777.\n', locator={'kind': 'page', 'page': 1}, path=[], kind='page', structure=None)
+
++ []
+- [Source(source_id='page_1',
+-         text='VISIBLE 777.\n',
+-         locator={'kind': 'page', 'page': 1},
+-         path=[],
+-         kind='page',
+-         structure=None)]
+
+======================================================================
+FAIL: test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) (nested=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_ocr.py", line 43, in test_covered_text_is_absent_from_rendered_ocr_and_sources
+    self.assertNotIn("HIDDEN-CANARY-999", texts)
+AssertionError: 'HIDDEN-CANARY-999' unexpectedly found in 'HIDDEN-CANARY-999\n Invoice INV-125. Payment 48 hours. Tài liệu doanh nghiệp 125 triệu đồng.'
+
+======================================================================
+FAIL: test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) (nested=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_ocr.py", line 43, in test_covered_text_is_absent_from_rendered_ocr_and_sources
+    self.assertNotIn("HIDDEN-CANARY-999", texts)
+AssertionError: 'HIDDEN-CANARY-999' unexpectedly found in 'HIDDEN-CANARY-999\n Invoice INV-125. Payment 48 hours. Tài liệu doanh nghiệp 125 triệu đồng.'
+
+----------------------------------------------------------------------
+Ran 3 tests in 10.704s
+
+FAILED (failures=11)

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "api.documents.acl",
+    "name": "API tài liệu và kiểm quyền hiện có",
+    "reach": "Gọi /v1/documents hoặc /v1/search bằng API key theo tenant và nhóm",
+    "expect": [
+      "Người đọc chỉ nhận dữ liệu trong phạm vi quyền",
+      "Thu hồi quyền chặn truy cập lại"
+    ],
+    "evidence": [
+      "tests/integration/test_api.py::test_acl_and_revocation_while_reindexing"
+    ],
+    "verify_cmd": "python -m unittest discover -s tests -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.revision",
+    "name": "API revision và worker hiện có",
+    "reach": "Nạp tài liệu qua /v1 rồi theo dõi job",
+    "expect": [
+      "Bản cũ bị ẩn theo quy tắc hiện tại",
+      "Worker không hồi sinh bản đã xóa"
+    ],
+    "evidence": [
+      "tests/integration/test_api.py::test_revision_and_tombstone",
+      "tests/integration/test_worker.py::test_delete_in_flight"
+    ],
+    "verify_cmd": "python -m unittest discover -s tests -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.knowledge.access",
+    "name": "Phiên nội bộ và quyền theo KB của Documents",
+    "reach": "Gọi /v1/session, /v1/kbs và /v1/kbs/{kb}/domains trên host HTTPS thử riêng",
+    "expect": [
+      "IT tạo được domain trong kho được cấp",
+      "Từ chối Admin thiếu quyền, IT ngoài kho, phiên bị thu hồi và yêu cầu thiếu CSRF",
+      "Site chỉ ánh xạ trong cùng tenant"
+    ],
+    "evidence": [
+      "tests/integration/test_knowledge.py",
+      "artifacts/T-002/api.knowledge.access/20261224/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.integration.test_knowledge -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.txt",
+    "name": "Nạp TXT và tải lại bản gốc",
+    "reach": "IT dùng POST /v1/kbs/{kb}/documents, theo dõi job, mở preview và tải file qua API Documents sau khi tạo lại container MinIO",
+    "expect": [
+      "Gửi lại cùng job, khác nội dung trả 409",
+      "Không ghi đè bản tốt khi worker lỗi hoặc mất lượt",
+      "Tải lại khớp SHA-256, truy cập ngoài quyền bị chặn"
+    ],
+    "evidence": [
+      "tests/integration/test_txt.py",
+      "artifacts/T-003/api.documents.txt/20261224/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.integration.test_txt -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "web.nextjs.ui",
+    "name": "Giao diện Documents theo năm vai trò",
+    "reach": "Từ web chạy npm.cmd run dev, mở /, /it, /jobs, /admin, /evaluations, /spaces và /chat theo vai trò",
+    "expect": [
+      "Phân biệt phiên thật với minh họa",
+      "IT doanh nghiệp quản lý tài liệu và thành viên, Admin không có /spaces",
+      "Thành viên được chat và lịch sử cơ bản, chỉ Quản lý tài liệu là tùy chọn",
+      "Biểu đồ hai đường theo ngày và chọn không gian trong modal tải mới",
+      "Kiểm TXT, tiến trình, công bố, nguồn và số liệu theo quyền"
+    ],
+    "evidence": [
+      "artifacts/T-006/web.nextjs.ui/enterprise/verification.md"
+    ],
+    "verify_cmd": "npm.cmd --prefix web run build",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.formats",
+    "name": "Backend upload bốn định dạng cơ bản",
+    "reach": "IT upload TXT/MD/DOCX/PDF trên host Documents, theo dõi job và mở nguồn/file đúng phiên bản",
+    "expect": [
+      "Bốn định dạng giữ nguyên file và vị trí nguồn",
+      "OCR/unsafe/overlimit lỗi cả job, bản tốt còn nguyên",
+      "Reuse97/100 và quyền/lịch/lease đúng"
+    ],
+    "evidence": [
+      "tests/integration/test_document_formats.py",
+      "artifacts/T-007/api.documents.formats/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.unit.test_document_reader tests.integration.test_document_formats -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.canonical",
+    "name": "Canonical snapshot và UI nguồn thật",
+    "reach": "Owner migrate canonical trên DB thử, IT upload rồi mở Nội dung trích xuất trong chi tiết, xem report ở jobs",
+    "expect": [
+      "Canonical giữ ID/order/source/provenance và revision, không tạo bbox hoặc approval giả",
+      "Chỉ IT đúng không gian đọc snapshot, purge chặn và dọn",
+      "UI dùng API live và số liệu job thật, API1 giữ nguyên"
+    ],
+    "evidence": [
+      "tests/unit/test_canonical.py",
+      "tests/integration/test_canonical.py",
+      "artifacts/T-008/api.documents.canonical/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.unit.test_canonical tests.integration.test_canonical -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.native-text",
+    "name": "Markdown AST và TXT đa bảng mã",
+    "reach": "Owner migrate native_text trên DB thử; IT chọn TXT/bảng mã hoặc Markdown, theo dõi job rồi xem canonical, nguồn và tải original",
+    "expect": [
+      "UTF8/UTF16LEBE/Windows1258 strict NFC/LF, byte gốc và fingerprint UTF8 cũ giữ nguyên",
+      "Markdown giữ cấu trúc và source map, không render HTML hoặc tải URL",
+      "Migration lặp không đổi revision cũ; khác tenant/thu hồi bị chặn; UI chỉ công bố encoding theo capabilities"
+    ],
+    "evidence": [
+      "tests/integration/test_native_text.py",
+      "tests/unit/test_document_reader.py",
+      "web/tests/text-encoding.test.mjs",
+      "artifacts/T-009/api.documents.native-text/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.integration.test_native_text tests.unit.test_document_reader tests.unit.test_canonical -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.quality",
+    "name": "Báo cáo chất lượng canonical có evidence",
+    "reach": "IT upload native file, đợi worker rồi GET /v1/documents/{doc}/versions/{rev}/quality-report qua HTTPS",
+    "expect": [
+      "Quality report đúng snapshot/nguồn, không tạo điểm accuracy hoặc coverage giả",
+      "Missing source chặn, SHA mismatch lỗi an toàn, reader/crossTenant/revoke bị từ chối",
+      "Mandatory policy không bị cấp dưới hạ; unverified không autoapprove; đây chưa là gate index T-011"
+    ],
+    "evidence": [
+      "tests/unit/test_quality.py",
+      "tests/integration/test_quality.py",
+      "artifacts/T-010/api.documents.quality/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.unit.test_quality tests.integration.test_quality -v",
+    "owner": "chưa gán"
+  },
+  {
+    "id": "api.documents.review",
+    "name": "Rà soát nội dung và chỉ mục được duyệt",
+    "reach": "Owner migrate/enable tenant staging; IT mở Tài liệu > Phiên bản > Rà soát nội dung",
+    "expect": [
+      "Máy/original bất biến, save/OCC/resolve/approval/audit/policy và durable resume",
+      "Không unapproved search/citation, failure giữ oldactive, suspend/delete/policy invalidate và public pinning",
+      "UI IT ba vùng native source, sửa/duyệt/history; không thêm quyền cho Admin vận hành"
+    ],
+    "evidence": [
+      "tests/integration/test_review.py",
+      "scripts/check_review.py",
+      "scripts/check_review_ui.py",
+      "artifacts/T-011/api.documents.review/verification.md"
+    ],
+    "verify_cmd": "python -m unittest tests.integration.test_review -v",
+    "owner": "chưa gán người review độc lập"
+  },
+  {
+    "id": "api.documents.docx",
+    "name": "DOCX native có nguồn và chặn cấu trúc chưa hỗ trợ",
+    "reach": "Tenant review staging: IT tải DOCX, worker đọc native, xem cảnh báo, sửa/duyệt và tìm nguồn đã duyệt",
+    "expect": [
+      "Giữ gridspan, notes/header/footer, cached fields và ký tự gạch nối với part/element path thật",
+      "Header/footer source giữ section kế thừa/origin và cờ cấu hình first/even; part tắt ở mọi section không phát text; không suy trang render",
+      "Nested table annotations gắn đúng source row; hidden field formula không tạo provenance hiển thị",
+      "Phantom OMML theo m:show; nội dung bị ẩn không vào review/index/citation; toàn cây vẫn chịu giới hạn",
+      "Tracked revisions, AlternateContent, font symbols, contentPart, w:vanish và w:webHidden trực tiếp/style đang dùng chưa hỗ trợ bị chặn rõ trước index; không trộn hoặc bỏ nội dung để ready",
+      "Original giữ nguyên byte; reader v9/omml-linear-v2 tách cache; canonical đọc được profile v1 cũ. Synthetic DOC chạy converter thật qua worker/review và kiểm original/derived hash; public DOC vẫn 415. Common OMML subset có source/caps; basic pictures có nhánh dev riêng, advanced visual và broad layout fidelity còn thiếu"
+    ],
+    "evidence": [
+      "tests/integration/test_asset_lifecycle.py",
+      "artifacts/T-012/api.documents.docx/asset-lifecycle-pg-s3/verification.md",
+      "scripts/check_docx_pg.py",
+      "scripts/check_docx_assets.py",
+      "artifacts/T-012/api.documents.docx/reader-v6-pg-s3/verification.md",
+      "tests/unit/test_docx_sections.py",
+      "scripts/check_docx_sections.py",
+      "artifacts/T-012/api.documents.docx/sections-http.json",
+      "tests/unit/test_docx_structure.py",
+      "tests/unit/test_docx_fields.py",
+      "tests/unit/test_docx_fidelity.py",
+      "tests/integration/test_review.py",
+      "artifacts/T-012/docx-content-part/verification.md",
+      "artifacts/T-012/docx-hidden-text/verification.md",
+      "artifacts/T-012/docx-web-hidden/verification.md",
+      "artifacts/T-012/api.documents.docx/verification.md",
+      "artifacts/T-012/api.documents.doc-converter/verification.md",
+      "artifacts/T-012/api.documents.doc-converter/vba-policy/verification.md",
+      "scripts/check_doc_vba_workflow.py"
+    ],
+    "verify_cmd": "python -m unittest tests.unit.test_docx_sections tests.unit.test_docx_structure tests.unit.test_docx_fields tests.unit.test_docx_fidelity tests.integration.test_review tests.integration.test_asset_lifecycle -v",
+    "owner": "chưa gán người review độc lập"
+  },
+  {
+    "id": "api.documents.doc-converter-policy",
+    "name": "DOC linked-file policy trong sandbox dữ liệu giả",
+    "reach": "Từ repo chạy scripts.check_doc_converter_policy bằng .venv; fixture local INCLUDETEXT và positive control, sau đó parser child/entrypoint pin thật trong container mới",
+    "expect": [
+      "Link còn sống sau import; NO_UPDATE giữ cached result, updateLinks đọc canary mới",
+      "Parser giữ text cached, original/derived SHA/provenance và cảnh báo so nguồn",
+      "Không mở DOC public, không suy macro suppression hoặc mọi external link từ fixture file-local"
+    ],
+    "evidence": [
+      "scripts/check_doc_converter_policy.py",
+      "tools/doc_converter/policy_fixture.py",
+      "artifacts/T-012/api.documents.doc-converter/policy/verification.md"
+    ],
+    "verify_cmd": "python -m scripts.check_doc_converter_policy",
+    "owner": "chưa gán người review độc lập"
+  },
+  {
+    "id": "api.documents.doc-converter-security",
+    "name": "DOC sandbox verifier và native Basic loader policy",
+    "reach": "Chạy scripts.check_doc_converter_macros trong Q-028 sandbox; unit test_doc_converter kiểm inspect mutations, scripts.check_doc_converter_policy kiểm parser/entrypoint pin thật",
+    "expect": [
+      "4 tổ hợp Hidden × NEVER/ALWAYS: auto positive control hoạt động khi không ẩn/ALWAYS; NEVER và loader thật không chạy macro Basic",
+      "Inspect sai CPU/tmpfs/explicit/inherited/realized mounts bị từ chối trước khi nhận output; hậu kiểm không thay OS enforcement",
+      "Không suy native Basic ODT là DOC/VBA; không mở DOC/ODT public, image và bridge giữ nguyên"
+    ],
+    "evidence": [
+      "tests/unit/test_doc_converter.py",
+      "tests/fixtures/doc_converter_inspect.json",
+      "scripts/check_doc_converter_macros.py",
+      "tools/doc_converter/macro_fixture.py",
+      "artifacts/T-012/api.documents.doc-converter/macro-policy/verification.md"
+    ],
+    "verify_cmd": "python -m scripts.check_doc_converter_macros",
+    "owner": "chưa gán người review độc lập"
+  },
+  {
+    "id": "api.documents.image-hybrid",
+    "name": "Image/PDF OCR review and authorized source viewer (development opt-in)",
+    "reach": "Run scripts.check_image_workflow; TEST_OPENSSL plus scripts.check_image_ui; RAG_TEST_REVIEW_PDF=1 for PDF. Explicit development API/worker with injected temporary DB/store and enabled tenant review.",
+    "expect": [
+      "Real approved model child extracts PNG/JPEG/WEBP/multiframe TIFF and scanned/mixed PDF with original hash, polygons and source transforms",
+      "Reliable native PDF text is retained and masked before OCR; suspicious pages use rendered OCR without native masking; pure native PDF never initializes OCR",
+      "Mandatory review precedes retrieval; failed revision retains active citation; cross-tenant/reader/revoked source preview denied",
+      "Actual browser source image/PDF polygon, keyboard zoom, responsive layout and capability-driven upload",
+      "Default API image capability remains disabled; Vietnamese recognizer dev profile exists, but corpus/threshold and production acceptance still block T-013 completion",
+      "Hybrid-v3 routes nondefault text rendering, white text, used transparency/blend/transfer and optional content through rendered OCR; synthetic hidden canary never enters review/index/citation; ordinary white backgrounds and unused state retain native. Default native reader is unchanged.",
+      "Unsigned16 grayscale PNG/TIFF includes full-range normalization provenance, byte order/WhiteIsZero/EXIF/multiframe handling, actual preview pixels, mandatory review and approved citation; 8-bit reader stays v2",
+      "Q-030 trusted vi profile validates recognizer/dictionary hash and CTC order before OCR; actual PNG/PDF/DOCX review/index/citation checked; synthetic paired benchmark does not close corpus acceptance",
+      "Hybrid-v4 shares paint chronology across Forms/qQ; late filled paths or shading trigger conservative rendered OCR. Hybrid-v5 checks PDFium object bounds for late image/stroke overlap with prior text, retains native for separated paint, and falls back on geometry disagreement. Actual covered canary stays out of dev review/index/citation; default native and general redaction protection remain outside the guard.",
+      "Hybrid-v6 checks visible CropBox/MediaBox bounds and parser disagreement; all-white render skips OCR model initialization. Duplicate text at the same pypdf position falls back to rendered OCR, while separated repetition stays native. Historical v6 actual OCR/ASGI targeted passed 33/33; backend without converter passed 284/290 with six declared provider/DSN skips. Hybrid-v7 also distrusts text shown under W/W* clipping paths, including Form inheritance and q/Q restore. Historical targeted36/36 includes real OCR from a visible image below clipped text, ASGI review, approved search/citation and blank negative control; backend without converter passed 290/296 with six declared provider/DSN skips and matching source fingerprints.",
+      "Hybrid-v8 audits PDFium glyph bounds for every OCR-enabled text page, catching text that starts inside the page but runs past its visible edge. Historical targeted38/38 includes actual OCR and ASGI review/approved citation; backend without converter passed 293/299 with six declared provider/DSN skips and matching source fingerprints. Exact Q-028 full rerun, corpus and production acceptance remain open.",
+      "Hybrid-v9 distrusts near-white Gray/RGB/CMYK text that PDFium renders white in synthetic fixtures, while visible gray remains native. Targeted17/17 includes blank no-model and actual OCR/ASGI review-to-citation; backend without converter passed 299/305 with six provider/DSN skips and six matching source hashes. This is not redaction, corpus or production acceptance.",
+      "A synthetic nine-page scanned PDF exceeds the current eight OCR-page child budget, fails the job before model initialization, gives actionable remediation and exposes no canonical result. Durable page-level processing remains in T-016."
+    ],
+    "evidence": [
+      "scripts/check_image_workflow.py",
+      "scripts/check_image_ui.py",
+      "scripts/check_image_browser.py",
+      "scripts/benchmark_ocr_synthetic.py",
+      "tests/integration/test_image_workflow.py",
+      "tests/unit/test_pdf_ocr.py",
+      "tests/unit/test_source_regions.py",
+      "artifacts/T-013/image-workflow/verification.md",
+      "artifacts/T-013/image-workflow/image-ui/browser-check.json",
+      "artifacts/T-013/image-workflow/pdf-ui/browser-check.json",
+      "docs/decisions/ADR-013-vietnamese-recognizer.md",
+      "scripts/check_pdf_visibility.py",
+      "artifacts/T-013/pdf-layer-trust/verification.md",
+      "scripts/check_pdf_layer_quality.py",
+      "tests/unit/test_pdf_text_trust.py",
+      "artifacts/T-013/pdf-layer-quality/verification.md",
+      "scripts/check_uint16_images.py",
+      "artifacts/T-013/uint16-images/verification.md",
+      "artifacts/T-013/vietnamese-runtime/verification.md",
+      "artifacts/T-013/pdf-occlusion/verification.md",
+      "app/ingest/pdf_overlap.py",
+      "scripts/check_pdf_geometry.py",
+      "artifacts/T-013/pdf-geometry/verification.md",
+      "scripts/check_pdf_crop.py",
+      "artifacts/T-013/pdf-crop/verification.md",
+      "artifacts/T-013/pdf-edge/verification.md",
+      "artifacts/T-013/pdf-near-white/verification.md",
+      "artifacts/T-013/pdf-ocr-budget/verification.md"
+    ],
+    "verify_cmd": "python -m scripts.check_image_workflow",
+    "owner": "independent reviewer unassigned"
+  },
+  {
+    "id": "api.documents.docx-pictures",
+    "name": "Embedded DOCX and derived DOC pictures (development opt-in)",
+    "reach": "Explicit dev worker/API; python -m scripts.check_docx_images with pinned converter; RAG_TEST_REVIEW_DOCX=1 plus TEST_OPENSSL for scripts.check_image_ui",
+    "expect": [
+      "Real approved OCR preserves native/image XML order, table/header/footnote context and original/derived identity",
+      "Crop/flip/rotation/TIFF are bounded and source polygons address the normalized embedded picture, never an invented Word page",
+      "Mandatory review precedes index/search/citation; preview denies cross-tenant/reader/revoked access and changed declared asset",
+      "Default native DOCX profile is structure-v9 and picture profile v6 after contentPart, w:vanish and w:webHidden source-fidelity guards; table text/picture/text follows XML order with unique segment IDs, including images in empty vertical continuations; ambiguous web-view hidden text is rejected before canonical, unknown visual effects fail closed, public DOC remains rejected; Vietnamese corpus and full layout quality remain incomplete",
+      "Embedded unsigned16 grayscale shares decoder/OCR normalization provenance; preview recomputes normalization and rejects metadata mismatch",
+      "Q-030 trusted development vi profile binds exact recognizer/dictionary hashes and CTC order; actual PNG/PDF/DOCX review-to-citation checked; Latin/native defaults preserved, corpus quality incomplete"
+    ],
+    "evidence": [
+      "tests/unit/test_docx_images.py",
+      "tests/integration/test_docx_images.py",
+      "scripts/check_docx_images.py",
+      "scripts/make_doc_picture_fixture.py",
+      "artifacts/T-012/docx-pictures/verification.md",
+      "artifacts/T-012/docx-content-part/verification.md",
+      "artifacts/T-012/docx-hidden-text/verification.md",
+      "artifacts/T-012/docx-web-hidden/verification.md",
+      "artifacts/T-012/docx-table-order/verification.md",
+      "artifacts/T-012/docx-pictures/ui-v2/browser-check.json",
+      "docs/decisions/ADR-014-docx-picture-sources.md",
+      "artifacts/T-013/uint16-images/verification.md",
+      "artifacts/T-013/vietnamese-runtime/verification.md"
+    ],
+    "verify_cmd": "python -m scripts.check_docx_images",
+    "owner": "independent reviewer unassigned"
+  }
+]

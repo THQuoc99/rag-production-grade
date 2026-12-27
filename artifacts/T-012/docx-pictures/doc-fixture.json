@@ -1,0 +1,8 @@
+{
+  "original_docx_sha256": "242c466140564ff5ee63eba1c966db0bba262449b389323b0e7dbc6b5e42b362",
+  "output_sha256": "de2c9e5267701fd2a8d2977ddcf88f05f9292096d5d5c756684e3078286ad56f",
+  "output_bytes": 35328,
+  "synthetic_only": true,
+  "pinned_fixture_runner": true,
+  "public_doc_upload": false
+}

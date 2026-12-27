@@ -1,0 +1,40 @@
+{
+  "git_status_exit": 128,
+  "git_status_stdout": "",
+  "git_status_stderr": "fatal: not a git repository (or any of the parent directories): .git\n",
+  "unchanged_approved_model_and_declared_dependency_files": {
+    "extras/ocr.lock": "bb403404c616fec94465e899e5a6400044b2029043a5db9f4fd924fa16df656e",
+    "models/ocr/ch_PP-OCRv5_det_mobile.onnx": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+    "models/ocr/ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "models/ocr/latin_PP-OCRv5_rec_mobile.onnx": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+    "models/ocr/manifest.json": "b4bcd879cef65f841418e78a202d60e3e6184c1894ec58d83090b5b7e55e09ee",
+    "pyproject.toml": "d9746faf06772b12c7e13f11f570d61b44ed89263deb69e9bee7696e6373f1bb",
+    "requirements-postgres.txt": "1ca404b6ff74c06b0982732698f160515d7e7fce6c3248a456ea5ecbb881db58",
+    "requirements.txt": "63e2b5d4211e4eb1cac5af06d35489c70e98652a01460346a77444015ab68a20"
+  },
+  "old_canonical_compatibility": [
+    {
+      "artifact": "artifacts/T-013/image-workflow/pdf_evidence.json",
+      "reader": "documents-pdf-hybrid-v1",
+      "blocks": 3,
+      "accepted_current_schema": true,
+      "removed_documented_pagination_envelope": [
+        "block_count",
+        "next_cursor"
+      ],
+      "complete_page_verified": true
+    },
+    {
+      "artifact": "artifacts/T-013/pdf-layer-trust/workflow.json",
+      "reader": "documents-pdf-hybrid-v2",
+      "blocks": 2,
+      "accepted_current_schema": true,
+      "removed_documented_pagination_envelope": [
+        "block_count",
+        "next_cursor"
+      ],
+      "complete_page_verified": true
+    }
+  ],
+  "probe_note": "Initial raw API envelope validation correctly rejected pagination metadata as extra fields. Only the two documented transport keys were removed after verifying a complete page; no schema changes."
+}

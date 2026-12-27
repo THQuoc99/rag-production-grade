@@ -1,0 +1,11 @@
+{
+  "tests": 269,
+  "failures": 0,
+  "errors": 0,
+  "skips": 1,
+  "skip_reasons": [
+    "requires disposable PostgreSQL test DSNs"
+  ],
+  "seconds": 309.5780000000086,
+  "source_unchanged": true
+}

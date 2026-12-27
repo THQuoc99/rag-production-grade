@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Quality report restricted PostgreSQL policy.txt source, revision and no fake score",
+    "PostgreSQL/S3 policy.txt receipt, job, source, MIME and original hash",
+    "Quality report restricted PostgreSQL policy.md source, revision and no fake score",
+    "PostgreSQL/S3 policy.md receipt, job, source, MIME and original hash",
+    "Quality report restricted PostgreSQL sizes.docx source, revision and no fake score",
+    "PostgreSQL/S3 sizes.docx receipt, job, source, MIME and original hash",
+    "Quality report restricted PostgreSQL pages.pdf source, revision and no fake score",
+    "PostgreSQL/S3 pages.pdf receipt, job, source, MIME and original hash",
+    "Restricted PostgreSQL worker Unicode encodings and Markdown AST with original bytes",
+    "Public PDF citations retain physical page and site authorization",
+    "Restricted worker reuse 97/100 within document",
+    "PostgreSQL RLS independently denies canonical snapshots to read-only members",
+    "Quality endpoint independently denies read-only and cross-tenant requests",
+    "Member reads evidence, cannot get raw files; revoke and cross-tenant denial",
+    "All eight originals survive MinIO recreation with matching SHA-256",
+    "Unsigned MinIO download denied"
+  ],
+  "passed": 16
+}

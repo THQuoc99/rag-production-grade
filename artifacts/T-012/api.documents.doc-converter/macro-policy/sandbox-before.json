@@ -1,0 +1,42 @@
+[
+  {
+    "Image": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+    "State": {
+      "Status": "exited",
+      "OOMKilled": false
+    },
+    "Config": {
+      "User": "65532:65532",
+      "Entrypoint": [
+        "/usr/bin/python3",
+        "-I",
+        "/opt/doc-converter/bridge.py"
+      ]
+    },
+    "HostConfig": {
+      "NetworkMode": "none",
+      "ReadonlyRootfs": true,
+      "Binds": null,
+      "PortBindings": {},
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "Privileged": false,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Memory": 536870912,
+      "MemorySwap": 536870912,
+      "PidsLimit": 64,
+      "NanoCpus": 1000000000,
+      "Tmpfs": {
+        "/tmp": "rw,nosuid,noexec,size=16m,uid=65532,gid=65532,mode=0700",
+        "/work": "rw,nosuid,noexec,size=112m,uid=65532,gid=65532,mode=0700"
+      },
+      "Mounts": null,
+      "VolumesFrom": null
+    },
+    "Mounts": []
+  }
+]

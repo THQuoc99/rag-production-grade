@@ -1,0 +1,38 @@
+test_crop_geometry_disagreement_falls_back (tests.unit.test_pdf_text_trust.PDFTextTrust.test_crop_geometry_disagreement_falls_back) ... ok
+test_cropped_text_is_not_a_native_source (tests.unit.test_pdf_text_trust.PDFTextTrust.test_cropped_text_is_not_a_native_source) ... ok
+test_device_white_text_variants_are_not_native (tests.unit.test_pdf_text_trust.PDFTextTrust.test_device_white_text_variants_are_not_native) ... ok
+test_duplicate_text_at_same_position_falls_back (tests.unit.test_pdf_text_trust.PDFTextTrust.test_duplicate_text_at_same_position_falls_back) ... ok
+test_extractor_origin_and_renderer_disagreement_falls_back (tests.unit.test_pdf_text_trust.PDFTextTrust.test_extractor_origin_and_renderer_disagreement_falls_back) ... ok
+test_forms_inherit_fill_but_do_not_leak_fill_to_parent (tests.unit.test_pdf_text_trust.PDFTextTrust.test_forms_inherit_fill_but_do_not_leak_fill_to_parent) ... ok
+test_fragment_budget_falls_back_without_retaining_unbounded_positions (tests.unit.test_pdf_text_trust.PDFTextTrust.test_fragment_budget_falls_back_without_retaining_unbounded_positions) ... ok
+test_invalid_graphics_and_excessive_stack_fail_before_ocr (tests.unit.test_pdf_text_trust.PDFTextTrust.test_invalid_graphics_and_excessive_stack_fail_before_ocr) ... ok
+test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_image_or_stroke_overlap_falls_back_without_penalizing_separate_paint) ... ok
+test_late_paint_geometry_disagreement_falls_back (tests.unit.test_pdf_text_trust.PDFTextTrust.test_late_paint_geometry_disagreement_falls_back) ... ok
+test_later_fill_cannot_make_covered_text_trusted (tests.unit.test_pdf_text_trust.PDFTextTrust.test_later_fill_cannot_make_covered_text_trusted) ... ok
+test_paint_chronology_survives_form_and_graphics_restores (tests.unit.test_pdf_text_trust.PDFTextTrust.test_paint_chronology_survives_form_and_graphics_restores) ... ok
+test_text_outside_media_box_is_not_native (tests.unit.test_pdf_text_trust.PDFTextTrust.test_text_outside_media_box_is_not_native) ... ok
+test_transfer_function_and_blend_array_fall_back_without_hashing_objects (tests.unit.test_pdf_text_trust.PDFTextTrust.test_transfer_function_and_blend_array_fall_back_without_hashing_objects) ... ok
+test_unused_transparency_and_opaque_state_keep_native (tests.unit.test_pdf_text_trust.PDFTextTrust.test_unused_transparency_and_opaque_state_keep_native) ... ok
+test_white_background_restore_keeps_exact_native_profile (tests.unit.test_pdf_text_trust.PDFTextTrust.test_white_background_restore_keeps_exact_native_profile) ... ok
+test_blank_cropped_page_does_not_initialize_ocr_model (tests.unit.test_pdf_ocr.HybridRouting.test_blank_cropped_page_does_not_initialize_ocr_model) ... ok
+test_broken_unicode_layer_falls_back_to_rendered_source (tests.unit.test_pdf_ocr.HybridRouting.test_broken_unicode_layer_falls_back_to_rendered_source) ... ok
+test_covered_only_page_is_not_indexable_as_native (tests.unit.test_pdf_ocr.HybridRouting.test_covered_only_page_is_not_indexable_as_native) ... ok
+test_covered_text_is_absent_from_rendered_ocr_and_sources (tests.unit.test_pdf_ocr.HybridRouting.test_covered_text_is_absent_from_rendered_ocr_and_sources) ... ok
+test_crop_only_page_is_not_indexable_as_native (tests.unit.test_pdf_ocr.HybridRouting.test_crop_only_page_is_not_indexable_as_native) ... ok
+test_crop_with_visible_image_uses_only_rendered_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_crop_with_visible_image_uses_only_rendered_pixels) ... ok
+test_duplicate_position_uses_rendered_text_once (tests.unit.test_pdf_ocr.HybridRouting.test_duplicate_position_uses_rendered_text_once) ... ok
+test_invisible_text_layer_is_not_retained_or_masked (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_layer_is_not_retained_or_masked) ... ok
+test_invisible_text_without_visible_content_is_not_indexable (tests.unit.test_pdf_ocr.HybridRouting.test_invisible_text_without_visible_content_is_not_indexable) ... ok
+test_late_raster_cover_is_absent_from_actual_ocr (tests.unit.test_pdf_ocr.HybridRouting.test_late_raster_cover_is_absent_from_actual_ocr) ... ok
+test_mixed_pdf_masks_native_and_retains_real_pdf_transform (tests.unit.test_pdf_ocr.HybridRouting.test_mixed_pdf_masks_native_and_retains_real_pdf_transform) ... ok
+test_ocr_page_budget_fails_before_engine (tests.unit.test_pdf_ocr.HybridRouting.test_ocr_page_budget_fails_before_engine) ... ok
+test_rotated_scan_and_missing_page (tests.unit.test_pdf_ocr.HybridRouting.test_rotated_scan_and_missing_page) ... ok
+test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) ... ok
+test_native_pdf_keeps_exact_reader_and_never_imports_ocr (tests.unit.test_pdf_ocr.NativeRouting.test_native_pdf_keeps_exact_reader_and_never_imports_ocr) ... ok
+test_cropped_pdf_text_never_enters_review_index_or_citation (tests.integration.test_image_workflow.ImageWorkflow.test_cropped_pdf_text_never_enters_review_index_or_citation) ... ok
+test_duplicate_pdf_text_is_single_after_review_and_citation (tests.integration.test_image_workflow.ImageWorkflow.test_duplicate_pdf_text_is_single_after_review_and_citation) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 108.969s
+
+OK

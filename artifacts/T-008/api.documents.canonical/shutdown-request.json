@@ -1,0 +1,10 @@
+﻿{
+    "requested_by":  "User Q-020",
+    "requested_utc":  "2026-12-24T19:27:08.3519190Z",
+    "checkpoint":  "MASTER_SPEC section 41: Phase 0 and DI-01/T-008 verified; UI integrated",
+    "full_production_spec_complete":  false,
+    "command":  "shutdown.exe /s /t 0",
+    "force_applications":  false,
+    "state":  "accepted",
+    "command_exit_code":  0
+}

@@ -1,0 +1,39 @@
+{
+  "source": "apache/poi",
+  "files": [
+    {
+      "path": "test-data/document/SimpleMacro.doc",
+      "commit": "d3668ff1208993a6d56305b6a089b415532372f5",
+      "url": "https://raw.githubusercontent.com/apache/poi/d3668ff1208993a6d56305b6a089b415532372f5/test-data/document/SimpleMacro.doc",
+      "git_blob_sha": "a6311b3c9d7daeaf78a51fa680e18a3d43eb57ca",
+      "sha256": "39e9608c711d38f298ed20a5bfae12fcdaed6f4be2be4d26db670475216ca393",
+      "bytes": 36864
+    },
+    {
+      "path": "test-data/document/SimpleMacro.vba",
+      "commit": "d3668ff1208993a6d56305b6a089b415532372f5",
+      "url": "https://raw.githubusercontent.com/apache/poi/d3668ff1208993a6d56305b6a089b415532372f5/test-data/document/SimpleMacro.vba",
+      "git_blob_sha": "684420c27ed7b2cdfa0a227c00dc8454c4082d07",
+      "sha256": "adfa5f1157daf9b7983aa6fc36dc4308f960b10fbfb2de26bc487b6747c5b859",
+      "bytes": 172
+    },
+    {
+      "path": "legal/LICENSE",
+      "commit": "d3668ff1208993a6d56305b6a089b415532372f5",
+      "url": "https://raw.githubusercontent.com/apache/poi/d3668ff1208993a6d56305b6a089b415532372f5/legal/LICENSE",
+      "git_blob_sha": "26dfa4d2dda785ab9e8253b530bb90fe905ada17",
+      "sha256": "170f0f15fea234dcd2e5755a3abf9da97910478722ae58885db367fa859ee46b",
+      "bytes": 16121
+    },
+    {
+      "path": "legal/NOTICE",
+      "commit": "d3668ff1208993a6d56305b6a089b415532372f5",
+      "url": "https://raw.githubusercontent.com/apache/poi/d3668ff1208993a6d56305b6a089b415532372f5/legal/NOTICE",
+      "git_blob_sha": "cdea3ced2f8c4578c92d3edabdeb851bb7472cdf",
+      "sha256": "a89ff8b670bcacd3e98ebee64979e0569181c7942e9ad795f4222b25e5637a61",
+      "bytes": 1571
+    }
+  ],
+  "executed": false,
+  "installed": false
+}

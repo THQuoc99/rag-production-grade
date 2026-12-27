@@ -1,0 +1,21 @@
+[
+  {
+    "name": "llama-LICENSE",
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13718/LICENSE",
+    "bytes": 1078,
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "first_lines": [
+      "MIT License",
+      "",
+      "Copyright (c) 2023-2026 The ggml authors",
+      "",
+      "Permission is hereby granted, free of charge, to any person obtaining a copy"
+    ]
+  },
+  {
+    "name": "qwen-LICENSE",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/raw/52d6c8ffea26cc873ac5ad116f8631268d7eb503/LICENSE",
+    "error_type": "HTTPError",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

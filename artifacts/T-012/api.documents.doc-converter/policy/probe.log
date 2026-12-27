@@ -1,0 +1,21 @@
+.venv\Scripts\python.exe : Traceback (most recent call last):
+At line:2 char:1
++ .venv\Scripts\python.exe -m scripts.check_doc_converter_policy *> art ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\cun\rag-fastapi\scripts\check_doc_converter_policy.py", line 63, in <module>
+    main()
+  File "D:\cun\rag-fastapi\scripts\check_doc_converter_policy.py", line 35, in main
+    raise RuntimeError(diagnostic.read(4096).decode('utf-8', 'replace'))
+RuntimeError: fixture: loading hardened DOC
+fixture: explicit control
+Traceback (most recent call last):
+  File "<stdin>", line 223, in <module>
+  File "<stdin>", line 204, in main
+  File "<stdin>", line 122, in basic_loader_canary
+com.sun.star.lang.IllegalArgumentException
+

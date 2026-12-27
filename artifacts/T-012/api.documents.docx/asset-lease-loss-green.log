@@ -1,0 +1,28 @@
+.venv\Scripts\python.exe : test_lease_loss_during_quarantine_delete_stops_before_original 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original) 
+... Executing <Task pending name='Task-1' coro=<AssetLifecycle.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:54> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.266 seconds
+At line:2 char:191
++ ... 059,BLE001; .venv\Scripts\python.exe -m unittest tests.integration.te ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_lease_loss...k 0.266 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:242> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.547 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_lease_loss_during_quarantine_delete_stops_before_original() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:242> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.240s
+
+OK

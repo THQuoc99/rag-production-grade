@@ -1,0 +1,28 @@
+test_approval_requires_explicit_review_and_current_revision (tests.integration.test_review.ReviewWorkflow.test_approval_requires_explicit_review_and_current_revision) ... ok
+test_approved_event_indexes_corrected_revision_and_machine_is_immutable (tests.integration.test_review.ReviewWorkflow.test_approved_event_indexes_corrected_revision_and_machine_is_immutable) ... ok
+test_converted_asset_survives_review_capture (tests.integration.test_review.ReviewWorkflow.test_converted_asset_survives_review_capture) ... ok
+test_delete_while_waiting_review_never_activates_and_purges_content (tests.integration.test_review.ReviewWorkflow.test_delete_while_waiting_review_never_activates_and_purges_content) ... ok
+test_doc_converter_runs_through_worker_and_review_capture (tests.integration.test_review.ReviewWorkflow.test_doc_converter_runs_through_worker_and_review_capture) ... ok
+test_doc_converter_timeout_removes_started_sandbox (tests.integration.test_review.ReviewWorkflow.test_doc_converter_timeout_removes_started_sandbox) ... ok
+test_docx_ambiguous_source_fails_without_index_or_file_exposure (tests.integration.test_review.ReviewWorkflow.test_docx_ambiguous_source_fails_without_index_or_file_exposure) ... ok
+test_docx_hyphenated_identifier_survives_review_and_index (tests.integration.test_review.ReviewWorkflow.test_docx_hyphenated_identifier_survives_review_and_index) ... ok
+test_failed_correction_keeps_old_active_and_retry_reuses_machine (tests.integration.test_review.ReviewWorkflow.test_failed_correction_keeps_old_active_and_retry_reuses_machine) ... ok
+test_hidden_math_stays_out_of_review_index_and_citations (tests.integration.test_review.ReviewWorkflow.test_hidden_math_stays_out_of_review_index_and_citations) ... ok
+test_inventory_does_not_claim_pending_version_is_active (tests.integration.test_review.ReviewWorkflow.test_inventory_does_not_claim_pending_version_is_active) ... ok
+test_irrelevant_block_keeps_correction_until_explicit_reset (tests.integration.test_review.ReviewWorkflow.test_irrelevant_block_keeps_correction_until_explicit_reset) ... ok
+test_large_correction_has_bounded_review_limit (tests.integration.test_review.ReviewWorkflow.test_large_correction_has_bounded_review_limit) ... ok
+test_mandatory_ancestor_cannot_be_weakened_by_document_policy (tests.integration.test_review.ReviewWorkflow.test_mandatory_ancestor_cannot_be_weakened_by_document_policy) ... ok
+test_missing_source_is_not_resolvable_or_indexable (tests.integration.test_review.ReviewWorkflow.test_missing_source_is_not_resolvable_or_indexable) ... ok
+test_password_doc_fails_closed_and_removes_container (tests.integration.test_review.ReviewWorkflow.test_password_doc_fails_closed_and_removes_container) ... ok
+test_policy_change_invalidates_approval_and_existing_citation (tests.integration.test_review.ReviewWorkflow.test_policy_change_invalidates_approval_and_existing_citation) ... ok
+test_publication_is_pinned_and_correction_requires_republication (tests.integration.test_review.ReviewWorkflow.test_publication_is_pinned_and_correction_requires_republication) ... ok
+test_rich_docx_preserves_source_roles_through_review_and_search (tests.integration.test_review.ReviewWorkflow.test_rich_docx_preserves_source_roles_through_review_and_search) ... ok
+test_save_idempotency_and_authorization_are_not_bypassed (tests.integration.test_review.ReviewWorkflow.test_save_idempotency_and_authorization_are_not_bypassed) ... ok
+test_stale_lease_cannot_activate_vectors (tests.integration.test_review.ReviewWorkflow.test_stale_lease_cannot_activate_vectors) ... ok
+test_suspend_resume_preserves_approval_event_and_blocks_search (tests.integration.test_review.ReviewWorkflow.test_suspend_resume_preserves_approval_event_and_blocks_search) ... ok
+test_unapproved_extraction_waits_without_embedding_or_active_chunks (tests.integration.test_review.ReviewWorkflow.test_unapproved_extraction_waits_without_embedding_or_active_chunks) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 74.788s
+
+OK

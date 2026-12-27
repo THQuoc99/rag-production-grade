@@ -1,0 +1,8 @@
+{"id":"return-early","title":"Đổi size áo trơn","revision":1,"text":"Áo trơn chưa giặt còn tem được đổi size trong 7 ngày kể từ lúc nhận.","valid_to":"2026-07-01"}
+{"id":"return-new","title":"Đổi size áo trơn","revision":1,"text":"Áo trơn chưa giặt còn tem được đổi size trong 14 ngày kể từ lúc nhận.","valid_from":"2026-07-01"}
+{"id":"care","title":"Giặt áo thêu","revision":1,"text":"Lộn trái áo thêu trước khi giặt. Dùng nước lạnh và không dùng thuốc tẩy."}
+{"id":"fee","title":"Phí giao hàng","revision":1,"text":"Phí giao hàng nội thành Đà Nẵng là 20.000 đồng."}
+{"id":"private","title":"Giá vốn nội bộ","revision":1,"text":"Giá vốn nội bộ là 61.000 đồng.","groups":["finance"]}
+{"id":"supplier","title":"Nhà cung cấp","revision":1,"text":"Xưởng Sen cung cấp chỉ MX-17.","facts":[{"subject":"Xưởng Sen","predicate":"cung cấp","object":"MX-17"}]}
+{"id":"city","title":"Địa chỉ xưởng","revision":1,"text":"Xưởng Sen đặt tại Huế.","facts":[{"subject":"Xưởng Sen","predicate":"đặt tại","object":"Huế"}]}
+{"id":"other","title":"Bảng màu","revision":1,"text":"Mã MX-71 có màu xanh biển."}

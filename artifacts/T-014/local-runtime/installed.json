@@ -1,0 +1,42 @@
+{
+  "approval": "Q-029 explicit user approval, exact ADR-012 three artifacts",
+  "scope": "synthetic local development/benchmark only",
+  "files": [
+    {
+      "filename": "llama-b13718-bin-win-vulkan-x64.zip",
+      "bytes": 31191918,
+      "sha256": "5d23e70dfc05201518b05ec7d5b3f475c8a068febf9faf86e79d6d717597f5af",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-win-vulkan-x64.zip",
+      "role": "runtime",
+      "release": "b13718",
+      "prerelease": true,
+      "path": "models/vlm-q029/llama-b13718-bin-win-vulkan-x64.zip",
+      "verified": true
+    },
+    {
+      "filename": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "bytes": 1107409952,
+      "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "role": "model",
+      "repository_revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "path": "models/vlm-q029/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "verified": true
+    },
+    {
+      "filename": "mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+      "bytes": 819394848,
+      "sha256": "c3d5afbef5287953acd57b4043d2269456e5761a4eaccb3b71b062996970aea5",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+      "role": "model",
+      "repository_revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "path": "models/vlm-q029/mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+      "verified": true
+    }
+  ],
+  "binary_extracted": false,
+  "binary_executed": false,
+  "inference_run": false,
+  "python_dependencies_changed": false,
+  "production": false
+}

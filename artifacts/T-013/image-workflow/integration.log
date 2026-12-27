@@ -1,0 +1,10 @@
+test_codecs_and_tiff_frames_use_real_ocr (tests.integration.test_image_workflow.ImageWorkflow.test_codecs_and_tiff_frames_use_real_ocr) ... ok
+test_image_sweep_only_removes_expired_generated_orphans (tests.integration.test_image_workflow.ImageWorkflow.test_image_sweep_only_removes_expired_generated_orphans) ... ok
+test_image_upload_requires_review_and_preserves_original (tests.integration.test_image_workflow.ImageWorkflow.test_image_upload_requires_review_and_preserves_original) ... ok
+test_invalid_image_never_gets_canonical_or_indexed (tests.integration.test_image_workflow.ImageWorkflow.test_invalid_image_never_gets_canonical_or_indexed) ... ok
+test_pdf_hybrid_review_preview_and_citation (tests.integration.test_image_workflow.ImageWorkflow.test_pdf_hybrid_review_preview_and_citation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 32.355s
+
+OK

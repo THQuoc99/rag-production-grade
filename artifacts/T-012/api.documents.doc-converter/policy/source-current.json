@@ -1,0 +1,75 @@
+{
+  "captured_at": "2026-12-26T07:09:18.386983+00:00",
+  "git_available": false,
+  "scope": "linked DOC policy checkpoint; no complete-repository baseline or Git diff",
+  "previous_lifecycle_fingerprints_unchanged": {
+    "app/ingest/txt_worker.py": "8033145134a0d147f860254bc528af62c7b01aa0c33f2760656f4b81862440b7",
+    "tests/integration/test_asset_lifecycle.py": "15b49e10ecb89b2c1e869cb79abd701d8a8b596fcd13847475cf4512511533ea",
+    "scripts/check_review.py": "c02008a5b7e2a0edd2221deb79a5be78ac2566ac3883a6d6b7b908cf072d2dd2",
+    "scripts/check_docx_assets.py": "d38e623eb64418dd2004333a89bcf370fae5f701d3b3c8b60c7f8cc0f15d1844",
+    "scripts/check_docx_pg.py": "4dc388f0eee7d3ff2acc0d721ed7cbb9530dd80dd4827762b6de1b66ffcd1ff5"
+  },
+  "bridge_matches_build": true,
+  "application_changed": false,
+  "files": {
+    "scripts/check_doc_converter_policy.py": {
+      "sha256": "c6cda225d46ae4de1c4cab4392213275f16c79f2e21fa1a7d01b345582d0d09d",
+      "bytes": 5996
+    },
+    "tools/doc_converter/policy_fixture.py": {
+      "sha256": "f4fac057392f59ae9eab58fb6c1d51aeeff80d0125a885bc6f1694ce03c520c6",
+      "bytes": 7480
+    },
+    "app/ingest/doc_converter.py": {
+      "sha256": "a78ed45d2215b33080c43a5070f6abc0f75b1c539f83c9af22efc8aec134a245",
+      "bytes": 9919
+    },
+    "app/ingest/document_parser.py": {
+      "sha256": "be734a3c2cf840490b40a62aa806f848f891b88285c256d4d301d24a9b6bcb9c",
+      "bytes": 2486
+    },
+    "app/ingest/parser_process.py": {
+      "sha256": "067db4a196379f7314accc2fa71e0f8713cc88282d2895387b1add887402a623",
+      "bytes": 5306
+    },
+    "tools/doc_converter/bridge.py": {
+      "sha256": "813798c44fbe226b39b1c934de040ed41bcca3f8ee0f7c57daac44106629f8e2",
+      "bytes": 8181
+    },
+    "tools/doc_converter/packages.lock.json": {
+      "sha256": "8e6a62c8e080f9121d274824193a7ba1cfe4b48d990560b11cccd966d4434cd4",
+      "bytes": 74902
+    }
+  },
+  "unit_tests": {
+    "tests": 9,
+    "passed": 9,
+    "skipped": 0,
+    "exit_code": 0
+  },
+  "full_suite_rerun": false,
+  "postgres_rerun": false,
+  "reason": "Harness/docs only; unchanged app/image; full 198/197/1 and PG29/0 remain previous checkpoint.",
+  "macro_experiment_status": "NOT_VERIFIED_AUTO_TRIGGER",
+  "policy_harness_exit_code": 0,
+  "policy_checks": {
+    "linked_doc_no_update": "PASS_WITH_LOCAL_POSITIVE_CONTROL",
+    "application_parser": "PASS_FRESH_SANDBOX_WITHOUT_CANARY",
+    "conversion_with_live_canary": "PASS_CACHED_SOURCE_TEXT"
+  },
+  "changed_scope": [
+    "scripts/check_doc_converter_policy.py",
+    "tools/doc_converter/policy_fixture.py",
+    "docs/status.md",
+    "docs/tasks/T-012.md",
+    "docs/backlog.md",
+    "docs/feature-map.yaml",
+    "docs/decisions/ADR-011-doc-converter.md",
+    "docs/document-intelligence/PROGRESS.md",
+    "docs/document-intelligence/REMAINING_PLAN.md",
+    "docs/document-intelligence/REQUIREMENTS.md",
+    "artifacts/T-012/api.documents.doc-converter/verification.md",
+    "artifacts/T-012/api.documents.doc-converter/policy/",
+    "../Starter-v1.6/note..md"
+  ]
+}

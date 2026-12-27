@@ -1,0 +1,321 @@
+{
+  "format": 1,
+  "core": [
+    "add-lint-rule",
+    "bounded-run",
+    "code-review",
+    "implement-feature",
+    "independent-verification",
+    "performance-review",
+    "prior-art-research",
+    "release-checklist",
+    "repo-conventions",
+    "security-review",
+    "skill-management",
+    "systematic-debugging",
+    "triage-feedback",
+    "verify-app",
+    "write-tests"
+  ],
+  "optional": {
+    "fastapi-development": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "a314ef9ba08b654f18aa285b046a697fec0629a7f0a890cddcb2a4738292b520"
+      },
+      "tags": [
+        "fastapi"
+      ],
+      "tasks": [
+        "feature",
+        "bug",
+        "refactor",
+        "api",
+        "review"
+      ],
+      "reason": "Dùng khi thêm hoặc sửa endpoint FastAPI và cần kiểm hợp đồng HTTP."
+    },
+    "postgresql-design": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "8f829bea05373ffa75a283a4e6e637bdfc77f86e1d94eb21ffba574fa1287dda"
+      },
+      "tags": [
+        "postgres",
+        "postgresql",
+        "pgvector"
+      ],
+      "tasks": [
+        "database",
+        "feature",
+        "review",
+        "bug",
+        "refactor",
+        "performance"
+      ],
+      "reason": "Dùng khi có thay đổi truy vấn, dữ liệu, chỉ mục hoặc migration PostgreSQL."
+    },
+    "rag-engineering": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "7541e27fe315381d347b4823656e4766d0e20e32682161764f3c24b61cdd3e65"
+      },
+      "tags": [
+        "rag",
+        "retrieval",
+        "embeddings",
+        "reranking",
+        "vector"
+      ],
+      "tasks": [
+        "feature",
+        "ai",
+        "review",
+        "bug",
+        "performance"
+      ],
+      "reason": "Dùng khi làm RAG, đánh giá retrieval, trích dẫn hoặc thay model và chỉ mục."
+    },
+    "react-nextjs": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "de9a50a82acc52bb867cf8e87052b3ec18b99ff4a8a9d7ee291d3bd1e15971d3"
+      },
+      "tags": [
+        "react",
+        "nextjs",
+        "next.js"
+      ],
+      "tasks": [
+        "feature",
+        "ui",
+        "bug",
+        "review",
+        "refactor"
+      ],
+      "reason": "Dùng khi xây hoặc sửa giao diện React hay Next.js."
+    },
+    "redis-caching": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "65cb8a93ae9df0380416e907169c1a242999346b775c706bbde183106c7744de"
+      },
+      "tags": [
+        "redis",
+        "valkey"
+      ],
+      "tasks": [
+        "feature",
+        "database",
+        "performance",
+        "review",
+        "bug"
+      ],
+      "reason": "Dùng khi cần cache Redis hoặc thay chiến lược vô hiệu hóa cache."
+    },
+    "docker-development": {
+      "kind": "bundled",
+      "version": "1.4.0",
+      "source": "templates/skill-packs.json",
+      "license": "project",
+      "files": {
+        "SKILL.md": "00d94e078b06dd796299f539eff962f05ede75279f9366d32eeeb86989be62bc"
+      },
+      "tags": [
+        "docker",
+        "compose",
+        "container"
+      ],
+      "tasks": [
+        "setup",
+        "release",
+        "review",
+        "feature"
+      ],
+      "reason": "Dùng khi xây image, chỉnh Compose hoặc thay cách đóng gói ứng dụng."
+    },
+    "tdd": {
+      "kind": "github",
+      "version": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "source": "mattpocock/skills",
+      "directory": "skills/engineering/tdd",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+        "mocking.md": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+        "tests.md": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a",
+        "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      },
+      "tags": [
+        "tdd",
+        "test-first"
+      ],
+      "tasks": [
+        "feature",
+        "bug",
+        "test"
+      ],
+      "reason": "Tùy chọn nếu nhóm chọn TDD, bổ sung ví dụ về kiểm thử qua giao diện."
+    },
+    "api-and-interface-design": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/api-and-interface-design",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "api",
+        "fastapi",
+        "rest",
+        "graphql"
+      ],
+      "tasks": [
+        "api",
+        "feature",
+        "review"
+      ],
+      "reason": "Đề xuất khi cần thiết kế hợp đồng API hoặc ranh giới module."
+    },
+    "code-simplification": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/code-simplification",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "refactor",
+        "simplify"
+      ],
+      "tasks": [
+        "refactor"
+      ],
+      "reason": "Rút gọn code có test bảo vệ hành vi."
+    },
+    "accessibility-engineering": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/accessibility-engineering",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe",
+        "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "accessibility",
+        "a11y",
+        "wcag"
+      ],
+      "tasks": [
+        "ui",
+        "review"
+      ],
+      "reason": "Kiểm khả năng tiếp cận giao diện khi dự án yêu cầu."
+    },
+    "documentation-and-adrs": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/documentation-and-adrs",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "e346deb22a9aa12f1983663a8c36b463f6a3ab4281d9005f3a03f86b99e5cad9",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "adr",
+        "documentation"
+      ],
+      "tasks": [
+        "docs"
+      ],
+      "reason": "Ghi quyết định khi dự án cần quy trình tài liệu chuyên sâu."
+    },
+    "performance-optimization": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/performance-optimization",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
+        "references/optimization-patterns.md": "2960077018e29187de159ba026ce4e7e74fd18d52fdef7046f352fc184f78b80",
+        "references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "profiling",
+        "performance"
+      ],
+      "tasks": [
+        "performance"
+      ],
+      "reason": "Bổ sung cách đọc số đo khi cần tối ưu riêng."
+    },
+    "frontend-ui-engineering": {
+      "kind": "github",
+      "version": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "source": "addyosmani/agent-skills",
+      "directory": "skills/frontend-ui-engineering",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+        "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+        "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      "tags": [
+        "frontend",
+        "react",
+        "nextjs",
+        "next.js"
+      ],
+      "tasks": [
+        "ui",
+        "feature"
+      ],
+      "reason": "Bổ sung hướng dẫn thiết kế giao diện web."
+    },
+    "receiving-code-review": {
+      "kind": "github",
+      "version": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source": "obra/superpowers",
+      "directory": "skills/receiving-code-review",
+      "license": "MIT",
+      "files": {
+        "SKILL.md": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+        "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      },
+      "tags": [
+        "review-feedback"
+      ],
+      "tasks": [
+        "feedback"
+      ],
+      "reason": "Hỗ trợ xử lý phản hồi review trước khi sửa."
+    }
+  }
+}

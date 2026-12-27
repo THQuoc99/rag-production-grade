@@ -1,0 +1,4674 @@
+{
+  "sources": [
+    {
+      "source": "abseil",
+      "source_version": "20240722.0-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/abseil/abseil_20240722.0-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/abseil_copyright.txt",
+        "bytes": 1099,
+        "sha256": "11c5c45f066788910b5c5eb70875d8a2db0084561ea2cfbbe7b794b1fc61074b",
+        "license_fields": [
+          "Apache-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/abseil",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/abseil_tracker.txt",
+        "bytes": 2013,
+        "sha256": "1cfd4cff5cefe7a80515502a1ee19f4185bb43380f765396bac098f247dd9cc0",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "acl",
+      "source_version": "2.3.2-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/acl/acl_2.3.2-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/acl_copyright.txt",
+        "bytes": 2048,
+        "sha256": "9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2",
+        "license_fields": [
+          "GPL-2+",
+          "LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/acl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/acl_tracker.txt",
+        "bytes": 3152,
+        "sha256": "006fd9e3d99596859e857ccb6e1d2f4bb279cfcb11137f8ef29fb4a0f18e790b",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-54370",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-54369",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "adduser",
+      "source_version": "3.152",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/adduser/adduser_3.152_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/adduser_copyright.txt",
+        "bytes": 14636,
+        "sha256": "46a62796c410dd88c0df99066519127a29ddca803078f7a8554fc779c30101bb",
+        "license_fields": [
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/adduser",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/adduser_tracker.txt",
+        "bytes": 1807,
+        "sha256": "037b081de0b0fd83b0cc371df63d9d90cacdf6462b5b56da7ac132715f0adcde",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "argon2",
+      "source_version": "0~20190702+dfsg-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/argon2/argon2_0~20190702%2Bdfsg-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/argon2_copyright.txt",
+        "bytes": 8745,
+        "sha256": "6059eb2b0f8f23b5c6023b08f68d4df9addd834665d07e5dcc364d4ae80d9b69",
+        "license_fields": [
+          "Apache-2.0",
+          "CC0",
+          "CC0 or Apache-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/argon2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/argon2_tracker.txt",
+        "bytes": 1611,
+        "sha256": "5d2574747d2fe20644ed0f3f1f9010c2a5cc0aff754a456046be292e72bc4b97",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "attr",
+      "source_version": "1:2.5.2-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/attr/attr_2.5.2-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/attr_copyright.txt",
+        "bytes": 1947,
+        "sha256": "0cbec745d85ea775450b2d54fac55277197f429e52d611f72852ed420450620e",
+        "license_fields": [
+          "GPL-2+",
+          "LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/attr",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/attr_tracker.txt",
+        "bytes": 2318,
+        "sha256": "db6f8f6a7e4eae07617fca3e9d147f13de207736aa6b36453ecc8329ed9aaccf",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-54371",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "audit",
+      "source_version": "1:4.0.2-2+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/a/audit/audit_4.0.2-2%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/audit_copyright.txt",
+        "bytes": 1596,
+        "sha256": "6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc",
+        "license_fields": [
+          "GPL-2",
+          "LGPL-2.1"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/audit",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/audit_tracker.txt",
+        "bytes": 1954,
+        "sha256": "35eea2dd4270526f5bce5587515a4b77506d7b872d454bb611b96691ea99011e",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "base-passwd",
+      "source_version": "3.6.7",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/b/base-passwd/base-passwd_3.6.7_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/base-passwd_copyright.txt",
+        "bytes": 798,
+        "sha256": "0f1cde79bd80a75f9029ae9a8c252b642223027ef36f6989c63a8230aae576a7",
+        "license_fields": [
+          "GPL-2",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/base-passwd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/base-passwd_tracker.txt",
+        "bytes": 1827,
+        "sha256": "61e3763a15237d2582e60840980ff1ae146150954fb9790a769220dfa424fffb",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "boost1.83",
+      "source_version": "1.83.0-4.2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/b/boost1.83/boost1.83_1.83.0-4.2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/boost1.83_copyright.txt",
+        "bytes": 2175464,
+        "sha256": "87ff229c71d391f951383b2246ba630c849e2024ea42a2ac9113dc9646f1e667",
+        "license_fields": [
+          "Apache-2.0",
+          "Apache-2.0 and BSL-1.0",
+          "BSD2",
+          "BSD2 and BSL-1.0",
+          "BSD3_DEShaw",
+          "BSD3_DEShaw and BSL-1.0",
+          "BSD3_Google",
+          "BSL-1.0",
+          "BSL-1.0 and CrystalClear",
+          "BSL-1.0 and HP and SGI",
+          "BSL-1.0 and Jam",
+          "BSL-1.0 and Kempf",
+          "BSL-1.0 and MIT",
+          "BSL-1.0 and NIST",
+          "BSL-1.0 and OldBoost1",
+          "BSL-1.0 and OldBoost2",
+          "BSL-1.0 and Python",
+          "BSL-1.0 and SGI",
+          "BSL-1.0 and Zlib",
+          "Caramel",
+          "CrystalClear",
+          "HP",
+          "Jam",
+          "Kempf",
+          "MIT",
+          "NIST",
+          "OldBoost1",
+          "OldBoost2",
+          "OldBoost3",
+          "Python",
+          "SGI",
+          "Spencer",
+          "Zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/boost1.83",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/boost1.83_tracker.txt",
+        "bytes": 1481,
+        "sha256": "01653bc59ff508e50acb74d974b3368b91f4e43cda54e872a5500577120ea17a",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "brotli",
+      "source_version": "1.1.0-2+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/b/brotli/brotli_1.1.0-2%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/brotli_copyright.txt",
+        "bytes": 1354,
+        "sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+        "license_fields": [
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/brotli",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/brotli_tracker.txt",
+        "bytes": 2796,
+        "sha256": "20992121313f8c72fe3cbcb14e7f9de9628798cd090615a06745e55b70113da1",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "bzip2",
+      "source_version": "1.0.8-6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/b/bzip2/bzip2_1.0.8-6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/bzip2_copyright.txt",
+        "bytes": 2228,
+        "sha256": "832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2",
+        "license_fields": [
+          "BSD-variant",
+          "GPL-2"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/bzip2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/bzip2_tracker.txt",
+        "bytes": 4044,
+        "sha256": "2519813bbfbd0a32e87a7e829e06a500e83ddda7a300da720dc3baae2be265f1",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-42250",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "cairo",
+      "source_version": "1.18.4-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/c/cairo/cairo_1.18.4-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cairo_copyright.txt",
+        "bytes": 28461,
+        "sha256": "408fb9e704e875cd42d432e7c9b3b378f568e3c89db2b5c5ef3d11c025319574",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/cairo",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cairo_tracker.txt",
+        "bytes": 5076,
+        "sha256": "5ff5670e99a30c010cedcb26a746b6aab74c9ddd9983caccdcb04e4eb6f2ab99",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2025-50422",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2017-7475",
+            "status": "vulnerable (no DSA, ignored)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "cdebconf",
+      "source_version": "0.280",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/c/cdebconf/cdebconf_0.280_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cdebconf_copyright.txt",
+        "bytes": 5856,
+        "sha256": "cf63099896d1c0f6529c41b8d95738e6fea342ffba609187d339c4f38ce36ecc",
+        "license_fields": [
+          "BSD-2-Clause",
+          "BSD-2-clause",
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/cdebconf",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cdebconf_tracker.txt",
+        "bytes": 1578,
+        "sha256": "dc67e099cc5c9b8e9a6873873061b0daa330daf8c3185d9618dd9144eb0270a5",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "clucene-core",
+      "source_version": "2.3.3.4+dfsg-1.2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/c/clucene-core/clucene-core_2.3.3.4%2Bdfsg-1.2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/clucene-core_copyright.txt",
+        "bytes": 5942,
+        "sha256": "f846618e7747a100cc2c4d7674a01d757687e83555af19138a5289cdc929eb1e",
+        "license_fields": [
+          "LGPL-2.1 or Apache-2.0",
+          "Reuters-21578 - Distribution 1.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/clucene-core",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/clucene-core_tracker.txt",
+        "bytes": 1658,
+        "sha256": "0f605823ae689274bf485538f77780fdf97f26f025b65860e4c45ec8ccdca249",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "curl",
+      "source_version": "8.14.1-2+deb13u7",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/c/curl/curl_8.14.1-2%2Bdeb13u7_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/curl_copyright.txt",
+        "bytes": 22132,
+        "sha256": "e1b7678c8443b4f8ac69350e1eefd6132339b010cc3b870675fec0c0c29779a5",
+        "license_fields": [
+          "BSD-3-Clause",
+          "BSD-3-clause",
+          "BSD-4-Clause-UC",
+          "FSFULLR",
+          "GPL-2+ with Autoconf-data exception",
+          "GPL-2+ with Libtool exception",
+          "GPL-3+ with Autoconf-data exception",
+          "ISC",
+          "OLDAP-2.8",
+          "X11",
+          "curl",
+          "curl and ISC"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/curl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/curl_tracker.txt",
+        "bytes": 64531,
+        "sha256": "fce323e8295ad7c6027db5dddcec72be92a8cd7bbbaf9ff0330a5bcafa17805f",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-125700",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-124334",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-124333",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111954",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111952",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111951",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111950",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111878",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111482",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111481",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-111480",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-107929",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-107928",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-94266",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92391",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92390",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92389",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92388",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92387",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-92386",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-87865",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-87864",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-87863",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-87862",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86414",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86410",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86409",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-82209",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-80255",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-80230",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-80229",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-19931",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-18924",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-13608",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-12064",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-11856",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-10536",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-9545",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-9080",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-9079",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-8932",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-8926",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-8458",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "cyrus-sasl2",
+      "source_version": "2.1.28+dfsg1-9",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/c/cyrus-sasl2/cyrus-sasl2_2.1.28%2Bdfsg1-9_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cyrus-sasl2_copyright.txt",
+        "bytes": 24643,
+        "sha256": "ddb128a81d3a140ef5b3574ae000a1a50d0cb9a2ec59917121a155f91b670166",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-2-clause and MIT-CMU",
+          "BSD-2.2-clause",
+          "BSD-3-Clause-Attribution",
+          "BSD-3-Clause-Attribution and IBM-as-is",
+          "BSD-3-Clause-Attribution and MIT-Export",
+          "BSD-3-clause",
+          "BSD-3-clause-JANET",
+          "BSD-3-clause-JANET and BSD-3-Clause-Attribution",
+          "BSD-3-clause-PADL",
+          "BSD-3-clause-PADL and MIT-OpenVision",
+          "BSD-4-clause-UC",
+          "FSFULLR",
+          "FSFULLR and MIT-CMU",
+          "GPL-3",
+          "GPL-3+",
+          "IBM-as-is",
+          "MIT-CMU",
+          "MIT-Export",
+          "MIT-OpenVision",
+          "OpenLDAP",
+          "RSA-MD"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/cyrus-sasl2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/cyrus-sasl2_tracker.txt",
+        "bytes": 5377,
+        "sha256": "baf1e02f26ca1b23e8a4f3db35580a09ca2133427fd6354e9589b37c4e8f4cab",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-107161",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "db5.3",
+      "source_version": "5.3.28+dfsg2-9",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/d/db5.3/db5.3_5.3.28%2Bdfsg2-9_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/db5.3_copyright.txt",
+        "bytes": 17177,
+        "sha256": "8b53da37d73289d9df7317b3a2dbe16491f1fa9fec8b77b86d69704b40ce2c26",
+        "license_fields": [
+          "Artistic or BSD-3-clause",
+          "BSD-3-clause",
+          "BSD-3-clause-fjord",
+          "GPL",
+          "GPL or Artistic",
+          "GPL-3",
+          "MIT-old",
+          "Ms-PL",
+          "Sleepycat",
+          "Sleepycat and BSD-3-clause",
+          "TCL-like",
+          "X11",
+          "zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/db5.3",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/db5.3_tracker.txt",
+        "bytes": 1970,
+        "sha256": "3dfad6e4f1b5701451286102d459203ac026ca207c6db68cefeb6074c08060e4",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "dconf",
+      "source_version": "0.40.0-5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/d/dconf/dconf_0.40.0-5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/dconf_copyright.txt",
+        "bytes": 1912,
+        "sha256": "a9d427b6a6e5cb665da3b4115039750c9d1092f558d6dee391d20800fb5c850e",
+        "license_fields": [
+          "GPL-3",
+          "LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/dconf",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/dconf_tracker.txt",
+        "bytes": 1556,
+        "sha256": "0b714e2140ef058021acd987537d9d83943791d66246ef97615e7f08bebe4734",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "debconf",
+      "source_version": "1.5.91",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/d/debconf/debconf_1.5.91_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/debconf_copyright.txt",
+        "bytes": 2764,
+        "sha256": "57163c71bd8a5289660892827dd0dfaa7fef47f89deedc9dc6711ced7d0a28d7",
+        "license_fields": [
+          "BSD-2-clause"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/debconf",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/debconf_tracker.txt",
+        "bytes": 1572,
+        "sha256": "e4fe1978abc576bb6d8d9ca4beb99aea08f118731e831ba258aa6ff454348d16",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "dpkg",
+      "source_version": "1.22.22",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/d/dpkg/dpkg_1.22.22_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/dpkg_copyright.txt",
+        "bytes": 5661,
+        "sha256": "3376ec6f7bebf6b1e55da9d5dc591c73e752b45dccb0488e8365d2cf216a1746",
+        "license_fields": [
+          "GPL-2+",
+          "public-domain-s-s-d"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/dpkg",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/dpkg_tracker.txt",
+        "bytes": 6136,
+        "sha256": "8c9913976c345c519d65f5022ab2afbe0b28f1eae65e7f37d7fa59d85d349404",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-91094",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "e2fsprogs",
+      "source_version": "1.47.2-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/e/e2fsprogs/e2fsprogs_1.47.2-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/e2fsprogs_copyright.txt",
+        "bytes": 20459,
+        "sha256": "2041b5febdc110151ca3372d01b16b85dda1888e33f3f60fce0f59940eed7d19",
+        "license_fields": [
+          "0BSD",
+          "Apache-2",
+          "BSD-3-Clause",
+          "BSD-3-Clause-Variant",
+          "BSD-4-Clause-CMU",
+          "Expat",
+          "GPL or MIT-US-export",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-2+ with Texinfo exception",
+          "ISC",
+          "Kazlib",
+          "LGPL-2",
+          "Latex2e"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/e2fsprogs",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/e2fsprogs_tracker.txt",
+        "bytes": 3566,
+        "sha256": "6c0b5797a9d6949a6219708ced530008f2fbe369a252bafc55617214d86cefac",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "expat",
+      "source_version": "2.9.0-1~deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/e/expat/expat_2.9.0-1~deb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/expat_copyright.txt",
+        "bytes": 1756,
+        "sha256": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292",
+        "license_fields": [
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/expat",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/expat_tracker.txt",
+        "bytes": 20739,
+        "sha256": "53556f6921e09527dffd26906aa3e6716f2f7d07274cadb8e9e73aa777d96554",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-141596",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-141595",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-139881",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137992",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137951",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-134703",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-128241",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-124317",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-118370",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-117610",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-115506",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-113351",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-66382",
+            "status": "vulnerable (no DSA, postponed)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "fontconfig",
+      "source_version": "2.15.0-2.3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/f/fontconfig/fontconfig_2.15.0-2.3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/fontconfig_copyright.txt",
+        "bytes": 1301,
+        "sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/fontconfig",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/fontconfig_tracker.txt",
+        "bytes": 2285,
+        "sha256": "f7d2c6ad21156b72f6881b201b83379a37b5430aaa98cfc809569c57e5b26760",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "fonts-liberation",
+      "source_version": "1:2.1.5-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/f/fonts-liberation/fonts-liberation_2.1.5-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/fonts-liberation_copyright.txt",
+        "bytes": 5756,
+        "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+        "license_fields": [
+          "GPL-2+",
+          "SIL-OFL-1.1"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/fonts-liberation",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/fonts-liberation_tracker.txt",
+        "bytes": 1676,
+        "sha256": "62412a5118ee9c8f43dd313b9f1033a052d4da97a4542711aaadaa2283fb24b4",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "freetype",
+      "source_version": "2.13.3+dfsg-1+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/f/freetype/freetype_2.13.3%2Bdfsg-1%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/freetype_copyright.txt",
+        "bytes": 31206,
+        "sha256": "acdab1506824347784d2cc0a634cfa17dbf525c0d5b4902b4ac9d0d4e1fed6c7",
+        "license_fields": [
+          "BSD-3-Clause",
+          "BSL-1.0",
+          "Expat",
+          "FSFAP",
+          "FTL",
+          "FTL and Expat",
+          "GPL-2+",
+          "GPL-3+",
+          "MIT-Modern-Variant",
+          "MIT-SMC",
+          "OpenGroup-MIT",
+          "Public-Domain",
+          "Zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/freetype",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/freetype_tracker.txt",
+        "bytes": 20459,
+        "sha256": "53646173acde50c157a22201c26f93619579d315ab374a7fe58ab0895a0ed8d4",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "gcc-14",
+      "source_version": "14.2.0-19",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/gcc-14/gcc-14_14.2.0-19_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gcc-14_copyright.txt",
+        "bytes": 69004,
+        "sha256": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/gcc-14",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gcc-14_tracker.txt",
+        "bytes": 3928,
+        "sha256": "ce778ae58a29f55c4625c57d94c76ee35f8b3c5d64fe58b99e215ca9fcd28699",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-125709",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-115456",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-115455",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-114691",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-114690",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-102010",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-95619",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "glib2.0",
+      "source_version": "2.84.4-3~deb13u5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/glib2.0/glib2.0_2.84.4-3~deb13u5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/glib2.0_copyright.txt",
+        "bytes": 55072,
+        "sha256": "b9fe78c8a0720c051c9ac8e8c6f25663b54f228e501d24fc0ba89c66cec7f7c1",
+        "license_fields": [
+          "AFL-2.0",
+          "AFL-2.0 or LGPL-2.1+",
+          "Apache-2.0 with LLVM exception",
+          "CC-BY-SA-3.0",
+          "CC0-1.0",
+          "CC0-1.0 or Mingw-PD",
+          "Expat",
+          "FSFULLR",
+          "GPL-2+",
+          "Iconv-PD",
+          "Janik-permissive",
+          "Janik-permissive and old-glib-tests",
+          "Kuchling-PD",
+          "LGPL-2+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ and Kuchling-PD and Plumb-PD",
+          "LGPL-3+",
+          "Mingw-PD",
+          "Plumb-PD",
+          "Unicode-DFS-2016",
+          "bzip2-1.0.6",
+          "cmph",
+          "old-glib-tests"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/glib2.0",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/glib2.0_tracker.txt",
+        "bytes": 16515,
+        "sha256": "e860cefa2a5cfa4e032366fc82d448531395c55262ea2f0f05fa7cacc570b3dd",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-140124",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-140063",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-139844",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-113626",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86469",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "glibc",
+      "source_version": "2.41-12+deb13u6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/glibc/glibc_2.41-12%2Bdeb13u6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/glibc_copyright.txt",
+        "bytes": 51200,
+        "sha256": "f5788886720a2605a946e81d571e6c8162b09f58d2e2ceb8d36e5768fccd850d",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-2-clause or GPL-2",
+          "BSD-3-clause-Berkeley",
+          "BSD-3-clause-Berkeley and BSD-3-clause-WIDE",
+          "BSD-3-clause-Berkeley and DEC",
+          "BSD-3-clause-Berkeley and DEC and IBM and ISC",
+          "BSD-3-clause-Berkeley and DEC and ISC",
+          "BSD-3-clause-Berkeley and DEC and ISC and LGPL-2.1+",
+          "BSD-3-clause-Berkeley and DEC and LGPL-2.1+",
+          "BSD-3-clause-Berkeley and ISC",
+          "BSD-3-clause-Berkeley and LGPL-2.1+",
+          "BSD-3-clause-Berkeley and LGPL-2.1+ and Univ-Coimbra",
+          "BSD-3-clause-Carnegie",
+          "BSD-3-clause-Oracle",
+          "BSD-3-clause-WIDE",
+          "BSD-like-Spencer",
+          "BSL-1.0",
+          "CORE-MATH",
+          "Carnegie",
+          "Carnegie and LGPL-2.1+",
+          "DEC",
+          "FSFAP",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-2+-with-link-exception",
+          "GPL-3+",
+          "IBM",
+          "IBM and ISC",
+          "ISC",
+          "ISC and LGPL-2.1+",
+          "Inner-Net",
+          "Inner-Net and LGPL-2.1+",
+          "LGPL-2+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ and GPL-2",
+          "LGPL-2.1+ and SunPro",
+          "LGPL-2.1+-with-link-exception",
+          "LGPL-3+",
+          "MIT-like-Lord",
+          "PCRE",
+          "SunPro",
+          "Unicode-DFS-2016",
+          "Univ-Coimbra",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/glibc",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/glibc_tracker.txt",
+        "bytes": 39742,
+        "sha256": "d19b8c48d95d5f04982a730b8eba1005710093bda2f6525e329aed042131b74b",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-148716",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-146838",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-146837",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-145112",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "gmp",
+      "source_version": "2:6.3.0+dfsg-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/gmp/gmp_6.3.0%2Bdfsg-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gmp_copyright.txt",
+        "bytes": 4153,
+        "sha256": "7d366aef5ba325150246de1d7820c4c9926cd27ca61a69948492b26cd3b61601",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-2+ or LGPL-3+",
+          "GPL-3+",
+          "GPL-3+ with Bison exception",
+          "LGPL-3+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/gmp",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gmp_tracker.txt",
+        "bytes": 1985,
+        "sha256": "23afe07319e1385042e79d1799bc291f60826879cf92da67a400a0cd81f35bc3",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "gnupg2",
+      "source_version": "2.4.7-21+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/gnupg2/gnupg2_2.4.7-21%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gnupg2_copyright.txt",
+        "bytes": 13143,
+        "sha256": "c19276de1952e4d3926c293ac598065e2abcb5b9543600cf941d53fb3c6e41a8",
+        "license_fields": [
+          "BSD-3-clause",
+          "CC0-1.0",
+          "Expat",
+          "GPL-2+",
+          "GPL-3+",
+          "GPL-3+ or BSD-3-clause",
+          "LGPL-2.1+",
+          "LGPL-3+",
+          "LGPL-3+ or GPL-2+",
+          "RFC-Reference",
+          "TinySCHEME",
+          "permissive"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/gnupg2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gnupg2_tracker.txt",
+        "bytes": 9725,
+        "sha256": "d5759ff8df5762a6d4059e106a8a8521dc43d5129543d4dbb67a42a016ba70c2",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-105712",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-57062",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-24882",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-68972",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "gnutls28",
+      "source_version": "3.8.9-3+deb13u4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/gnutls28/gnutls28_3.8.9-3%2Bdeb13u4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gnutls28_copyright.txt",
+        "bytes": 57443,
+        "sha256": "a07e99815cf1998f1dabbc21fe199460bfa09b85ead0d56b49a32cac3d1791b5",
+        "license_fields": [
+          "",
+          "Apache-2.0",
+          "BSD-3-Clause",
+          "CC0 license",
+          "Expat",
+          "FSFAP",
+          "GPLv3+",
+          "LGPLv2.1+",
+          "LGPLv3+_or_GPLv2+",
+          "The main library is licensed under GNU Lesser"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/gnutls28",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gnutls28_tracker.txt",
+        "bytes": 17943,
+        "sha256": "f2a35180a11b0d48e4dcca0779c7abd10ce1408b234332ec5c3376fda046d47d",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-127231",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-127040",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-127039",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "gpgme1.0",
+      "source_version": "1.24.2-3+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/gpgme1.0/gpgme1.0_1.24.2-3%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gpgme1.0_copyright.txt",
+        "bytes": 3964,
+        "sha256": "634b667cb8c01f73d9d59ce522faee9f6c7e910f431b084e247d5e07634cbb03",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-3+",
+          "LGPL-2+",
+          "LGPL-2.1+",
+          "LGPL-3+",
+          "LGPL-3+ or GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/gpgme1.0",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/gpgme1.0_tracker.txt",
+        "bytes": 2724,
+        "sha256": "6c3ce63693fe996354580ca39b1b7ad03f81dfe59503d76f54937fc606e649a3",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "graphite2",
+      "source_version": "1.3.14-2+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/g/graphite2/graphite2_1.3.14-2%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/graphite2_copyright.txt",
+        "bytes": 9348,
+        "sha256": "a33017ba0308c41bdbde4751bff349ab7b26af45fadbb1e3e7ac67c372985572",
+        "license_fields": [
+          "Artistic",
+          "Artistic or GPL-1+",
+          "GPL-1+",
+          "GPL-2+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ or GPL-2+ or MPL-1.1",
+          "LGPL-2.1+ or MPL-1.1 or GPL-2+",
+          "MPL-1.1",
+          "custom-sil-open-font-license",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/graphite2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/graphite2_tracker.txt",
+        "bytes": 6509,
+        "sha256": "4f0482931b231a9ec728add4f426f1b6fc6350186151b51900534917c3e82737",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "harfbuzz",
+      "source_version": "10.2.0-1+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/h/harfbuzz/harfbuzz_10.2.0-1%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/harfbuzz_copyright.txt",
+        "bytes": 31772,
+        "sha256": "9295e101a07824e8ae77c448884bd357a64b831cd4c47f125bf4ac7ea0d8f911",
+        "license_fields": [
+          "Apache-2.0",
+          "CC0-1.0",
+          "Expat",
+          "FSFAP",
+          "FSFUL",
+          "FSFULLR",
+          "GPL-2+ with AutoConf exception",
+          "GPL-2+ with Font exception",
+          "GPL-2+ with LibTool exception",
+          "GPL-3+",
+          "GPL-3+ with AutoConf exception",
+          "ISC",
+          "LGPL-2.1+",
+          "MIT",
+          "Monotype",
+          "OFL-1.1",
+          "UFL-1.0",
+          "Unicode"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/harfbuzz",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/harfbuzz_tracker.txt",
+        "bytes": 3964,
+        "sha256": "4c37482f951668d1d5c45e097f4ce1d5721f43ae3bcc238c3a71e1956a7f501b",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "hunspell",
+      "source_version": "1.7.2+really1.7.2-10",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/h/hunspell/hunspell_1.7.2%2Breally1.7.2-10_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/hunspell_copyright.txt",
+        "bytes": 31357,
+        "sha256": "8f5b0b3dbf9cbe743d3156b59a43ade68e80f4ac33bdfc0119581c1a1c28049b",
+        "license_fields": [
+          ""
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/hunspell",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/hunspell_tracker.txt",
+        "bytes": 1832,
+        "sha256": "a043a27548b84452ac31968cc6a7005ec086c1f03f2b2662c224b38e63ac48da",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "hyphen",
+      "source_version": "2.8.8-7",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/h/hyphen/hyphen_2.8.8-7_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/hyphen_copyright.txt",
+        "bytes": 25977,
+        "sha256": "3419e19f01880c9b319a6e80d89b5975185706a2b568aa634eb0efd6bde0856e",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-2+ or LGPL-2.1+ or MPL-1.1+",
+          "LGPL-2.1+",
+          "MPL-1.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/hyphen",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/hyphen_tracker.txt",
+        "bytes": 1568,
+        "sha256": "fab49cf79f68e93188ed37b2a98cbf8b4cdb1d51eddcc81a6b665d8205be245f",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "icu",
+      "source_version": "76.1-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/i/icu/icu_76.1-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/icu_copyright.txt",
+        "bytes": 2214,
+        "sha256": "5bbff5f646ce750ac0a347e7f91793279b7422a1119820b5f75d98879c201c68",
+        "license_fields": [
+          "GPL-3",
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/icu",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/icu_tracker.txt",
+        "bytes": 9741,
+        "sha256": "c96ebd71ac2e3420cc3ecb3792805d155a6c39625eb7f9522a3b271ec6f6f4c1",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "init-system-helpers",
+      "source_version": "1.69~deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/i/init-system-helpers/init-system-helpers_1.69~deb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/init-system-helpers_copyright.txt",
+        "bytes": 3133,
+        "sha256": "7534601cc4fa513804d16490359f5831e7b6a1212da3bbf948bebdd4c8799783",
+        "license_fields": [
+          "BSD-3-clause",
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/init-system-helpers",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/init-system-helpers_tracker.txt",
+        "bytes": 1712,
+        "sha256": "052b8fad9cc9bcad4c4fa97d2ec35f2e492a3b14c26b2d3c816d27993721f715",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "jbigkit",
+      "source_version": "2.1-6.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/j/jbigkit/jbigkit_2.1-6.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/jbigkit_copyright.txt",
+        "bytes": 1849,
+        "sha256": "89ab20c324a191652e94598f2144a65442faed4f14f77bbd10516130ee20f05a",
+        "license_fields": [
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/jbigkit",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/jbigkit_tracker.txt",
+        "bytes": 2469,
+        "sha256": "0d3932532c176320cd8f738c579224453f43df3f9ef83a2d7cb7709e1a03ced8",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "keyutils",
+      "source_version": "1.6.3-6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/k/keyutils/keyutils_1.6.3-6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/keyutils_copyright.txt",
+        "bytes": 2148,
+        "sha256": "73f5682b0466f41cea2b9b7f1ff8a8052464f6c09fb29eeac4490512af09bd50",
+        "license_fields": [
+          "GPL-2+",
+          "LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/keyutils",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/keyutils_tracker.txt",
+        "bytes": 1586,
+        "sha256": "23cdf392c46a7daf7adf53c928a1bfb57eb92f1b1e97642e23bbd20d4c445959",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "krb5",
+      "source_version": "1.21.3-5+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/k/krb5/krb5_1.21.3-5%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/krb5_copyright.txt",
+        "bytes": 63047,
+        "sha256": "936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/krb5",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/krb5_tracker.txt",
+        "bytes": 36334,
+        "sha256": "1f612b100a6837520295920bd240a7f87d1f3c43ca8c8ac6e29da843d6f3b611",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-144716",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-144715",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-144714",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-144713",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-138338",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137717",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-131918",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-131917",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-107778",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-107708",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "lcms2",
+      "source_version": "2.16-2+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/l/lcms2/lcms2_2.16-2%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/lcms2_copyright.txt",
+        "bytes": 5362,
+        "sha256": "420fd2c72204652c08a48548a0d1002edab3d9b180d3c416578c61f74092f460",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-3",
+          "IJG",
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/lcms2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/lcms2_tracker.txt",
+        "bytes": 3998,
+        "sha256": "af84d624bef7436b834d5f428591fd09215e1c57c7bd80519c056740699f357d",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "lerc",
+      "source_version": "4.0.0+ds-5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/l/lerc/lerc_4.0.0%2Bds-5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/lerc_copyright.txt",
+        "bytes": 1242,
+        "sha256": "6e694f6e6063e7b1ffb5f723ce4e696aa015944cf1b4d15e8f3ea7e90417a71d",
+        "license_fields": [
+          "Apache-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/lerc",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/lerc_tracker.txt",
+        "bytes": 1558,
+        "sha256": "2139bdb6b327da1a895a3aa08bb4fb2c50d0f16105940d1c800b14bf656f0f19",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libabw",
+      "source_version": "0.1.3-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/liba/libabw/libabw_0.1.3-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libabw_copyright.txt",
+        "bytes": 43713,
+        "sha256": "5311b6038e3174d5db92e7646ea42681b584b26b860d3a4bd17427d60214f576",
+        "license_fields": [
+          "MPL-1.1 | GPL-3 | LGPL-3",
+          "MPL-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libabw",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libabw_tracker.txt",
+        "bytes": 1566,
+        "sha256": "9654608e842dfd530b6b628106c947a9c3e9a34a16a62c588c0498378381d46d",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libassuan",
+      "source_version": "3.0.2-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/liba/libassuan/libassuan_3.0.2-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libassuan_copyright.txt",
+        "bytes": 12055,
+        "sha256": "77098ae4bd20a17039c27a742aaec873c0317793a2867332b3083509c16cfb9a",
+        "license_fields": [
+          "FSFULLR",
+          "FSFULLRWD",
+          "GPL-2+ with Autoconf-data exception",
+          "GPL-2+ with Libtool exception",
+          "GPL-2.with.nonstandard.Autoconf-data.exception",
+          "GPL-3+",
+          "GPL-3+ with Autoconf-2.0~Archive exception",
+          "GPL-3+ with Autoconf-data exception",
+          "LGPL-2.1",
+          "LGPL-2.1+",
+          "LGPL-3+",
+          "X11"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libassuan",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libassuan_tracker.txt",
+        "bytes": 1596,
+        "sha256": "8fe8cc93f9247e55476b0eaef38d85550f83d6dcd3ef7d480c481d6e77eadc0a",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libbsd",
+      "source_version": "0.12.2-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libb/libbsd/libbsd_0.12.2-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libbsd_copyright.txt",
+        "bytes": 22378,
+        "sha256": "47eaa031b1741a33a93e7cc8909bfe153acaec7ddff12e4dc7377d0e2ec10e91",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-2-clause-NetBSD",
+          "BSD-2-clause-author",
+          "BSD-2-clause-verbatim",
+          "BSD-3-clause",
+          "BSD-3-clause-John-Birrell",
+          "BSD-3-clause-Regents",
+          "BSD-3-clause-Regents and BSD-2-clause-NetBSD",
+          "BSD-3-clause-author",
+          "BSD-5-clause-Peter-Wemm",
+          "Beerware",
+          "Expat",
+          "ISC",
+          "ISC-Original",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libbsd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libbsd_tracker.txt",
+        "bytes": 2237,
+        "sha256": "0101d1f56a0d65faa4da9d70288a68021936bc6289e49ecfb21cbfb1d69e79a6",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libcap-ng",
+      "source_version": "0.8.5-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libc/libcap-ng/libcap-ng_0.8.5-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcap-ng_copyright.txt",
+        "bytes": 1621,
+        "sha256": "567997de097e3738564c90e6fe13343b2daae21a7926d6fb161df41322c1840b",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-3",
+          "LGPL-2.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libcap-ng",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcap-ng_tracker.txt",
+        "bytes": 1594,
+        "sha256": "3fed6e8f813349bfe41a33d6eb214b89a74757c505b6367465982118601134a3",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libcap2",
+      "source_version": "1:2.75-10+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libc/libcap2/libcap2_2.75-10%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcap2_copyright.txt",
+        "bytes": 4496,
+        "sha256": "04f9fb974e10f6ca0cd226811f72b3855f8383daad0e5de7adac8d5b0b7796c3",
+        "license_fields": [
+          "BSD-3-clause",
+          "BSD-3-clause or GPL-2",
+          "BSD-3-clause or GPL-2+",
+          "GPL-2",
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libcap2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcap2_tracker.txt",
+        "bytes": 2621,
+        "sha256": "a9fd5ccbe43985acfaca925c7745302b29f24afb728b64c9fb64d3cf8e504d09",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libcmis",
+      "source_version": "0.6.2-2.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libc/libcmis/libcmis_0.6.2-2.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcmis_copyright.txt",
+        "bytes": 1515,
+        "sha256": "9e51b0f97e32e0ef8681c69bb3767ce19043a1d8e3f2adbe21c0cbd03a752e1b",
+        "license_fields": [
+          "MPL | GPL2+ | LGPL2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libcmis",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libcmis_tracker.txt",
+        "bytes": 1578,
+        "sha256": "2283b555076b9161e91ce55efd0261b4fa129f4c82cb06b160948044cd709195",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libdeflate",
+      "source_version": "1.23-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libd/libdeflate/libdeflate_1.23-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libdeflate_copyright.txt",
+        "bytes": 1666,
+        "sha256": "b08d3438a0eadaee3103fba087a3e0f639506388ed71e7e2dfbb3e3484e9742c",
+        "license_fields": [
+          "Expat"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libdeflate",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libdeflate_tracker.txt",
+        "bytes": 1606,
+        "sha256": "3616c76f801099ec0a688d724f025f6beaaba1344eb5e15c66b2a409f3460be0",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libe-book",
+      "source_version": "0.1.3-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libe/libe-book/libe-book_0.1.3-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libe-book_copyright.txt",
+        "bytes": 17095,
+        "sha256": "45da3eb0c003e5eac3c72c58e52729bcd1cded6e6349571547eb45beeadbab3b",
+        "license_fields": [
+          "MPL-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libe-book",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libe-book_tracker.txt",
+        "bytes": 1596,
+        "sha256": "e07b70cf9104c6f633b26ed02df9934a0db3e2e2d3572a2ef6eb4374ffdf8f07",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libeot",
+      "source_version": "0.01-5+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libe/libeot/libeot_0.01-5%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libeot_copyright.txt",
+        "bytes": 20130,
+        "sha256": "45c992d3cb89cff57afbeabe2ee9d583734483c7818b79957346417c95337655",
+        "license_fields": [
+          "GPL-2+",
+          "MPL-2.0",
+          "other"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libeot",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libeot_tracker.txt",
+        "bytes": 2211,
+        "sha256": "aea971db297f68661f27d7e943612748cd137876ac376ddc72599b1b68522f93",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libepubgen",
+      "source_version": "0.1.1-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libe/libepubgen/libepubgen_0.1.1-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libepubgen_copyright.txt",
+        "bytes": 1224,
+        "sha256": "9239bafe241a84c9556d9608b6d2e28b8926bfc72065384cead68ede3ecfc5d9",
+        "license_fields": [
+          "MPL-2.0",
+          "other"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libepubgen",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libepubgen_tracker.txt",
+        "bytes": 1606,
+        "sha256": "db24637b91d04479813721e7ec645b128d99db86ac4a0c0ef5540eccb73b387d",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libetonyek",
+      "source_version": "0.1.12-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libe/libetonyek/libetonyek_0.1.12-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libetonyek_copyright.txt",
+        "bytes": 17479,
+        "sha256": "e3bfa6abfe72f7519d89ad82906409ceba8924ebece33f37b2890d841be11e0a",
+        "license_fields": [
+          "MPL 2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libetonyek",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libetonyek_tracker.txt",
+        "bytes": 1610,
+        "sha256": "e538ed46bf4a75d6232583b20ea671aa15ce69047292475f09463d21861d7a99",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libexttextcat",
+      "source_version": "3.4.7-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libe/libexttextcat/libexttextcat_3.4.7-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libexttextcat_copyright.txt",
+        "bytes": 1746,
+        "sha256": "d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1",
+        "license_fields": [
+          ""
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libexttextcat",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libexttextcat_tracker.txt",
+        "bytes": 1636,
+        "sha256": "a1de75646e8bef5755de8227f60b75a335f49fdc5c9b4ae0328ac4066f181fa0",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libffi",
+      "source_version": "3.4.8-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libf/libffi/libffi_3.4.8-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libffi_copyright.txt",
+        "bytes": 10164,
+        "sha256": "25ee86cfccc2b7eb9a156a127f1e1b38c46c231f516ff201912223eaf62ee186",
+        "license_fields": [
+          "Expat",
+          "GPL",
+          "GPL-2+",
+          "GPL-3+",
+          "MPL-1.1 or GPL-2+ or LGPL-2.1+",
+          "X11",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libffi",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libffi_tracker.txt",
+        "bytes": 2084,
+        "sha256": "39fca3afbaa0694cfadee5aed40937748a04b4e4be2be5194a6999abb7b9b714",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libgcrypt20",
+      "source_version": "1.11.0-7+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libg/libgcrypt20/libgcrypt20_1.11.0-7%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libgcrypt20_copyright.txt",
+        "bytes": 26983,
+        "sha256": "4feae258cab1ad4743fb569a77e0b2a5b7a0199520bdbc0a613916291b9aa8a8",
+        "license_fields": [
+          ""
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libgcrypt20",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libgcrypt20_tracker.txt",
+        "bytes": 6101,
+        "sha256": "b74cfb35883a34aea71fda159c8378166f1a9cdbcd78930440463e6d446db5d2",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libgpg-error",
+      "source_version": "1.51-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libg/libgpg-error/libgpg-error_1.51-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libgpg-error_copyright.txt",
+        "bytes": 5301,
+        "sha256": "1edb3be55cf9371e8e7a71e53fadc2a3d33b44d7d7f15c78a7669c92ce0fade2",
+        "license_fields": [
+          "BSD-3-clause",
+          "GPL-3+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ or BSD-3-clause",
+          "g10-permissive"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libgpg-error",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libgpg-error_tracker.txt",
+        "bytes": 1622,
+        "sha256": "a0a49332403dcfe2f1be47001e180abbcde04981daa129b060928181c780cdad",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libidn2",
+      "source_version": "2.3.8-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libi/libidn2/libidn2_2.3.8-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libidn2_copyright.txt",
+        "bytes": 6566,
+        "sha256": "32df8170a3c5e55c553f684576a2911e6a0611320ccd7fd65f7dceae26be61ee",
+        "license_fields": [
+          "Expat",
+          "GPL-2+",
+          "GPL-3+",
+          "LGPL-3+",
+          "LGPL-3+ or GPL-2+",
+          "Unicode"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libidn2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libidn2_tracker.txt",
+        "bytes": 2151,
+        "sha256": "73335e7a65844d88e6837587fda73780fc2b9221322d29fcf770864369f0fed2",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libjpeg-turbo",
+      "source_version": "1:2.1.5-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libj/libjpeg-turbo/libjpeg-turbo_2.1.5-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libjpeg-turbo_copyright.txt",
+        "bytes": 38846,
+        "sha256": "3821184e23385bf2cdc01f56bd999b34036fc3aa03d5135d41680374eb81bf8a",
+        "license_fields": [
+          "BSD-3-clause",
+          "BSD-BY-LC-NE",
+          "Expat",
+          "NTP",
+          "Zlib",
+          "zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libjpeg-turbo",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libjpeg-turbo_tracker.txt",
+        "bytes": 6185,
+        "sha256": "5c484da7512cbc1de2f5d21266bf3a1794961b6719f54d9783ceb54b97db9ef4",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libksba",
+      "source_version": "1.6.7-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libk/libksba/libksba_1.6.7-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libksba_copyright.txt",
+        "bytes": 4718,
+        "sha256": "62f4bbaeb37f9e2c0795dd3ea7b1bfcf34fc9fef7a680bd863ee50fae0b4cf12",
+        "license_fields": [
+          "FSFUL",
+          "LGPL-2.1-or-later"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libksba",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libksba_tracker.txt",
+        "bytes": 3929,
+        "sha256": "47b29ed03fa5970b7aae180aed4a7b2b1668859a3770d59545d48f08cd822b5d",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "liblangtag",
+      "source_version": "0.6.7-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libl/liblangtag/liblangtag_0.6.7-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/liblangtag_copyright.txt",
+        "bytes": 2702,
+        "sha256": "6450eedb5217948e1aca0fc84195566010661d89eea6214e5bf43854ab45b4ea",
+        "license_fields": [
+          "GPL-2+",
+          "LGPL | MPL"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/liblangtag",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/liblangtag_tracker.txt",
+        "bytes": 1606,
+        "sha256": "2121195d669c8990f14086371e17aeb81de3ce9b74f0c0d28b8e724ec9cc860f",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libmd",
+      "source_version": "1.1.0-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libm/libmd/libmd_1.1.0-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libmd_copyright.txt",
+        "bytes": 8018,
+        "sha256": "4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-2-clause-NetBSD",
+          "BSD-3-clause",
+          "BSD-3-clause-Aaron-D-Gifford",
+          "Beerware",
+          "ISC",
+          "public-domain-md4",
+          "public-domain-md5",
+          "public-domain-sha1"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libmd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libmd_tracker.txt",
+        "bytes": 1556,
+        "sha256": "e4ae9a9cafdbf72dc32686604fbdc4d7fc3768bbb0ca5e3ff2290fe83a46cde5",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libmwaw",
+      "source_version": "0.3.22-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libm/libmwaw/libmwaw_0.3.22-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libmwaw_copyright.txt",
+        "bytes": 20663,
+        "sha256": "25b242f47b7b21e9aabd49f0daa3e5efed228015482cff715ce8f33b1259208e",
+        "license_fields": [
+          "BSD",
+          "MPL2.0 | LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libmwaw",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libmwaw_tracker.txt",
+        "bytes": 2000,
+        "sha256": "b7bb34edf2a0400563ed59679e7333996ef248822582727615239445269d5247",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libnumbertext",
+      "source_version": "1.0.11-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libn/libnumbertext/libnumbertext_1.0.11-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libnumbertext_copyright.txt",
+        "bytes": 27005,
+        "sha256": "0342152344ee057caac0ad25808f619ce42478459d1cf1aeba3557432f1e85a2",
+        "license_fields": [
+          "BSD-3-clause",
+          "CC-BY-SA-3.0",
+          "CC-BY-SA-3.0 or LGPL-3+ or BSD-3-clause",
+          "GPL-2+",
+          "LGPL-3+",
+          "LGPL-3+ or BSD-3-clause"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libnumbertext",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libnumbertext_tracker.txt",
+        "bytes": 1640,
+        "sha256": "aaa3dd4cfdb2b043c157b2ecead625dbf2c78b88413e789eab32d4b5533ee870",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libodfgen",
+      "source_version": "0.1.8-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libo/libodfgen/libodfgen_0.1.8-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libodfgen_copyright.txt",
+        "bytes": 34510,
+        "sha256": "63f73b7891e9fc1dce229198670a83bc02050958e247dce091e6e50a86dab286",
+        "license_fields": [
+          "MPL-2.0 | LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libodfgen",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libodfgen_tracker.txt",
+        "bytes": 1596,
+        "sha256": "03d570b7d3a98c2963a6b4c516284c71af63dd3ef4a48b839d29886f372ac737",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libpng1.6",
+      "source_version": "1.6.48-1+deb13u6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libp/libpng1.6/libpng1.6_1.6.48-1%2Bdeb13u6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libpng1.6_copyright.txt",
+        "bytes": 13217,
+        "sha256": "7e729164c60950b2b57f1712d82a051c9ba54f421c9b69815d9e4686ddc5709b",
+        "license_fields": [
+          "Apache-2.0",
+          "BSD-3-clause",
+          "BSD-like-with-advertising-clause",
+          "GPL-2+",
+          "GPL-2+ or BSD-like-with-advertising-clause",
+          "expat",
+          "libpng",
+          "libpng OR Apache-2.0 OR BSD-3-clause"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libpng1.6",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libpng1.6_tracker.txt",
+        "bytes": 8353,
+        "sha256": "59aca6875610974875724dcf567d849193005adb962250940655ca61aa9dd482",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libpsl",
+      "source_version": "0.21.2-1.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libp/libpsl/libpsl_0.21.2-1.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libpsl_copyright.txt",
+        "bytes": 3310,
+        "sha256": "bbafb0cf52d34465fc69f5ffd22d724224f6a2f28402c88b045c69d88af06aaf",
+        "license_fields": [
+          "Chromium",
+          "MIT",
+          "gnulib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libpsl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libpsl_tracker.txt",
+        "bytes": 1572,
+        "sha256": "de661f342737139b51db16a335b82718ea28dc9575cfa4c4111352396422f6a0",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libreoffice",
+      "source_version": "4:26.8.3.1-0+deb13u1",
+      "copyright": {
+        "fallback_reason": {
+          "url": "https://metadata.ftp-master.debian.org/changelogs/main/libr/libreoffice/libreoffice_26.8.3.1-0%2Bdeb13u1_copyright",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "url": "https://security.debian.org/debian-security/pool/updates/main/libr/libreoffice/libreoffice-common_26.8.3.1-0+deb13u1_all.deb",
+        "package": "libreoffice-common",
+        "package_sha256_verified": "395562d4d523a6f812ebfbb133e1cf22bd54653146e7c0482c02b1ebf6efd98b",
+        "notices": [
+          {
+            "member": "./usr/share/doc/libreoffice-common/copyright",
+            "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libreoffice_archive_copyright_0.txt",
+            "sha256": "e716fc0542551d59bf2daced34f635b5f8574bb35ae5780f37e66e025fe4e344",
+            "bytes": 18449
+          }
+        ],
+        "license_fields": [
+          "Apache-2.0",
+          "BSD-2-clause",
+          "BSD-3-clause",
+          "CC-BY-SA-3.0",
+          "CC0-1.0",
+          "Expat",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-3+",
+          "LGPL-2",
+          "LGPL-3+",
+          "MIT",
+          "MPL-1.1",
+          "MPL-2.0",
+          "other"
+        ],
+        "package_installed_or_executed": false
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libreoffice",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libreoffice_tracker.txt",
+        "bytes": 33793,
+        "sha256": "7221bca40fca7404f3f304e9b1341fe5738c8500346db291c8654332265da7b3",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "librevenge",
+      "source_version": "0.0.5-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libr/librevenge/librevenge_0.0.5-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/librevenge_copyright.txt",
+        "bytes": 43768,
+        "sha256": "cf2e2537a607b08cfc6ed41242559d057f15a9e7435b87ea3df8d551931737f6",
+        "license_fields": [
+          "MPL-1.1 | GPL-3+ | LGPL-3+",
+          "MPL-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/librevenge",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/librevenge_tracker.txt",
+        "bytes": 1606,
+        "sha256": "9a5981d960aaf989efb15ff1ef5899f8c72e9386ccf305f99b2d12bd6e98c755",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libselinux",
+      "source_version": "3.8.1-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libs/libselinux/libselinux_3.8.1-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libselinux_copyright.txt",
+        "bytes": 1957,
+        "sha256": "864f1bb189f609075d580b8c4aada16d85a44546884f1687989e1cacc8c56751",
+        "license_fields": [
+          "GPL-2",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libselinux",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libselinux_tracker.txt",
+        "bytes": 1604,
+        "sha256": "28b0c64b427a57581d022ed6a1277d0b153bd4f50f927dc7df7bd49e23ca7e6e",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libsemanage",
+      "source_version": "3.8.1-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libs/libsemanage/libsemanage_3.8.1-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libsemanage_copyright.txt",
+        "bytes": 1921,
+        "sha256": "fe5876a94047cafbeb8b164fd98304912d94b6028e19415f08b7a8a2f90645fe",
+        "license_fields": [
+          "GPL-2",
+          "LGPL-2.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libsemanage",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libsemanage_tracker.txt",
+        "bytes": 1612,
+        "sha256": "c3bfb77aab3d6d8b42de0cf28577339a254eb294cc02d0b43b69fcef727292aa",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libsepol",
+      "source_version": "3.8.1-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libs/libsepol/libsepol_3.8.1-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libsepol_copyright.txt",
+        "bytes": 3750,
+        "sha256": "78d2a34606a0302057ec499a3b3c07bcbc43ca334064ce4c80891a0f69c8f6c6",
+        "license_fields": [
+          "GPL-2",
+          "GPL-2+",
+          "LGPL-2.1+",
+          "Zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libsepol",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libsepol_tracker.txt",
+        "bytes": 2466,
+        "sha256": "dc265f8528c6265d2eaee2808bfb061330b59053d48b8a35f914d87d186c8b9c",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libssh2",
+      "source_version": "1.11.1-1+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libs/libssh2/libssh2_1.11.1-1%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libssh2_copyright.txt",
+        "bytes": 2975,
+        "sha256": "fb5d6b7a53710b6ba04e412a016d222a3e56b9d6e1a2572a8ffc2eae05e6acfb",
+        "license_fields": [
+          "BSD3",
+          "ISC"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libssh2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libssh2_tracker.txt",
+        "bytes": 7030,
+        "sha256": "3c5cd47e914b9bcfee61c6ed63082e91a7ddde810f2a604c75a59dbb85ad04f4",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libstaroffice",
+      "source_version": "0.0.7-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libs/libstaroffice/libstaroffice_0.0.7-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libstaroffice_copyright.txt",
+        "bytes": 20714,
+        "sha256": "716652f0a3c86f202ad99d3897500bd5280bfb228cda77810514556a08628afb",
+        "license_fields": [
+          "BSD",
+          "MPL2.0 | LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libstaroffice",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libstaroffice_tracker.txt",
+        "bytes": 1867,
+        "sha256": "61a7b4caa61b1f58d661f519472ec71101e99573294de1493d1828a47b7dd0dc",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libtasn1-6",
+      "source_version": "4.20.0-2+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libt/libtasn1-6/libtasn1-6_4.20.0-2%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtasn1-6_copyright.txt",
+        "bytes": 3359,
+        "sha256": "5f9f7b538d221104bdb561ae80fd794ec5f813eb8fd04650293bddcc0f856e7d",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libtasn1-6",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtasn1-6_tracker.txt",
+        "bytes": 4914,
+        "sha256": "846d15650aed166952fa2631db15ed2c29901336e74504efbde324bd4608f2d7",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libtext-charwidth-perl",
+      "source_version": "0.04-11",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libt/libtext-charwidth-perl/libtext-charwidth-perl_0.04-11_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtext-charwidth-perl_copyright.txt",
+        "bytes": 1210,
+        "sha256": "a8b977da6e759fe80e5669f3624394b989f5693976a44c71d661ff00de081885",
+        "license_fields": [
+          "Artistic",
+          "Artistic or GPL-1+",
+          "GPL-1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libtext-charwidth-perl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtext-charwidth-perl_tracker.txt",
+        "bytes": 1726,
+        "sha256": "004ca619b070f7a23b7c968c06f314c365d34429210b349a1f2856825002624e",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libtext-wrapi18n-perl",
+      "source_version": "0.06-10",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libt/libtext-wrapi18n-perl/libtext-wrapi18n-perl_0.06-10_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtext-wrapi18n-perl_copyright.txt",
+        "bytes": 1181,
+        "sha256": "04670c33e3250932ba698b12e609fe6a7c7eb847c2fa5d05baaf2782e5935375",
+        "license_fields": [
+          "Artistic",
+          "Artistic or GPL-1+",
+          "GPL-1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libtext-wrapi18n-perl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtext-wrapi18n-perl_tracker.txt",
+        "bytes": 1716,
+        "sha256": "2794a2ceea6c0cfcbbe16cfe34fe42be8591015a082c3b4e44f5b934196b1dcb",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libtool",
+      "source_version": "2.5.4-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libt/libtool/libtool_2.5.4-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtool_copyright.txt",
+        "bytes": 2099,
+        "sha256": "89186d1b870fc70e23f3cac2ccfa657c1697a53c1386e85dbaaa2042d4b76048",
+        "license_fields": [
+          "GFDL-NIV-1.3+",
+          "GPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libtool",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libtool_tracker.txt",
+        "bytes": 2311,
+        "sha256": "d374ee45bc742caf0fd20315ea6669ffddb67bc333b831bb706b1799f14fa546",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libunistring",
+      "source_version": "1.3-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libu/libunistring/libunistring_1.3-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libunistring_copyright.txt",
+        "bytes": 103761,
+        "sha256": "a585cd2cc2a5fcb8e58f12c7a710a35e06e5b897c59cd5ae4a7d835f0b49eae3",
+        "license_fields": [
+          "BSD-3-clause or LGPL-2.1+",
+          "BSD-3-clause or LGPL-3+",
+          "FreeSoftware",
+          "GFDL-1.2+ or GPL-3+ or LGPL-3",
+          "GFDL-1.3+",
+          "GPL-2+",
+          "GPL-2+ with distribution exception",
+          "GPL-2+ with distribution exception, Expat and GPL-2+",
+          "GPL-3+",
+          "ISC or LGPL-2.1+",
+          "LGPL-2+",
+          "LGPL-2+ or LGPL-3+",
+          "LGPL-2.1+",
+          "LGPL-3",
+          "LGPL-3+",
+          "Unicode-DFS-2016",
+          "X11",
+          "bsd-3-clause",
+          "gfdl-1.2+",
+          "gfdl-1.3+",
+          "isc",
+          "public-domain",
+          "unicode-dfs-2016"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libunistring",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libunistring_tracker.txt",
+        "bytes": 1622,
+        "sha256": "030ea291e208d3f08fa6264d7c2f8de511d045dbb91e04572eb8c065ec7890a4",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libwebp",
+      "source_version": "1.5.0-0.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libw/libwebp/libwebp_1.5.0-0.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwebp_copyright.txt",
+        "bytes": 6490,
+        "sha256": "725344c9200f6e6dad88d1ea88add2d673cdf1d8fbc3961bcd2693ab0c26d30d",
+        "license_fields": [
+          "Apache-2.0",
+          "BSD-3-Clause"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libwebp",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwebp_tracker.txt",
+        "bytes": 4860,
+        "sha256": "981c1f4976cb745ed916a7b9abbbab9447db5185844ee44c9f5d30b270cf363e",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libwpd",
+      "source_version": "0.10.3-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libw/libwpd/libwpd_0.10.3-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwpd_copyright.txt",
+        "bytes": 36874,
+        "sha256": "27d757fbad1aa6bec2c0b1e3da384860155be846fd5bb1914cecd79e28aa6b94",
+        "license_fields": [
+          "",
+          "MPL-2.0 | LGPL-2+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libwpd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwpd_tracker.txt",
+        "bytes": 2689,
+        "sha256": "7b5b733050955bd1d6ac9296ca0e9d4f952f98098fb1ffd5448095ca724807fe",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libwpg",
+      "source_version": "0.3.4-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libw/libwpg/libwpg_0.3.4-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwpg_copyright.txt",
+        "bytes": 19418,
+        "sha256": "63c22a70a80afa6da251eac7946d15865e8f8e6c59f0892c8f940b0c1b0de48e",
+        "license_fields": [
+          ""
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libwpg",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwpg_tracker.txt",
+        "bytes": 1566,
+        "sha256": "257507b96dc127f44f129e1f594aecee51060f597ebe0cb6e6b69ecf7a9dd98c",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libwps",
+      "source_version": "0.4.14-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libw/libwps/libwps_0.4.14-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwps_copyright.txt",
+        "bytes": 17765,
+        "sha256": "8fdf001f6fd3efb437cb4b9c92a5af5a43c9c13d1b587f839e63409af0145daa",
+        "license_fields": [
+          "LGPL-2.1+",
+          "MPL-2.0",
+          "MPL-2.0 or LGPL-2.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libwps",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libwps_tracker.txt",
+        "bytes": 1570,
+        "sha256": "db859347d58e3ed16192764f9d2030a743a55112e8140feed7eaa33b71bce60a",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libx11",
+      "source_version": "2:1.8.12-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libx11/libx11_1.8.12-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libx11_copyright.txt",
+        "bytes": 47102,
+        "sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libx11",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libx11_tracker.txt",
+        "bytes": 7951,
+        "sha256": "223ecce1816489adf0d05047be716c589ecf2c2f91c8c9a0e8349c209a0d3e76",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-94285",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-94284",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-94283",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-88806",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxau",
+      "source_version": "1:1.0.11-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxau/libxau_1.0.11-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxau_copyright.txt",
+        "bytes": 1224,
+        "sha256": "118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxau",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxau_tracker.txt",
+        "bytes": 1577,
+        "sha256": "6ed653198b937d97771d3d7f90e5b71d97d3f5d308f333a98ad0251e4f94c243",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxcb",
+      "source_version": "1.17.0-2",
+      "copyright": {
+        "fallback_reason": {
+          "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxcb/libxcb_1.17.0-2_copyright",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxcb/libxcb1_1.17.0-2+b1_amd64.deb",
+        "package": "libxcb1",
+        "package_sha256_verified": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b",
+        "notices": [
+          {
+            "member": "./usr/share/doc/libxcb1/copyright",
+            "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxcb_archive_copyright_0.txt",
+            "sha256": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+            "bytes": 1781
+          }
+        ],
+        "license_fields": [],
+        "package_installed_or_executed": false
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxcb",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxcb_tracker.txt",
+        "bytes": 1979,
+        "sha256": "18a2a8fc63749ba5198d812da94ae2c4470e0276611a747a2fd12b1181895272",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxcrypt",
+      "source_version": "1:4.4.38-1",
+      "copyright": {
+        "fallback_reason": {
+          "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxcrypt/libxcrypt_4.4.38-1_copyright",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxcrypt/libcrypt1_4.4.38-1_amd64.deb",
+        "package": "libcrypt1",
+        "package_sha256_verified": "0ebc144d662e3197982d1bf3a7b8b35ca845e54c68811de0328b1f0d7c67585c",
+        "notices": [
+          {
+            "member": "./usr/share/doc/libcrypt1/copyright",
+            "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxcrypt_archive_copyright_0.txt",
+            "sha256": "5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16",
+            "bytes": 6010
+          }
+        ],
+        "license_fields": [],
+        "package_installed_or_executed": false
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxcrypt",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxcrypt_tracker.txt",
+        "bytes": 2006,
+        "sha256": "99df23780ce00506174f91cf18f0475bcc0087c65ca9e99283251059bbec7810",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxdmcp",
+      "source_version": "1:1.1.5-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxdmcp/libxdmcp_1.1.5-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxdmcp_copyright.txt",
+        "bytes": 1265,
+        "sha256": "1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxdmcp",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxdmcp_tracker.txt",
+        "bytes": 2015,
+        "sha256": "48f1b3e69dfcb158b0f2130ba75990d203421f3790de1e6a414a5be33512b610",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxext",
+      "source_version": "2:1.3.4-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxext/libxext_1.3.4-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxext_copyright.txt",
+        "bytes": 10421,
+        "sha256": "bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxext",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxext_tracker.txt",
+        "bytes": 1996,
+        "sha256": "720b4358fd276a8a752c0214d710849496d235cb01f6fc573f29eb3d4090bdb3",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxml2",
+      "source_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxml2/libxml2_2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxml2_copyright.txt",
+        "bytes": 3067,
+        "sha256": "ee746b96cfa5be73c3ea3e4cfb1285e9b315d4c9267f99b2ee9c5d911d9fe3f4",
+        "license_fields": [
+          "ISC",
+          "MIT-1"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxml2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxml2_tracker.txt",
+        "bytes": 34574,
+        "sha256": "47ca101e2da208c9efc00751dea9ede0c17ebbb932f03b357d93fb1835bc85f3",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-156182",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137082",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137075",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137072",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137069",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137068",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-137067",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-86144",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86143",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86142",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86141",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-86140",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-86138",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-76781",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-74860",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-6653",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxrender",
+      "source_version": "1:0.9.12-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxrender/libxrender_0.9.12-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxrender_copyright.txt",
+        "bytes": 2252,
+        "sha256": "ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxrender",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxrender_tracker.txt",
+        "bytes": 2992,
+        "sha256": "8602ddc7eaecf350f167f2ad358da6a95838167e4692fb300aed31a228aa5d3d",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-88807",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libxslt",
+      "source_version": "1.1.35-1.2+deb13u3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libx/libxslt/libxslt_1.1.35-1.2%2Bdeb13u3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxslt_copyright.txt",
+        "bytes": 3282,
+        "sha256": "4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libxslt",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libxslt_tracker.txt",
+        "bytes": 10240,
+        "sha256": "3e77ca94a0ef56fbb1afe13eb741832bde96493e17cffec9bcec753ad176486a",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2025-11731",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-10911",
+            "status": "vulnerable (no DSA, postponed)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "libzstd",
+      "source_version": "1.5.7+dfsg-1+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/libz/libzstd/libzstd_1.5.7%2Bdfsg-1%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libzstd_copyright.txt",
+        "bytes": 5332,
+        "sha256": "5cec9fef4d3fa7e0371fbef4ec3fc416e0105dc2a9922117f84e825cb11f50f8",
+        "license_fields": [
+          "BSD-3-clause",
+          "BSD-3-clause or GPL-2",
+          "Expat",
+          "GPL-2",
+          "zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/libzstd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/libzstd_tracker.txt",
+        "bytes": 3146,
+        "sha256": "ae10b6590c2dc1ff301ae4e0bbb6a017790847cd976b0be60266ac9433335f6d",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "md4c",
+      "source_version": "0.5.2-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/m/md4c/md4c_0.5.2-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/md4c_copyright.txt",
+        "bytes": 23246,
+        "sha256": "9d28637a59aabfb177971159ca182f6fc039e3f8fce383a6cfff7b821ececfbf",
+        "license_fields": [
+          "BSD-2-clause",
+          "CC-BY-SA-4.0",
+          "Expat"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/md4c",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/md4c_tracker.txt",
+        "bytes": 1932,
+        "sha256": "fb78092f9282b13b9fa7d9340f5b941ee500e5560e0c9d45439d49dd422060cd",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "media-types",
+      "source_version": "13.0.0",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/m/media-types/media-types_13.0.0_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/media-types_copyright.txt",
+        "bytes": 268,
+        "sha256": "5ded7c53199b6a1d089b0b7e231d77e5c84081c7156b372b3f11ad9c1c2c5cc7",
+        "license_fields": [
+          "ad-hoc"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/media-types",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/media-types_tracker.txt",
+        "bytes": 1612,
+        "sha256": "cda23dbac08376d78bc2f9394a206a7105bdc284c25e584e92c2d2a00b5b66e7",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "mhash",
+      "source_version": "0.9.9.9-10",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/m/mhash/mhash_0.9.9.9-10_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/mhash_copyright.txt",
+        "bytes": 1527,
+        "sha256": "ce403022c08d6911d213e06e320b7d2e32cb0c286ac104a81bc8c0fb182498e7",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/mhash",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/mhash_tracker.txt",
+        "bytes": 1567,
+        "sha256": "b666f2f3a87f0dca6158555ed873253a028410720a5863ae77a0ba02ee905fab",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "mythes",
+      "source_version": "2:1.2.5-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/m/mythes/mythes_1.2.5-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/mythes_copyright.txt",
+        "bytes": 3604,
+        "sha256": "5220dbb66eb21537c019a7f416f63f222ee415761b3f810b82aceb751dbe5b56",
+        "license_fields": [
+          ""
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/mythes",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/mythes_tracker.txt",
+        "bytes": 1574,
+        "sha256": "ee4ba9fbfdeebeb1131130d6f48f2666d3579c84f49b4e4905c2763d5fc814f2",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "ncurses",
+      "source_version": "6.5+20250216-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/ncurses/ncurses_6.5%2B20250216-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ncurses_copyright.txt",
+        "bytes": 4670,
+        "sha256": "f838d6048fbc59356b7e56c207a7cb32dc6bf4adea95514a002596bde8f6e1e7",
+        "license_fields": [
+          "BSD-3-clause",
+          "MIT/X11",
+          "X11"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/ncurses",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ncurses_tracker.txt",
+        "bytes": 7204,
+        "sha256": "e8f2394834497989f679ac614e892dcdd36302751fbf98a36a603f95d944abcf",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2025-69720",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-6141",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "netbase",
+      "source_version": "6.5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/netbase/netbase_6.5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/netbase_copyright.txt",
+        "bytes": 1234,
+        "sha256": "795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2",
+        "license_fields": [
+          "GPL-2"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/netbase",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/netbase_tracker.txt",
+        "bytes": 1560,
+        "sha256": "72f828c59b1e786180ce368df0b4197d12f466046d4cd43c0bb6ae0af4072e02",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "nettle",
+      "source_version": "3.10.1-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/nettle/nettle_3.10.1-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nettle_copyright.txt",
+        "bytes": 24407,
+        "sha256": "344396197142cd506468b20029ea5722d507c980129bb3db4af02424ed6f39c6",
+        "license_fields": [
+          "Expat",
+          "GAP",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-3+ with Autoconf exception",
+          "LGPL-2+",
+          "LGPL-3+",
+          "LGPL-3+ or GPL-2+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/nettle",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nettle_tracker.txt",
+        "bytes": 3239,
+        "sha256": "98a19a9292601313010f41e6791d26e70c9c02a317121f96e921831fd0119d15",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "nghttp2",
+      "source_version": "1.64.0-1.1+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/nghttp2/nghttp2_1.64.0-1.1%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nghttp2_copyright.txt",
+        "bytes": 6535,
+        "sha256": "a34ae32a5eba61e535835a8de7c398f47e420247d339bc400a3b9c618ba29a3d",
+        "license_fields": [
+          "BSD-2-clause",
+          "Expat",
+          "GPL-3+ with autoconf exception",
+          "MIT",
+          "all-permissive"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/nghttp2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nghttp2_tracker.txt",
+        "bytes": 4616,
+        "sha256": "dd86511272c7feb3d50857820f75d287f0b7f5d4eec792c7bc23c89b10cb72c6",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "nghttp3",
+      "source_version": "1.8.0-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/nghttp3/nghttp3_1.8.0-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nghttp3_copyright.txt",
+        "bytes": 8614,
+        "sha256": "e66d68610e086493b2dcf19539793786017922591dee5d0795b57e4219e5cc91",
+        "license_fields": [
+          "FSFAP",
+          "FSFUL",
+          "FSFULLR",
+          "FSFULLR and MIT",
+          "GPL-2+ with Autoconf generic exception",
+          "GPL-2+ with Libtool Exception",
+          "GPL-3+",
+          "GPL-3+ with Autoconf generic exception",
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/nghttp3",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nghttp3_tracker.txt",
+        "bytes": 1578,
+        "sha256": "dc1f7393b0c569c7c5c45e4c04deb5aa5491064a2d5ae3c4f46941c3bd1eae65",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "ngtcp2",
+      "source_version": "1.11.0-1+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/ngtcp2/ngtcp2_1.11.0-1%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ngtcp2_copyright.txt",
+        "bytes": 9543,
+        "sha256": "e192f8ca275520fbd3f2f75251483cbf208ef6bd8759d6b736b8fc0b59f8fb55",
+        "license_fields": [
+          "FSFAP",
+          "FSFUL",
+          "FSFULLR",
+          "FSFULLR and MIT",
+          "GPL-2+ with Autoconf generic exception",
+          "GPL-2+ with Libtool Exception",
+          "GPL-3+",
+          "GPL-3+ with Autoconf generic exception",
+          "MIT"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/ngtcp2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ngtcp2_tracker.txt",
+        "bytes": 2165,
+        "sha256": "8bd1d7fa6bf97530747326fc463955a45ba5c7dc6b6d70f81c97dd442d7b6123",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "npth",
+      "source_version": "1.8-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/npth/npth_1.8-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/npth_copyright.txt",
+        "bytes": 1164,
+        "sha256": "df6909abb38f4e84d237d8617e948bdbb391b2004ecf573863011d54a88ccf22",
+        "license_fields": [
+          "LGPL-2.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/npth",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/npth_tracker.txt",
+        "bytes": 1538,
+        "sha256": "3a8d1b3f6787b04e9887c2e981d7c5345ca324251bb6c22e6e037e933c1c9c7b",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "nspr",
+      "source_version": "2:4.36-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/nspr/nspr_4.36-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nspr_copyright.txt",
+        "bytes": 331,
+        "sha256": "3c4fcc131809b2b6993513bfe4cf6f1ede391ec84f1d5ceca78fb75537b22452",
+        "license_fields": [
+          "MPL-2.0"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/nspr",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nspr_tracker.txt",
+        "bytes": 3598,
+        "sha256": "3d95d83d4e6d67ade3c1e11f583ccf627eac94156139049455c0a4186bcd0325",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "nss",
+      "source_version": "2:3.110-1+deb13u5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/n/nss/nss_3.110-1%2Bdeb13u5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nss_copyright.txt",
+        "bytes": 4058,
+        "sha256": "3f450f9453233852b3a469a36a897cc68fb87be3e8b3a5ba64f63a7904528408",
+        "license_fields": [
+          "BSD-3",
+          "MPL-2.0",
+          "Zlib",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/nss",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/nss_tracker.txt",
+        "bytes": 22123,
+        "sha256": "df5fd2654201ba9893d6374f97c96c1d24b6c3a43bdfc6a40824abbdfc070ef7",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-149235",
+            "status": "vulnerable"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "openjpeg2",
+      "source_version": "2.5.3-2.1~deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/o/openjpeg2/openjpeg2_2.5.3-2.1~deb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openjpeg2_copyright.txt",
+        "bytes": 34923,
+        "sha256": "ba3ae385ad2337d6cfc862e280a9f155bb421b43f6ee47e77ebcaaf24e992151",
+        "license_fields": [
+          "BSD-2",
+          "BSD-3",
+          "LIBPNG",
+          "LIBTIFF",
+          "LIBTIFF-GLARSON",
+          "LIBTIFF-PIXAR",
+          "MIT",
+          "ZLIB"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/openjpeg2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openjpeg2_tracker.txt",
+        "bytes": 20142,
+        "sha256": "7e0c83beaf2b4c5095536c91cdc63ba4cb38574f151c1aaef41e34b66b9beaed",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-147812",
+            "status": "undetermined"
+          },
+          {
+            "cve": "CVE-2026-107080",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2023-39329",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2023-39328",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2023-39327",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2019-6988",
+            "status": "vulnerable (no DSA, postponed)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "openldap",
+      "source_version": "2.6.10+dfsg-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/o/openldap/openldap_2.6.10%2Bdfsg-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openldap_copyright.txt",
+        "bytes": 62859,
+        "sha256": "2656a8ac4f2fda614be8fe6fd7f649665a6ca3abcf19f6ac125e2ff165b60939",
+        "license_fields": [
+          "BSD-3-clause",
+          "BSD-3-clause-California",
+          "BSD-3-clause-variant",
+          "BSD-4-clause-California",
+          "Beerware",
+          "Expat",
+          "Expat-ISC",
+          "Expat-UNM",
+          "F5",
+          "FSF-unlimited",
+          "FSF-unlimited and GPL-2+ with Autoconf exception",
+          "FSF-unlimited and GPL-2+ with Libtool exception",
+          "FSF-unlimited and OpenLDAP-2.8",
+          "GPL-2+",
+          "GPL-2+ with Autoconf exception",
+          "GPL-2+ with Libtool exception",
+          "GPL-2+ with Libtool exception and GPL-3+ with Libtool exception and GPL-3+",
+          "GPL-3+",
+          "GPL-3+ with Autoconf exception",
+          "GPL-3+ with Libtool exception",
+          "JCG",
+          "MIT-XC",
+          "NeoSoft-permissive",
+          "OpenLDAP-2.8",
+          "OpenLDAP-2.8 and BSD-3-clause",
+          "OpenLDAP-2.8 and BSD-3-clause-variant",
+          "OpenLDAP-2.8 and BSD-4-clause-California",
+          "OpenLDAP-2.8 and Beerware",
+          "OpenLDAP-2.8 and Expat",
+          "OpenLDAP-2.8 and Expat-ISC",
+          "OpenLDAP-2.8 and Expat-UNM",
+          "OpenLDAP-2.8 and FSF-unlimited and GPL-2+ with Libtool exception",
+          "OpenLDAP-2.8 and JCG and UMich",
+          "OpenLDAP-2.8 and UMich",
+          "OpenLDAP-2.8 and UMich and F5",
+          "UMich",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/openldap",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openldap_tracker.txt",
+        "bytes": 11864,
+        "sha256": "60b417d33069e5c2563829d9ae094998b5e03a48b40e119f52e85bc9754c1806",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "openssl",
+      "source_version": "3.5.10-1~deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/o/openssl/openssl_3.5.10-1~deb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openssl_copyright.txt",
+        "bytes": 2543,
+        "sha256": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+        "license_fields": [
+          "Apache-2.0",
+          "Artistic",
+          "Artistic or GPL-1+",
+          "GPL-1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/openssl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/openssl_tracker.txt",
+        "bytes": 65493,
+        "sha256": "935bbe3af031465ff381d77dfdd1413e44ef9103be4bd86c8ebad49065178ff7",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-121481",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2026-120664",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2026-95690",
+            "status": "vulnerable (no DSA, postponed)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "p11-kit",
+      "source_version": "0.25.5-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/p11-kit/p11-kit_0.25.5-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/p11-kit_copyright.txt",
+        "bytes": 15605,
+        "sha256": "008107de203c9f89a6c71b625fb47e10074c6b7ccb0e310694014d4551f67b2b",
+        "license_fields": [
+          "Apache-2.0",
+          "BSD-3-clause",
+          "FSFAP",
+          "FSFULLR",
+          "GPL-2+ with Autoconf-data exception",
+          "GPL-3+ with Autoconf-data exception",
+          "ISC",
+          "LGPL-2.1+",
+          "X11",
+          "customFSFUL",
+          "customFSFULLRWD"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/p11-kit",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/p11-kit_tracker.txt",
+        "bytes": 3537,
+        "sha256": "b31ba6450b65a2ace8dd457dcc8cbd0c18fbec25b6e0b43b67835d5b31cffdb6",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-18938",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-13757",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "pam",
+      "source_version": "1.7.0-5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/pam/pam_1.7.0-5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pam_copyright.txt",
+        "bytes": 9727,
+        "sha256": "6b11ef9ab5429d9618cc72e8dfd4efefde363165ef174be0549918e0c44f5dcb",
+        "license_fields": [
+          "BSD-3-clause or GPL",
+          "BSD-tcp_wrappers",
+          "Beerware",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-3",
+          "GPL-3+ with Bison exception",
+          "LGPL-2+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/pam",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pam_tracker.txt",
+        "bytes": 8491,
+        "sha256": "3e57acfef8cf9e3f705c4eca9e63de5daf6efd84dfa0b39e934fa9bf3c597358",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-54411",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-8941",
+            "status": "undetermined"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "pcre2",
+      "source_version": "10.46-1~deb13u3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/pcre2/pcre2_10.46-1~deb13u3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pcre2_copyright.txt",
+        "bytes": 6627,
+        "sha256": "e915cde4251f96ec6af107ecd2e194440a4e69440893b0c982802f8a1e4ae40a",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-3-clause",
+          "BSD-3-clause-Cambridge with BINARY LIBRARY-LIKE PACKAGES exception",
+          "X11",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/pcre2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pcre2_tracker.txt",
+        "bytes": 5193,
+        "sha256": "0605f5cb66050222792e1aab8a0456349ae7b4757dc08aa95bb83c2d1efd3c78",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "perl",
+      "source_version": "5.40.1-6+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/perl/perl_5.40.1-6%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/perl_copyright.txt",
+        "bytes": 109644,
+        "sha256": "8adf04cb72ca0719dee8fdb8d711768548d10373905eac21e8a640881c230257",
+        "license_fields": [
+          "Artistic",
+          "Artistic or GPL-1+",
+          "Artistic or GPL-1+ or Artistic-dist",
+          "Artistic-2",
+          "Artistic-dist",
+          "BSD-3-clause",
+          "BSD-3-clause-GENERIC",
+          "BSD-3-clause-with-weird-numbering",
+          "BSD-4-clause-POWERDOG",
+          "BZIP",
+          "CC0-1.0",
+          "DONT-CHANGE-THE-GPL",
+          "Expat",
+          "Expat or GPL-1+ or Artistic",
+          "FSFAP",
+          "GPL-1+",
+          "GPL-1+ or Artistic",
+          "GPL-1+ or Artistic or Artistic-dist",
+          "GPL-1+ or Artistic, and BSD-3-clause-GENERIC",
+          "GPL-1+ or Artistic, and BSD-4-clause-POWERDOG",
+          "GPL-1+ or Artistic, and Expat",
+          "GPL-1+ or Artistic, and Unicode",
+          "GPL-2+",
+          "GPL-2+ or Artistic",
+          "GPL-3+-WITH-BISON-EXCEPTION",
+          "LGPL-2.1",
+          "REGCOMP",
+          "REGCOMP, and GPL-1+ or Artistic",
+          "SDBM-PUBLIC-DOMAIN",
+          "TEXT-TABS",
+          "Unicode",
+          "ZLIB"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/perl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/perl_tracker.txt",
+        "bytes": 22972,
+        "sha256": "1b262532e665fb146384ae8c7ad99749e7c3cbf3d15d5a92647b4720d6850c21",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-151129",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-151128",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-148636",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-139845",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-139843",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-139842",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-139841",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-82560",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-40558",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-15534",
+            "status": "vulnerable (no DSA, postponed)"
+          },
+          {
+            "cve": "CVE-2026-9538",
+            "status": "vulnerable (no DSA, postponed)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "pinentry",
+      "source_version": "1.3.1-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/pinentry/pinentry_1.3.1-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pinentry_copyright.txt",
+        "bytes": 6437,
+        "sha256": "21126014091396a9a25b5095466b609de0e6502969a416018405946e40cc9d79",
+        "license_fields": [
+          "GPL-2",
+          "GPL-2+",
+          "LGPL-3+",
+          "LGPL-3+ or GPL-2+",
+          "X11"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/pinentry",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pinentry_tracker.txt",
+        "bytes": 1817,
+        "sha256": "93bd39829693be3d9798a93bdbdd1b023974f42b0417f44a2f9d1bf0d75f5732",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "pixman",
+      "source_version": "0.44.0-3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/pixman/pixman_0.44.0-3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pixman_copyright.txt",
+        "bytes": 2247,
+        "sha256": "1b3fb5690861e15ca4fd6640fd4def4b2576617942eec04b6fcb7d8bc6c4c9da",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/pixman",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/pixman_tracker.txt",
+        "bytes": 3545,
+        "sha256": "7b2ec6a072af08c3f28868ccd446f048cf2ef3ef0ec713fc1a73e3031ce6b47c",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "poppler",
+      "source_version": "25.03.0-5+deb13u4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/poppler/poppler_25.03.0-5%2Bdeb13u4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/poppler_copyright.txt",
+        "bytes": 12730,
+        "sha256": "484de4197d7d27f12f5b18df19e557808fa0bbbd060004bd56385c5f7cbfd880",
+        "license_fields": [
+          "Apache-2.0",
+          "GPL-2",
+          "GPL-2 or GPL-3",
+          "GPL-3"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/poppler",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/poppler_tracker.txt",
+        "bytes": 34188,
+        "sha256": "b7bf81c4bbb878f9c9f552203b506b7fe13a54d81408a74adf23c6060495fece",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-131847",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-131846",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-131842",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-107705",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-102621",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-102620",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-93653",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-93314",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-93313",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-93312",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-93311",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2019-9545",
+            "status": "vulnerable (no DSA, ignored)"
+          },
+          {
+            "cve": "CVE-2019-9543",
+            "status": "vulnerable (no DSA, ignored)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "procps",
+      "source_version": "2:4.0.4-9",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/procps/procps_4.0.4-9_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/procps_copyright.txt",
+        "bytes": 3974,
+        "sha256": "90a66617c36d83068b52bbb77cbfef1234f526bfa287156d9d05f7df4d339539",
+        "license_fields": [
+          "GPL-2.0+",
+          "LGPL-2.0+",
+          "LGPL-2.1+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/procps",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/procps_tracker.txt",
+        "bytes": 3191,
+        "sha256": "41a90ed7410958f4d96982e224e966c1c417248e7be6b119d65decf514fff20f",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "python3-defaults",
+      "source_version": "3.13.5-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/python3-defaults/python3-defaults_3.13.5-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/python3-defaults_copyright.txt",
+        "bytes": 16122,
+        "sha256": "5b274dbb44b28a54b795b9471c07ab045054d6b8a86273cb9feb632b6fd2760d",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/python3-defaults",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/python3-defaults_tracker.txt",
+        "bytes": 1670,
+        "sha256": "9c93f2a5a816b7f0056fb5d997351cc5b69badf32780b43af5ac753590ef754c",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "python3.13",
+      "source_version": "3.13.5-2+deb13u5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/p/python3.13/python3.13_3.13.5-2%2Bdeb13u5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/python3.13_copyright.txt",
+        "bytes": 49855,
+        "sha256": "f1cbf908e1daa8789b389fdcf17811ed36b675d736b39a103591399861350382",
+        "license_fields": [
+          "",
+          "* Permission to use this software in any way is granted without",
+          "By obtaining, using, and/or copying this software and/or its",
+          "Permission  is  hereby granted,  free  of charge,  to  any person",
+          "Permission is hereby granted, free of charge, to any person obtaining",
+          "Permission to use, copy, modify, and distribute this software and",
+          "Permission to use, copy, modify, and distribute this software and its",
+          "Permission to use, copy, modify, and distribute this software for any",
+          "Redistribution and use in source and binary forms, with or without",
+          "This software is provided 'as-is', without any express or implied",
+          "This software is provided as-is, without express or implied"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/python3.13",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/python3.13_tracker.txt",
+        "bytes": 16503,
+        "sha256": "8e6afbe1542533cb4c14c841b25f930de0cd0580949ac2f7a483b7cc0e12251e",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-147483",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-124249",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-116566",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-115791",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-115559",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-114583",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-103995",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-87910",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-82049",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-19672",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-19553",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-19552",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-19445",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-18503",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-17084",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-16052",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-15806",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-15310",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-15308",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-12345",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-7210",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2025-15367",
+            "status": "vulnerable (no DSA, ignored)"
+          },
+          {
+            "cve": "CVE-2025-15366",
+            "status": "vulnerable (no DSA, ignored)"
+          },
+          {
+            "cve": "CVE-2025-12781",
+            "status": "vulnerable (no DSA, ignored)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "raptor2",
+      "source_version": "2.0.16-6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/r/raptor2/raptor2_2.0.16-6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/raptor2_copyright.txt",
+        "bytes": 1396,
+        "sha256": "b2145f81eb3939195588b42d1f786e0e617df19309cf6fbe6bd8dee73d204430",
+        "license_fields": [
+          "Apache-2.0",
+          "GPL-2+",
+          "GPL-3+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ or GPL-2+ or Apache-2.0",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/raptor2",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/raptor2_tracker.txt",
+        "bytes": 3220,
+        "sha256": "98f6653a4244dd0aecc38342d3b49d990c28feafba290ef39384e6e4f1d15b48",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2025-71436",
+            "status": "vulnerable"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "rasqal",
+      "source_version": "0.9.33-2.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/r/rasqal/rasqal_0.9.33-2.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/rasqal_copyright.txt",
+        "bytes": 4160,
+        "sha256": "3ce18a45743059032aa5aeda4c5945fb15eaf16a6b37eb7b65262501c0b0c0e1",
+        "license_fields": [
+          "Apache-2.0+",
+          "GPL-2+",
+          "LGPL-2.1+",
+          "LGPL-2.1+ or GPL-2+ or Apache-2.0+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/rasqal",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/rasqal_tracker.txt",
+        "bytes": 1572,
+        "sha256": "166502ee40e794520a91480ae6ab7d0a89bb0f838c85614528097983fc34b037",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "readline",
+      "source_version": "8.2-6",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/r/readline/readline_8.2-6_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/readline_copyright.txt",
+        "bytes": 4314,
+        "sha256": "854c6f5f249a109a913e1e58528445c4fec96f063ae8ba496bfb2b460bcc6866",
+        "license_fields": [
+          "GFDL-NIV-1.3+",
+          "GPL-2+",
+          "GPL-3",
+          "GPL-3+",
+          "ISC-no-attribution"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/readline",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/readline_tracker.txt",
+        "bytes": 1580,
+        "sha256": "70b4f4445c2c6690c15d3eab6f19858245e394df3459929c544148247d1d2f8a",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "redland",
+      "source_version": "1.0.17-4",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/r/redland/redland_1.0.17-4_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/redland_copyright.txt",
+        "bytes": 2944,
+        "sha256": "45d354f03a3254ce70b6c5c440605cad2e654487e8f6ca4aa3746a59bb636873",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/redland",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/redland_tracker.txt",
+        "bytes": 1813,
+        "sha256": "c118f9ec80114bf9c3732ecc208c792a6046b8cf71bf71c06067b48a7b7e7956",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "rtmpdump",
+      "source_version": "2.4+20151223.gitfa8646d.1-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/r/rtmpdump/rtmpdump_2.4%2B20151223.gitfa8646d.1-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/rtmpdump_copyright.txt",
+        "bytes": 2726,
+        "sha256": "4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/rtmpdump",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/rtmpdump_tracker.txt",
+        "bytes": 3276,
+        "sha256": "235704d1f7a68fe8230a34d468c781b4da00e1cde9f5da12c4c1197dce2624b1",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-112061",
+            "status": "undetermined"
+          },
+          {
+            "cve": "CVE-2026-112060",
+            "status": "undetermined"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "sensible-utils",
+      "source_version": "0.0.25",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/s/sensible-utils/sensible-utils_0.0.25_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/sensible-utils_copyright.txt",
+        "bytes": 5465,
+        "sha256": "cedd6fcbc166321e6792b0161dd387d9ad4de72aa1e8fd4ec6da9f252dba2543",
+        "license_fields": [
+          "All-permissive",
+          "GPL-2+",
+          "configure",
+          "installsh"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/sensible-utils",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/sensible-utils_tracker.txt",
+        "bytes": 2179,
+        "sha256": "2f6b5a97242d1ecd06030065075a4e4e93268313c3cdce9bde8404ce9f6d04a1",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "shadow",
+      "source_version": "1:4.17.5-0+deb13u1",
+      "copyright": {
+        "fallback_reason": {
+          "url": "https://metadata.ftp-master.debian.org/changelogs/main/s/shadow/shadow_4.17.5-0%2Bdeb13u1_copyright",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "url": "https://security.debian.org/debian-security/pool/updates/main/s/shadow/passwd_4.17.5-0+deb13u1_amd64.deb",
+        "package": "passwd",
+        "package_sha256_verified": "35deae8ce611c865bc9fc88120d9e4eaa93e001324a1db8403adfec280ce693b",
+        "notices": [
+          {
+            "member": "./usr/share/doc/passwd/copyright",
+            "path": "artifacts/document-intelligence/20261225/doc-converter-notices/shadow_archive_copyright_0.txt",
+            "sha256": "305494b6f5f6bb65ead9160077d4fdf45ccdf06de7c958ff96f27a632b8729a3",
+            "bytes": 5869
+          }
+        ],
+        "license_fields": [
+          "BSD-3-clause",
+          "GPL-1",
+          "GPL-2+"
+        ],
+        "package_installed_or_executed": false
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/shadow",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/shadow_tracker.txt",
+        "bytes": 8000,
+        "sha256": "2607338612aab0737b478aa1fd0c06dadc2e26275ebd859fbf3a9f5c080dfe7b",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2024-56433",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "sqlite3",
+      "source_version": "3.46.1-7+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/s/sqlite3/sqlite3_3.46.1-7%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/sqlite3_copyright.txt",
+        "bytes": 1770,
+        "sha256": "7b1679aaa97e6e49ec12460eefa85a82b432053bc468dd89dbdb50f2326589f3",
+        "license_fields": [
+          "GPL-2+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/sqlite3",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/sqlite3_tracker.txt",
+        "bytes": 31810,
+        "sha256": "4f4114ceb9b033a89d18bc25e072e9f6537bfba03429fd65f8766848632aabaf",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-159504",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159503",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159502",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159460",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159459",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159458",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159457",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159456",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159455",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159454",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159453",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159452",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159451",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159450",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159449",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159448",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159447",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159446",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-159445",
+            "status": "vulnerable"
+          },
+          {
+            "cve": "CVE-2026-156335",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156334",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156333",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156332",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156331",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156330",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156329",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156328",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-156327",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-154742",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-154741",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-154740",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-154739",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-152923",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-145577",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-145576",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119591",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119586",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119379",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119378",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119377",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119376",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119375",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119374",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119373",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119372",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-119371",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-50813",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-50812",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "systemd",
+      "source_version": "257.13-1~deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/s/systemd/systemd_257.13-1~deb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/systemd_copyright.txt",
+        "bytes": 12521,
+        "sha256": "a79e4b379cabbd960bb44f6cc1a069081a3778c59a25ee529b68df5a2cb7d27d",
+        "license_fields": [
+          "CC0-1.0",
+          "Expat",
+          "GPL-2 with Linux-syscall-note exception",
+          "GPL-2+",
+          "LGPL-2.1+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/systemd",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/systemd_tracker.txt",
+        "bytes": 14949,
+        "sha256": "4cfa7ba56a13ce9909f39c4bb2dacb767f913031e081e69bfcbffc3a26287889",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-16742",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-15059",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "tar",
+      "source_version": "1.35+dfsg-3.1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/t/tar/tar_1.35%2Bdfsg-3.1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tar_copyright.txt",
+        "bytes": 6560,
+        "sha256": "a0a44d41b2a045eb5946a8952487151cfa6ff0cd080bbf4b2eec220751d23024",
+        "license_fields": [
+          "GPL-2+",
+          "GPL-3+",
+          "GPL-3+ with Bison exception",
+          "LGPL-2.1+",
+          "LGPL-3+"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/tar",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tar_tracker.txt",
+        "bytes": 6602,
+        "sha256": "391a922188274da78dbf008e8484096bff7f8acc7a9e0608ccf8ca94aaac0fb2",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-18508",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-18477",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-5704",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "tiff",
+      "source_version": "4.7.0-3+deb13u3",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/t/tiff/tiff_4.7.0-3%2Bdeb13u3_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tiff_copyright.txt",
+        "bytes": 1935,
+        "sha256": "d73e31b03a0d7a515851601c19fee5792c7db03a312efacae146ddf9c91f86f1",
+        "license_fields": [
+          "Hylafax"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/tiff",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tiff_tracker.txt",
+        "bytes": 55109,
+        "sha256": "443114fb6d57e586f466e0207a620242d9afcc59415d9b29d87db35c10f2a05d",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-52490",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-36849",
+            "status": "vulnerable (no DSA, ignored)"
+          },
+          {
+            "cve": "CVE-2026-18495",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "tzdata",
+      "source_version": "2026f-0+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/t/tzdata/tzdata_2026f-0%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tzdata_copyright.txt",
+        "bytes": 375,
+        "sha256": "cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a",
+        "license_fields": [
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/tzdata",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/tzdata_tracker.txt",
+        "bytes": 5502,
+        "sha256": "48b5b07a32e21bd0f4edc7b4019e336cb2e205c533ffc2fc5e9607c0f7f4edeb",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "ucf",
+      "source_version": "3.0052",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/u/ucf/ucf_3.0052_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ucf_copyright.txt",
+        "bytes": 4237,
+        "sha256": "b14f660653d37c8bf828ded913e517e2833e4e3d4dc3ae39d4e31038656040cd",
+        "license_fields": [
+          "GPL-2"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/ucf",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/ucf_tracker.txt",
+        "bytes": 1730,
+        "sha256": "c2d049b3cc157e49173f4569ce4f0ddf37c5262a38b0ffad55e5a2fdd87cd245",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "util-linux",
+      "source_version": "2.41.5-0+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/u/util-linux/util-linux_2.41.5-0%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/util-linux_copyright.txt",
+        "bytes": 30341,
+        "sha256": "56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6",
+        "license_fields": [
+          "BSD-2-clause",
+          "BSD-3-clause",
+          "BSD-4-clause",
+          "BSLA",
+          "Expat",
+          "GPL-2",
+          "GPL-2+",
+          "GPL-3+",
+          "ISC",
+          "LGPL",
+          "LGPL-2+",
+          "LGPL-2.1+",
+          "LGPL-3+",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/util-linux",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/util-linux_tracker.txt",
+        "bytes": 9739,
+        "sha256": "89154a8c8e3297636ecdc79054c6bdf7edbed324773b5d18d022b945f3929c70",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [
+          {
+            "cve": "CVE-2026-78410",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-78409",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-78408",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-76642",
+            "status": "vulnerable (no DSA)"
+          },
+          {
+            "cve": "CVE-2026-3184",
+            "status": "vulnerable (no DSA)"
+          }
+        ],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "xmlsec1",
+      "source_version": "1.2.41-1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/x/xmlsec1/xmlsec1_1.2.41-1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/xmlsec1_copyright.txt",
+        "bytes": 1520,
+        "sha256": "c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313",
+        "license_fields": []
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/xmlsec1",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/xmlsec1_tracker.txt",
+        "bytes": 2458,
+        "sha256": "eceb83d2689fa2acd919994bc0a14b9c6efd79854bba45abc1f11341212a0904",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "xz-utils",
+      "source_version": "5.8.1-1+deb13u2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/x/xz-utils/xz-utils_5.8.1-1%2Bdeb13u2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/xz-utils_copyright.txt",
+        "bytes": 11875,
+        "sha256": "d755588e2d89d7845d0d4e718ac45d49ae9fc53cec4540af105963c20598f9d7",
+        "license_fields": [
+          "",
+          "0BSD",
+          "FSFUL",
+          "FSFULLR",
+          "GPL-2+",
+          "GPL-3.0-or-later-WITH-Autoconf-exception-macro",
+          "LGPL-2.1+",
+          "PD",
+          "PD-debian",
+          "noderivs",
+          "none",
+          "permissive-nowarranty"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/xz-utils",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/xz-utils_tracker.txt",
+        "bytes": 4588,
+        "sha256": "a1c793e4ed8152d1e29f2d2e01eccc32b7a7ae2ed054864ca6241a85e03a3d19",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "yajl",
+      "source_version": "2.1.0-5",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/y/yajl/yajl_2.1.0-5_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/yajl_copyright.txt",
+        "bytes": 1197,
+        "sha256": "ba9f487cdfba5ab1318f86cb24bd459ee698fb8350aeb4a07d2bef935d07d57f",
+        "license_fields": [
+          "ISC"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/yajl",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/yajl_tracker.txt",
+        "bytes": 2372,
+        "sha256": "3514eb0b070067d6872f75ba5eab73040ae99773da49d6edfcf290931d2d6bd9",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "zlib",
+      "source_version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/z/zlib/zlib_1.3.dfsg%2Breally1.3.1-1%2Bdeb13u1_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/zlib_copyright.txt",
+        "bytes": 2927,
+        "sha256": "9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6",
+        "license_fields": [
+          "Zlib"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/zlib",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/zlib_tracker.txt",
+        "bytes": 5226,
+        "sha256": "59e9c3366df7ecba29dfaa6c876dcda9415cbe7a58df5b7efceee8811b659ced",
+        "open_issues_table_present": true,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    },
+    {
+      "source": "zxcvbn-c",
+      "source_version": "2.5+dfsg-2",
+      "copyright": {
+        "url": "https://metadata.ftp-master.debian.org/changelogs/main/z/zxcvbn-c/zxcvbn-c_2.5%2Bdfsg-2_copyright",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/zxcvbn-c_copyright.txt",
+        "bytes": 25062,
+        "sha256": "7a02f1974a3115117dfd7aade3f03a72c05985adc54c624d3a21248fd24e0d64",
+        "license_fields": [
+          "BSD-3-clause",
+          "BSD-3-clause or Expat",
+          "CC-BY-SA-3.0",
+          "Expat",
+          "public-domain"
+        ]
+      },
+      "tracker": {
+        "url": "https://security-tracker.debian.org/tracker/source-package/zxcvbn-c",
+        "path": "artifacts/document-intelligence/20261225/doc-converter-notices/zxcvbn-c_tracker.txt",
+        "bytes": 1598,
+        "sha256": "2ecfbc10ecf28cf32b3970aaeca4d77fc111d692f33c5404d59e83afe32e2099",
+        "open_issues_table_present": false,
+        "trixie_unresolved": [],
+        "scope": "Distribution-level open issue inventory; not candidate-version or callpath clearance"
+      }
+    }
+  ],
+  "packages_installed": false,
+  "legal_clearance": false,
+  "security_clearance": false
+}

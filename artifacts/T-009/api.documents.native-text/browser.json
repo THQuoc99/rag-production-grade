@@ -1,0 +1,47 @@
+{
+  "checks": [
+    "Live login and IT document inventory",
+    "Keyboard Tab reaches labeled encoding select and ArrowDown changes it",
+    "BOM mismatch blocks upload with actionable error and preserves form",
+    "320/768/1024/1440 layout, native select accessible name, no horizontal overflow",
+    "Browser file upload accepted by live API",
+    "Worker ready, UI canonical Vietnamese/encoding, download original bytes and charset",
+    "Markdown UTF8-only UI, AST labels/raw HTML escaped, no remote image request or script execution",
+    "No uncaught browser runtime exception"
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "page": true,
+      "dialog": true,
+      "select": true,
+      "label": true
+    },
+    {
+      "width": 768,
+      "page": true,
+      "dialog": true,
+      "select": true,
+      "label": true
+    },
+    {
+      "width": 1024,
+      "page": true,
+      "dialog": true,
+      "select": true,
+      "label": true
+    },
+    {
+      "width": 1440,
+      "page": true,
+      "dialog": true,
+      "select": true,
+      "label": true
+    }
+  ],
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "limitations": [
+    "No NVDA/JAWS or axe audit",
+    "Self-review, no independent reviewer"
+  ]
+}

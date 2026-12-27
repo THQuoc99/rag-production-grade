@@ -1,0 +1,7 @@
+{
+  "available_physical": 745979904,
+  "available_commit": 4586786816,
+  "gpu_free_mib": 3977,
+  "selected_device": "Vulkan1",
+  "admitted": true
+}

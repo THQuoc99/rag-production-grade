@@ -1,0 +1,30 @@
+{
+  "scope": "backend-no-converter",
+  "tests": 290,
+  "failures": 0,
+  "errors": 0,
+  "skips": 6,
+  "skip_reasons": [
+    "requires disposable PostgreSQL test DSNs",
+    "requires explicitly pinned Q-028 converter",
+    "requires pinned synthetic DOC sandbox",
+    "requires the explicitly pinned synthetic DOC sandbox"
+  ],
+  "seconds": 345.078,
+  "source_unchanged": true,
+  "source": {
+    "app/ingest/document_formats.py": "f3aec6e6e04ea64887701f08f3bb8a4886497a0808d0c38dcb432781b641f33f",
+    "app/ingest/pdf_content.py": "6ec127348d9d96e4188b9c46b87fead492f7e8b731e90031e3f9edb03ccb4c1b",
+    "app/ingest/pdf_text_trust.py": "e596e51248ec9b246d4b8878a41a808d73f4ce72a3f7000a089e6ea4bb7a0909",
+    "app/ingest/pdf_overlap.py": "a8eda6369dd886ea47eb35c3790b1074a3068fb4cace6f19d6dfa92370a6bd61",
+    "app/ingest/pdf_ocr.py": "854b9502ab21834c3dbd242c82914b62fbba9e0e05ae451f11f6103f5c156924",
+    "tests/document_fixtures.py": "9d9b48b8cc9a5162692d89f8b0c86cbadec14552ffb82b6b6afa4d01b25e4b9c",
+    "tests/unit/test_pdf_text_trust.py": "5fa3c4582eda9c06df210cbcaf1d5d3fa47dc4fb6a6f17cfe82d0808aaee9936",
+    "tests/unit/test_pdf_ocr.py": "6f751abb612233f23f7fda6c90bf0fe584c3a8d25e9a5eae48053e83ce74e2cc",
+    "tests/integration/test_image_workflow.py": "266e3365b1e6b9dcf7d70f0bdac95431ed3bce8e3ad4714b8607a07dc0336685",
+    "scripts/check_pdf_crop.py": "dc9e4f3a8b5038784e6bd5617bf79fd0e26a90103693063af5a16a16f3f571e8"
+  },
+  "converter_image": null,
+  "data": "synthetic / isolated SQLite / in-memory object store",
+  "production": false
+}

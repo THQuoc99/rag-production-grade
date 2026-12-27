@@ -1,0 +1,48 @@
+test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) ... 
+  test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='PNG', dtype='<u2') ... ERROR
+  test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='TIFF', dtype='<u2') ... ERROR
+  test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='TIFF', dtype='>u2') ... ERROR
+
+======================================================================
+ERROR: test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='PNG', dtype='<u2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_image_decode.py", line 38, in test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order
+    frame = decode(raw)[0]
+            ^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 65, in decode
+    bounds(image)
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 53, in bounds
+    raise Problem(422, "unsupported_image_mode")
+app.core.errors.Problem: unsupported_image_mode
+
+======================================================================
+ERROR: test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='TIFF', dtype='<u2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_image_decode.py", line 38, in test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order
+    frame = decode(raw)[0]
+            ^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 65, in decode
+    bounds(image)
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 53, in bounds
+    raise Problem(422, "unsupported_image_mode")
+app.core.errors.Problem: unsupported_image_mode
+
+======================================================================
+ERROR: test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order (tests.unit.test_image_decode.ImageDecode.test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order) (format='TIFF', dtype='>u2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_image_decode.py", line 38, in test_unsigned_16bit_png_tiff_preserve_high_bits_and_byte_order
+    frame = decode(raw)[0]
+            ^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 65, in decode
+    bounds(image)
+  File "D:\cun\rag-fastapi\app\ingest\image_decode.py", line 53, in bounds
+    raise Problem(422, "unsupported_image_mode")
+app.core.errors.Problem: unsupported_image_mode
+
+----------------------------------------------------------------------
+Ran 1 test in 0.589s
+
+FAILED (errors=3)

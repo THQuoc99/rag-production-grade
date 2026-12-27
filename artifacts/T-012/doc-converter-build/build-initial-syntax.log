@@ -1,0 +1,16 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 872B 0.1s done
+#1 DONE 0.2s
+Dockerfile:2
+--------------------
+   1 |     FROM docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+   2 | >>> LABEL org.rag.task="T-012" org.rag.scope="synthetic-sandbox-only"+# All archives are verified on the host against the reviewed SHA256 inventory.
+   3 |     # BuildKit mounts only this build context's public packages; no host data or secrets.
+   4 |     RUN --mount=type=bind,source=debs,target=/debs,readonly \
+--------------------
+ERROR: failed to build: failed to solve: Syntax error - can't find = in "All". Must be of the form: name=value
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/s3ct55sgb7e8w35arthd7sq9y

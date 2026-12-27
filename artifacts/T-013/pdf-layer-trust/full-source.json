@@ -1,0 +1,9 @@
+{
+  "app/ingest/pdf_content.py": "84804914db1ab58e3f011b11f09d6941cadb727a718409fe0ac6640ae7fb07c7",
+  "app/ingest/pdf_ocr.py": "fd6a6803840cc7dbd8156aa5e8454b9f08ccfa8c71bd26805a18d6bfa946de3f",
+  "app/ingest/document_formats.py": "223e7e068733c6c9907ec21004440c47977634b5fcfb671a4c5be11e69d2cbe8",
+  "tests/document_fixtures.py": "ec05dee139688de8d94105889724b12f74fbcf57c0a473595b9281e11b3aa9ba",
+  "tests/unit/test_pdf_ocr.py": "1c13dfea75c1d38f9c99cd4f89afb7c0b03707f56f49c9f106fb42008044edcf",
+  "tests/integration/test_image_workflow.py": "c63cf2bd8bc2a4b8bae9a0f3151c2166a4a62d700892bd4bd7b7591fa72ca1b7",
+  "scripts/check_pdf_visibility.py": "d2510a4fa8f6de801b2c44934e56c154e3b60800a65d31a44445bbd4b2a6bbcb"
+}

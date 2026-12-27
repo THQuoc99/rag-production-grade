@@ -1,0 +1,1175 @@
+{
+  "canonical": {
+    "schema_version": "1.0",
+    "tenant_id": "c9897b13e7424c638c75693c3304fbe5",
+    "kb_id": "shared",
+    "document_id": "doc_7ebd8087c59b49c3b2a6949cda708432",
+    "document_version": 1,
+    "source_format": "image",
+    "original_format": null,
+    "source_sha256": "e8c88c157d9a4f03de170aa1f04c6e895cc9f8790d82be02f139814b81219a6e",
+    "original_asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+    "title": "Đổi áo thêu",
+    "reader_version": "documents-image-ocr-v3",
+    "text_encoding": null,
+    "metadata": null,
+    "derived_assets": [],
+    "review_status": "not_started",
+    "blocks": [
+      {
+        "engine_score": 0.99986,
+        "block_id": "frame-1-region-1",
+        "block_type": "paragraph",
+        "reading_order": 0,
+        "heading_path": [],
+        "text": "Invoice INV-125. Payment 48 hours.",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "ocr",
+          "model_hashes": {
+            "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+            "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+            "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+          },
+          "engine": "RapidOCR",
+          "engine_version": "3.10.1",
+          "reader_version": "documents-image-ocr-v3"
+        },
+        "structure": null
+      },
+      {
+        "engine_score": 0.98588,
+        "block_id": "frame-1-region-2",
+        "block_type": "paragraph",
+        "reading_order": 1,
+        "heading_path": [],
+        "text": "Tài liu doanh nghip 125 triu dng.",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "ocr",
+          "model_hashes": {
+            "latin_PP-OCRv5_rec_mobile": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+            "ch_PP-OCRv5_det_mobile": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+            "ch_ppocr_mobile_v2.0_cls_mobile": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+          },
+          "engine": "RapidOCR",
+          "engine_version": "3.10.1",
+          "reader_version": "documents-image-ocr-v3"
+        },
+        "structure": null
+      }
+    ],
+    "block_count": 2,
+    "next_cursor": null
+  },
+  "review": {
+    "document_id": "doc_7ebd8087c59b49c3b2a6949cda708432",
+    "filename": "uint16.png",
+    "text_encoding": null,
+    "document_version": 1,
+    "content_revision": 1,
+    "revision_id": "content_295a9a985667fb41f432c367de938f50",
+    "policy_token": "4e6426a08b5715055761fd04d73bc7c8af7753c4895186fa2f638ff6438bb495",
+    "policy": [],
+    "review_mode": "smart_review",
+    "mandatory_scopes": [],
+    "review_status": "needs_review",
+    "suspended": false,
+    "availability_status": "not_ready",
+    "indexing_status": null,
+    "indexing_error": null,
+    "approved_revision": null,
+    "active_content_revision": null,
+    "issue_count": 8,
+    "blocking_issues": 0,
+    "unresolved_issues": 8,
+    "unverified_machine_checks": [
+      "original_content_coverage",
+      "numeric_accuracy",
+      "reading_order",
+      "cross_page_continuity",
+      "visual_grounding"
+    ],
+    "block_order": [
+      "frame-1-region-1",
+      "frame-1-region-2"
+    ],
+    "block_count": 2,
+    "blocks": [
+      {
+        "block_id": "frame-1-region-1",
+        "block_type": "paragraph",
+        "machine_text": "Invoice INV-125. Payment 48 hours.",
+        "text": "Invoice INV-125. Payment 48 hours.",
+        "irrelevant": false,
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ]
+            }
+          }
+        ],
+        "heading_path": [],
+        "reading_order": 0
+      },
+      {
+        "block_id": "frame-1-region-2",
+        "block_type": "paragraph",
+        "machine_text": "Tài liu doanh nghip 125 triu dng.",
+        "text": "Tài liu doanh nghip 125 triu dng.",
+        "irrelevant": false,
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ]
+            }
+          }
+        ],
+        "heading_path": [],
+        "reading_order": 1
+      }
+    ],
+    "next_cursor": null,
+    "issues": [
+      {
+        "issue_id": "qi_192d3df27bfe4b1aedf1496aee5a844e",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-1",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "ocr_accuracy_unverified",
+        "severity": "WARNING",
+        "description": "OCR chưa được xác minh độ chính xác với bản gốc.",
+        "evidence": {
+          "engine": "RapidOCR"
+        },
+        "suggested_action": "Đối chiếu chữ, dấu và số với vùng ảnh gốc trước khi duyệt.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_71b89fbb084a523c5de6ab2883f6f22e",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-1",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "image_bit_depth_normalized",
+        "severity": "WARNING",
+        "description": "Ảnh grayscale 16-bit đã được chuẩn hóa xuống 8-bit cho OCR và preview.",
+        "evidence": {
+          "profile": "uint16-full-range-v1",
+          "source_mode": "I;16",
+          "photometric": "black-is-zero"
+        },
+        "suggested_action": "Đối chiếu nét mờ, mức xám và số với tệp gốc trước khi duyệt.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_6a993a9a3d79dceb9270ef5b3c129eda",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-1",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "numeric_accuracy_unverified",
+        "severity": "WARNING",
+        "description": "Chưa đối chiếu số liệu với bản gốc.",
+        "evidence": {
+          "numeric_token_count": 2
+        },
+        "suggested_action": "Đối chiếu số tiền, ngày tháng, đơn vị và mã định danh.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_74ee84def0ff27a07b9fb8cde2a49ee4",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-1",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "original_not_compared",
+        "severity": "WARNING",
+        "description": "Chưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.",
+        "evidence": {
+          "evidence_level": "stored_source_consistency"
+        },
+        "suggested_action": "Đối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_355b356706a0b744ba796cbdac9d7199",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-2",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "ocr_accuracy_unverified",
+        "severity": "WARNING",
+        "description": "OCR chưa được xác minh độ chính xác với bản gốc.",
+        "evidence": {
+          "engine": "RapidOCR"
+        },
+        "suggested_action": "Đối chiếu chữ, dấu và số với vùng ảnh gốc trước khi duyệt.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_c8559553115b460d71d8cd56a403f686",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-2",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "image_bit_depth_normalized",
+        "severity": "WARNING",
+        "description": "Ảnh grayscale 16-bit đã được chuẩn hóa xuống 8-bit cho OCR và preview.",
+        "evidence": {
+          "profile": "uint16-full-range-v1",
+          "source_mode": "I;16",
+          "photometric": "black-is-zero"
+        },
+        "suggested_action": "Đối chiếu nét mờ, mức xám và số với tệp gốc trước khi duyệt.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_28abcf06d0eefc09cb2eb0ef8b732c39",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-2",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "numeric_accuracy_unverified",
+        "severity": "WARNING",
+        "description": "Chưa đối chiếu số liệu với bản gốc.",
+        "evidence": {
+          "numeric_token_count": 1
+        },
+        "suggested_action": "Đối chiếu số tiền, ngày tháng, đơn vị và mã định danh.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      },
+      {
+        "issue_id": "qi_f43bc3c9f4cf6bf7e4b74c0da4d8bb08",
+        "document_version": 1,
+        "revision_id": "machine_9b4ed180e340a1b9315da7142cae5ecf",
+        "block_id": "frame-1-region-2",
+        "source_refs": [
+          {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "picture": null,
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "paragraph_segment": null,
+              "column": null,
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "pdf_transform": null,
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  19.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  88.0
+                ],
+                [
+                  621.0,
+                  138.0
+                ],
+                [
+                  19.0,
+                  138.0
+                ]
+              ],
+              "page": null,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": null,
+              "element_path": null,
+              "role": null,
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": null,
+              "style_id": null,
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "issue_type": "original_not_compared",
+        "severity": "WARNING",
+        "description": "Chưa đối chiếu đầy đủ với nội dung hiển thị trong bản gốc.",
+        "evidence": {
+          "evidence_level": "stored_source_consistency"
+        },
+        "suggested_action": "Đối chiếu bản gốc trước approval; không tự kết luận extraction chính xác.",
+        "retry_eligible": false,
+        "resolution_status": "unresolved"
+      }
+    ],
+    "issues_next_cursor": null
+  },
+  "search": {
+    "executed_mode": "hybrid",
+    "degraded_reason": null,
+    "hits": [
+      {
+        "document_id": "doc_7ebd8087c59b49c3b2a6949cda708432",
+        "revision": 1,
+        "content_revision": 2,
+        "chunk_id": "791a5495adae2ba49c13fab829cc3334",
+        "locator": {
+          "kind": "image_region",
+          "pixel_normalization": {
+            "profile": "uint16-full-range-v1",
+            "source_mode": "I;16",
+            "photometric": "black-is-zero"
+          },
+          "frame": 1,
+          "width": 1150,
+          "height": 180,
+          "original_orientation": 1,
+          "coordinate_space": "exif_oriented_pixels",
+          "alpha_background": "white",
+          "polygon": [
+            [
+              20.0,
+              17.0
+            ],
+            [
+              608.0,
+              21.0
+            ],
+            [
+              608.0,
+              68.0
+            ],
+            [
+              20.0,
+              64.0
+            ]
+          ],
+          "source_id": "rs_ccf172921a49fab097d2480afa162ac1",
+          "section_path": [],
+          "start": 0,
+          "end": 34,
+          "block_kind": "paragraph",
+          "content_revision": 2,
+          "original_block_id": "frame-1-region-1",
+          "source_layer": "approved_machine",
+          "original_source_ref": {
+            "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+            "location": {
+              "kind": "image_region",
+              "pixel_normalization": {
+                "profile": "uint16-full-range-v1",
+                "source_mode": "I;16",
+                "photometric": "black-is-zero"
+              },
+              "frame": 1,
+              "width": 1150,
+              "height": 180,
+              "original_orientation": 1,
+              "coordinate_space": "exif_oriented_pixels",
+              "alpha_background": "white",
+              "polygon": [
+                [
+                  20.0,
+                  17.0
+                ],
+                [
+                  608.0,
+                  21.0
+                ],
+                [
+                  608.0,
+                  68.0
+                ],
+                [
+                  20.0,
+                  64.0
+                ]
+              ]
+            }
+          },
+          "as_of": "2026-12-26"
+        },
+        "text": "Invoice INV-125. Payment 48 hours."
+      }
+    ]
+  },
+  "citation": {
+    "document_id": "doc_7ebd8087c59b49c3b2a6949cda708432",
+    "revision": 1,
+    "content_revision": 2,
+    "chunk_id": "791a5495adae2ba49c13fab829cc3334",
+    "locator": {
+      "kind": "image_region",
+      "pixel_normalization": {
+        "profile": "uint16-full-range-v1",
+        "source_mode": "I;16",
+        "photometric": "black-is-zero"
+      },
+      "frame": 1,
+      "width": 1150,
+      "height": 180,
+      "original_orientation": 1,
+      "coordinate_space": "exif_oriented_pixels",
+      "alpha_background": "white",
+      "polygon": [
+        [
+          20.0,
+          17.0
+        ],
+        [
+          608.0,
+          21.0
+        ],
+        [
+          608.0,
+          68.0
+        ],
+        [
+          20.0,
+          64.0
+        ]
+      ],
+      "source_id": "rs_ccf172921a49fab097d2480afa162ac1",
+      "section_path": [],
+      "start": 0,
+      "end": 34,
+      "block_kind": "paragraph",
+      "content_revision": 2,
+      "original_block_id": "frame-1-region-1",
+      "source_layer": "approved_machine",
+      "original_source_ref": {
+        "asset_id": "original:4ac488904b0fc5503e2265ab7aa3671e",
+        "location": {
+          "kind": "image_region",
+          "pixel_normalization": {
+            "profile": "uint16-full-range-v1",
+            "source_mode": "I;16",
+            "photometric": "black-is-zero"
+          },
+          "frame": 1,
+          "width": 1150,
+          "height": 180,
+          "original_orientation": 1,
+          "coordinate_space": "exif_oriented_pixels",
+          "alpha_background": "white",
+          "polygon": [
+            [
+              20.0,
+              17.0
+            ],
+            [
+              608.0,
+              21.0
+            ],
+            [
+              608.0,
+              68.0
+            ],
+            [
+              20.0,
+              64.0
+            ]
+          ]
+        }
+      },
+      "as_of": "2026-12-26"
+    },
+    "text": "Invoice INV-125. Payment 48 hours."
+  },
+  "preview_matches_original_gray": true,
+  "original_preserved": true,
+  "model": "actual Q-026 bounded child",
+  "transport": "ASGI / temporary SQLite / in-memory storage"
+}

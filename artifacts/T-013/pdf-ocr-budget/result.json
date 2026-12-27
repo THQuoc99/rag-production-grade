@@ -1,0 +1,19 @@
+﻿{
+    "tests":  0,
+    "black":  0,
+    "ruff":  0,
+    "files":  [
+                  {
+                      "path":  "app/ingest/document_errors.py",
+                      "sha256":  "0EC7AACC8A71549877AB8CBAC3531A81D3310D1F67050EB4CD93B3E5C4ABAE6F"
+                  },
+                  {
+                      "path":  "tests/unit/test_pdf_ocr.py",
+                      "sha256":  "B0C5E037BAA344CA39BEBDA61D1D1AFEFA9286CC6B5D30E0CFA48568FE922321"
+                  },
+                  {
+                      "path":  "tests/integration/test_image_workflow.py",
+                      "sha256":  "EDEDA1DEEB028FC2A29B28438A193C6D2ACA128E92DCEE38B8953D5B4D27F571"
+                  }
+              ]
+}

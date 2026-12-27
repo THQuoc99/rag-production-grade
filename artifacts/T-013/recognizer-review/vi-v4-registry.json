@@ -1,0 +1,131 @@
+{
+  "_id": "6af3b3d20eeb954f4941fe20",
+  "id": "meomeo163/PP-OCRv5-vi-latin-rec-v4",
+  "private": false,
+  "pipeline_tag": "image-to-text",
+  "library_name": "paddleocr",
+  "tags": [
+    "paddleocr",
+    "paddlepaddle",
+    "ocr",
+    "text-recognition",
+    "vietnamese",
+    "pp-ocrv5",
+    "image-to-text",
+    "vi",
+    "en",
+    "base_model:PaddlePaddle/latin_PP-OCRv5_mobile_rec",
+    "base_model:finetune:PaddlePaddle/latin_PP-OCRv5_mobile_rec",
+    "license:cc-by-nc-4.0",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "meomeo163/PP-OCRv5-vi-latin-rec-v4",
+  "author": "meomeo163",
+  "sha": "ddff1130d4fc32d5d75db4515983f5b9a071ae00",
+  "lastModified": "2026-11-11T00:33:13.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "cc-by-nc-4.0",
+    "language": [
+      "vi",
+      "en"
+    ],
+    "library_name": "paddleocr",
+    "pipeline_tag": "image-to-text",
+    "tags": [
+      "ocr",
+      "text-recognition",
+      "vietnamese",
+      "paddleocr",
+      "pp-ocrv5"
+    ],
+    "base_model": "PaddlePaddle/latin_PP-OCRv5_mobile_rec"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "287208539f090e5d33f594ccfb4b46e7a2a22207",
+      "size": 1661
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "ae199af9edd8a2fedbba60439065e5377778a302",
+      "size": 907
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "01ef9bdcb907c34d81bec3e526166b6d9b8f090f",
+      "size": 3562
+    },
+    {
+      "rfilename": "infer.py",
+      "blobId": "8ba0fbe1128e44ff9a5c0e07d7deb2ea0b64407b",
+      "size": 11587
+    },
+    {
+      "rfilename": "inference/inference.json",
+      "blobId": "022d497c381fb9533970d52874be1f102ea10c27",
+      "size": 217712
+    },
+    {
+      "rfilename": "inference/inference.pdiparams",
+      "blobId": "0bc5ba18d44f777b7e1112a5e19a6c1e4f25eda4",
+      "size": 7998343,
+      "lfs": {
+        "sha256": "c8a32e57cd2a49692f2e3fe882e456d05889dbe4dcf48d017756bc1e500ced56",
+        "size": 7998343,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "inference/inference.yml",
+      "blobId": "fd13352344981568d7a252ad9325f80a90432f27",
+      "size": 7413
+    },
+    {
+      "rfilename": "inference/vi_latin_math_dict.txt",
+      "blobId": "2e26267d0d59c0d323ae3ce5fa1fc37a8707f906",
+      "size": 3847
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "01c55185e2e58be4aea4a0505cbb5bac04ea6792",
+      "size": 119
+    },
+    {
+      "rfilename": "test_release.py",
+      "blobId": "54b095afd0e038adfc1f145e070edcc1de248737",
+      "size": 2714
+    },
+    {
+      "rfilename": "train_checkpoint/best_accuracy.pdparams",
+      "blobId": "ef3a47d18ddc0f21c90570cd205bb9cd30d69a1f",
+      "size": 71731129,
+      "lfs": {
+        "sha256": "b598a6c18cefd47b497271a17ce25b32a24f2a967be47ac630633bf1d848ad86",
+        "size": 71731129,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "train_checkpoint/best_accuracy.states",
+      "blobId": "ee85e4f58e4279de20fcd4115c1889b783eb2569",
+      "size": 174
+    },
+    {
+      "rfilename": "train_checkpoint/config.yml",
+      "blobId": "927dbf6d844280a28b4ea6981923e94b51466d41",
+      "size": 3085
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-11T00:16:18.000Z",
+  "usedStorage": 79729472,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

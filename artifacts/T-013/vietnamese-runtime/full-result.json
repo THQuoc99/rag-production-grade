@@ -1,0 +1,14 @@
+{
+  "tests": 269,
+  "failures": 0,
+  "errors": 0,
+  "skips": 1,
+  "skip_reasons": [
+    "requires disposable PostgreSQL test DSNs"
+  ],
+  "seconds": 319.6719999999914,
+  "source_unchanged": true,
+  "python_exit_code": 0,
+  "repeat_reason": "First run unittest green but PowerShell stderr wrapper returned1; capture stderr within Python and explicitly propagate LASTEXITCODE.",
+  "observed_shell_exit_code": 0
+}

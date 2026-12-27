@@ -1,0 +1,21 @@
+{
+  "scope": "Reader picture locator metadata only; callback omits image inference; real OCR tested in green.log",
+  "locations": [
+    {
+      "kind": "paragraph",
+      "paragraph": 1,
+      "part": "word/document.xml",
+      "element_path": "/w:document/w:body/w:p/w:hyperlink/w:r/w:drawing",
+      "role": "body",
+      "section": 1,
+      "hyperlinks": [
+        {
+          "label": "",
+          "target": "https://invalid.example/not-fetched",
+          "external": true
+        }
+      ]
+    }
+  ],
+  "url_fetch_codepath": false
+}

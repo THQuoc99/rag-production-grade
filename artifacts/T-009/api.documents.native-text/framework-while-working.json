@@ -1,0 +1,69 @@
+{
+  "note": "Actual commands during T-009 implementation; status/next are interim, not completion evidence.",
+  "checks": [
+    {
+      "name": "framework",
+      "chunk_id": "786228",
+      "wall_time_seconds": 5.3606946,
+      "exit_code": 0,
+      "original_token_count": 71,
+      "output": "OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.\r\nOK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 7 luồng dự án.\r\nĐây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.\r\n"
+    },
+    {
+      "name": "intake",
+      "chunk_id": "090c32",
+      "wall_time_seconds": 3.1929907,
+      "exit_code": 0,
+      "original_token_count": 41,
+      "output": "A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 0 câu đang mở\r\nĐã ghi nhận chốt phạm vi, không còn P0 mở. Đọc playbook/codebase-initialization.md.\r\n"
+    },
+    {
+      "name": "plan",
+      "chunk_id": "01bbe6",
+      "wall_time_seconds": 2.866383,
+      "exit_code": 0,
+      "original_token_count": 25,
+      "output": "Bảng hợp lệ về cấu trúc · 9 task. Chưa xác minh quyền, AC hoặc bằng chứng.\r\n"
+    },
+    {
+      "name": "next",
+      "chunk_id": "f36141",
+      "wall_time_seconds": 2.9508185,
+      "exit_code": 0,
+      "original_token_count": 58,
+      "output": "Bảng hợp lệ về cấu trúc · 9 task. Chưa xác minh quyền, AC hoặc bằng chứng.\r\nGợi ý T-009 · Đang làm · P1 · [Markdown AST và TXT đa bảng mã](tasks/T-009.md). Đối chiếu P23 trước khi làm.\r\n"
+    },
+    {
+      "name": "verify",
+      "chunk_id": "db67f7",
+      "wall_time_seconds": 3.650359,
+      "exit_code": 1,
+      "original_token_count": 44,
+      "output": "Chưa đạt: Chưa nối verify ứng dụng. Xem playbook/verify.md và vibe.json.\r\nOK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.\r\n"
+    },
+    {
+      "name": "audit",
+      "chunk_id": "e02cc9",
+      "wall_time_seconds": 3.6566318,
+      "exit_code": 0,
+      "original_token_count": 23,
+      "output": "OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.\r\n"
+    },
+    {
+      "name": "inventory",
+      "chunk_id": "57507c",
+      "wall_time_seconds": 3.0855423,
+      "exit_code": 0,
+      "original_token_count": 451,
+      "output": "accessibility-engineering · chưa có · github · addyosmani/agent-skills\r\nadd-lint-rule · đã khóa · core · Vibecoding\r\napi-and-interface-design · chưa có · github · addyosmani/agent-skills\r\nbounded-run · đã khóa · core · Vibecoding\r\ncode-review · đã khóa · core · Vibecoding\r\ncode-simplification · chưa có · github · addyosmani/agent-skills\r\ndocker-development · đã khóa · bundled · templates/skill-packs.json\r\ndocumentation-and-adrs · chưa có · github · addyosmani/agent-skills\r\nfastapi-development · đã khóa · bundled · templates/skill-packs.json\r\nfrontend-ui-engineering · đã khóa · github · addyosmani/agent-skills\r\nimplement-feature · đã khóa · core · Vibecoding\r\nindependent-verification · đã khóa · core · Vibecoding\r\nperformance-optimization · chưa có · github · addyosmani/agent-skills\r\nperformance-review · đã khóa · core · Vibecoding\r\npostgresql-design · đã khóa · bundled · templates/skill-packs.json\r\nprior-art-research · đã khóa · core · Vibecoding\r\nrag-engineering · đã khóa · bundled · templates/skill-packs.json\r\nreact-nextjs · chưa có · bundled · templates/skill-packs.json\r\nreceiving-code-review · chưa có · github · obra/superpowers\r\nredis-caching · chưa có · bundled · templates/skill-packs.json\r\nrelease-checklist · đã khóa · core · Vibecoding\r\nrepo-conventions · đã khóa · core · Vibecoding\r\nsecurity-review · đã khóa · core · Vibecoding\r\nskill-management · đã khóa · core · Vibecoding\r\nsystematic-debugging · đã khóa · core · Vibecoding\r\ntdd · chưa có · github · mattpocock/skills\r\ntriage-feedback · đã khóa · core · Vibecoding\r\nverify-app · đã khóa · core · Vibecoding\r\nwrite-tests · đã khóa · core · Vibecoding\r\n"
+    },
+    {
+      "name": "route-backend",
+      "chunk_id": "4675b3",
+      "wall_time_seconds": 3.7239344,
+      "exit_code": 0,
+      "original_token_count": 110,
+      "output": "Rủi ro: high\r\n1. .agents/skills/code-review/SKILL.md\r\n2. .agents/skills/fastapi-development/SKILL.md\r\n3. .agents/skills/security-review/SKILL.md\r\nCần kế hoạch và người duyệt mức cao. Không tự merge.\r\nChỉ đọc trong lượt review, không sửa code. Skill chuyên môn chỉ dùng để đối chiếu.\r\nĐây là tuyến đề xuất. Agent phải đọc file và thực hiện, kiểm lại sau mỗi lần sửa.\r\n"
+    }
+  ]
+}

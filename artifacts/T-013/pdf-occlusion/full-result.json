@@ -1,0 +1,13 @@
+{
+  "tests": 274,
+  "failures": 0,
+  "errors": 0,
+  "skips": 1,
+  "skip_reasons": [
+    "requires disposable PostgreSQL test DSNs"
+  ],
+  "seconds": 310.6560000000027,
+  "source_unchanged": true,
+  "source_files": 21,
+  "python_exit_code": 0
+}

@@ -1,0 +1,201 @@
+{
+  "storage": "SQLite/in-memory ObjectStore",
+  "transport": "ASGI",
+  "source_sha256": "2d2be057a8a9e9db1c89545bdd8e672f4cc9907f199597d3577ba412c1101fbe",
+  "derived_asset": {
+    "asset_id": "derived:875e833c764bb347bfd97aef41c7dcbb",
+    "role": "derived",
+    "format": "docx",
+    "sha256": "9b52299cd0fa94bc82ed8fec1bced86056e818299fef0c04866f3f940a970d51",
+    "size_bytes": 5027,
+    "conversion_profile": "uno-word97-docx-v1",
+    "warnings": [
+      "conversion_requires_source_comparison"
+    ]
+  },
+  "canonical": {
+    "schema_version": "1.0",
+    "tenant_id": "4e87155942fc4e7db516901d6d29f6cf",
+    "kb_id": "shared",
+    "document_id": "doc_5c7eb95eb3cd441e8857ffa27bb2af18",
+    "document_version": 1,
+    "source_format": "docx",
+    "original_format": "doc",
+    "source_sha256": "2d2be057a8a9e9db1c89545bdd8e672f4cc9907f199597d3577ba412c1101fbe",
+    "original_asset_id": "original:8ea0dfd08dfe2a4c5fb0848be74ae012",
+    "title": "\u0110\u1ed5i \u00e1o th\u00eau",
+    "reader_version": "documents-docx-structure-v6/docx1.2.0",
+    "text_encoding": null,
+    "metadata": {
+      "source_part": "docProps/core.xml",
+      "title": null,
+      "creator": "Javen ONeal",
+      "subject": null,
+      "description": null,
+      "language": "en-US",
+      "keywords": null,
+      "created": "2016-04-11T02:22:00Z",
+      "modified": "2016-04-11T02:22:00Z",
+      "last_modified_by": "Javen ONeal"
+    },
+    "derived_assets": [
+      {
+        "asset_id": "derived:875e833c764bb347bfd97aef41c7dcbb",
+        "role": "derived",
+        "format": "docx",
+        "sha256": "9b52299cd0fa94bc82ed8fec1bced86056e818299fef0c04866f3f940a970d51",
+        "size_bytes": 5027,
+        "conversion_profile": "uno-word97-docx-v1",
+        "warnings": [
+          "conversion_requires_source_comparison"
+        ]
+      }
+    ],
+    "review_status": "not_started",
+    "blocks": [
+      {
+        "block_id": "paragraph_1",
+        "block_type": "paragraph",
+        "reading_order": 0,
+        "heading_path": [],
+        "text": "This is a macro word processing document",
+        "source_refs": [
+          {
+            "asset_id": "derived:875e833c764bb347bfd97aef41c7dcbb",
+            "location": {
+              "kind": "paragraph",
+              "page": null,
+              "paragraph": 1,
+              "table": null,
+              "row": null,
+              "line_start": null,
+              "line_end": null,
+              "header_line": null,
+              "document_start": null,
+              "columns": null,
+              "part": "word/document.xml",
+              "element_path": "/w:document/w:body/w:p",
+              "role": "body",
+              "numbering": null,
+              "note_refs": null,
+              "note_id": null,
+              "cells": null,
+              "header_present": null,
+              "header_rows": null,
+              "section": 1,
+              "style_id": "Normal",
+              "semantic_role": null,
+              "page_breaks": null,
+              "page_break_before": null,
+              "hyperlinks": null,
+              "fields": null,
+              "formulas": null,
+              "section_refs": null
+            }
+          }
+        ],
+        "provenance": {
+          "method": "converted",
+          "engine": "LibreOffice",
+          "engine_version": "LibreOffice 26.8.3.1 680(Build:1)",
+          "reader_version": "documents-docx-structure-v6/docx1.2.0"
+        },
+        "structure": null
+      }
+    ],
+    "block_count": 1,
+    "next_cursor": null
+  },
+  "pending_search": {
+    "executed_mode": "hybrid",
+    "degraded_reason": null,
+    "hits": []
+  },
+  "approval": {
+    "content_revision": 2,
+    "review_status": "human_approved",
+    "index_event_id": "ri_9d259ffe6c264d18b0b48c267bdd707a"
+  },
+  "approved_search": {
+    "executed_mode": "hybrid",
+    "degraded_reason": null,
+    "hits": [
+      {
+        "document_id": "doc_5c7eb95eb3cd441e8857ffa27bb2af18",
+        "revision": 1,
+        "content_revision": 2,
+        "chunk_id": "4e7cbe1495a38c21205f84cbcabd51ef",
+        "locator": {
+          "kind": "paragraph",
+          "paragraph": 1,
+          "part": "word/document.xml",
+          "element_path": "/w:document/w:body/w:p",
+          "role": "body",
+          "section": 1,
+          "style_id": "Normal",
+          "source_id": "rs_865e6fce6758e0e968cef864055f6bb5",
+          "section_path": [],
+          "start": 0,
+          "end": 40,
+          "block_kind": "paragraph",
+          "content_revision": 2,
+          "original_block_id": "paragraph_1",
+          "source_layer": "approved_machine",
+          "original_source_ref": {
+            "asset_id": "derived:875e833c764bb347bfd97aef41c7dcbb",
+            "location": {
+              "kind": "paragraph",
+              "paragraph": 1,
+              "part": "word/document.xml",
+              "element_path": "/w:document/w:body/w:p",
+              "role": "body",
+              "section": 1,
+              "style_id": "Normal"
+            }
+          },
+          "as_of": "2026-12-26"
+        },
+        "text": "This is a macro word processing document"
+      }
+    ]
+  },
+  "citation": {
+    "document_id": "doc_5c7eb95eb3cd441e8857ffa27bb2af18",
+    "revision": 1,
+    "content_revision": 2,
+    "chunk_id": "4e7cbe1495a38c21205f84cbcabd51ef",
+    "locator": {
+      "kind": "paragraph",
+      "paragraph": 1,
+      "part": "word/document.xml",
+      "element_path": "/w:document/w:body/w:p",
+      "role": "body",
+      "section": 1,
+      "style_id": "Normal",
+      "source_id": "rs_865e6fce6758e0e968cef864055f6bb5",
+      "section_path": [],
+      "start": 0,
+      "end": 40,
+      "block_kind": "paragraph",
+      "content_revision": 2,
+      "original_block_id": "paragraph_1",
+      "source_layer": "approved_machine",
+      "original_source_ref": {
+        "asset_id": "derived:875e833c764bb347bfd97aef41c7dcbb",
+        "location": {
+          "kind": "paragraph",
+          "paragraph": 1,
+          "part": "word/document.xml",
+          "element_path": "/w:document/w:body/w:p",
+          "role": "body",
+          "section": 1,
+          "style_id": "Normal"
+        }
+      },
+      "as_of": "2026-12-26"
+    },
+    "text": "This is a macro word processing document"
+  },
+  "public_doc_upload_rejected": true,
+  "real_parser_converter_worker": true
+}

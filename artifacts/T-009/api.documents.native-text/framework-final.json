@@ -1,0 +1,50 @@
+{
+  "note": "Framework/documentation checks after P24. Application evidence is in other artifacts.",
+  "checks": [
+    {
+      "name": "check",
+      "cmd": ".\\.venv\\Scripts\\python.exe -B -X utf8 tools/vibe.py check",
+      "chunk_id": "c15d21",
+      "wall_time_seconds": 0.7950578,
+      "exit_code": 0,
+      "original_token_count": 71,
+      "output": "OK · 20 skill đã khóa khớp nội dung. Chưa xác minh IDE hoặc chất lượng.\r\nOK · 89 file lõi · 14 mục + 2 phụ lục · 15 skill · 10 ca eval · 60 dòng AGENTS.md · 8 luồng dự án.\r\nĐây là kiểm tra bộ khung. Chưa xác minh ứng dụng hoặc CI.\r\n"
+    },
+    {
+      "name": "intake",
+      "cmd": ".\\.venv\\Scripts\\python.exe -B -X utf8 tools/vibe.py intake",
+      "chunk_id": "7a1f7c",
+      "wall_time_seconds": 0.6207538,
+      "exit_code": 0,
+      "original_token_count": 41,
+      "output": "A · Đọc SPEC · Phạm vi ĐÃ CHỐT · 0 câu đang mở\r\nĐã ghi nhận chốt phạm vi, không còn P0 mở. Đọc playbook/codebase-initialization.md.\r\n"
+    },
+    {
+      "name": "plan",
+      "cmd": ".\\.venv\\Scripts\\python.exe -B -X utf8 tools/plan.py check",
+      "chunk_id": "8e2484",
+      "wall_time_seconds": 0.495406,
+      "exit_code": 0,
+      "original_token_count": 25,
+      "output": "Bảng hợp lệ về cấu trúc · 9 task. Chưa xác minh quyền, AC hoặc bằng chứng.\r\n"
+    },
+    {
+      "name": "next",
+      "cmd": ".\\.venv\\Scripts\\python.exe -B -X utf8 tools/plan.py next",
+      "chunk_id": "26e263",
+      "wall_time_seconds": 0.467101,
+      "exit_code": 0,
+      "original_token_count": 49,
+      "output": "Bảng hợp lệ về cấu trúc · 9 task. Chưa xác minh quyền, AC hoặc bằng chứng.\r\nChưa có ứng viên. Kiểm tra trạng thái, phụ thuộc và quyết định còn thiếu.\r\n"
+    },
+    {
+      "name": "repo",
+      "cmd": ".\\.venv\\Scripts\\python.exe -B -X utf8 -m scripts.check_repo",
+      "chunk_id": "0de896",
+      "wall_time_seconds": 2.0651544,
+      "exit_code": 0,
+      "original_token_count": 17,
+      "output": "54 lessons, local links, 15 API paths and authentication checked\r\n"
+    }
+  ]
+}

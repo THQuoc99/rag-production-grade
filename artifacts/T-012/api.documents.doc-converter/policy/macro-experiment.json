@@ -1,0 +1,16 @@
+{
+  "format": "odt",
+  "library_present_after_reload": true,
+  "hardened_auto_macro_ran": false,
+  "positive_control_auto_macro_ran": false,
+  "positive_control_marker": null,
+  "direct_invocation_ran": true,
+  "direct_error_type": null,
+  "source_sha256": "0d120c39a73346bdd450f653757e400019fac1b3faaac2145b10f3b3967eba89",
+  "doc_vba_execution_tested": false,
+  "status": "NOT_VERIFIED_AUTO_TRIGGER",
+  "synthetic_only": true,
+  "fixture_script_sha256": "acb56e992d4106518e375d37134e99ded1977f0653b5c89ac64d186b70fb34a9",
+  "image_id": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+  "reason": "Direct invocation runs; automatic OnLoad positive control did not run. This cannot prove suppression or DOC/VBA behavior."
+}

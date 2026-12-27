@@ -1,0 +1,162 @@
+.venv\Scripts\python.exe : test_purge_removes_all_revision_assets_and_preserves_other_document (tests.integration.test_
+asset_lifecycle.AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document) ... Executing 
+<Task pending name='Task-1' coro=<AssetLifecycle.asyncSetUp() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:19> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.188 seconds
+At line:2 char:197
++ ... 059,BLE001; .venv\Scripts\python.exe -m unittest tests.integration.te ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_purge_remo...k 0.188 seconds:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:116> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.265 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:116> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+Executing <Task pending name='Task-2' 
+coro=<AssetLifecycle.test_purge_removes_all_revision_assets_and_preserves_other_document() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:125> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+ok
+test_stale_purge_owner_cannot_delete_objects 
+(tests.integration.test_asset_lifecycle.AssetLifecycle.test_stale_purge_owner_cannot_delete_objects) ... Executing 
+<Task pending name='Task-10' coro=<AssetLifecycle.test_stale_purge_owner_cannot_delete_objects() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:184> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.157 seconds
+Executing <Task pending name='Task-10' coro=<AssetLifecycle.test_stale_purge_owner_cannot_delete_objects() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:184> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_storage_failure_keeps_manifest_and_new_worker_retries_purge (tests.integration.test_asset_lifecycle.AssetLifecycle
+.test_storage_failure_keeps_manifest_and_new_worker_retries_purge) ... Executing <Task pending name='Task-17' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:142> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.141 seconds
+Executing <Task pending name='Task-17' 
+coro=<AssetLifecycle.test_storage_failure_keeps_manifest_and_new_worker_retries_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:142> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated (tests.integration.test_asset_lifecycle.AssetLife
+cycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated) ... Executing <Task pending 
+name='Task-24' coro=<AssetLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:209> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.140 seconds
+Executing <Task pending name='Task-24' 
+coro=<AssetLifecycle.test_sweep_recognizes_internal_doc_without_removing_live_or_unrelated() running at 
+D:\cun\rag-fastapi\tests\integration\test_asset_lifecycle.py:209> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_failed_replacement_and_integrity (tests.integration.test_txt.Txt.test_failed_replacement_and_integrity) ... ok
+test_lease_and_delete_in_flight (tests.integration.test_txt.Txt.test_lease_and_delete_in_flight) ... ok
+test_reject_before_enqueue (tests.integration.test_txt.Txt.test_reject_before_enqueue) ... ok
+test_replay_concurrent_writers (tests.integration.test_txt.Txt.test_replay_concurrent_writers) ... ok
+test_retry_budget_and_orphans (tests.integration.test_txt.Txt.test_retry_budget_and_orphans) ... ok
+test_rollback_and_revocation_during_storage 
+(tests.integration.test_txt.Txt.test_rollback_and_revocation_during_storage) ... ok
+test_roundtrip (tests.integration.test_txt.Txt.test_roundtrip) ... ok
+test_version_history_without_group_layer (tests.integration.test_txt.Txt.test_version_history_without_group_layer) ... 
+ok
+test_additive_asset_migration_upgrades_and_repeats 
+(tests.integration.test_canonical.CanonicalDocuments.test_additive_asset_migration_upgrades_and_repeats) ... ok
+test_converted_asset_is_stored_separately_and_served_by_source_id (tests.integration.test_canonical.CanonicalDocuments.
+test_converted_asset_is_stored_separately_and_served_by_source_id) ... Executing <Task pending name='Task-102' 
+coro=<CanonicalDocuments.test_converted_asset_is_stored_separately_and_served_by_source_id() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:266> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.125 seconds
+ok
+test_docx_formula_projection_reaches_authorized_canonical_source 
+(tests.integration.test_canonical.CanonicalDocuments.test_docx_formula_projection_reaches_authorized_canonical_source) 
+... Executing <Task pending name='Task-111' 
+coro=<CanonicalDocuments.test_docx_formula_projection_reaches_authorized_canonical_source() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:125> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.703 seconds
+ok
+test_docx_header_section_refs_reach_canonical_source 
+(tests.integration.test_canonical.CanonicalDocuments.test_docx_header_section_refs_reach_canonical_source) ... 
+Executing <Task pending name='Task-118' 
+coro=<CanonicalDocuments.test_docx_header_section_refs_reach_canonical_source() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:155> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.625 seconds
+ok
+test_invalid_snapshot_returns_safe_error 
+(tests.integration.test_canonical.CanonicalDocuments.test_invalid_snapshot_returns_safe_error) ... Executing <Task 
+pending name='Task-125' coro=<CanonicalDocuments.test_invalid_snapshot_returns_safe_error() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:232> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.406 seconds
+ok
+test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file (tests.integration.test_canonical.CanonicalDocumen
+ts.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file) ... Executing <Task pending name='Task-131' 
+coro=<CanonicalDocuments.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_canonical.py:32> 
+cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+Executing <Task pending name='Task-132' 
+coro=<CanonicalDocuments.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:212> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+Executing <Task pending name='Task-132' 
+coro=<CanonicalDocuments.test_old_revision_not_backfilled_and_new_snapshot_preserves_old_file() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:223> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+ok
+test_snapshot_access_requires_current_management_scope 
+(tests.integration.test_canonical.CanonicalDocuments.test_snapshot_access_requires_current_management_scope) ... 
+Executing <Task pending name='Task-140' 
+coro=<CanonicalDocuments.test_snapshot_access_requires_current_management_scope() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:323> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+ok
+test_snapshot_roundtrip_all_formats_pagination_and_purge 
+(tests.integration.test_canonical.CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge) ... 
+Executing <Task pending name='Task-147' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> 
+took 0.187 seconds
+Executing <Task pending name='Task-147' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+Executing <Task pending name='Task-147' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.375 seconds
+Executing <Task pending name='Task-147' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.563 seconds
+Executing <Task pending name='Task-147' 
+coro=<CanonicalDocuments.test_snapshot_roundtrip_all_formats_pagination_and_purge() running at 
+D:\cun\rag-fastapi\tests\integration\test_canonical.py:71> cb=[_run_until_complete_cb() at 
+D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at 
+D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.516 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 11.394s
+
+OK

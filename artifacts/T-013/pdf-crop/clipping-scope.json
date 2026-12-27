@@ -1,0 +1,30 @@
+﻿{
+    "checkpoint":  "T-013 hybrid-v7 clipping",
+    "generated_at":  "2026-12-27",
+    "files":  [
+                  {
+                      "path":  "app/ingest/pdf_text_trust.py",
+                      "sha256":  "6AFF4C92B7327D429C6258CDC108EE852D42EAD85EEB244F78397C4E7767602E"
+                  },
+                  {
+                      "path":  "app/ingest/pdf_ocr.py",
+                      "sha256":  "81888779E408D2B38D72041C0D28D0E64CDE997104D143A84F644FE683690AD7"
+                  },
+                  {
+                      "path":  "tests/unit/test_pdf_text_trust.py",
+                      "sha256":  "F60E23A8A6D515AF15B6F95250DD10257FA241A8D0C7D4B0792E1B075BEF1831"
+                  },
+                  {
+                      "path":  "tests/unit/test_pdf_ocr.py",
+                      "sha256":  "EB9C77BFFA0BAD3D2EFF68B4FAD220D20CC0C42E150A80866E34DC5437B76BC1"
+                  },
+                  {
+                      "path":  "tests/document_fixtures.py",
+                      "sha256":  "D9F4E37886D60681182A962B4BC40E815D5D3E9A01184CB45F41F34FA160D5C8"
+                  },
+                  {
+                      "path":  "tests/integration/test_image_workflow.py",
+                      "sha256":  "A0F19101ED2255D5C084A08E787DF6FEDFA3D2681EFD4F04C0C1631CE367DD58"
+                  }
+              ]
+}

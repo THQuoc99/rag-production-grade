@@ -1,0 +1,8 @@
+{
+  "decision": "Q-026",
+  "quote": "Approved exact 19 wheels and 3 models per ADR-008, isolated development/benchmark only.",
+  "wheel_count": 19,
+  "model_count": 3,
+  "production": false,
+  "Q027_approved": false
+}

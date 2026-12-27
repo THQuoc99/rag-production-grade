@@ -1,0 +1,15 @@
+{
+  "app/ingest/image_decode.py": "b86cff7b24510020fa2d1e58f9a8205c8ac7b8b5e6669786e00eed4383b4f784",
+  "app/ingest/image_ocr.py": "85acaef59915d9e1b856b9f376e3db3f62b75dbce8b102e833f6ed0e9b4c85d2",
+  "app/ingest/canonical.py": "9611b1abf44e339be244f45e3ba8e65e6a81802d0f7e638f2b93c6a23880125d",
+  "app/ingest/docx_images.py": "a9456f8b16552828bd43ede9541f75c07597947d7ea0a517d8d1040ca03de930",
+  "app/ingest/quality.py": "6d28e0b73cf24b780a76fb8702243c62fa23223f8e69ea3a6a4119ffcf5bc234",
+  "tests/document_fixtures.py": "d2bf293f19d4d3cc0227f85fabaa5a8105bc4eb15b8188e0fa5f565994c1f6e5",
+  "tests/unit/test_image_decode.py": "e734930ff588f53b1a7b41bc98aa36f7d08b59422b65cbebbf077a1c10622531",
+  "tests/unit/test_source_regions.py": "f2a577933ccab91125abd061fe3558a1eb054a597f26a18cb9c709dca177ab94",
+  "tests/unit/test_docx_images.py": "3d507bc925217e59ecefff4113d627dbdce19472ec523d78d3ccf76f522fad2e",
+  "tests/integration/test_image_workflow.py": "62762fbc540d7919a6fb9ed3bab50810d129c78896f3ccd8f57dfeca1adb0b01",
+  "tests/integration/test_docx_images.py": "e61666a791fa15b23ba202f09772cc503bb14d340bed2c4caab431f6c6eddb31",
+  "scripts/check_uint16_images.py": "ff84214fd7a124f0931cd97d8eb4a4f3f8ca483f27cee22ee1ecf5d0fed8f81c",
+  "web/src/lib/citations.ts": "0d70852a220ab0a202d3a95a80cd4e8e186ec5e3e8de92f1127ed8e4ff02367d"
+}

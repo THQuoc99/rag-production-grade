@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "confirmed_by": "goals.update_goal",
+  "blocking_decisions": [
+    "Q-030",
+    "Q-029"
+  ],
+  "audit": "frontier-audit.md",
+  "goal_complete": false
+}

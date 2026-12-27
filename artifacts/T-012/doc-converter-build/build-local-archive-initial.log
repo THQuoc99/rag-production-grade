@@ -1,0 +1,214 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 872B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#2 ...
+
+#3 [auth] library/debian:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#2 DONE 3.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 76B 0.0s done
+#4 DONE 0.0s
+
+#5 [stage-0 1/3] FROM docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#5 resolve docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea 0.0s done
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 11.19MB 225.6s
+#6 ...
+
+#5 [stage-0 1/3] FROM docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+#5 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 3.3s done
+#5 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 227.3s done
+#5 DONE 230.7s
+
+#6 [internal] load build context
+#6 transferring context: 122.69MB 230.7s
+#6 transferring context: 147.95MB 6.6s done
+#6 DONE 6.7s
+
+#7 [stage-0 2/3] RUN --mount=type=bind,source=debs,target=/debs,readonly     DEBIAN_FRONTEND=noninteractive apt-get --yes --no-download --no-remove       --no-install-recommends install /debs/*.deb     && mkdir -p /work && chown 65532:65532 /work
+#7 0.282 Reading package lists...
+#7 0.368 Building dependency tree...
+#7 0.369 Reading state information...
+#7 0.369 libssl3t64 is already the newest version (3.5.10-1~deb13u1).
+#7 0.369 libssl3t64 set to manually installed.
+#7 0.369 libacl1 is already the newest version (2.3.2-2+b1).
+#7 0.369 libacl1 set to manually installed.
+#7 0.369 libsqlite3-0 is already the newest version (3.46.1-7+deb13u2).
+#7 0.369 libsqlite3-0 set to manually installed.
+#7 0.369 libcrypt1 is already the newest version (1:4.4.38-1).
+#7 0.369 libcrypt1 set to manually installed.
+#7 0.369 openssl-provider-legacy is already the newest version (3.5.10-1~deb13u1).
+#7 0.369 openssl-provider-legacy set to manually installed.
+#7 0.369 libdb5.3t64 is already the newest version (5.3.28+dfsg2-9).
+#7 0.369 libdb5.3t64 set to manually installed.
+#7 0.369 libnettle8t64 is already the newest version (3.10.1-1).
+#7 0.369 libnettle8t64 set to manually installed.
+#7 0.369 debconf is already the newest version (1.5.91).
+#7 0.369 debconf set to manually installed.
+#7 0.369 libcap-ng0 is already the newest version (0.8.5-4+b1).
+#7 0.369 libcap-ng0 set to manually installed.
+#7 0.369 tar is already the newest version (1.35+dfsg-3.1).
+#7 0.369 tar set to manually installed.
+#7 0.369 libzstd1 is already the newest version (1.5.7+dfsg-1+deb13u1).
+#7 0.369 libzstd1 set to manually installed.
+#7 0.369 libdebconfclient0 is already the newest version (0.280).
+#7 0.369 libdebconfclient0 set to manually installed.
+#7 0.369 tzdata is already the newest version (2026f-0+deb13u1).
+#7 0.369 tzdata set to manually installed.
+#7 0.369 libsepol2 is already the newest version (3.8.1-1).
+#7 0.369 libsepol2 set to manually installed.
+#7 0.369 passwd is already the newest version (1:4.17.5-0+deb13u1).
+#7 0.369 passwd set to manually installed.
+#7 0.369 libgcc-s1 is already the newest version (14.2.0-19).
+#7 0.369 libgcc-s1 set to manually installed.
+#7 0.369 libaudit1 is already the newest version (1:4.0.2-2+deb13u1).
+#7 0.369 libaudit1 set to manually installed.
+#7 0.369 dpkg is already the newest version (1.22.22).
+#7 0.369 dpkg set to manually installed.
+#7 0.369 login.defs is already the newest version (1:4.17.5-0+deb13u1).
+#7 0.369 login.defs set to manually installed.
+#7 0.369 libpam0g is already the newest version (1.7.0-5).
+#7 0.369 libpam0g set to manually installed.
+#7 0.369 gcc-14-base is already the newest version (14.2.0-19).
+#7 0.369 gcc-14-base set to manually installed.
+#7 0.369 libattr1 is already the newest version (1:2.5.2-3).
+#7 0.369 libattr1 set to manually installed.
+#7 0.369 libsemanage-common is already the newest version (3.8.1-1).
+#7 0.369 libsemanage-common set to manually installed.
+#7 0.369 libselinux1 is already the newest version (3.8.1-1).
+#7 0.369 libselinux1 set to manually installed.
+#7 0.369 libmount1 is already the newest version (2.41.5-0+deb13u1).
+#7 0.369 libmount1 set to manually installed.
+#7 0.369 libmd0 is already the newest version (1.1.0-2+b1).
+#7 0.369 libmd0 set to manually installed.
+#7 0.369 libblkid1 is already the newest version (2.41.5-0+deb13u1).
+#7 0.369 libblkid1 set to manually installed.
+#7 0.369 libcap2 is already the newest version (1:2.75-10+deb13u1+b3).
+#7 0.369 libcap2 set to manually installed.
+#7 0.369 libtinfo6 is already the newest version (6.5+20250216-2).
+#7 0.369 libtinfo6 set to manually installed.
+#7 0.369 zlib1g is already the newest version (1:1.3.dfsg+really1.3.1-1+deb13u1).
+#7 0.369 zlib1g set to manually installed.
+#7 0.369 libpam-modules is already the newest version (1.7.0-5).
+#7 0.369 libpam-modules set to manually installed.
+#7 0.369 libsystemd0 is already the newest version (257.13-1~deb13u1).
+#7 0.369 libsystemd0 set to manually installed.
+#7 0.369 libstdc++6 is already the newest version (14.2.0-19).
+#7 0.369 libstdc++6 set to manually installed.
+#7 0.369 init-system-helpers is already the newest version (1.69~deb13u1).
+#7 0.369 init-system-helpers set to manually installed.
+#7 0.369 libhogweed6t64 is already the newest version (3.10.1-1).
+#7 0.369 libhogweed6t64 set to manually installed.
+#7 0.369 liblzma5 is already the newest version (5.8.1-1+deb13u2).
+#7 0.369 liblzma5 set to manually installed.
+#7 0.369 perl-base is already the newest version (5.40.1-6+deb13u1).
+#7 0.369 perl-base set to manually installed.
+#7 0.369 libaudit-common is already the newest version (1:4.0.2-2+deb13u1).
+#7 0.369 libaudit-common set to manually installed.
+#7 0.369 libuuid1 is already the newest version (2.41.5-0+deb13u1).
+#7 0.369 libuuid1 set to manually installed.
+#7 0.369 libbz2-1.0 is already the newest version (1.0.8-6).
+#7 0.369 libbz2-1.0 set to manually installed.
+#7 0.369 libpam-modules-bin is already the newest version (1.7.0-5).
+#7 0.369 libpam-modules-bin set to manually installed.
+#7 0.369 base-passwd is already the newest version (3.6.7).
+#7 0.369 base-passwd set to manually installed.
+#7 0.369 libgmp10 is already the newest version (2:6.3.0+dfsg-3).
+#7 0.369 libgmp10 set to manually installed.
+#7 0.372 libpcre2-8-0 is already the newest version (10.46-1~deb13u3).
+#7 0.372 libpcre2-8-0 set to manually installed.
+#7 0.372 libbsd0 is already the newest version (0.12.2-2).
+#7 0.372 libbsd0 set to manually installed.
+#7 0.372 libc6 is already the newest version (2.41-12+deb13u6).
+#7 0.372 libc6 set to manually installed.
+#7 0.372 libsemanage2 is already the newest version (3.8.1-1).
+#7 0.372 libsemanage2 set to manually installed.
+#7 0.372 Suggested packages:
+#7 0.372   liblocale-gettext-perl perl cron quota dbus-user-session libpam-systemd
+#7 0.372   pinentry-gnome3 tor gpg-wks-server parcimonie xloadimage scdaemon tpm2daemon
+#7 0.372   rng-tools low-memory-monitor gnutls-bin krb5-doc krb5-user liblcms2-utils
+#7 0.372   raptor2-utils rasqal-utils librdf-storage-mysql librdf-storage-postgresql
+#7 0.372   librdf-storage-sqlite librdf-storage-virtuoso redland-utils libreoffice-base
+#7 0.372   access2base-doc python3-scriptforge fonts-crosextra-caladea
+#7 0.372   fonts-crosextra-carlito libreoffice-java-common default-jre | java-runtime
+#7 0.372   | java8-runtime | jre pinentry-doc python3-doc python3-tk python3-venv
+#7 0.372   python3.13-venv python3.13-doc binutils binfmt-support readline-doc
+#7 0.372 Recommended packages:
+#7 0.372   fonts-liberation-sans-narrow gnupg-utils gpg-wks-client gpgv ca-certificates
+#7 0.372   libglib2.0-data shared-mime-info xdg-user-dirs libgpg-error-l10n
+#7 0.372   hunspell-en-us | hunspell-dictionary | myspell-dictionary krb5-locales
+#7 0.372   libldap-common libgpm2 poppler-data publicsuffix xdg-utils apparmor
+#7 0.372   libpaper-utils libreoffice-math-nogui libsasl2-modules psmisc
+#7 0.372   linux-sysctl-defaults
+#7 0.484 The following NEW packages will be installed:
+#7 0.484   adduser dirmngr fontconfig fontconfig-config fonts-liberation
+#7 0.484   fonts-opensymbol gnupg gnupg-l10n gpg gpg-agent gpgconf gpgsm
+#7 0.484   libabsl20240722 libabw-0.1-1 libargon2-1 libassuan9 libatomic1
+#7 0.484   libboost-iostreams1.83.0 libboost-locale1.83.0 libboost-thread1.83.0
+#7 0.484   libbrotli1 libcairo2 libclucene-contribs1t64 libclucene-core1t64
+#7 0.484   libcmis-0.6-6t64 libcom-err2 libcurl3t64-gnutls libcurl4t64 libdconf1
+#7 0.484   libdeflate0 libe-book-0.1-1 libeot0 libepubgen-0.1-1 libetonyek-0.1-1
+#7 0.484   libexpat1 libexttextcat-2.0-0 libexttextcat-data libffi8 libfontconfig1
+#7 0.484   libfreetype6 libgcrypt20 libglib2.0-0t64 libgnutls30t64 libgpg-error0
+#7 0.484   libgpgme11t64 libgpgmepp6t64 libgraphite2-3 libgssapi-krb5-2
+#7 0.484   libharfbuzz-icu0 libharfbuzz-subset0 libharfbuzz0b libhunspell-1.7-0
+#7 0.484   libhyphen0 libicu76 libidn2-0 libjbig0 libjpeg62-turbo libk5crypto3
+#7 0.484   libkeyutils1 libkrb5-3 libkrb5support0 libksba8 liblangtag-common
+#7 0.484   liblangtag1 liblcms2-2 libldap2 liblerc4 libltdl7 libmd4c0 libmhash2
+#7 0.484   libmwaw-0.3-3 libmythes-1.2-0 libncursesw6 libnghttp2-14 libnghttp3-9
+#7 0.484   libngtcp2-16 libngtcp2-crypto-gnutls8 libnpth0t64 libnspr4 libnss3
+#7 0.484   libnumbertext-1.0-0 libnumbertext-data libodfgen-0.1-1 libopenjp2-7
+#7 0.484   libp11-kit0 libpixman-1-0 libpng16-16t64 libpoppler147 libproc2-0 libpsl5t64
+#7 0.484   libpython3-stdlib libpython3.13 libpython3.13-minimal libpython3.13-stdlib
+#7 0.484   libraptor2-0 librasqal3t64 librdf0t64 libreadline8t64 libreoffice-base-core
+#7 0.484   libreoffice-common libreoffice-core-nogui libreoffice-style-colibre
+#7 0.484   libreoffice-uiconfig-common libreoffice-writer-nogui librevenge-0.0-0
+#7 0.484   librtmp1 libsasl2-2 libsasl2-modules-db libsharpyuv0 libssh2-1t64
+#7 0.484   libstaroffice-0.0-0 libtasn1-6 libtext-charwidth-perl libtext-wrapi18n-perl
+#7 0.484   libtiff6 libunistring5 libuno-cppu3t64 libuno-cppuhelpergcc3-3t64
+#7 0.484   libuno-purpenvhelpergcc3-3t64 libuno-sal3t64 libuno-salhelpergcc3-3t64
+#7 0.484   libwebp7 libwpd-0.10-10 libwpg-0.3-3 libwps-0.4-4 libx11-6 libx11-data
+#7 0.484   libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6 libxext6 libxml2
+#7 0.484   libxmlsec1t64 libxmlsec1t64-nss libxrender1 libxslt1.1 libyajl2 libzxcvbn0
+#7 0.484   media-types netbase pinentry-curses procps python3 python3-minimal
+#7 0.484   python3-uno python3.13 python3.13-minimal readline-common sensible-utils ucf
+#7 0.484   uno-libs-private ure
+#7 0.627 0 upgraded, 154 newly installed, 0 to remove and 0 not upgraded.
+#7 0.627 After this operation, 419 MB of additional disk space will be used.
+#7 0.627 E: Internal Error, Pathname to install is not absolute 'libexpat1_2.9.0-1~deb13u1_amd64.deb'
+#7 ERROR: process "/bin/sh -c DEBIAN_FRONTEND=noninteractive apt-get --yes --no-download --no-remove       --no-install-recommends install /debs/*.deb     && mkdir -p /work && chown 65532:65532 /work" did not complete successfully: exit code: 100
+------
+ > [stage-0 2/3] RUN --mount=type=bind,source=debs,target=/debs,readonly     DEBIAN_FRONTEND=noninteractive apt-get --yes --no-download --no-remove       --no-install-recommends install /debs/*.deb     && mkdir -p /work && chown 65532:65532 /work:
+0.484   libuno-purpenvhelpergcc3-3t64 libuno-sal3t64 libuno-salhelpergcc3-3t64
+0.484   libwebp7 libwpd-0.10-10 libwpg-0.3-3 libwps-0.4-4 libx11-6 libx11-data
+0.484   libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6 libxext6 libxml2
+0.484   libxmlsec1t64 libxmlsec1t64-nss libxrender1 libxslt1.1 libyajl2 libzxcvbn0
+0.484   media-types netbase pinentry-curses procps python3 python3-minimal
+0.484   python3-uno python3.13 python3.13-minimal readline-common sensible-utils ucf
+0.484   uno-libs-private ure
+0.627 0 upgraded, 154 newly installed, 0 to remove and 0 not upgraded.
+0.627 After this operation, 419 MB of additional disk space will be used.
+0.627 E: Internal Error, Pathname to install is not absolute 'libexpat1_2.9.0-1~deb13u1_amd64.deb'
+------
+Dockerfile:5
+--------------------
+   4 |     # BuildKit mounts only this build context's public packages; no host data or secrets.
+   5 | >>> RUN --mount=type=bind,source=debs,target=/debs,readonly \
+   6 | >>>     DEBIAN_FRONTEND=noninteractive apt-get --yes --no-download --no-remove \
+   7 | >>>       --no-install-recommends install /debs/*.deb \
+   8 | >>>     && mkdir -p /work && chown 65532:65532 /work
+   9 |     ENV LANG=C.UTF-8 HOME=/work PYTHONDONTWRITEBYTECODE=1 \
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c DEBIAN_FRONTEND=noninteractive apt-get --yes --no-download --no-remove       --no-install-recommends install /debs/*.deb     && mkdir -p /work && chown 65532:65532 /work" did not complete successfully: exit code: 100
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/6m0hhk3gedlx7pjvwqsck8tl6

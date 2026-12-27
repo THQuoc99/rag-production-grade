@@ -1,0 +1,81 @@
+test_active_external_field_is_refused_even_in_nested_instruction (tests.unit.test_docx_fields.DocxFields.test_active_external_field_is_refused_even_in_nested_instruction) ... FAIL
+test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages (tests.unit.test_docx_fields.DocxFields.test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages) ... ERROR
+test_missing_cache_and_unbalanced_field_are_explicit_errors (tests.unit.test_docx_fields.DocxFields.test_missing_cache_and_unbalanced_field_are_explicit_errors) ... FAIL
+test_nested_instruction_result_does_not_leak_as_visible_text (tests.unit.test_docx_fields.DocxFields.test_nested_instruction_result_does_not_leak_as_visible_text) ... FAIL
+test_simple_cached_field_retains_value_and_provenance (tests.unit.test_docx_fields.DocxFields.test_simple_cached_field_retains_value_and_provenance) ... ERROR
+
+======================================================================
+ERROR: test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages (tests.unit.test_docx_fields.DocxFields.test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fields.py", line 81, in test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages
+    self.assertEqual(source["locator"]["fields"][0]["kind"],"TOC")
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'fields'
+
+======================================================================
+ERROR: test_simple_cached_field_retains_value_and_provenance (tests.unit.test_docx_fields.DocxFields.test_simple_cached_field_retains_value_and_provenance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fields.py", line 35, in test_simple_cached_field_retains_value_and_provenance
+    result=extract("fields.docx",raw(doc))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 277, in extract
+    return process(filename, raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 95, in extract
+    return selected.extract(raw, encoding)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_processors.py", line 32, in extract
+    extracted = self.read(decoded.text if decoded else raw)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\document_formats.py", line 188, in _docx_sources
+    return read(raw)
+           ^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 381, in read
+    return NativeExtraction(Reader(document).extract(), core_metadata(document))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 289, in extract
+    self.guard(body)
+  File "D:\cun\rag-fastapi\app\ingest\docx_structure.py", line 285, in guard
+    raise Problem(422, "unsupported_docx_content")
+app.core.errors.Problem: unsupported_docx_content
+
+======================================================================
+FAIL: test_active_external_field_is_refused_even_in_nested_instruction (tests.unit.test_docx_fields.DocxFields.test_active_external_field_is_refused_even_in_nested_instruction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fields.py", line 64, in test_active_external_field_is_refused_even_in_nested_instruction
+    self.assertEqual(caught.exception.code,"active_content")
+AssertionError: 'unsupported_docx_content' != 'active_content'
+- unsupported_docx_content
++ active_content
+
+
+======================================================================
+FAIL: test_missing_cache_and_unbalanced_field_are_explicit_errors (tests.unit.test_docx_fields.DocxFields.test_missing_cache_and_unbalanced_field_are_explicit_errors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fields.py", line 69, in test_missing_cache_and_unbalanced_field_are_explicit_errors
+    self.assertEqual(caught.exception.code,"field_cache_missing")
+AssertionError: 'unsupported_docx_content' != 'field_cache_missing'
+- unsupported_docx_content
++ field_cache_missing
+
+
+======================================================================
+FAIL: test_nested_instruction_result_does_not_leak_as_visible_text (tests.unit.test_docx_fields.DocxFields.test_nested_instruction_result_does_not_leak_as_visible_text)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_docx_fields.py", line 51, in test_nested_instruction_result_does_not_leak_as_visible_text
+    self.assertEqual(source["text"],"Before Approved After")
+AssertionError: 'Before HIDDEN_OPERANDApproved After' != 'Before Approved After'
+- Before HIDDEN_OPERANDApproved After
+?        --------------
++ Before Approved After
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.621s
+
+FAILED (failures=3, errors=2)

@@ -1,0 +1,86 @@
+{
+  "fixture_sha256": "39e9608c711d38f298ed20a5bfae12fcdaed6f4be2be4d26db670475216ca393",
+  "runtime_script_sha256": "0c3b09ed29a7b04d36fbae2835e4e66c9ce95e05543cf2ff9cf15115ee471b46",
+  "word_loader_called": false,
+  "macro_executed": false,
+  "modules": [
+    {
+      "stream": "/Macros/VBA/Module1",
+      "source_offset": 1587,
+      "source": "Attribute VB_Name = \"Module1\"\r\nSub TestMacro()\r\n'\r\n' TestMacro Macro\r\n' This is a test macro\r\n'\r\n\r\n'\r\n    ActiveDocument.Paragraphs(1).Range.Text = \"This is a macro word processing document\"\r\nEnd Sub\r\n\r\n",
+      "stream_bytes": 1766
+    },
+    {
+      "stream": "/Macros/VBA/ThisDocument",
+      "source_offset": 775,
+      "source": "Attribute VB_Name = \"ThisDocument\"\r\nAttribute VB_Base = \"1Normal.ThisDocument\"\r\nAttribute VB_GlobalNameSpace = False\r\nAttribute VB_Creatable = False\r\nAttribute VB_PredeclaredId = True\r\nAttribute VB_Exposed = True\r\nAttribute VB_TemplateDerived = True\r\nAttribute VB_Customizable = True\r\n",
+      "stream_bytes": 932
+    }
+  ],
+  "streams": [
+    {
+      "name": "/Data",
+      "bytes": 4096
+    },
+    {
+      "name": "/1Table",
+      "bytes": 6530
+    },
+    {
+      "name": "/Macros/VBA/dir",
+      "bytes": 570
+    },
+    {
+      "name": "/Macros/VBA/Module1",
+      "bytes": 1766
+    },
+    {
+      "name": "/Macros/VBA/__SRP_0",
+      "bytes": 1545
+    },
+    {
+      "name": "/Macros/VBA/__SRP_1",
+      "bytes": 70
+    },
+    {
+      "name": "/Macros/VBA/__SRP_2",
+      "bytes": 324
+    },
+    {
+      "name": "/Macros/VBA/__SRP_3",
+      "bytes": 103
+    },
+    {
+      "name": "/Macros/VBA/ThisDocument",
+      "bytes": 932
+    },
+    {
+      "name": "/Macros/VBA/_VBA_PROJECT",
+      "bytes": 2703
+    },
+    {
+      "name": "/Macros/PROJECT",
+      "bytes": 410
+    },
+    {
+      "name": "/Macros/PROJECTwm",
+      "bytes": 65
+    },
+    {
+      "name": "/\u0001CompObj",
+      "bytes": 121
+    },
+    {
+      "name": "/WordDocument",
+      "bytes": 4096
+    },
+    {
+      "name": "/\u0005SummaryInformation",
+      "bytes": 4096
+    },
+    {
+      "name": "/\u0005DocumentSummaryInformation",
+      "bytes": 4096
+    }
+  ]
+}

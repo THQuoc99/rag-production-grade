@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "No horizontal overflow at 320/768/1024/1440; four screenshots",
+    "Authorized original image loaded as bounded PNG with selected real OCR polygon",
+    "Keyboard Enter activates zoom to 150 percent",
+    "Real UI correction -> paginated issue resolution -> explicit approval -> worker indexing",
+    "Persisted audit history rendered",
+    "Keyboard Tab reaches an interactive control; full screen-reader audit remains unverified",
+    "No uncaught browser runtime exception"
+  ],
+  "passed": 7,
+  "limits": [
+    "Synthetic SQLite + memory store; separate PG/S3 evidence",
+    "No axe or screen reader audit installed",
+    "Image source viewer only; PDF/DOCX coverage remains separate"
+  ]
+}

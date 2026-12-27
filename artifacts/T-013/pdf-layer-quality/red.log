@@ -1,0 +1,33 @@
+test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) ... 
+  test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='alpha') ... FAIL
+  test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='white') ... FAIL
+  test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='optional') ... FAIL
+
+======================================================================
+FAIL: test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='alpha')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_ocr.py", line 130, in test_transparent_white_and_disabled_optional_layers_use_visible_pixels
+    self.assertNotIn("HIDDEN-CANARY-999", text)
+AssertionError: 'HIDDEN-CANARY-999' unexpectedly found in 'HIDDEN-CANARY-999\n Invoice INV-125. Payment 48 hours. Tài liu doanh nghip 125 triu dng.'
+
+======================================================================
+FAIL: test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='white')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_ocr.py", line 130, in test_transparent_white_and_disabled_optional_layers_use_visible_pixels
+    self.assertNotIn("HIDDEN-CANARY-999", text)
+AssertionError: 'HIDDEN-CANARY-999' unexpectedly found in 'HIDDEN-CANARY-999\n Invoice INV-125. Payment 48 hours. Tài liu doanh nghip 125 triu dng.'
+
+======================================================================
+FAIL: test_transparent_white_and_disabled_optional_layers_use_visible_pixels (tests.unit.test_pdf_ocr.HybridRouting.test_transparent_white_and_disabled_optional_layers_use_visible_pixels) (visibility='optional')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\cun\rag-fastapi\tests\unit\test_pdf_ocr.py", line 130, in test_transparent_white_and_disabled_optional_layers_use_visible_pixels
+    self.assertNotIn("HIDDEN-CANARY-999", text)
+AssertionError: 'HIDDEN-CANARY-999' unexpectedly found in 'HIDDEN-CANARY-999\n Invoice INV-125. Payment 48 hours. Tài liu doanh nghip 125 triu dng.'
+
+----------------------------------------------------------------------
+Ran 1 test in 21.670s
+
+FAILED (failures=3)

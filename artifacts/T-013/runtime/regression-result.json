@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "host_seconds": 115.141,
+  "image": "sha256:307cfc4deaf158b711d0f1a70a8baafcc6e0f84c78b37484b4f8e3516097cc4b",
+  "tests": 202,
+  "passed": 201,
+  "skipped": 1,
+  "unittest_seconds": 112.028
+}

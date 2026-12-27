@@ -1,0 +1,29 @@
+test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values (tests.unit.test_docx_structure.DocxStructure.test_content_controls_wrapping_rows_cells_and_paragraphs_do_not_drop_values) ... ok
+test_direct_list_depth_overrides_inherited_style (tests.unit.test_docx_structure.DocxStructure.test_direct_list_depth_overrides_inherited_style) ... ok
+test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference (tests.unit.test_docx_structure.DocxStructure.test_empty_rows_are_not_facts_and_vertical_continuation_keeps_origin_reference) ... ok
+test_explicitly_disabled_header_is_kept_as_data (tests.unit.test_docx_structure.DocxStructure.test_explicitly_disabled_header_is_kept_as_data) ... ok
+test_footnotes_and_endnotes_keep_ids_and_anchor_relationships (tests.unit.test_docx_structure.DocxStructure.test_footnotes_and_endnotes_keep_ids_and_anchor_relationships) ... ok
+test_header_footer_and_list_source_roles_are_preserved (tests.unit.test_docx_structure.DocxStructure.test_header_footer_and_list_source_roles_are_preserved) ... ok
+test_header_with_only_blank_data_rows_is_not_lost (tests.unit.test_docx_structure.DocxStructure.test_header_with_only_blank_data_rows_is_not_lost) ... ok
+test_merged_cells_have_unique_origin_spans_and_multiline_content (tests.unit.test_docx_structure.DocxStructure.test_merged_cells_have_unique_origin_spans_and_multiline_content) ... ok
+test_metadata_sections_caption_pagebreak_and_hyperlink_are_grounded (tests.unit.test_docx_structure.DocxStructure.test_metadata_sections_caption_pagebreak_and_hyperlink_are_grounded) ... ok
+test_vertical_merge_and_nested_table_preserve_values_without_duplicate_origin (tests.unit.test_docx_structure.DocxStructure.test_vertical_merge_and_nested_table_preserve_values_without_duplicate_origin) ... ok
+test_active_external_field_is_refused_even_in_nested_instruction (tests.unit.test_docx_fields.DocxFields.test_active_external_field_is_refused_even_in_nested_instruction) ... ok
+test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages (tests.unit.test_docx_fields.DocxFields.test_complex_field_can_span_paragraphs_without_executing_or_inventing_pages) ... ok
+test_missing_cache_and_unbalanced_field_are_explicit_errors (tests.unit.test_docx_fields.DocxFields.test_missing_cache_and_unbalanced_field_are_explicit_errors) ... ok
+test_nested_instruction_result_does_not_leak_as_visible_text (tests.unit.test_docx_fields.DocxFields.test_nested_instruction_result_does_not_leak_as_visible_text) ... ok
+test_simple_cached_field_retains_value_and_provenance (tests.unit.test_docx_fields.DocxFields.test_simple_cached_field_retains_value_and_provenance) ... ok
+test_heading_and_nested_list_keep_markers_line_references_and_characters (tests.unit.test_txt_structure.TxtStructure.test_heading_and_nested_list_keep_markers_line_references_and_characters) ... ok
+test_human_correction_recomputes_sentence_spans_without_mutating_machine (tests.unit.test_txt_structure.TxtStructure.test_human_correction_recomputes_sentence_spans_without_mutating_machine) ... ok
+test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints (tests.unit.test_txt_structure.TxtStructure.test_sentence_spans_do_not_split_amounts_abbreviations_or_unicode_codepoints) ... ok
+test_unicode_separator_does_not_invent_physical_lf_line (tests.unit.test_txt_structure.TxtStructure.test_unicode_separator_does_not_invent_physical_lf_line) ... ok
+test_irrelevant_heading_is_not_left_in_served_child_context (tests.unit.test_review_context.ReviewContext.test_irrelevant_heading_is_not_left_in_served_child_context) ... ok
+test_renamed_heading_updates_its_children_and_preserves_repeated_peer (tests.unit.test_review_context.ReviewContext.test_renamed_heading_updates_its_children_and_preserves_repeated_peer) ... ok
+test_rich_docx_preserves_source_roles_through_review_and_search (tests.integration.test_review.ReviewWorkflow.test_rich_docx_preserves_source_roles_through_review_and_search) ... Executing <Task pending name='Task-1' coro=<ReviewWorkflow.asyncSetUp() running at D:\cun\rag-fastapi\tests\integration\test_review.py:8> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.172 seconds
+Executing <Task pending name='Task-2' coro=<ReviewWorkflow.test_rich_docx_preserves_source_roles_through_review_and_search() running at D:\cun\rag-fastapi\tests\integration\test_review.py:467> cb=[_run_until_complete_cb() at D:\APP\Python\Python312\Lib\asyncio\base_events.py:182, <1 more>, WorkerThread.stop()] created at D:\APP\Python\Python312\Lib\asyncio\runners.py:100> took 0.750 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 3.101s
+
+OK
