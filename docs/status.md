@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**T-013 PDF người dùng:** Reader hybrid v9 + OCR Việt xử lý thành công 5 PDF giả tại `D:\cun\pdftesst`; các chuỗi đáp án 13 câu có mặt đúng trang, quan hệ bảng và tìm kiếm/citation thực chưa kiểm. Hai trang ảnh minh họa vẫn qua OCR; một ảnh hỗn hợp sinh chữ giả `000`, tiêu đề thẻ sai. [Kết quả từng file](document-intelligence/T-013-user-pdf-results.md). Chưa tích hợp gate, T-013 còn mở.
+
 **T-013 OCR gate · 28/12/2026:** Chạy OCR Việt trên 29 vùng giả do người dùng cung cấp: so khớp chuỗi chính xác 106/108 trường bắt buộc; thiếu mã C01 và nhiệt độ H01. OCR-all 18,334 s; gate + OCR dương ước tính 30,214 s do gọi detector hai lần, không tính decode/render. Bbox PDF lấy từ đáp án, chưa kiểm đủ cấu trúc hoặc luồng thực. [Chi tiết](document-intelligence/T-013-ocr-gate-results.md). Chưa tích hợp gate, T-013 còn mở.
 
 **T-013 dataset · 28/12/2026:** Bộ giả `D:\cun\OCR_Gate_Testset_27` đã chạy detector trên 29 vùng: 22 TP, 5 TN, 2 FP, 0 FN theo nhãn vùng. PDF dùng bbox đáp án để cắt, chưa chứng minh tự định vị; chưa OCR, đo chữ/số hoặc so OCR-all. [Phạm vi và kết quả](document-intelligence/T-013-detector-probe.md). T-013 vẫn mở, chưa áp dụng gate.
