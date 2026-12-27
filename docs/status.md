@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**Giữ VLM / kiểm chứng người dùng:** Người dùng xác nhận giữ VLM và thông báo review. Đã bổ sung hướng dẫn đối chiếu AI ở panel review và nội dung xác nhận trước duyệt; không nới điều kiện lỗi chặn. Contract T-014 đòi mô tả chưa xác minh, nguồn ảnh/trang và người review sửa/loại nội dung sai trước index. Chưa có output VLM tích hợp, provenance VLM từng vùng hoặc UI kết quả thực hoàn chỉnh.
+
 **VLM1024token:** Runtime cảnh báo budget256token không phù hợp grounding; harness đổi mặc định min/max1024, vẫn cho256đối chứng. Người dùng đã đồng ý thử. Run1798400511391030100 Job3GiB/no-host bị kill2,812s khi host RAM~224MiB trước JSON, chưa so được độ chính xác. Không có model process sót. Unit harness kiểm flags/report4/4đạt; không suy ảnh token là nguyên nhân duy nhất hoặc đã sửa lỗiA10. Chi tiết trong T-014-runtime-budget.md.
 
 **Sau dọn RAM:** Docker/WSL/Zalo/Edge đã không chạy; đóng Settings thông thường, giữ VS Code. RAM trước VLM~1872MiB. Lượt3GiB/no-host `chart-smoke-1798400258462704300` chạy xong17,687s, peak job commit~2,62GiB, RAM trống thấp nhất~370MiB; có JSON nhưng A10 sai40, B65/C25đúng. Không kill do RAM, không model process sót; RAM sau~2103MiB. Có thể chạy mẫu nhỏ trong cấu hình này, chưa đạt numeric quality hoặc ổn định production.

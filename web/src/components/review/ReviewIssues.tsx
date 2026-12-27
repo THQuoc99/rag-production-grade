@@ -19,6 +19,15 @@ export function ReviewIssues({ report, busy, cursor, page, select, command }: Pr
   return (
     <section className="card stack review-panel" aria-label="Cảnh báo và phê duyệt">
       <h2>Cảnh báo và phê duyệt</h2>
+      <div role="note" aria-label="Đối chiếu nội dung AI">
+        <strong>Đối chiếu với tài liệu gốc trước khi duyệt.</strong>
+        <p>
+          Chữ OCR và mô tả ảnh do AI tạo có thể sai hoặc thiếu, kể cả khi AI khẳng định chắc chắn.
+          Nếu tài liệu có nội dung này, hãy mở trang hoặc ảnh gốc để kiểm tra mô tả,
+          số liệu, đơn vị và mã định danh; sửa hoặc loại nội dung sai trước khi duyệt.
+        </p>
+        <p>Nội dung đang chờ phân tích hình ảnh chưa được coi là đã kiểm chứng.</p>
+      </div>
       <p>
         {report.unresolved_issues} cảnh báo cần đối chiếu · {report.blocking_issues} lỗi chặn duyệt.
       </p>
@@ -87,7 +96,8 @@ export function ReviewIssues({ report, busy, cursor, page, select, command }: Pr
           disabled={busy}
           onChange={(e) => confirm(e.target.checked)}
         />
-        Tôi đã kiểm tra bản gốc, nội dung hiệu chỉnh và toàn bộ cảnh báo
+        Tôi đã đối chiếu bản gốc, nội dung hiệu chỉnh và toàn bộ cảnh báo,
+        bao gồm mô tả ảnh và số liệu do AI tạo nếu có
       </label>
       {report.indexing_status === "failed" && (
         <button

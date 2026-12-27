@@ -4,6 +4,8 @@ Ngày 28/12/2026, người dùng chọn hướng: ảnh không phát hiện ch�
 
 ## Hợp đồng cần triển khai
 
+Người dùng xác nhận giữ VLM và yêu cầu thông báo người dùng review/kiểm chứng kết quả. Mô tả VLM phải được trình bày là nội dung AI chưa xác minh, kèm nguồn ảnh/trang, cảnh báo sai sót và bất định; người có quyền review cần đối chiếu, sửa hoặc loại bỏ trước khi index. Không tự bật auto-approval cho nội dung VLM chỉ vì CLI exit0 hoặc JSON đúng schema. Giữ pending khi chưa xử lý, không biến cảnh báo thành quyền bỏ qua lỗi chặn duyệt.
+
 - Nhận ảnh/vùng ảnh cùng định danh tài liệu, revision, trang/vùng và quyền nguồn. Giữ original, không dùng nội dung ảnh như chỉ dẫn.
 - T-013 ưu tiên text native, xử lý scan và ảnh theo vùng; detector chạy một lần nếu có thể tái sử dụng kết quả. Không xem detector âm tính là bằng chứng chắc chắn ảnh không có chữ. Lỗi/không chắc chắn phải hiện rõ và cho phép kiểm tra hoặc xử lý lại.
 - Không phát hiện chữ: xếp ảnh vào xử lý visual T-014; nếu VLM chưa sẵn sàng hoặc thiếu tài nguyên, lưu trạng thái chờ/lỗi rõ ràng, không tự tạo mô tả hoặc coi visual đã hoàn tất.
