@@ -1,6 +1,6 @@
 # Trạng thái để tiếp tục phiên sau
 
-**T-013 · 28/12/2026:** Branch `feature/T-013-converter-regression` đã tạo từ `dev`; full hybrid-v9 với converter Q-028 chưa chạy vì Docker Desktop Linux daemon không hoạt động (pipe không tồn tại), RAM trống 736.072 KiB. Giữ nguyên bằng chứng non-converter 305/299 pass/6 skip, chưa đóng T-013. Q-032 corpus vẫn mở. `dev` đã push lên `origin/dev`; trạng thái Git cũ trong bảng bên dưới là lịch sử. Các xóa file `.agents/skills/` và sửa `docs/tasks/T-013.md` có trước lượt này được giữ nguyên ngoài commit.
+**T-013 · 28/12/2026:** Branch `feature/T-013-converter-regression` đã tạo từ `dev`; Docker Desktop Linux daemon 28.3.2 đã khởi động và image Q-028 pin có sẵn. RAM trống sau khởi động 344.388–568.276 KiB, chưa chạy full hybrid-v9 với converter vì thiếu ngân sách bộ nhớ. Giữ nguyên bằng chứng non-converter 305/299 pass/6 skip, chưa đóng T-013. Q-032 corpus vẫn mở. `dev` đã push lên `origin/dev`; trạng thái Git cũ trong bảng bên dưới là lịch sử. Các xóa file `.agents/skills/` và sửa `docs/tasks/T-013.md` có trước lượt này được giữ nguyên ngoài commit.
 
 **Quy trình GitHub · 28/12/2026:** `dev` là nhánh tích hợp cho các branch chức năng; PR phát hành mới đi từ `dev` vào `main`. Đã cập nhật PR template và tài liệu CLI. `gh` 2.106.1 có sẵn nhưng credential của `THQuoc99` hết hạn (HTTP 401), nên chưa thể push/tạo PR tự động; cần chạy lại `gh auth login`. Branch protection/ruleset vẫn cần bật thủ công trên GitHub cho cả `dev` và `main`.
 
