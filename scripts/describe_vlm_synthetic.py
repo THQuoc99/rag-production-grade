@@ -13,6 +13,19 @@ from scripts.benchmark_vlm_synthetic import memory
 from scripts.install_vlm_runtime import APPROVED, ROOT, verify
 
 
+def collect_draft(report, stdout, *, source_sha256, image_sha256):
+    """Only consume successful output belonging to this exact invocation."""
+    if report.get("native_launcher_exit") != 0 or report.get("stop_reason") is not None:
+        return None
+    label = report.get("label", "")
+    if not re.fullmatch(r"description-[0-9]+", label) or stdout.name != label + "-stdout.txt":
+        raise ValueError("description output does not belong to current run")
+    if stdout.is_symlink() or not stdout.is_file() or stdout.stat().st_size > 4*1024**2:
+        raise ValueError("description output missing or outside bounds")
+    result = ImageDescription.model_validate_json(stdout.read_text(encoding="utf-8"))
+    return VisualDescriptionDraft(source_sha256=source_sha256, image_sha256=image_sha256, result=result)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("image", type=Path)
@@ -64,15 +77,16 @@ def main():
     finally:
         runtime.VLM_JOB_MEMORY = previous
     report.update(synthetic_only=True, admission=before, acceptance=False)
-    if report["native_launcher_exit"] == 0 and report["stop_reason"] is None:
-        try:
-            result = ImageDescription.model_validate_json((output / (label + "-stdout.txt")).read_text(encoding="utf-8"))
-            draft = VisualDescriptionDraft(source_sha256=hashlib.sha256(raw).hexdigest(),
-                image_sha256=hashlib.sha256(image_file.read_bytes()).hexdigest(), result=result)
+    report["draft_created"] = False
+    try:
+        draft = collect_draft(report, output / (label + "-stdout.txt"),
+                              source_sha256=hashlib.sha256(raw).hexdigest(),
+                              image_sha256=hashlib.sha256(image_file.read_bytes()).hexdigest())
+        if draft is not None:
             (output / (label + "-draft.json")).write_text(draft.model_dump_json(indent=2), encoding="utf-8")
             report["draft_created"] = True
-        except ValueError:
-            report["draft_created"] = False
+    except ValueError as error:
+        report["output_error_type"] = type(error).__name__
     (output / (label + "-description-report.json")).write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(json.dumps({k: v for k, v in report.items() if k != "command"}), flush=True)
     if not report.get("draft_created"):

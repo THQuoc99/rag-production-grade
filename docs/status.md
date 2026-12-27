@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**VLM draft failure handling:** Harness mô tả nay chỉ nhận output thành công của đúng run ID; host kill/timeout/exit lỗi không tạo draft dù stdout có JSON hợp lệ; JSON sai hoặc model tự chèn verified cũng bị từ chối.11test schema/output/harness đạt. Đây là kiểm cơ chế bằng fixture giả, không phải mô tả thật được kiểm chứng. Chưa nối worker/UI result; chưa chạy lặp model trong điều kiện RAM tương tự lượt kill.
+
 **VLM mô tả ảnh:** Bổ sung schema bản nháp descriptions/observations/uncertainties kèm hash, bắt buộc needs_review/verified=false;3unit test đạt. Harness giả N01 chạy1024token/Job3GiB dừng5,875s khi host memory_floor, chưa có mô tả; không còn model process sau chạy. Không thử lại liên tiếp khi RAM chưa ổn định. Chưa nối worker/index/UI nội dung VLM thật; không gọi schema/test giả là đã hoàn tất tính năng.
 
 **Giữ VLM / kiểm chứng người dùng:** Người dùng xác nhận giữ VLM và thông báo review. Đã bổ sung hướng dẫn đối chiếu AI ở panel review và nội dung xác nhận trước duyệt; không nới điều kiện lỗi chặn. Contract T-014 đòi mô tả chưa xác minh, nguồn ảnh/trang và người review sửa/loại nội dung sai trước index. Chưa có output VLM tích hợp, provenance VLM từng vùng hoặc UI kết quả thực hoàn chỉnh.
