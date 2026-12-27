@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**VLM mô tả ảnh:** Bổ sung schema bản nháp descriptions/observations/uncertainties kèm hash, bắt buộc needs_review/verified=false;3unit test đạt. Harness giả N01 chạy1024token/Job3GiB dừng5,875s khi host memory_floor, chưa có mô tả; không còn model process sau chạy. Không thử lại liên tiếp khi RAM chưa ổn định. Chưa nối worker/index/UI nội dung VLM thật; không gọi schema/test giả là đã hoàn tất tính năng.
+
 **Giữ VLM / kiểm chứng người dùng:** Người dùng xác nhận giữ VLM và thông báo review. Đã bổ sung hướng dẫn đối chiếu AI ở panel review và nội dung xác nhận trước duyệt; không nới điều kiện lỗi chặn. Contract T-014 đòi mô tả chưa xác minh, nguồn ảnh/trang và người review sửa/loại nội dung sai trước index. Chưa có output VLM tích hợp, provenance VLM từng vùng hoặc UI kết quả thực hoàn chỉnh.
 
 **VLM1024token:** Runtime cảnh báo budget256token không phù hợp grounding; harness đổi mặc định min/max1024, vẫn cho256đối chứng. Người dùng đã đồng ý thử. Run1798400511391030100 Job3GiB/no-host bị kill2,812s khi host RAM~224MiB trước JSON, chưa so được độ chính xác. Không có model process sót. Unit harness kiểm flags/report4/4đạt; không suy ảnh token là nguyên nhân duy nhất hoặc đã sửa lỗiA10. Chi tiết trong T-014-runtime-budget.md.
