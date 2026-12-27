@@ -13,6 +13,7 @@ from tests.document_fixtures import cropped_pdf, duplicate_text_pdf, image_pdf, 
 
 
 class NativeRouting(unittest.TestCase):
+    @unittest.skipUnless(find_spec("pypdfium2"), "requires optional Q-026 PDFium visibility audit")
     def test_native_pdf_keeps_exact_reader_and_never_imports_ocr(self):
         raw = pdf(["NATIVE-777 retained text."])
         with patch(

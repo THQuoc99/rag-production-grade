@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**CI Linux sửa tiếp:** Đọc log run52159175320: thiếu Pillow/PDFium ở test tùy chọn và CREATE_NO_WINDOW không có trên Linux. Test phụ thuộc renderer/ảnh nay skip rõ khi thiếu extra; harness dùng creationflags0 ngoài Windows cho bookkeeping, không mở rộng quyền chạy executable. Local54test đạt; mô phỏng thiếu optional dependency và hằng số Windows:61test/32pass/29skip,exit0. Chưa kết luận CI thật xanh cho commit này; Q-035 vẫn chờ.
+
 **CI optional OCR:** Hai module test mới nay nạp được khi thiếu NumPy/Pillow/RapidOCR/PDFium, báo skip rõ thay vì lỗi import; khi có đủ model,6/6test thật đạt. Mô phỏng thiếu dependency thu thập đủ6test và skip6đúng lý do; không gọi đó là proof OCR trên CI. Thêm font DejaVu Sans thay thế Arial cho mẫu test khi có font. Các job GitHub ở lần kiểm đang pending, chưa có kết quả CI xanh. Q-035 chưa có trả lời, giữ trần VLM2GiB.
 
 **T-014 inference thật:** Sau khi RAM tăng đủ admission, đã thử3lượt GPU mặc định/no-host/projector CPU; đều lỗi cấp phát trước JSON. Peak job GPU khoảng2.134GB gần trần2GiB; projector CPU vẫn lỗi. Không tăng trần hoặc đổi model. [Bằng chứng tổng hợp và Q-035](document-intelligence/T-014-runtime-budget.md). Unit harness3/3đạt; test giả không thay kết quả inference. Chờ quyết định ngân sách mới; các hạng mục độc lập vẫn theo kế hoạch, toàn Master chưa xong.

@@ -123,7 +123,7 @@ def main(*, no_host=False, projector_cpu=False):
         capture_output=True,
         text=True,
         timeout=10,
-        creationflags=subprocess.CREATE_NO_WINDOW,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         check=True,
     )
     gpu_free = int(gpu.stdout.strip())

@@ -1,6 +1,7 @@
 """Source fidelity for the complete DOCX reader, using synthetic Office documents."""
 
 import unittest
+from importlib.util import find_spec
 from io import BytesIO
 
 from docx import Document
@@ -17,6 +18,7 @@ def package(document):
 
 
 class DocxStructure(unittest.TestCase):
+    @unittest.skipUnless(find_spec("PIL"), "requires optional Pillow for image fixtures")
     def test_picture_inside_table_cell_keeps_text_image_text_order(self):
         from PIL import Image
 
@@ -50,6 +52,7 @@ class DocxStructure(unittest.TestCase):
         )
         self.assertEqual(len({source.source_id for source in sources}), 4)
 
+    @unittest.skipUnless(find_spec("PIL"), "requires optional Pillow for image fixtures")
     def test_picture_in_empty_vertical_continuation_is_preserved(self):
         from docx.oxml.ns import qn
         from PIL import Image
