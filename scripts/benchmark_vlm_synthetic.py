@@ -95,7 +95,7 @@ def make_fixture():
     return target, schema_file, expected
 
 
-def main():
+def main(*, no_host=False, projector_cpu=False):
     for name, (size, checksum, _) in APPROVED.items():
         verify(ROOT / "models/vlm-q029" / name, size, checksum)
     headers = {}
@@ -196,7 +196,15 @@ def main():
         "42",
         "--no-warmup",
     ]
+    if no_host:
+        # Supported by the pinned binary; avoid host staging buffers while
+        # preserving model, output schema and all Job/admission limits.
+        args.append("--no-host")
+    if projector_cpu:
+        args[args.index("--mmproj-device") + 1] = "none"
     admission["selected_device"] = candidates[0]
+    admission["no_host_buffer"] = no_host
+    admission["projector_cpu"] = projector_cpu
     admission_file.write_text(json.dumps(admission, indent=2) + "\n", encoding="utf-8")
     report = run(args, label, timeout=120)
     report.update(
@@ -247,4 +255,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--no-host-buffer", action="store_true")
+    parser.add_argument("--projector-cpu", action="store_true")
+    options = parser.parse_args()
+    main(no_host=options.no_host_buffer, projector_cpu=options.projector_cpu)
