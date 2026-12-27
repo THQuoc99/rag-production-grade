@@ -1,5 +1,9 @@
 # Trạng thái để tiếp tục phiên sau
 
+**T-013 adapter dò một lần:** Thêm `app/ingest/visual_routing.py`, tái sử dụng detection/crops và phép đổi tọa độ của RapidOCR 3.10.1. Ba kiểm thử thật đạt (dò một lần/khớp tọa độ, trắng không gọi recognizer, PDF native không OCR). Bộ 29 vùng: 23 ocr_ready, 6 waiting_for_vlm, 106/108 trường khớp; 45,897 s trong lượt này, không so tốc độ với lượt cũ do điều kiện máy thay đổi. Kết quả chi tiết giữ local theo yêu cầu người dùng. Adapter chưa nối vào upload/worker; N05 vẫn nhận nhầm chữ. Harness VLM kiểm artifact và admission thật: RAM 490.360.832 byte, GPU trống3977MiB, chưa inference. T-013/T-014 còn mở.
+
+**Định hướng OCR → VLM:** Theo yêu cầu người dùng, ảnh không phát hiện chữ sẽ chuyển phân tích VLM; ảnh có chữ dùng OCR và có thể thêm VLM khi cần hiểu sơ đồ/biểu đồ. [Hợp đồng và giới hạn](document-intelligence/image-routing-decision.md). Chưa tích hợp: model Q-029 chỉ được duyệt dev dữ liệu giả, inference trước chưa thành công; RAM lần kiểm hiện 806.973.440 byte dưới admission 1 GiB. Không giả lập thành công hoặc hạ giới hạn; T-013/T-014 vẫn mở.
+
 **T-013 PDF người dùng:** Reader hybrid v9 + OCR Việt xử lý thành công 5 PDF giả tại `D:\cun\pdftesst`; các chuỗi đáp án 13 câu có mặt đúng trang, quan hệ bảng và tìm kiếm/citation thực chưa kiểm. Hai trang ảnh minh họa vẫn qua OCR; một ảnh hỗn hợp sinh chữ giả `000`, tiêu đề thẻ sai. [Kết quả từng file](document-intelligence/T-013-user-pdf-results.md). Chưa tích hợp gate, T-013 còn mở.
 
 **T-013 OCR gate · 28/12/2026:** Chạy OCR Việt trên 29 vùng giả do người dùng cung cấp: so khớp chuỗi chính xác 106/108 trường bắt buộc; thiếu mã C01 và nhiệt độ H01. OCR-all 18,334 s; gate + OCR dương ước tính 30,214 s do gọi detector hai lần, không tính decode/render. Bbox PDF lấy từ đáp án, chưa kiểm đủ cấu trúc hoặc luồng thực. [Chi tiết](document-intelligence/T-013-ocr-gate-results.md). Chưa tích hợp gate, T-013 còn mở.

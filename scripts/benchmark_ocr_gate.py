@@ -8,6 +8,7 @@ from pathlib import Path
 
 from app.ingest.image_ocr import create_engine
 from app.ingest.ocr_profile import selected
+from app.ingest.visual_routing import route_image
 from scripts.probe_ocr_gate_dataset import pixels
 
 
@@ -19,6 +20,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("dataset", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--reuse-detection", action="store_true")
     args = parser.parse_args()
     root = args.dataset.resolve()
     with (root / "ground_truth/ocr_units.csv").open(encoding="utf-8-sig", newline="") as source:
@@ -28,6 +30,19 @@ def main():
         results = []
         for row in rows:
             image = pixels(root, row)
+            if args.reuse_detection:
+                start = time.perf_counter()
+                route = route_image(engine, image)
+                output = route.ocr
+                text = " ".join(output.txts or []) if output is not None else ""
+                tokens = json.loads(row["required_tokens"])
+                record = {"id": row["unit_id"], "state": route.state,
+                          "reason": route.reason, "tokens": len(tokens),
+                          "missing": [token for token in tokens if normalize(token) not in normalize(text)],
+                          "ocr_text": text, "seconds": round(time.perf_counter() - start, 3)}
+                results.append(record)
+                print(json.dumps({k: v for k, v in record.items() if k != "ocr_text"}), flush=True)
+                continue
             start = time.perf_counter()
             detection = engine(image, use_det=True, use_cls=False, use_rec=False)
             detect_seconds = time.perf_counter() - start
