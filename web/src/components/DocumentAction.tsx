@@ -177,6 +177,7 @@ export function DocumentAction({
       const file = data.get("file");
       if (!title) return warn("Cần nhập tên tài liệu.");
       const ext = file instanceof File ? file.name.split(".").at(-1)!.toLowerCase() : "";
+      if (ext === "doc") return warn("Tệp Word .doc cũ chưa được hỗ trợ. Hãy mở tệp và lưu thành .docx rồi tải lại.");
       const supported = demo ? ["txt", "md", "pdf", "docx"] : capability.value!.formats.map(f => f.extension);
       if (
         !(file instanceof File) ||
