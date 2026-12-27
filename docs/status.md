@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**T-013 detector · 28/12/2026:** RapidOCR hiện có hỗ trợ chạy detector riêng, không tải recognizer/classifier. Thử bốn mẫu giả: chữ rõ, chữ nhỏ và PDF scan có phát hiện; ảnh hình học không chữ bị phát hiện nhầm 2 vùng. RAM trống thấp nhất lấy mẫu 478 MiB, working set Python tổng cao nhất 317 MiB. Chưa tích hợp, chưa suy ra độ chính xác trên tài liệu thật; [kết quả và giới hạn](document-intelligence/T-013-detector-probe.md). T-013 vẫn mở.
+
 **Đổi yêu cầu 28/12/2026:** Người dùng bỏ tiếp nhận/chuyển đổi `.doc` cũ; yêu cầu người dùng lưu thành `.docx` rồi tải lại. API Documents đã từ chối `.doc`, UI bổ sung thông báo cụ thể. Không còn yêu cầu chạy full converter cho T-012/T-013; OCR/PDF, DOCX, corpus và nghiệm thu còn mở. Giữ code, dữ liệu và bằng chứng converter lịch sử, không tự xóa. Xem override trong Master SPEC.
 
 **T-013 · 28/12/2026:** Branch `feature/T-013-converter-regression` đã tạo từ `dev`; Docker Desktop Linux daemon 28.3.2 đã khởi động và image Q-028 pin có sẵn. RAM trống sau khởi động 344.388–568.276 KiB, chưa chạy full hybrid-v9 với converter vì thiếu ngân sách bộ nhớ. Giữ nguyên bằng chứng non-converter 305/299 pass/6 skip, chưa đóng T-013. Q-032 corpus vẫn mở. `dev` đã push lên `origin/dev`; trạng thái Git cũ trong bảng bên dưới là lịch sử. Các xóa file `.agents/skills/` và sửa `docs/tasks/T-013.md` có trước lượt này được giữ nguyên ngoài commit.
