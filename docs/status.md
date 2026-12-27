@@ -1,5 +1,7 @@
 # Trạng thái để tiếp tục phiên sau
 
+**T-013 · 28/12/2026:** Branch `feature/T-013-converter-regression` đã tạo từ `dev`; full hybrid-v9 với converter Q-028 chưa chạy vì Docker Desktop Linux daemon không hoạt động (pipe không tồn tại), RAM trống 736.072 KiB. Giữ nguyên bằng chứng non-converter 305/299 pass/6 skip, chưa đóng T-013. Q-032 corpus vẫn mở. `dev` đã push lên `origin/dev`; trạng thái Git cũ trong bảng bên dưới là lịch sử. Các xóa file `.agents/skills/` và sửa `docs/tasks/T-013.md` có trước lượt này được giữ nguyên ngoài commit.
+
 **Quy trình GitHub · 28/12/2026:** `dev` là nhánh tích hợp cho các branch chức năng; PR phát hành mới đi từ `dev` vào `main`. Đã cập nhật PR template và tài liệu CLI. `gh` 2.106.1 có sẵn nhưng credential của `THQuoc99` hết hạn (HTTP 401), nên chưa thể push/tạo PR tự động; cần chạy lại `gh auth login`. Branch protection/ruleset vẫn cần bật thủ công trên GitHub cho cả `dev` và `main`.
 
 **T-012/T-013 · 27/12/2026:** Picture profile DOCX v6 nay giữ thứ tự chữ–ảnh–chữ trong ô bảng, ID duy nhất qua nhiều đoạn và không bỏ ảnh ở ô tiếp nối gộp dọc. Ca API/worker OCR thật và hồi quy PDF hybrid qua review/citation đạt 40/40; T-013 không đổi reader trong lượt này. [Bằng chứng](../artifacts/T-012/docx-table-order/verification.md). T-012/T-013 vẫn Đang làm; full converter/corpus/production còn thiếu, Q-027/Q-031/Q-032 vẫn mở.
