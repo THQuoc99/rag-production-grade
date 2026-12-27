@@ -220,7 +220,7 @@ class HybridRouting(unittest.TestCase):
                     result["routing"][0]["text_layer_risks"],
                     ["nondefault_text_rendering"],
                 )
-                self.assertEqual(result["reader"], "documents-pdf-hybrid-v9")
+                self.assertEqual(result["reader"], "documents-pdf-hybrid-v10")
                 self.assertTrue(
                     all(s["provenance"]["method"] == "ocr" for s in result["sources"])
                 )

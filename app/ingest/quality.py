@@ -145,6 +145,18 @@ def assess(
         )
 
     duplicates = Counter(block.text for block in document.blocks)
+    for item in document.pending_visual or []:
+        issues.append(QualityIssue(
+            issue_id="qi_" + hashlib.sha256(f"{revision_id}:visual:{item.page}".encode()).hexdigest()[:32],
+            document_version=document.document_version, revision_id=revision_id,
+            block_id=document.blocks[0].block_id,
+            source_refs=[SourceReference(asset_id=document.original_asset_id,
+                location={"kind": "page", "page": item.page})],
+            issue_type="visual_processing_pending", severity="ERROR",
+            description="Ảnh trên trang chưa được VLM phân tích và đối chiếu.",
+            evidence={"page": item.page, "state": item.state, "reason": item.reason},
+            suggested_action="Hoàn tất phân tích hình hoặc quyết định phạm vi rõ ràng trước khi duyệt.",
+        ))
     source_ok = True
     for block in document.blocks:
         if block.provenance.method == "ocr":

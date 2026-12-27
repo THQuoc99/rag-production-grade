@@ -384,6 +384,12 @@ class DocumentMetadata(CanonicalModel):
     last_modified_by: str | None = Field(default=None, max_length=4096)
 
 
+class PendingVisual(CanonicalModel):
+    page: int = Field(ge=1, le=300)
+    state: Literal["waiting_for_vlm"] = "waiting_for_vlm"
+    reason: Literal["no_text_detected", "text_unreadable"]
+
+
 class CanonicalDocument(CanonicalModel):
     schema_version: Literal["1.0"] = "1.0"
     tenant_id: Slug
@@ -400,6 +406,7 @@ class CanonicalDocument(CanonicalModel):
         None
     )
     metadata: DocumentMetadata | None = None
+    pending_visual: list[PendingVisual] | None = Field(default=None, max_length=300)
     derived_assets: list[DerivedAsset] = Field(default_factory=list, max_length=8)
     review_status: Literal["not_started"] = "not_started"
     blocks: list[CanonicalBlock] = Field(min_length=1, max_length=3000)
@@ -411,6 +418,8 @@ class CanonicalDocument(CanonicalModel):
             and self.text_encoding is not None
         ):
             raise ValueError("encoding on binary format")
+        if self.pending_visual and self.source_format != "pdf":
+            raise ValueError("PDF visual work on non-PDF document")
         if self.source_format == "md" and self.text_encoding not in {None, "utf-8"}:
             raise ValueError("Markdown requires UTF-8")
         ids = [block.block_id for block in self.blocks]
@@ -544,6 +553,7 @@ def from_extraction(parsed, version, scope):
             if parsed.get("metadata")
             else None
         ),
+        pending_visual=parsed.get("pending_visual"),
         derived_assets=derived_assets,
         blocks=[
             CanonicalBlock(

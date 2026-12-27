@@ -140,6 +140,8 @@ class DocumentPipeline:
 
         with self.db.session() as s:
             requires_review = review_enabled(s, scope[0])
+        if canonical.pending_visual and not requires_review:
+            raise Problem(409, "visual_review_required")
         if (
             any(b.provenance.method == "ocr" for b in canonical.blocks)
             and not requires_review

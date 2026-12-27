@@ -14,7 +14,7 @@ from app.core.errors import Problem
 from app.ingest.document_formats import _pdf_sources
 from app.ingest.ocr_profile import reader_profile
 
-READER = "documents-pdf-hybrid-v9"
+READER = "documents-pdf-hybrid-v10"
 MAX_OCR_PAGES = 8
 MAX_RENDER_PIXELS = 12_000_000
 
@@ -92,6 +92,7 @@ def extract(raw):
     }
     sources = [asdict(s) | {"provenance": provenance} for s in native]
     routes = []
+    pending_visual = []
     total_pixels = 0
     engine = None
     with closing(pdfium.PdfDocument(raw)) as document:
@@ -171,6 +172,8 @@ def extract(raw):
                         or not info["native_text"].strip()
                     ):
                         raise
+                    pending_visual.append({"page": number, "state": "waiting_for_vlm",
+                                           "reason": "text_unreadable"})
                     routes.append(
                         {
                             "page": number,
@@ -220,4 +223,5 @@ def extract(raw):
         "provenance": provenance,
         "sources": sources,
         "routing": routes,
+        **({"pending_visual": pending_visual} if pending_visual else {}),
     }

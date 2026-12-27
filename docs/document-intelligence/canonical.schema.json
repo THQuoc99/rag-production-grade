@@ -455,6 +455,37 @@
       "title": "ListNumbering",
       "type": "object"
     },
+    "PendingVisual": {
+      "additionalProperties": false,
+      "properties": {
+        "page": {
+          "maximum": 300,
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "state": {
+          "const": "waiting_for_vlm",
+          "default": "waiting_for_vlm",
+          "title": "State",
+          "type": "string"
+        },
+        "reason": {
+          "enum": [
+            "no_text_detected",
+            "text_unreadable"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "page",
+        "reason"
+      ],
+      "title": "PendingVisual",
+      "type": "object"
+    },
     "PictureReference": {
       "additionalProperties": false,
       "properties": {
@@ -1516,6 +1547,22 @@
         }
       ],
       "default": null
+    },
+    "pending_visual": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/PendingVisual"
+          },
+          "maxItems": 300,
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pending Visual"
     },
     "derived_assets": {
       "items": {
