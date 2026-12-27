@@ -1,19 +1,39 @@
 import unittest
+from importlib.util import find_spec
+from pathlib import Path
 from unittest.mock import patch
 
-import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+AVAILABLE = all(find_spec(name) is not None for name in ("numpy", "PIL", "rapidocr", "onnxruntime"))
+if AVAILABLE:
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFont
 
 from app.ingest.image_ocr import create_engine
 from app.ingest.visual_routing import route_image
 
 
+@unittest.skipUnless(AVAILABLE, "requires optional Q-026 OCR dependencies")
 class VisualRouting(unittest.TestCase):
+    def setUp(self):
+        from app.ingest.image_ocr import MODELS
+        root = Path(__file__).resolve().parents[2] / "models/ocr"
+        if not all((root / (name + ".onnx")).is_file() for name, _ in MODELS):
+            self.skipTest("requires approved local OCR models")
+
     def test_reuses_detection_and_matches_existing_coordinates(self):
         image = Image.new("RGB", (800, 360), "white")
+        font = None
+        for name in ("arial.ttf", "DejaVuSans.ttf"):
+            try:
+                font = ImageFont.truetype(name, 36)
+                break
+            except OSError:
+                continue
+        if font is None:
+            self.skipTest("requires Arial or DejaVu Sans for synthetic text")
         ImageDraw.Draw(image).text(
             (35, 100), "INVOICE 125 TOTAL 48000", fill="black",
-            font=ImageFont.truetype("arial.ttf", 36),
+            font=font,
         )
         pixels = np.asarray(image)
         engine = create_engine()

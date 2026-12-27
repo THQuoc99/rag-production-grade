@@ -1,9 +1,13 @@
 import hashlib
 import unittest
+from importlib.util import find_spec
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 from io import BytesIO
 
-from PIL import Image, ImageDraw
+AVAILABLE = all(find_spec(name) is not None for name in ("numpy", "PIL", "rapidocr", "onnxruntime", "pypdfium2"))
+if AVAILABLE:
+    from PIL import Image, ImageDraw
 
 from app.ingest.image_ocr import create_engine
 from app.core.errors import Problem
@@ -11,7 +15,14 @@ from app.ingest.pdf_visual_regions import inspect_regions
 from tests.document_fixtures import image_pdf, pdf
 
 
+@unittest.skipUnless(AVAILABLE, "requires optional Q-026 PDF/OCR dependencies")
 class PDFVisualRegions(unittest.TestCase):
+    def setUp(self):
+        from app.ingest.image_ocr import MODELS
+        root = Path(__file__).resolve().parents[2] / "models/ocr"
+        if not all((root / (name + ".onnx")).is_file() for name, _ in MODELS):
+            self.skipTest("requires approved local OCR models")
+
     def test_pending_visual_survives_canonical_and_blocks_approval(self):
         from app.ingest.parser_process import parse_isolated
         from app.ingest.canonical import CanonicalDocument, from_extraction
