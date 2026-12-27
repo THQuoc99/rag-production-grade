@@ -16,7 +16,7 @@ from app.ingest.docx_package import R, W, load, target
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 PIC = "{http://schemas.openxmlformats.org/drawingml/2006/picture}"
 WP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}"
-READER = "documents-docx-pictures-v6/ocr-v2"
+READER = "documents-docx-pictures-v7/ocr-v2"
 MAX_PICTURES = 8
 MAX_FRAMES = 8
 MAX_TOTAL_PIXELS = 12_000_000
