@@ -4,18 +4,18 @@ import json
 import secrets
 import time
 from datetime import date
+
 from app.core.errors import Problem
-from app.db.review import installed, enabled
-from app.review.policies import effective
+from app.db.review import enabled, installed
 from app.ingest.txt import today
 from app.retrieval.knowledge_search import (
-    _score_chunks,
-    _extract_public_answer,
-    locator_label,
-    record_event,
     CITATION_TTL,
+    _extract_public_answer,
     _internal_visible_versions,
+    _score_chunks,
+    record_event,
 )
+from app.review.policies import effective
 
 JOIN_HEAD = """ JOIN review_index_heads i ON
     (i.tenant,i.kb_id,i.document_id,i.revision,i.content_revision,i.policy_token,i.profile)=
@@ -37,10 +37,14 @@ def hit(row, as_of):
     }
 
 
-def internal_search(s, member, body):
+def internal_rows(s, member, body):
     when = (body["as_of"] or date.fromisoformat(today())).isoformat()
     versions = _internal_visible_versions(
-        s, member, kb_ids=body.get("kb_ids"), domain_ids=body.get("domain_ids"), target_date=when
+        s,
+        member,
+        kb_ids=body.get("kb_ids"),
+        domain_ids=body.get("domain_ids"),
+        target_date=when,
     )
     rows = []
     for v in versions:
@@ -60,6 +64,11 @@ def internal_search(s, member, body):
                 ),
             )
         )
+    return rows, when
+
+
+def internal_search(s, member, body):
+    rows, when = internal_rows(s, member, body)
     selected = _score_chunks(body["question"], rows, body["mode"], body["top_k"])
     return {
         "executed_mode": body["mode"],
@@ -138,12 +147,16 @@ def public_rows(s, site, when):
     if not st:
         raise Problem(404, "site_not_found")
     rows = s.all(
-        """SELECT c.*,v.kind,p.display_title FROM review_chunks c""" + JOIN_HEAD + JOIN_VERSION + """
+        """SELECT c.*,v.kind,p.display_title FROM review_chunks c"""
+        + JOIN_HEAD
+        + JOIN_VERSION
+        + """
         JOIN publications p ON (p.tenant,p.kb_id,p.document_id,p.revision)=(v.tenant,v.kb_id,v.document_id,v.revision)
         JOIN review_publications rp ON
           (rp.tenant,rp.kb_id,rp.document_id,rp.revision,rp.slug,rp.content_revision,rp.policy_token)=
           (p.tenant,p.kb_id,p.document_id,p.revision,p.slug,i.content_revision,i.policy_token)
-        WHERE p.tenant=? AND p.slug=? AND p.revoked_at IS NULL""" + DATE_FILTER,
+        WHERE p.tenant=? AND p.slug=? AND p.revoked_at IS NULL"""
+        + DATE_FILTER,
         (st["tenant"], site, when, when),
     )
     tokens = {}
@@ -157,11 +170,14 @@ def public_rows(s, site, when):
     return st["tenant"], visible
 
 
-def public_chat(db, site, question, *, before_commit=None):
+def public_chat(db, site, question, *, before_commit=None, runtimes=None):
     when = today()
     with db.session() as s:
         tenant, rows = public_rows(s, site, when)
-    picked = _score_chunks(question, rows, "hybrid", 3)
+    from app.review.query_runtime import query_vectors
+
+    vectors = query_vectors(question, rows, "hybrid", (runtimes or {}).get(tenant))
+    picked = _score_chunks(question, rows, "hybrid", 3, query_vectors=vectors)
     if before_commit:
         before_commit()
     with db.session(write=True) as s:
@@ -171,14 +187,31 @@ def public_chat(db, site, question, *, before_commit=None):
             picked = []
         else:
             picked = [allowed[r["chunk_id"]] for r in picked]
+        from app.core.text import normalize
+        from app.review.query_runtime import public_context_rows, public_source
+
+        picked = [
+            dict(
+                row,
+                body=public_source(row)["quote"],
+                terms=normalize(row["terms"] + " " + public_source(row)["quote"]),
+            )
+            for row in public_context_rows(picked)
+        ]
+        picked = [row for row in picked if row["body"].strip()]
         status, answer, cited = _extract_public_answer(question, picked)
         default = s.one(
-            "SELECT kb_id FROM site_kbs WHERE tenant=? AND slug=? ORDER BY kb_id LIMIT 1", (tenant, site)
+            "SELECT kb_id FROM site_kbs WHERE tenant=? AND slug=? ORDER BY kb_id LIMIT 1",
+            (tenant, site),
         )
         record_event(
             s,
             tenant=tenant,
-            kb_id=cited[0]["kb_id"] if cited else default["kb_id"] if default else "unknown",
+            kb_id=(
+                cited[0]["kb_id"]
+                if cited
+                else default["kb_id"] if default else "unknown"
+            ),
             channel="public",
             status=status,
         )
@@ -202,11 +235,15 @@ def public_chat(db, site, question, *, before_commit=None):
                 {
                     "ref": ref,
                     "title": row["display_title"],
-                    "locator": locator_label(json.loads(row["locator_json"])),
-                    "quote": row["body"].strip(),
+                    **public_source(row),
                 }
             )
-        return {"status": status, "answer": answer, "citations": citations, "follow_up": None}
+        return {
+            "status": status,
+            "answer": answer,
+            "citations": citations,
+            "follow_up": None,
+        }
 
 
 def public_citation(db, site, ref):
@@ -216,12 +253,16 @@ def public_citation(db, site, ref):
             "SELECT chunk_id FROM review_citations WHERE slug=? AND ref=? AND expires>?",
             (site, ref, int(time.time())),
         )
-        row = next((r for r in rows if citation and r["chunk_id"] == citation["chunk_id"]), None)
+        row = next(
+            (r for r in rows if citation and r["chunk_id"] == citation["chunk_id"]),
+            None,
+        )
         if not row:
             raise Problem(404, "citation_not_found")
+        from app.review.query_runtime import public_source
+
         return {
             "ref": ref,
             "title": row["display_title"],
-            "locator": locator_label(json.loads(row["locator_json"])),
-            "quote": row["body"].strip(),
+            **public_source(row),
         }

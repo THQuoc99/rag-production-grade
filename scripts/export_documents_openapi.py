@@ -8,6 +8,7 @@ from unittest.mock import Mock
 from app.db.document_formats import migrate
 from app.db.knowledge import database
 from app.ingest.canonical import CanonicalDocument
+from app.ingest.chunk_contract import ApprovedChunk
 from app.ingest.objects import ObjectStore
 from app.knowledge import create_app
 
@@ -27,6 +28,11 @@ def main():
             + "\n",
             encoding="utf-8",
         )
+    Path("docs/document-intelligence/chunk.schema.json").write_text(
+        json.dumps(ApprovedChunk.model_json_schema(), ensure_ascii=False, indent=2)
+        + "\n",
+        encoding="utf-8",
+    )
     print(
         "Documents OpenAPI and canonical JSON Schema exported without reading application data"
     )

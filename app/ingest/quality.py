@@ -322,8 +322,12 @@ def assess(
             add(
                 block,
                 "structural_chunk_limit",
-                "ERROR",
-                "Khối vượt giới hạn cấu trúc của splitter hiện tại.",
+                "WARNING" if document.chunking_mode else "ERROR",
+                (
+                    "Khối dài cần đối chiếu và kiểm ngân sách token trước lập chỉ mục."
+                    if document.chunking_mode
+                    else "Khối vượt giới hạn cấu trúc của splitter hiện tại."
+                ),
                 {"characters": len(block.text), "limit": 900},
                 "Chia theo cấu trúc hoặc dùng profile chunking đã kiểm; không cắt mất nội dung.",
             )

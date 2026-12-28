@@ -154,11 +154,21 @@ class DocumentPipeline:
 
         try:
             canonical = from_extraction(parsed, version, scope)
+            token_runtime = bool(
+                getattr(w, "approved_runtime", None) is not None
+                and scope[0] in getattr(w, "approved_tenants", ())
+            )
+            if token_runtime:
+                canonical = type(canonical).model_validate(
+                    dict(canonical.model_dump(), chunking_mode="token-aware-v1")
+                )
         except ValidationError:
             raise Problem(422, "invalid_canonical_source") from None
         derived = unpack_derived(parsed, canonical)
         with self.db.session() as s:
             requires_review = review_enabled(s, scope[0])
+        if token_runtime and not requires_review:
+            raise Problem(409, "token_chunking_review_required")
         if canonical.pending_visual and not requires_review:
             raise Problem(409, "visual_review_required")
         if (

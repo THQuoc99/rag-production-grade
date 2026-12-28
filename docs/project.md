@@ -1,5 +1,7 @@
 # Hồ sơ dự án · GĐ 0
 
+**T-015/Q-038 · 28/12:** Gemini Embedding2 version2/countTokens/768chiều, chỉ fake trial được duyệt. Coexist FeatureHash384, không tự reindex dữ liệu cũ. [Kiến trúc/quyết định](decisions/ADR-015-approved-token-index.md), [hợp đồng](document-intelligence/CHUNKING.md), [bằng chứng](document-intelligence/T-015-verification.md). Đang kiểm chứng, chưa merge/deploy hoặc dữ liệu thật.
+
 **28/12 · T-014:** Đã thử chart Gemini thật đúng3cặp nhãn/số; triển khai và kiểm luồng PNG/JPEG một frame→OCR giữ nguyên→VLM→canonical→UI review→approved index trong hạ tầng dev opt-in. Chưa bật dữ liệu thật hoặc chuyển T-015. [Bằng chứng và giới hạn](document-intelligence/T-014-image-review.md).
 
 **Q-037 · 28/12:** Gemini thử nghiệm hỗ trợ danh sách key dự phòng khi lỗi xác thực, giữ local và cấu hình single-key cũ. Không chuyển theo quota/safety/network; chưa gọi Gemini thật hoặc tích hợp worker/UI. Xem [hợp đồng](document-intelligence/gemini-vision-trial.md).

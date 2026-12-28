@@ -1,5 +1,7 @@
 # Progress · Document Intelligence
 
+**T-015/Q-038 · 28/12:** Implemented approved token-counted chunks, strict schema, parent/source context, scoped embedding cache and validated atomic dense/sparse activation. Real Gemini fake corpus trial28calls/6,782s passed; legacy embedding unchanged. Local backend364tests/358pass/6skip before final three cases; final related52tests/48pass/4skip. Reindex/retry, stale citation and query permission recheck verified. [Audit](T-015-verification.md). Await independent review/CI; no real-data rollout or Master acceptance. Upstream T-014 and downstream T-016–018 remain open.
+
 **T-013 hybrid-v9 · 27/12/2026:** Near-white text layer Gray/RGB/CMYK no longer trusted when rendered pixels are white in synthetic fixtures; fallback OCR, positive gray native and blank no-model controls. Targeted17/17 with real OCR/ASGI, backend no converter305/299pass/6skip, 6 SHA match. [Evidence](../../artifacts/T-013/pdf-near-white/verification.md). T-013/Master PARTIAL.
 
 **T-012 webHidden · 27/12/2026:** Đã chặn nguồn DOCX mơ hồ giữa web/paginated view, giữ style không dùng, reader v9/pictures v5; targeted55/55, backend không converter303/297pass/6skip và 6 SHA khớp. [Bằng chứng](../../artifacts/T-012/docx-web-hidden/verification.md). T-012/Master vẫn PARTIAL.

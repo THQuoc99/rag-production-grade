@@ -330,5 +330,31 @@
     "evidence": ["tests/integration/test_visual_workflow.py", "tests/unit/test_image_vision.py", "docs/document-intelligence/gemini-vision-trial.md"],
     "verify_cmd": "python -m unittest tests.unit.test_image_vision tests.integration.test_visual_workflow -v",
     "owner": "independent reviewer unassigned"
+  },
+  {
+    "id": "api.documents.t-015",
+    "name": "Approved model-token chunks and atomic index activation",
+    "reach": "Explicit temporary DB/store, review-enabled synthetic tenant, approved runtime injected into worker and API; Q-038 permits real Gemini only on synthetic text.",
+    "expect": [
+      "Unapproved content never reaches countTokens or embedding; legacy384 coexists with a separate Gemini768 profile",
+      "Model-counted full input retains source spans, table rows, formula references, code boundaries and parent mappings without silent truncation",
+      "Corrupt dense/sparse/source staging fails before activation and keeps the valid active index",
+      "Scoped cache reuse, authorized reindex/retry and atomic profile switch invalidate stale citations",
+      "ACL is rechecked after external query embedding; parent context has a shared budget and deduplication, and public quotes match current citations"
+    ],
+    "evidence": [
+      "docs/document-intelligence/T-015-verification.md",
+      "docs/document-intelligence/CHUNKING.md",
+      "docs/document-intelligence/chunk.schema.json",
+      "tests/unit/test_approved_chunking.py",
+      "tests/unit/test_gemini_embedding.py",
+      "tests/unit/test_index_validation.py",
+      "tests/unit/test_query_context.py",
+      "tests/integration/test_token_index.py",
+      "tests/integration/test_approved_index_integrity.py",
+      "scripts/check_token_index.py"
+    ],
+    "verify_cmd": "python -m unittest tests.unit.test_approved_chunking tests.unit.test_gemini_embedding tests.unit.test_index_validation tests.unit.test_query_context tests.integration.test_token_index tests.integration.test_approved_index_integrity -v",
+    "owner": "independent reviewer unassigned"
   }
 ]

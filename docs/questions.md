@@ -1,5 +1,7 @@
 # Sổ câu hỏi và quyết định dự án
 
+**Q-038 · CHỐT 28/12/2026:** Người dùng giao tiếp T-015 và trả lời: “Duyệt thử Gemini Embedding API bằng dữ liệu giả, giữ embedding cũ cho dữ liệu hiện có”. Không suy quyền gửi tài liệu doanh nghiệp thật hoặc tự chuyển chỉ mục cũ. Dùng model/token counter cùng profile, không trộn vector. Gemini Embedding2 REST/countTokens preflight một câu giả đạt19token, vector768chiều hữu hạn; chưa là benchmark retrieval. Giữ phụ thuộc T-014/T-013 chưa hoàn tất, triển khai phần T-015 độc lập theo quyền mới, không đóng task trước audit.
+
 **Q-037 · CHỐT 28/12/2026:** Người dùng yêu cầu hỗ trợ nhiều Gemini key, tự chuyển khi key hết hạn. Thực hiện trong T-014, không task trùng/dependency mới. Danh sách tối đa16 mục, chuyển có giới hạn khi lỗi xác thực key, không đổi khi quota/safety/network. [Hợp đồng](document-intelligence/gemini-vision-trial.md).
 
 **Câu mở đầu** — Bạn đã có SPEC cơ bản của dự án chưa?

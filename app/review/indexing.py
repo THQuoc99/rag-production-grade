@@ -4,15 +4,16 @@ import json
 import logging
 import time
 from uuid import uuid4
+
 from app.core.errors import Problem, ProviderError
 from app.core.text import normalize
 from app.db.database import encode_vector
 from app.db.review import installed
-from app.ingest.document_pipeline import chunks, SPLITTER
+from app.ingest.document_pipeline import SPLITTER, chunks
 from app.ingest.objects import verify
 from app.providers.embeddings import unit
-from app.review.service import WHERE, payload_at, digest, audit, report_for
 from app.review.policies import effective, lock_policy
+from app.review.service import WHERE, audit, digest, payload_at, report_for
 from app.services.document_quality import load_snapshot
 
 
@@ -33,7 +34,12 @@ def claim(w):
         event["attempts"] += 1
         s.execute(
             "UPDATE review_events SET state='running',owner=?,attempts=?,wake_at=? WHERE event_id=?",
-            (event["owner"], event["attempts"], time.time() + w.cfg.lease_seconds, event["event_id"]),
+            (
+                event["owner"],
+                event["attempts"],
+                time.time() + w.cfg.lease_seconds,
+                event["event_id"],
+            ),
         )
         return event
 
@@ -65,7 +71,8 @@ def scope_of(event):
 def approved_context(s, event, lock=False):
     scope = scope_of(event)
     h = s.one(
-        "SELECT * FROM doc_heads WHERE tenant=? AND document_id=?" + (s.lock if lock else ""),
+        "SELECT * FROM doc_heads WHERE tenant=? AND document_id=?"
+        + (s.lock if lock else ""),
         (scope[0], scope[2]),
     )
     if not h or h["deleted"] or h["review_suspended"]:
@@ -96,6 +103,24 @@ def approved_context(s, event, lock=False):
 
 
 def process(w, event):
+    runtime = (
+        getattr(w, "approved_runtime", None)
+        if event["tenant"] in getattr(w, "approved_tenants", ())
+        else None
+    )
+    if runtime:
+
+        def guard():
+            with w.db.session() as session:
+                approved_context(session, event)
+            return renew(w, event)
+
+        with runtime.operation(guard):
+            return _process(w, event)
+    return _process(w, event)
+
+
+def _process(w, event):
     scope = scope_of(event)
     cr = event["content_revision"]
     token = event["policy_token"]
@@ -110,15 +135,35 @@ def process(w, event):
     verify(w.store, w.store.originals, version["object_key"], version)
     parsed = doc.reader_payload()
     machine_by = {b.block_id: b for b in machine.blocks}
+    approved_by = {b.block_id: b for b in doc.blocks}
     sources = []
     for source in parsed["sources"]:
         block_id = source["source_id"]
         source["source_id"] = "rs_" + digest([*scope, cr, block_id])[:32]
         source["original_block_id"] = block_id
         sources.append(source)
-    model = getattr(w.embedder, "profile", "hash-384-v1")
-    profile = doc.reader_version + "/approved-v1/" + SPLITTER + "/" + model + "/384"
-    parts = chunks(parsed, version["title"], (*scope, cr, token, profile))
+    runtime = (
+        getattr(w, "approved_runtime", None)
+        if scope[0] in getattr(w, "approved_tenants", ())
+        else None
+    )
+    embedder = runtime or w.embedder
+    if doc.chunking_mode and not runtime:
+        raise Problem(503, "token_chunking_runtime_required")
+    dimensions = runtime.dimensions if runtime else 384
+    if runtime:
+        from app.ingest.approved_chunking import build_plan
+
+        sources, parts, chunk_profile = build_plan(
+            doc, (*scope, cr, token), runtime, getattr(w, "chunk_policy", None)
+        )
+        profile = (
+            doc.reader_version + "/approved-v2/" + chunk_profile + "/" + runtime.profile
+        )
+    else:
+        model = getattr(w.embedder, "profile", "hash-384-v1")
+        profile = doc.reader_version + "/approved-v1/" + SPLITTER + "/" + model + "/384"
+        parts = chunks(parsed, version["title"], (*scope, cr, token, profile))
     by_source = {r["source_id"]: r for r in sources}
     vectors = {}
     pending = {}
@@ -133,20 +178,32 @@ def process(w, event):
                 (*scope[:3], profile, key),
             )
             if cached:
-                vectors[key] = unit(json.loads(cached["vector_json"]), 384)
+                vectors[key] = unit(json.loads(cached["vector_json"]), dimensions)
             else:
                 pending[key] = part["input"]
     new = {}
     items = list(pending.items())
-    for offset in range(0, len(items), 32):
+    batches = []
+    for item in items:
+        if (
+            not batches
+            or len(batches[-1]) == 32
+            or (
+                runtime
+                and sum(runtime.count(value) for _, value in [*batches[-1], item])
+                > runtime.batch_tokens
+            )
+        ):
+            batches.append([])
+        batches[-1].append(item)
+    for batch in batches:
         if not renew(w, event):
             return
-        batch = items[offset : offset + 32]
-        values = w.embedder.embed([v for _, v in batch])
+        values = embedder.embed([v for _, v in batch])
         if len(values) != len(batch):
             raise Problem(422, "embedding_count_mismatch")
         for (key, _), value in zip(batch, values, strict=True):
-            new[key] = vectors[key] = unit(value, 384)
+            new[key] = vectors[key] = unit(value, dimensions)
     if not renew(w, event):
         return
     with w.db.session(write=True) as s:
@@ -184,7 +241,13 @@ def process(w, event):
             original = machine_by[source["original_block_id"]]
             loc = part["locator"]
             changed = (
-                source["text"] != original.text
+                any(
+                    approved_by[key].text != machine_by[key].text
+                    or approved_by[key].heading_path != machine_by[key].heading_path
+                    for key in source["original_block_ids"]
+                )
+                if runtime
+                else source["text"] != original.text
                 or part["locator"].get("section_path", []) != original.heading_path
             )
             if changed and loc["kind"] == "line":
@@ -196,7 +259,9 @@ def process(w, event):
                 content_revision=cr,
                 original_block_id=original.block_id,
                 source_layer="approved_correction" if changed else "approved_machine",
-                original_source_ref=original.source_refs[0].model_dump(exclude_none=True),
+                original_source_ref=original.source_refs[0].model_dump(
+                    exclude_none=True
+                ),
             )
             s.execute(
                 "INSERT INTO review_chunks VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,"
@@ -213,7 +278,7 @@ def process(w, event):
                     part["start"],
                     part["end"],
                     part["text"],
-                    normalize(part["input"]),
+                    normalize(part.get("sparse_text", part["input"])),
                     encode_vector(vectors[part["input_sha"]], s.pg),
                     json.dumps(loc, ensure_ascii=False),
                 ),
@@ -226,6 +291,11 @@ def process(w, event):
         )["n"]
         if count != len(parts):
             raise Problem(422, "index_count_mismatch")
+        from app.review.index_validation import validate_staging
+
+        validate_staging(
+            s, scope, cr, token, profile, sources, parts, vectors, dimensions
+        )
         for key, value in new.items():
             s.execute(
                 "INSERT INTO vector_reuse VALUES (?,?,?,?,?,?) ON CONFLICT DO NOTHING",
@@ -237,7 +307,17 @@ def process(w, event):
             policy_token=excluded.policy_token,profile=excluded.profile,dimensions=excluded.dimensions,
             chunk_count=excluded.chunk_count,new_vectors=excluded.new_vectors,reused_vectors=excluded.reused_vectors,
             activated=excluded.activated""",
-            (*scope, cr, token, profile, 384, len(parts), len(new), len(parts) - len(new), time.time()),
+            (
+                *scope,
+                cr,
+                token,
+                profile,
+                dimensions,
+                len(parts),
+                len(new),
+                len(parts) - len(new),
+                time.time(),
+            ),
         )
         s.execute(
             "UPDATE doc_versions SET valid_to=? WHERE tenant=? AND kb_id=? AND document_id=? "
@@ -255,7 +335,13 @@ def process(w, event):
             scope,
         )
         audit(
-            s, scope, "system", "index_activation", "approved_revision", cr, payload_at(s, scope, cr)[1]
+            s,
+            scope,
+            "system",
+            "index_activation",
+            "approved_revision",
+            cr,
+            payload_at(s, scope, cr)[1],
         )
 
 
@@ -269,7 +355,12 @@ def fail(w, event, error, retry=False):
             if again
             else (
                 "cancelled"
-                if error in {"document_unavailable", "stale_approval", "review_revision_unavailable"}
+                if error
+                in {
+                    "document_unavailable",
+                    "stale_approval",
+                    "review_revision_unavailable",
+                }
                 else "failed"
             )
         )
@@ -290,9 +381,11 @@ def once(w):
             process(w, event)
     except Problem as error:
         fail(w, event, error.code, isinstance(error, ProviderError) and error.retryable)
-    except Exception as error:
+    except Exception as error:  # noqa: BLE001
         logging.getLogger("rag.worker").error(
-            "review_index_failed event=%s type=%s", event["event_id"], type(error).__name__
+            "review_index_failed event=%s type=%s",
+            event["event_id"],
+            type(error).__name__,
         )
         fail(w, event, "review_index_failed", True)
     return True

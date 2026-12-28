@@ -16,3 +16,6 @@ Sao chép [mẫu](../../templates/decision.md) thành `docs/decisions/ADR-001-te
 
 
 
+# Quyết định mới · 28/12
+
+- [ADR-015 · Approved token-aware index](ADR-015-approved-token-index.md): Q-038, Gemini Embedding fake trial, giữ legacy và approved/policy boundary; chưa production hoặc tự nghiệm thu.

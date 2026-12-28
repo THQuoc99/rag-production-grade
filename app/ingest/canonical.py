@@ -408,6 +408,7 @@ class PendingVisual(CanonicalModel):
 
 class CanonicalDocument(CanonicalModel):
     schema_version: Literal["1.0"] = "1.0"
+    chunking_mode: Literal["token-aware-v1"] | None = None
     tenant_id: Slug
     kb_id: Slug
     document_id: Slug
