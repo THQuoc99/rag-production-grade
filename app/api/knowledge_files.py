@@ -43,6 +43,22 @@ class QualityPage(Schema):
     limit: int = Field(default=50, ge=1, le=100)
 
 
+class RetryJobRequest(Schema):
+    resume: bool = True
+    pages: list[int] | None = Field(default=None, max_length=200)
+
+
+class BulkDocumentAction(Schema):
+    action: Literal["retry", "cancel", "delete"]
+    document_ids: list[Slug] = Field(min_length=1, max_length=50)
+
+
+class QuotaUpdate(Schema):
+    max_active_jobs: int = Field(ge=1, le=500)
+    max_documents: int = Field(ge=1, le=100000)
+    max_total_bytes: int = Field(ge=1024, le=100 * 1024**3)
+
+
 class Receipt(Schema):
     job_id: Slug
     document_id: Slug
@@ -218,14 +234,18 @@ def router(session, store):
                 else None
             )
             from app.review.capture import axes
+            from app.ingest.orchestration import describe_job
 
             review = axes(
                 s, member["tenant"], row["kb_id"], row["document_id"], row["revision"]
             )
+            orch = describe_job(s, row)
             return {
                 "report": dict(report) if report else None,
                 "error_info": diagnostics(row["error"]),
                 **receipt(row),
+                **orch,
+                "state": orch["effective_state"],
                 "attempts": row["attempts"],
                 "error": row["error"],
                 "operation": row["operation"],
@@ -751,5 +771,304 @@ def router(session, store):
     def delete(request: Request, doc: Slug):
         with session(request) as (s, member):
             return remove(s, member, doc)
+
+    @routes.get("/kbs/{kb}/jobs")
+    def list_jobs(
+        request: Request,
+        kb: Slug,
+        state: Literal[
+            "queued",
+            "running",
+            "ready",
+            "failed",
+            "cancelled",
+            "superseded",
+            "waiting_for_review",
+        ]
+        | None = None,
+        limit: int = Query(default=30, ge=1, le=100),
+    ):
+        from app.ingest.orchestration import describe_job
+        from app.review.capture import axes
+
+        with session(request) as (s, member):
+            manage(s, member, kb)
+            items = []
+            offset = 0
+            batch_size = max(limit * 3, 100)
+            while len(items) < limit:
+                rows = s.all(
+                    """SELECT j.*, v.title, v.filename
+                       FROM jobs j
+                       LEFT JOIN doc_versions v USING(tenant,kb_id,document_id,revision)
+                       WHERE j.tenant=? AND j.kb_id=?
+                       ORDER BY j.created DESC, j.job_id DESC
+                       LIMIT ? OFFSET ?""",
+                    (member["tenant"], kb, batch_size, offset),
+                )
+                if not rows:
+                    break
+                for row in rows:
+                    orch = describe_job(s, row)
+                    review = (
+                        axes(
+                            s,
+                            row["tenant"],
+                            row["kb_id"],
+                            row["document_id"],
+                            row["revision"],
+                        )
+                        if row["operation"] == "index"
+                        else {}
+                    )
+                    eff_state = review.get("state") or orch["effective_state"]
+                    if orch["effective_state"] == "cancelled":
+                        eff_state = "cancelled"
+                    if state and eff_state != state:
+                        continue
+                    items.append(
+                        {
+                            **receipt(row),
+                            **orch,
+                            **review,
+                            "state": eff_state,
+                            "title": row["title"] or row["document_id"],
+                            "filename": row["filename"] or "",
+                            "operation": row["operation"],
+                            "attempts": row["attempts"],
+                            "error": row["error"],
+                            "created": row["created"],
+                        }
+                    )
+                    if len(items) >= limit:
+                        break
+                if len(rows) < batch_size:
+                    break
+                offset += batch_size
+            return {"items": items}
+
+    def _cancel_job(s, member, job_id: str) -> dict:
+        from app.db.orchestration import installed as orch_installed
+        from app.ingest.orchestration import describe_job, ensure_checkpoint
+
+        row = s.one(
+            "SELECT * FROM jobs WHERE tenant=? AND job_id=?",
+            (member["tenant"], job_id),
+        )
+        if not row:
+            raise Problem(404, "job_not_found")
+        manage(s, member, row["kb_id"])
+        if row["state"] == "failed" and row["error"] == "cancelled_by_user":
+            return {**receipt(row), **describe_job(s, row), "state": "cancelled"}
+        if row["state"] not in {"queued", "running"}:
+            raise Problem(409, "job_not_cancellable")
+        now = time.time()
+        if orch_installed(s):
+            ensure_checkpoint(s, row, stage=row["state"], started_at=row["created"])
+            s.execute(
+                "UPDATE job_checkpoints SET cancel_requested=1, stage=?, updated_at=? WHERE job_id=?",
+                (
+                    "cancelled" if row["state"] == "queued" else "cancelling",
+                    now,
+                    job_id,
+                ),
+            )
+        if row["state"] == "queued":
+            s.execute(
+                "UPDATE jobs SET state='failed', error='cancelled_by_user', owner=NULL WHERE job_id=?",
+                (job_id,),
+            )
+        updated = s.one("SELECT * FROM jobs WHERE job_id=?", (job_id,))
+        orch = describe_job(s, updated)
+        return {**receipt(updated), **orch, "state": orch["effective_state"]}
+
+    @routes.post("/jobs/{job}/cancel")
+    def cancel_job(request: Request, job: Slug):
+        with session(request) as (s, member):
+            return _cancel_job(s, member, job)
+
+    def _retry_job(s, member, job_id: str, body: RetryJobRequest) -> dict:
+        from app.db.orchestration import installed as orch_installed
+        from app.ingest.orchestration import (
+            check_quota,
+            describe_job,
+            ensure_checkpoint,
+        )
+
+        row = s.one(
+            "SELECT * FROM jobs WHERE tenant=? AND job_id=?",
+            (member["tenant"], job_id),
+        )
+        if not row:
+            raise Problem(404, "job_not_found")
+        manage(s, member, row["kb_id"])
+        head_row = s.one(
+            "SELECT revision, deleted FROM doc_heads WHERE tenant=? AND kb_id=? AND document_id=?",
+            (row["tenant"], row["kb_id"], row["document_id"]),
+        )
+        if not head_row or head_row["deleted"] or head_row["revision"] != row["revision"]:
+            raise Problem(409, "stale_revision")
+        if row["state"] != "failed":
+            raise Problem(409, "job_not_retryable")
+        if row["operation"] == "index":
+            version = s.one(
+                "SELECT * FROM doc_versions WHERE tenant=? AND kb_id=? AND document_id=? AND revision=?",
+                (row["tenant"], row["kb_id"], row["document_id"], row["revision"]),
+            )
+            if not version:
+                raise Problem(404, "version_not_found")
+            try:
+                verify(store, store.quarantine, version["quarantine"], version)
+            except (KeyError, ProviderError):
+                raise Problem(409, "original_missing") from None
+        check_quota(s, row["tenant"], row["kb_id"], 0, is_new_doc=False)
+        now = time.time()
+        if orch_installed(s):
+            ensure_checkpoint(s, row, stage="queued", started_at=now)
+            if body.pages:
+                for page in body.pages:
+                    if page < 1:
+                        raise Problem(422, "invalid_page_number")
+                    s.execute(
+                        """UPDATE job_page_checkpoints
+                           SET status='pending', source_json=NULL, error=NULL, updated_at=?
+                           WHERE job_id=? AND page_number=?""",
+                        (now, job_id, page),
+                    )
+            elif not body.resume:
+                s.execute(
+                    """UPDATE job_page_checkpoints
+                       SET status='pending', source_json=NULL, error=NULL, updated_at=?
+                       WHERE job_id=?""",
+                    (now, job_id),
+                )
+            s.execute(
+                """UPDATE job_checkpoints
+                   SET cancel_requested=0, stage='queued', started_at=?, updated_at=?
+                   WHERE job_id=?""",
+                (now, now, job_id),
+            )
+        s.execute(
+            """UPDATE jobs
+               SET state='queued', owner=NULL, attempts=0, wake_at=?, error=NULL
+               WHERE job_id=?""",
+            (now, job_id),
+        )
+        updated = s.one("SELECT * FROM jobs WHERE job_id=?", (job_id,))
+        orch = describe_job(s, updated)
+        return {**receipt(updated), **orch, "state": orch["effective_state"]}
+
+    @routes.post("/jobs/{job}/retry", status_code=202)
+    def retry_job(request: Request, job: Slug, body: RetryJobRequest | None = None):
+        req = body or RetryJobRequest()
+        with session(request) as (s, member):
+            return _retry_job(s, member, job, req)
+
+    @routes.post("/kbs/{kb}/documents/bulk")
+    def bulk_documents(request: Request, kb: Slug, body: BulkDocumentAction):
+        with session(request) as (s, member):
+            manage(s, member, kb)
+            results = []
+            for doc_id in body.document_ids:
+                try:
+                    head_row = s.one(
+                        "SELECT revision, deleted FROM doc_heads WHERE tenant=? AND kb_id=? AND document_id=?",
+                        (member["tenant"], kb, doc_id),
+                    )
+                    if not head_row or head_row["deleted"]:
+                        raise Problem(404, "document_not_found")
+                    if body.action == "delete":
+                        res = remove(s, member, doc_id)
+                        results.append(
+                            {
+                                "document_id": doc_id,
+                                "status": "ok",
+                                "job_id": res["job_id"],
+                            }
+                        )
+                    else:
+                        job_row = s.one(
+                            """SELECT job_id FROM jobs
+                               WHERE tenant=? AND kb_id=? AND document_id=? AND revision=? AND operation='index'""",
+                            (member["tenant"], kb, doc_id, head_row["revision"]),
+                        )
+                        if not job_row:
+                            raise Problem(404, "job_not_found")
+                        if body.action == "cancel":
+                            res = _cancel_job(s, member, job_row["job_id"])
+                        else:
+                            res = _retry_job(
+                                s, member, job_row["job_id"], RetryJobRequest()
+                            )
+                        results.append(
+                            {
+                                "document_id": doc_id,
+                                "status": "ok",
+                                "job_id": res["job_id"],
+                                "state": res["state"],
+                            }
+                        )
+                except Problem as exc:
+                    results.append(
+                        {"document_id": doc_id, "status": "error", "code": exc.code}
+                    )
+            return {"action": body.action, "results": results}
+
+    @routes.get("/kbs/{kb}/quotas")
+    def get_quotas(request: Request, kb: Slug):
+        from app.ingest.orchestration import quota_limits, quota_usage
+
+        with session(request) as (s, member):
+            manage(s, member, kb)
+            return {
+                "limits": quota_limits(s, member["tenant"], kb),
+                "usage": quota_usage(s, member["tenant"], kb),
+            }
+
+    @routes.put("/kbs/{kb}/quotas")
+    def set_quotas(request: Request, kb: Slug, body: QuotaUpdate):
+        from app.db.orchestration import installed as orch_installed
+        from app.ingest.orchestration import quota_limits, quota_usage
+
+        with session(request) as (s, member):
+            manage(s, member, kb)
+            if not orch_installed(s):
+                raise Problem(503, "orchestration_migration_required")
+            now = time.time()
+            existing = s.one(
+                "SELECT 1 FROM tenant_quotas WHERE tenant=? AND kb_id=?",
+                (member["tenant"], kb),
+            )
+            if existing:
+                s.execute(
+                    """UPDATE tenant_quotas
+                       SET max_active_jobs=?, max_documents=?, max_total_bytes=?, updated_at=?
+                       WHERE tenant=? AND kb_id=?""",
+                    (
+                        body.max_active_jobs,
+                        body.max_documents,
+                        body.max_total_bytes,
+                        now,
+                        member["tenant"],
+                        kb,
+                    ),
+                )
+            else:
+                s.execute(
+                    """INSERT INTO tenant_quotas(tenant,kb_id,max_active_jobs,max_documents,max_total_bytes,updated_at)
+                       VALUES(?,?,?,?,?,?)""",
+                    (
+                        member["tenant"],
+                        kb,
+                        body.max_active_jobs,
+                        body.max_documents,
+                        body.max_total_bytes,
+                        now,
+                    ),
+                )
+            return {
+                "limits": quota_limits(s, member["tenant"], kb),
+                "usage": quota_usage(s, member["tenant"], kb),
+            }
 
     return routes

@@ -124,6 +124,23 @@ def main():
 
                 with selected(sys.argv[4] if len(sys.argv) > 4 else "latin"):
                     result = {"ok": prepare(raw)}
+            elif mode == "pdf-ocr-inspect":
+                from app.ingest.ocr_profile import selected
+                from app.ingest.pdf_ocr import inspect_candidates
+
+                with selected(sys.argv[4] if len(sys.argv) > 4 else "latin"):
+                    result = {"ok": inspect_candidates(raw)}
+            elif mode.startswith("pdf-ocr-pages:"):
+                from app.ingest.ocr_profile import selected
+                from app.ingest.pdf_ocr import extract as pdf_extract
+
+                pages = [
+                    int(part)
+                    for part in mode.split(":", 1)[1].split(",")
+                    if part.strip()
+                ]
+                with selected(sys.argv[4] if len(sys.argv) > 4 else "latin"):
+                    result = {"ok": pdf_extract(raw, page_numbers=pages)}
             elif mode.startswith("docx-picture:"):
                 from app.ingest.docx_images import preview
 

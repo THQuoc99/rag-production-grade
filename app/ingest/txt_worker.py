@@ -137,12 +137,20 @@ class TxtWorker(Worker):
                     continue
                 with self.db.session() as s:
                     if stage:
+                        from app.db.orchestration import installed as orch_installed
+
+                        checkpoint_keep = (
+                            " OR EXISTS (SELECT 1 FROM job_page_checkpoints p WHERE p.job_id=j.job_id)"
+                            if orch_installed(s)
+                            else ""
+                        )
                         keep = s.one(
-                            """SELECT 1 FROM doc_versions v JOIN jobs j
+                            f"""SELECT 1 FROM doc_versions v JOIN jobs j
                             USING(tenant,kb_id,document_id,revision)
                             WHERE v.quarantine=? AND (j.state IN ('running','queued')
                             OR (j.state='failed' AND (substr(j.error,1,7)='gemini_'
-                            OR substr(j.error,1,7)='visual_' OR j.error='external_vision_not_allowed')))""",
+                            OR substr(j.error,1,7)='visual_' OR j.error='external_vision_not_allowed'
+                            OR j.error='cancelled_by_user'{checkpoint_keep})))""",
                             (key,),
                         )
                     else:
@@ -160,7 +168,11 @@ class TxtWorker(Worker):
                     self.store.delete(bucket, key)
 
     def renew(self, job):
+        from app.ingest.orchestration import is_cancelled
+
         with self.db.session(write=True) as s:
+            if is_cancelled(s, job["job_id"]):
+                return False
             now = time.time()
             return bool(
                 s.execute(
@@ -172,6 +184,10 @@ class TxtWorker(Worker):
 
     @staticmethod
     def _current(s, job):
+        from app.ingest.orchestration import is_cancelled
+
+        if is_cancelled(s, job["job_id"]):
+            return False
         row = s.one("SELECT deleted FROM doc_heads WHERE " + VERSION + s.lock, ids(job))
         if not row or bool(row["deleted"]) != (job["operation"] == "purge"):
             return False
@@ -183,10 +199,17 @@ class TxtWorker(Worker):
         return lease and lease["wake_at"] > time.time()
 
     def fail(self, job, error, retry):
+        from app.ingest.orchestration import is_cancelled
+
         with self.db.session(write=True) as s:
-            if not self._current(s, job):
+            cancelled = is_cancelled(s, job["job_id"])
+            if not cancelled and not self._current(s, job):
                 return
-            again = retry and job["attempts"] < self.cfg.attempts
+            if cancelled:
+                error = "cancelled_by_user"
+                again = False
+            else:
+                again = retry and job["attempts"] < self.cfg.attempts
             s.execute(
                 "UPDATE jobs SET state=?,error=?,owner=NULL,wake_at=? WHERE job_id=?",
                 (
@@ -196,12 +219,28 @@ class TxtWorker(Worker):
                     job["job_id"],
                 ),
             )
+            from app.db.orchestration import installed as orch_installed
+
+            has_checkpoints = False
+            if orch_installed(s):
+                s.execute(
+                    "UPDATE job_checkpoints SET stage=?, updated_at=? WHERE job_id=?",
+                    ("cancelled" if cancelled else ("queued" if again else "failed"), time.time(), job["job_id"]),
+                )
+                has_checkpoints = bool(
+                    s.one(
+                        "SELECT 1 FROM job_page_checkpoints WHERE job_id=?",
+                        (job["job_id"],),
+                    )
+                )
             version = s.one(
                 "SELECT quarantine FROM doc_versions WHERE " + VERSION, ids(job)
             )
         keep_visual = (
             error.startswith(("gemini_", "visual_"))
             or error == "external_vision_not_allowed"
+            or error == "cancelled_by_user"
+            or has_checkpoints
         )
         if not again and version and job["operation"] == "index" and not keep_visual:
             self._discard(self.store.quarantine, version["quarantine"])
@@ -250,6 +289,10 @@ class TxtWorker(Worker):
 
     @staticmethod
     def _finish(s, job):
+        from app.ingest.orchestration import is_cancelled
+
+        if is_cancelled(s, job["job_id"]):
+            raise Problem(409, "cancelled_by_user")
         changed = s.execute(
             """UPDATE jobs SET state='ready',owner=NULL,error=NULL
             WHERE job_id=? AND owner=? AND state='running' AND wake_at>?""",
@@ -257,6 +300,13 @@ class TxtWorker(Worker):
         )
         if not changed.rowcount:
             raise Problem(409, "lost_lease")
+        from app.db.orchestration import installed as orch_installed
+
+        if orch_installed(s):
+            s.execute(
+                "UPDATE job_checkpoints SET stage='ready', updated_at=? WHERE job_id=?",
+                (time.time(), job["job_id"]),
+            )
 
     def index(self, job):
         if job["operation"] == "purge":

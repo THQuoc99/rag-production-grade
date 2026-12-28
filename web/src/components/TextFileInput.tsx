@@ -7,11 +7,13 @@ export function TextFileInput({
   maxBytes,
   encodings,
   disabled,
+  required = true,
 }: {
   formats: string[];
   maxBytes: number;
   encodings: TextEncoding[];
   disabled: boolean;
+  required?: boolean;
 }) {
   const [extension, setExtension] = useState("");
   const [encoding, setEncoding] = useState<TextEncoding>("auto");
@@ -27,7 +29,7 @@ export function TextFileInput({
           type="file"
           accept={formats.map((f) => "." + f).join(",")}
           name="file"
-          required
+          required={required}
           disabled={disabled}
           aria-describedby={hint}
           onChange={(e) => {

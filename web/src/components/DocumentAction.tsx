@@ -48,6 +48,8 @@ export function DocumentAction({
     [error, warn] = useState(""),
     [cursor, page] = useState(0);
   const [uploadKB, setUploadKB] = useState(initialKB);
+  const [batchFiles, setBatchFiles] = useState<File[]>([]);
+  const [batchStatus, setBatchStatus] = useState<{ name: string; status: string }[]>([]);
   const spaces = ux.kbs.filter((k) => k.can_manage);
   const kb = kind === "upload" ? uploadKB : initialKB;
   const name = spaces.find((k) => k.kb_id === kb)?.name || initialName;
@@ -174,6 +176,65 @@ export function DocumentAction({
       if (!upload) return;
       if (!demo && !capability.value)
         return warn("Chưa xác minh khả năng tiếp nhận tài liệu. Hãy thử lại.");
+      if (kind === "upload" && !demo && batchFiles.length > 0) {
+        const supported = capability.value!.formats.map((f) => f.extension);
+        const maxBytes = capability.value?.max_file_bytes || 6 * 1024 * 1024;
+        const results: { name: string; status: string }[] = [];
+        let lastDoc = "";
+        for (const f of batchFiles) {
+          const ext = f.name.split(".").at(-1)?.toLowerCase() || "";
+          if (!supported.includes(ext) || !f.size || f.size > maxBytes) {
+            results.push({ name: f.name, status: "lỗi định dạng/kích thước" });
+            setBatchStatus([...results]);
+            continue;
+          }
+          const media: Record<string, string> = {
+            txt: "text/plain",
+            md: "text/markdown",
+            pdf: "application/pdf",
+            docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            png: "image/png",
+            jpg: "image/jpeg",
+            jpeg: "image/jpeg",
+            tif: "image/tiff",
+            tiff: "image/tiff",
+            webp: "image/webp",
+          };
+          const meta = {
+            title: f.name.replace(/\.[^.]+$/, "") || title || f.name,
+            ...(ext === "txt" ? { text_encoding: field("text_encoding") || "utf-8" } : {}),
+            domain_id: field("domain"),
+            kind: "guide",
+            groups: [],
+            valid_from: field("from"),
+            valid_to: field("until") || null,
+            reason: field("reason") || null,
+          };
+          const body = new FormData();
+          body.set("file", new Blob([f], { type: media[ext] }), f.name);
+          body.set("metadata", JSON.stringify(meta));
+          try {
+            const receipt = await api<Receipt>(
+              "kbs/" + kb + "/documents",
+              { method: "POST", headers: { "Idempotency-Key": crypto.randomUUID() }, body },
+              csrf,
+            );
+            lastDoc = receipt.document_id;
+            ux.setJobs((a) => [
+              job(receipt, meta.title, kb, name, f.name),
+              ...a.filter((j) => j.jobId !== receipt.job_id),
+            ]);
+            ux.setJobId(receipt.job_id);
+            results.push({ name: f.name, status: "đã tiếp nhận (" + receipt.job_id + ")" });
+          } catch (err) {
+            results.push({ name: f.name, status: message(err) });
+          }
+          setBatchStatus([...results]);
+        }
+        const okCount = results.filter((r) => r.status.startsWith("đã tiếp nhận")).length;
+        done(`Đã tải ${okCount}/${batchFiles.length} tệp vào hàng đợi.`, lastDoc || undefined, kb);
+        return;
+      }
       const file = data.get("file");
       if (!title) return warn("Cần nhập tên tài liệu.");
       const ext = file instanceof File ? file.name.split(".").at(-1)!.toLowerCase() : "";
@@ -371,10 +432,35 @@ export function DocumentAction({
                   : capability.value?.text_encodings || ["utf-8"]
               }
               disabled={busy || (!demo && !capability.value)}
+              required={batchFiles.length === 0}
             />
+            {kind === "upload" && !demo && (
+              <label>
+                Hoặc chọn nhiều tệp cùng lúc
+                <input
+                  type="file"
+                  multiple
+                  disabled={busy || !capability.value}
+                  onChange={(e) => {
+                    const files = Array.from(e.target.files || []);
+                    setBatchFiles(files);
+                    setBatchStatus([]);
+                  }}
+                />
+              </label>
+            )}
+            {batchStatus.length > 0 && (
+              <ul aria-label="Tiến độ tải nhiều tệp">
+                {batchStatus.map((item) => (
+                  <li key={item.name}>
+                    {item.name}: {item.status}
+                  </li>
+                ))}
+              </ul>
+            )}
             <label>
               Tên tài liệu
-              <input name="title" maxLength={240} defaultValue={doc?.title} required />
+              <input name="title" maxLength={240} defaultValue={doc?.title} required={batchFiles.length === 0} />
             </label>
             <label>
               Chủ đề

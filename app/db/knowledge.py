@@ -154,6 +154,10 @@ def migrate(db: Database):
                 expected.add("native_text_meta")
             if "canonical_documents" in found:
                 expected.add("canonical_documents")
+            if "orchestration_meta" in found:
+                from app.db.orchestration import TABLES as orchestration_tables
+
+                expected.update(orchestration_tables)
             if found != expected or not s.one("SELECT 1 FROM documents_meta WHERE version=1"):
                 raise RuntimeError("Expected a dedicated empty database or Documents schema v1")
             return
