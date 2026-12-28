@@ -39,7 +39,7 @@ class ReviewWorkflow(NativeFixture):
         self.assertEqual(canonical.status_code, 200, canonical.text)
         payload = canonical.json()
         self.assertEqual(
-            payload["reader_version"], "documents-docx-structure-v9/docx1.2.0"
+            payload["reader_version"], "documents-docx-structure-v10/docx1.2.0"
         )
         self.assertEqual(
             [block["text"] for block in payload["blocks"]], ["Invoice 125+48"]
@@ -1001,7 +1001,7 @@ class ReviewWorkflow(NativeFixture):
         self.assertEqual(canonical.status_code, 200, canonical.text)
         body = canonical.json()
         self.assertEqual(
-            body["reader_version"], "documents-docx-structure-v9/docx1.2.0"
+            body["reader_version"], "documents-docx-structure-v10/docx1.2.0"
         )
         self.assertNotIn("DisabledFirstHeader", str(body))
         self.assertNotIn("DisabledEvenFooter", str(body))

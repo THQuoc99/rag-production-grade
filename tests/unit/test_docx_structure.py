@@ -729,3 +729,152 @@ class DocxStructure(unittest.TestCase):
             later["locator"]["section_refs"],
             [{"section": 2, "variant": "default", "enabled_by_settings": True}],
         )
+
+    def _package_with_numbering(self, document, numbering_xml):
+        from zipfile import ZipFile
+
+        base = package(document)
+        output = BytesIO()
+        with ZipFile(BytesIO(base)) as original, ZipFile(output, "w") as result:
+            for entry in original.infolist():
+                raw = original.read(entry.filename)
+                if (
+                    entry.filename == "word/_rels/document.xml.rels"
+                    and b"/numbering" not in raw
+                ):
+                    raw = raw.replace(
+                        b"</Relationships>",
+                        b'<Relationship Id="rIdNumbering" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/numbering" Target="numbering.xml"/></Relationships>',
+                    )
+                elif (
+                    entry.filename == "[Content_Types].xml"
+                    and b"/word/numbering.xml" not in raw
+                ):
+                    raw = raw.replace(
+                        b"</Types>",
+                        b'<Override PartName="/word/numbering.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml"/></Types>',
+                    )
+                elif entry.filename == "word/numbering.xml":
+                    continue
+                result.writestr(entry, raw)
+            result.writestr("word/numbering.xml", numbering_xml)
+        return output.getvalue()
+
+    def test_list_lvl_override_replaces_abstract_level_format_and_pattern(self):
+        doc = Document()
+        p_override = doc.add_paragraph("Overridden item")
+        num_pr = p_override._p.get_or_add_pPr().get_or_add_numPr()
+        num_pr.get_or_add_numId().val = 2
+        num_pr.get_or_add_ilvl().val = 0
+
+        p_start_only = doc.add_paragraph("Start-only override item")
+        num_pr_start = p_start_only._p.get_or_add_pPr().get_or_add_numPr()
+        num_pr_start.get_or_add_numId().val = 3
+        num_pr_start.get_or_add_ilvl().val = 0
+
+        numbering_xml = (
+            b'<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            b'<w:abstractNum w:abstractNumId="1">'
+            b'<w:lvl w:ilvl="0"><w:numFmt w:val="decimal"/><w:lvlText w:val="%1."/></w:lvl>'
+            b"</w:abstractNum>"
+            b'<w:num w:numId="2"><w:abstractNumId w:val="1"/>'
+            b'<w:lvlOverride w:ilvl="0"><w:lvl w:ilvl="0">'
+            b'<w:numFmt w:val="lowerLetter"/><w:lvlText w:val="%1)"/>'
+            b"</w:lvl></w:lvlOverride></w:num>"
+            b'<w:num w:numId="3"><w:abstractNumId w:val="1"/>'
+            b'<w:lvlOverride w:ilvl="0"><w:startOverride w:val="5"/></w:lvlOverride></w:num>'
+            b"</w:numbering>"
+        )
+        raw = self._package_with_numbering(doc, numbering_xml)
+        parsed = extract("lvl-override.docx", raw)
+        overridden = next(
+            s for s in parsed["sources"] if s["text"] == "Overridden item"
+        )
+        start_only = next(
+            s for s in parsed["sources"] if s["text"] == "Start-only override item"
+        )
+        self.assertEqual(
+            overridden["locator"]["numbering"],
+            {
+                "num_id": "2",
+                "level": 0,
+                "format": "lowerLetter",
+                "pattern": "%1)",
+            },
+        )
+        self.assertEqual(
+            start_only["locator"]["numbering"],
+            {
+                "num_id": "3",
+                "level": 0,
+                "format": "decimal",
+                "pattern": "%1.",
+            },
+        )
+
+    def test_list_num_style_link_resolves_numbering_format_and_pattern(self):
+        doc = Document()
+        style_el = parse_xml(
+            '<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
+            'w:type="numbering" w:styleId="CustomListStyle">'
+            '<w:pPr><w:numPr><w:numId w:val="1"/></w:numPr></w:pPr>'
+            "</w:style>"
+        )
+        doc.styles.element.append(style_el)
+        paragraph = doc.add_paragraph("Styled list item")
+        num_pr = paragraph._p.get_or_add_pPr().get_or_add_numPr()
+        num_pr.get_or_add_numId().val = 2
+        num_pr.get_or_add_ilvl().val = 0
+
+        numbering_xml = (
+            b'<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            b'<w:abstractNum w:abstractNumId="0">'
+            b'<w:styleLink w:val="CustomListStyle"/>'
+            b'<w:lvl w:ilvl="0"><w:numFmt w:val="upperRoman"/><w:lvlText w:val="%1."/></w:lvl>'
+            b"</w:abstractNum>"
+            b'<w:abstractNum w:abstractNumId="1">'
+            b'<w:numStyleLink w:val="CustomListStyle"/>'
+            b"</w:abstractNum>"
+            b'<w:num w:numId="1"><w:abstractNumId w:val="0"/></w:num>'
+            b'<w:num w:numId="2"><w:abstractNumId w:val="1"/></w:num>'
+            b"</w:numbering>"
+        )
+        raw = self._package_with_numbering(doc, numbering_xml)
+        parsed = extract("num-style-link.docx", raw)
+        item = next(s for s in parsed["sources"] if s["text"] == "Styled list item")
+        self.assertEqual(
+            item["locator"]["numbering"],
+            {
+                "num_id": "2",
+                "level": 0,
+                "format": "upperRoman",
+                "pattern": "%1.",
+            },
+        )
+
+    def test_list_num_style_link_cycle_fails_closed(self):
+        doc = Document()
+        style_el = parse_xml(
+            '<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
+            'w:type="numbering" w:styleId="CycleListStyle">'
+            '<w:pPr><w:numPr><w:numId w:val="2"/></w:numPr></w:pPr>'
+            "</w:style>"
+        )
+        doc.styles.element.append(style_el)
+        paragraph = doc.add_paragraph("Cyclic list item")
+        num_pr = paragraph._p.get_or_add_pPr().get_or_add_numPr()
+        num_pr.get_or_add_numId().val = 2
+        num_pr.get_or_add_ilvl().val = 0
+
+        numbering_xml = (
+            b'<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            b'<w:abstractNum w:abstractNumId="2">'
+            b'<w:numStyleLink w:val="CycleListStyle"/>'
+            b"</w:abstractNum>"
+            b'<w:num w:numId="2"><w:abstractNumId w:val="2"/></w:num>'
+            b"</w:numbering>"
+        )
+        raw = self._package_with_numbering(doc, numbering_xml)
+        with self.assertRaises(Problem) as caught:
+            extract("cycle-list.docx", raw)
+        self.assertEqual(caught.exception.code, "invalid_docx_numbering")

@@ -52,7 +52,7 @@ class NativeProcessor:
             else formats.READER_VERSION
         )
         if self.extension == "docx":
-            reader = "documents-docx-structure-v9/docx" + version("python-docx")
+            reader = "documents-docx-structure-v10/docx" + version("python-docx")
         if decoded and self.extension == "md":
             reader = (
                 "documents-md-v2/md"

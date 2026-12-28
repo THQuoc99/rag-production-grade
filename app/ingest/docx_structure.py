@@ -96,6 +96,72 @@ class Reader:
             style_id = property_value(style.element, "basedOn")
         return chain
 
+    def _numbering_style_num_id(self, style_id):
+        for style in self.document.styles.element.findall(W + "style"):
+            if style.get(W + "styleId") != style_id:
+                continue
+            num = style.find(W + "pPr/" + W + "numPr")
+            if num is not None:
+                return property_value(num, "numId")
+            return None
+        return None
+
+    def _numbering_level_definition(self, num_id, level):
+        visited = set()
+        current_num_id = num_id
+        while current_num_id and current_num_id != "0":
+            if current_num_id in visited or len(visited) >= 16:
+                raise Problem(422, "invalid_docx_numbering")
+            visited.add(current_num_id)
+            num = next(
+                (
+                    e
+                    for e in self.numbering_root.findall(W + "num")
+                    if e.get(W + "numId") == current_num_id
+                ),
+                None,
+            )
+            if num is None:
+                return None
+            override = next(
+                (
+                    e
+                    for e in num.findall(W + "lvlOverride")
+                    if e.get(W + "ilvl") == str(level)
+                ),
+                None,
+            )
+            if override is not None:
+                overridden_level = override.find(W + "lvl")
+                if overridden_level is not None:
+                    return overridden_level
+            abstract_id = property_value(num, "abstractNumId")
+            abstract = next(
+                (
+                    e
+                    for e in self.numbering_root.findall(W + "abstractNum")
+                    if e.get(W + "abstractNumId") == abstract_id
+                ),
+                None,
+            )
+            if abstract is None:
+                return None
+            definition = next(
+                (
+                    e
+                    for e in abstract.findall(W + "lvl")
+                    if e.get(W + "ilvl") == str(level)
+                ),
+                None,
+            )
+            if definition is not None:
+                return definition
+            style_link = property_value(abstract, "numStyleLink")
+            if not style_link:
+                return None
+            current_num_id = self._numbering_style_num_id(style_link)
+        return None
+
     def numbering_info(self, chain):
         num_id = None
         level = None
@@ -115,37 +181,7 @@ class Reader:
         if not 0 <= level <= 8:
             raise Problem(422, "invalid_docx_numbering")
         if self.numbering_root is not None:
-            num = next(
-                (
-                    e
-                    for e in self.numbering_root.findall(W + "num")
-                    if e.get(W + "numId") == num_id
-                ),
-                None,
-            )
-            abstract_id = (
-                property_value(num, "abstractNumId") if num is not None else None
-            )
-            abstract = next(
-                (
-                    e
-                    for e in self.numbering_root.findall(W + "abstractNum")
-                    if e.get(W + "abstractNumId") == abstract_id
-                ),
-                None,
-            )
-            definition = (
-                next(
-                    (
-                        e
-                        for e in abstract.findall(W + "lvl")
-                        if e.get(W + "ilvl") == str(level)
-                    ),
-                    None,
-                )
-                if abstract is not None
-                else None
-            )
+            definition = self._numbering_level_definition(str(num_id), level)
             if definition is not None:
                 info.update(
                     format=property_value(definition, "numFmt"),
