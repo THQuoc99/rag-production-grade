@@ -106,3 +106,7 @@ T-009 đã được nghiệm thu theo Q-023: Markdown AST và TXT UTF-8/UTF-16/W
 
 
 
+# Cập nhật phạm vi VLM · 28/12/2026
+
+Theo yêu cầu người dùng: hỗ trợ cả local và API ngoài, ưu tiên thử Gemini. Giữ API 1.0, OCR riêng và bắt buộc người kiểm chứng mô tả trước RAG. Quyết định mới mở rộng giới hạn chỉ local của Q-025 cho thử nghiệm; chưa cho phép gửi tự động dữ liệu doanh nghiệp. [Hợp đồng thử và giới hạn triển khai](document-intelligence/gemini-vision-trial.md). Các checkpoint bên dưới giữ làm lịch sử.
+

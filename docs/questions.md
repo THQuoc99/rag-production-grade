@@ -113,3 +113,6 @@ CHỐT ngày25/12/2026, người dùng giao thực hiện prompt đính kèm, th
 ## Cuối mỗi lượt
 
 Ghi lại những ID đã chốt, điểm còn mâu thuẫn, câu cần hỏi tiếp và file bị ảnh hưởng. Đồng bộ `docs/spec.md`, `docs/project.md` và `docs/status.md`. Chỉ đưa quyết định kỹ thuật có ảnh hưởng lâu dài vào `docs/decisions/`. Quy trình đầy đủ ở `playbook/project-discovery.md`.
+## Q-036 · VLM local và API Gemini
+
+CHỐT 28/12/2026 theo yêu cầu người dùng: giữ cả local và API ngoài, ưu tiên Gemini. Được triển khai adapter/CLI thử dữ liệu giả; key chỉ cấu hình cục bộ, cần chọn model tài khoản hỗ trợ. Chưa gọi API thật, chưa cho phép tự gửi tài liệu doanh nghiệp. Đánh đổi: giảm RAM inference tại máy nhưng thêm chi phí, độ trễ và luồng dữ liệu ra nhà cung cấp. Output vẫn bắt buộc review trước RAG. Theo [hợp đồng thử](document-intelligence/gemini-vision-trial.md), tiếp T-014, không tạo task trùng.

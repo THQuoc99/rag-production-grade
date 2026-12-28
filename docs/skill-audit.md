@@ -1,5 +1,7 @@
 # Nhật ký lựa chọn và kiểm tra skill
 
+**P17 · 28/12/2026 · T-014/Q-036:** Thêm backend dịch vụ Gemini REST bên cạnh local; tái dùng httpx/Pydantic đã có, không cài SDK, skill, dependency hoặc đổi lockfile. Dùng prior-art-research, implement-feature, write-tests, verify-app và security-review cục bộ. Đã đối chiếu REST/schema chính thức, ghi lựa chọn/giới hạn tại [hồ sơ thử Gemini](document-intelligence/gemini-vision-trial.md). Kiểm tự động `vibe.py check` đang bị Permission denied khi đọc skill-lock.json; không coi đây là audit skill đạt và không sửa quyền ngoài phạm vi.
+
 **Trạng thái khởi điểm** · Mẫu 1.6.0 có 15 skill lõi. Sáu gói cục bộ và tám lựa chọn GitHub chưa cài. Chưa có phê duyệt, kết quả IDE hay số đo A/B của dự án. Dùng [quy trình cài](../playbook/skill-installation.md) và [hướng dẫn chọn](../playbook/skill-routing.md).
 
 **Lịch sử ngày 24/12/2026** · 19 skill trong repo gồm 15 lõi và 4 gói ngoại tuyến đã cài theo [Q-004](questions.md). Hai gói React/Next.js và Redis cùng các nguồn GitHub chưa cài. Mỗi gói bổ sung chỉ chứa hướng dẫn Markdown, không cấp quyền chạy lệnh hoặc truy cập dữ liệu.

@@ -1,5 +1,7 @@
 # Hồ sơ dự án · GĐ 0
 
+**28/12 · Q-036:** Giữ VLM local và bổ sung API ngoài, ưu tiên Gemini cho thử nghiệm. Adapter/CLI chưa nối worker/UI, chưa gọi API thật; model/key cần cấu hình cục bộ. Không thêm dependency. [Phạm vi và đánh đổi](document-intelligence/gemini-vision-trial.md).
+
 **Q-034 · 27/12/2026:** T-006 và T-007 đã được người dùng nghiệm thu checkpoint kỹ thuật; không suy production-ready hoặc deploy. Các mô tả “chờ duyệt” cũ bên dưới là lịch sử trước quyết định này.
 
 **Checkpoint hybrid-v4 · 26/12/2026:** T-013 đã sửa late filled-paint che text trong luồng hybrid dev; targeted30/30 actual VI OCR/review/index/citation và preview trắng, không canary. Chỉ fallback bảo thủ, không geometry proof; default native chưa được guard. [Evidence](../artifacts/T-013/pdf-occlusion/verification.md). Q-030 giữ chốt; Q-029 đang chờ quyết định, không tải runtime VLM. Các checkpoint sau giữ lịch sử tại thời điểm ghi.
