@@ -43,7 +43,7 @@ export function ImageSource({ path, location, sourceId }: { path: string; locati
     </div>
     <div className="review-source-scroll" tabIndex={0} aria-label="Ảnh nguồn, có thể cuộn khi phóng to">
       <svg className="review-source-image" role="img" aria-labelledby={title} viewBox={`0 0 ${location.width} ${location.height}`} style={{ width: `${zoom * 100}%` }}>
-        <title id={title}>{location.kind === "pdf_region" ? `Trang PDF ${location.page}` : `Khung ảnh ${location.frame}`}, vùng OCR được chọn có đường viền</title>
+        <title id={title}>{location.kind === "pdf_region" ? `Trang PDF ${location.page}` : `Khung ảnh ${location.frame}`}, vùng nguồn được chọn có đường viền</title>
         <image href={image} width={location.width} height={location.height} />
         <polygon className="review-source-region" points={location.polygon?.map(point => point.join(",")).join(" ")} vectorEffect="non-scaling-stroke" />
       </svg>

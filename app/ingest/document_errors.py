@@ -1,6 +1,12 @@
 """Non-sensitive, actionable diagnostics for failed ingestion jobs."""
 
 GUIDANCE = {
+    "gemini_rate_limited": "Gemini đang giới hạn quota. Chờ hoặc kiểm tra quota của project; không đổi key để vượt giới hạn. Chưa có nội dung VLM được duyệt; tệp đầu vào vẫn được giữ.",
+    "gemini_keys_exhausted": "Tất cả key cấu hình đã bị từ chối xác thực. Quản trị viên cần kiểm tra hoặc thay key cục bộ; không gửi key qua giao diện hoặc log.",
+    "gemini_transport_failed": "Không kết nối được Gemini hoặc đã hết thời gian chờ. Tệp đầu vào được giữ; chưa tạo nội dung để tra cứu.",
+    "gemini_invalid_output": "Gemini trả nội dung không đúng hợp đồng. Chưa tạo bản nháp hoặc chỉ mục; cần kiểm tra lại bằng dữ liệu được phép.",
+    "visual_review_required": "Bật quy trình review cho tenant thử nghiệm trước khi phân tích hình; không gửi ảnh ra ngoài khi chưa có review.",
+    "external_vision_not_allowed": "Tenant chưa được cho phép gửi ảnh đến provider ngoài trong cấu hình thử nghiệm. Không có ảnh nào được gửi bởi lượt xử lý này.",
     "invalid_docx_sections": "Cấu trúc section hoặc liên kết đầu/chân trang trong DOCX không hợp lệ. Lưu lại tài liệu từ nguồn tin cậy, kiểm tra các section và tải lại.",
     "unresolved_docx_revision": "Tệp còn thay đổi được theo dõi, gồm nội dung di chuyển hoặc định dạng cũ. Chấp nhận hoặc từ chối các thay đổi trên bản được phép rồi tải lại; hệ thống giữ nguyên bản gốc.",
     "unsupported_docx_alternate": "Tệp chứa các bản biểu diễn thay thế chưa được hỗ trợ chọn nhánh. Xuất bản DOCX có nội dung tĩnh tương ứng từ nguồn tin cậy và giữ bản gốc để đối chiếu.",

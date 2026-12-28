@@ -63,6 +63,10 @@ def browser_check(config, web_port, temp):
         browser.field("code", config["credential"])
         browser.click("Đăng nhập")
         browser.wait("document.body.innerText.includes('Nội dung hiệu chỉnh')", 60)
+        if config.get("visual"):
+            browser.wait(
+                "document.body.innerText.includes('Mô tả hình do AI tạo · cần kiểm chứng')"
+            )
         if config.get("pdf") or config.get("docx"):
             browser.evaluate(
                 """(()=>{const e=document.querySelector('.review-workspace select');
@@ -135,7 +139,12 @@ def browser_check(config, web_port, temp):
                 )
             )
 
-        field("#review-text", "Enterprise corrected policy 72 hours.")
+        corrected = (
+            "Blue circle on white background."
+            if config.get("visual")
+            else "Enterprise corrected policy 72 hours."
+        )
+        field("#review-text", corrected)
         field(
             '[aria-label="Hiệu chỉnh nội dung"] input:not([type=checkbox])',
             "Compared original policy",
@@ -147,7 +156,7 @@ def browser_check(config, web_port, temp):
         )
         assert (
             browser.evaluate("document.querySelector('#review-text').value")
-            == "Enterprise corrected policy 72 hours."
+            == corrected
         )
         for _ in range(10):
             if browser.evaluate(

@@ -54,6 +54,19 @@ export function OriginalPanel({
   return (
     <section className="card stack review-panel" aria-label="Đối chiếu bản gốc">
       <h2>Đối chiếu bản gốc</h2>
+      {block.provenance?.visual && (
+        <div role="note" className="stack">
+          <strong>Mô tả hình do AI tạo · cần kiểm chứng</strong>
+          <small>{block.provenance.visual.provider} · {block.provenance.visual.model}</small>
+          <p>Đối chiếu ảnh gốc. Sửa hoặc bỏ khối có nội dung sai trước khi xác nhận cảnh báo và duyệt.</p>
+          {block.provenance.visual.uncertainties.length > 0 && (
+            <details open>
+              <summary>Điều AI chưa xác định được</summary>
+              <ul>{block.provenance.visual.uncertainties.map((item, index) => <li key={index}>{item}</li>)}</ul>
+            </details>
+          )}
+        </div>
+      )}
       <small>
         {report.filename} · {label}
       </small>

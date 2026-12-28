@@ -281,14 +281,30 @@ class SourceLocation(CanonicalModel):
         return self
 
 
+class VisualEvidence(CanonicalModel):
+    provider: Literal["local", "gemini"]
+    model: str = Field(min_length=1, max_length=128)
+    image_sha256: str = Field(pattern=r"^[0-9a-f]{64}$")
+    uncertainties: list[Annotated[str, Field(min_length=1, max_length=512)]] = Field(
+        max_length=16
+    )
+
+
 class Provenance(CanonicalModel):
-    method: Literal["native", "converted", "ocr"] = "native"
+    method: Literal["native", "converted", "ocr", "vlm"] = "native"
+    visual: VisualEvidence | None = None
     model_hashes: dict[str, Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]] | None = (
         Field(default=None, max_length=8)
     )
     engine: str = Field(min_length=1, max_length=80)
     engine_version: str = Field(min_length=1, max_length=80)
     reader_version: str = Field(min_length=1, max_length=80)
+
+    @model_validator(mode="after")
+    def visual_source(self):
+        if (self.method == "vlm") != (self.visual is not None):
+            raise ValueError("visual provenance required only for VLM")
+        return self
 
 
 class SourceReference(CanonicalModel):
@@ -467,9 +483,14 @@ class CanonicalDocument(CanonicalModel):
             ):
                 raise ValueError("source format mismatch")
             if loc.kind in {"image_region", "pdf_region", "docx_image_region"} and (
-                block.provenance.method != "ocr" or not block.provenance.model_hashes
+                (block.provenance.method != "ocr" or not block.provenance.model_hashes)
+                and block.provenance.method != "vlm"
             ):
                 raise ValueError("image OCR provenance required")
+            if block.provenance.method == "vlm" and (
+                loc.kind != "image_region" or block.block_type != "image"
+            ):
+                raise ValueError("unsupported visual source")
             if loc.part is not None and self.source_format != "docx":
                 raise ValueError("package part on non-DOCX source")
             if self.source_format != "pdf" and loc.page is not None:

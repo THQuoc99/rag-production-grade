@@ -1,5 +1,7 @@
 # VLM hai backend · thử Gemini
 
+**Checkpoint mới nhất 28/12:** Đã có nhánh worker→canonical→UI review→approved index cho ảnh PNG/JPEG một frame, opt-in infrastructure thử nghiệm + tenant allowlist, giữ OCR. Browser thật/Gemini thật đã chạy trên ảnh giả. Các mô tả “chưa nối worker/UI” bên dưới là lịch sử checkpoint CLI. Xem [phạm vi, kiểm chứng và giới hạn hiện hành](T-014-image-review.md).
+
 ## Nhiều key dự phòng · Q-037
 
 Người dùng đã giao hỗ trợ key hết hạn thì đổi key ngày 28/12/2026. Có thể đặt danh sách CSV trong `.env`:

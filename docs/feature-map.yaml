@@ -316,5 +316,19 @@
     ],
     "verify_cmd": "python -m scripts.check_docx_images",
     "owner": "independent reviewer unassigned"
+  },
+  {
+    "id": "api.documents.t-014",
+    "name": "Synthetic image VLM review slice",
+    "reach": "Explicit dev worker visual_provider + tenant allowlist, review-enabled temporary infrastructure; RAG_TEST_REVIEW_VISUAL=1 for check_image_ui",
+    "expect": [
+      "Offline child normalizes PNG/JPEG and retains OCR before external inference",
+      "VLM draft retains original/frame/polygon/model/image hash and uncertainties; explicit reviewer resolves warnings before approval",
+      "Correction or exclusion uses existing revision-bound review; only approved content reaches search/citation",
+      "Provider failure or tenant outside allowlist never creates an approved index; no default external image calls"
+    ],
+    "evidence": ["tests/integration/test_visual_workflow.py", "tests/unit/test_image_vision.py", "docs/document-intelligence/gemini-vision-trial.md"],
+    "verify_cmd": "python -m unittest tests.unit.test_image_vision tests.integration.test_visual_workflow -v",
+    "owner": "independent reviewer unassigned"
   }
 ]
