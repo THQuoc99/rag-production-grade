@@ -1,6 +1,7 @@
 """Real PDF content streams for conservative trust decisions; no inference mock proof."""
 
 import unittest
+from importlib.util import find_spec
 from io import BytesIO
 from unittest.mock import patch
 
@@ -84,6 +85,7 @@ def inspect(raw):
     return sources, pages[0]
 
 
+@unittest.skipUnless(find_spec("pypdfium2"), "requires optional Q-026 PDFium visibility audit")
 class PDFTextTrust(unittest.TestCase):
     def test_text_origin_inside_page_but_glyphs_spill_past_edge(self):
         from app.ingest.pdf_overlap import text_outside_crop

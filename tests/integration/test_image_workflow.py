@@ -15,6 +15,42 @@ from tests.integration.test_review import ReviewWorkflow
 
 
 class ImageWorkflow(ReviewWorkflow):
+    async def test_pdf_pending_visual_blocks_approval_after_correction(self):
+        await self.development()
+        from PIL import Image, ImageDraw
+        from tests.document_fixtures import image_pdf
+
+        stream = BytesIO()
+        image = Image.new("RGB", (300, 200), "white")
+        ImageDraw.Draw(image).ellipse((40, 40, 180, 180), fill="blue")
+        image.save(stream, format="PNG")
+        response = await self.upload("pending.pdf", image_pdf(stream.getvalue(), "NATIVE 123"),
+                                     "pending-visual", mime="application/pdf")
+        self.assertEqual(response.status_code, 202, response.text)
+        self.assertTrue(self.worker.once())
+        path = "/v1/documents/" + response.json()["document_id"] + "/versions/1"
+        canonical = await self.client.get(path + "/canonical")
+        self.assertEqual(canonical.status_code, 200, canonical.text)
+        self.assertEqual(canonical.json()["pending_visual"][0]["state"], "waiting_for_vlm")
+        report = await self.review(path)
+        self.assertTrue(any(i["issue_type"] == "visual_processing_pending" for i in report["issues"]))
+        block = report["blocks"][0]
+        changed = await self.command(path, "save", {
+            "expected_revision": report["content_revision"],
+            "changes": [{"block_id": block["block_id"], "text": "Corrected native 123", "reason": "Fix native text"}],
+            "reason": "Check pending visual survives correction",
+        }, "pending-edit")
+        self.assertEqual(changed.status_code, 200, changed.text)
+        after = await self.review(path)
+        self.assertGreater(after["blocking_issues"], 0)
+        rejected = await self.command(path, "approve", {
+            "expected_revision": after["content_revision"], "policy_token": after["policy_token"],
+            "confirmed": True, "reason": "Attempt before visual processing",
+        }, "pending-approve")
+        self.assertEqual(rejected.status_code, 409, rejected.text)
+        with self.owner.session() as session:
+            self.assertEqual(session.one("SELECT count(*) n FROM doc_chunks WHERE tenant=?", (self.a,))["n"], 0)
+
     # Do not inherit the parent acceptance suite: this class has its own focused loader below.
     async def test_pdf_ocr_budget_reports_actionable_job_failure(self):
         await self.development()

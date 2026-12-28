@@ -109,6 +109,18 @@ class DocumentPipeline:
         if not version or not w.renew(job):
             return
         raw = verify(w.store, w.store.quarantine, version["quarantine"], version)
+        from app.db.review import enabled as review_enabled
+
+        visual = bool(
+            getattr(w, "visual_provider", None) is not None
+            and version["filename"].lower().endswith((".png", ".jpg", ".jpeg"))
+        )
+        if visual:
+            if scope[0] not in w.visual_tenants:
+                raise Problem(403, "external_vision_not_allowed")
+            with self.db.session() as s:
+                if not review_enabled(s, scope[0]):
+                    raise Problem(409, "visual_review_required")
         parsed = parse_isolated(
             version["filename"],
             raw,
@@ -127,7 +139,16 @@ class DocumentPipeline:
                 getattr(w, "ocr_development", False)
                 and version["filename"].lower().endswith((".docx", ".doc"))
             ),
+            visual_image=visual,
         )
+        if visual:
+            if not w.renew(job):
+                return
+            from app.ingest.image_vision import describe
+
+            parsed = describe(parsed, w.visual_provider)
+            if not w.renew(job):
+                return
         self.profile = parsed["reader"] + "/" + SPLITTER + "/" + self.model + "/384"
         from app.ingest.canonical import from_extraction
 
@@ -136,10 +157,15 @@ class DocumentPipeline:
         except ValidationError:
             raise Problem(422, "invalid_canonical_source") from None
         derived = unpack_derived(parsed, canonical)
-        from app.db.review import enabled as review_enabled
-
         with self.db.session() as s:
             requires_review = review_enabled(s, scope[0])
+        if canonical.pending_visual and not requires_review:
+            raise Problem(409, "visual_review_required")
+        if (
+            any(b.provenance.method == "vlm" for b in canonical.blocks)
+            and not requires_review
+        ):
+            raise Problem(409, "visual_review_required")
         if (
             any(b.provenance.method == "ocr" for b in canonical.blocks)
             and not requires_review

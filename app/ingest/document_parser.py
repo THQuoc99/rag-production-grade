@@ -14,7 +14,7 @@ def parse(
     *,
     pdf_ocr=False,
     docx_ocr=False,
-    ocr_profile="latin"
+    ocr_profile="latin",
 ):
     from app.ingest.ocr_profile import selected
 
@@ -118,7 +118,13 @@ def main():
         raw = sys.stdin.buffer.read(MAX_BYTES + 1)
         try:
             mode = sys.argv[3] if len(sys.argv) > 3 else ""
-            if mode.startswith("docx-picture:"):
+            if mode == "image-visual":
+                from app.ingest.image_vision import prepare
+                from app.ingest.ocr_profile import selected
+
+                with selected(sys.argv[4] if len(sys.argv) > 4 else "latin"):
+                    result = {"ok": prepare(raw)}
+            elif mode.startswith("docx-picture:"):
                 from app.ingest.docx_images import preview
 
                 locator = json.loads(

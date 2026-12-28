@@ -1,5 +1,9 @@
 # Nhật ký lựa chọn và kiểm tra skill
 
+**T-014 ảnh→VLM→review · 28/12:** Tái dùng implement-feature/write-tests/verify-app/security-review, OCR parser child, Gemini adapter và review/index hiện hành. Không thay stack, dependency, skill hay lockfile. Thay đổi canonical là cộng thêm provenance; không migration DB. Đã tự rà soát quyền tenant/review/lease/nguồn và thêm guard review bị tắt giữa inference, giữ input khi provider lỗi. [Bằng chứng](document-intelligence/T-014-image-review.md). Chưa review độc lập; hạn chế skill-lock permission ghi trước đó vẫn chưa được coi audit đạt.
+
+**P17 · 28/12/2026 · T-014/Q-036:** Thêm backend dịch vụ Gemini REST bên cạnh local; tái dùng httpx/Pydantic đã có, không cài SDK, skill, dependency hoặc đổi lockfile. Dùng prior-art-research, implement-feature, write-tests, verify-app và security-review cục bộ. Đã đối chiếu REST/schema chính thức, ghi lựa chọn/giới hạn tại [hồ sơ thử Gemini](document-intelligence/gemini-vision-trial.md). Kiểm tự động `vibe.py check` đang bị Permission denied khi đọc skill-lock.json; không coi đây là audit skill đạt và không sửa quyền ngoài phạm vi.
+
 **Trạng thái khởi điểm** · Mẫu 1.6.0 có 15 skill lõi. Sáu gói cục bộ và tám lựa chọn GitHub chưa cài. Chưa có phê duyệt, kết quả IDE hay số đo A/B của dự án. Dùng [quy trình cài](../playbook/skill-installation.md) và [hướng dẫn chọn](../playbook/skill-routing.md).
 
 **Lịch sử ngày 24/12/2026** · 19 skill trong repo gồm 15 lõi và 4 gói ngoại tuyến đã cài theo [Q-004](questions.md). Hai gói React/Next.js và Redis cùng các nguồn GitHub chưa cài. Mỗi gói bổ sung chỉ chứa hướng dẫn Markdown, không cấp quyền chạy lệnh hoặc truy cập dữ liệu.
@@ -54,7 +58,7 @@ P17 giữ19/19 hash skill. P16 route feature high cho FastAPI/PostgreSQL/canonic
 
 Đề xuất cài duy nhất frontend-ui-engineering @57d90c8b288b6d87787e6451f24af6e095ef4488, MIT,3file. Inspect đúng tập có mã b84b05a346483f2bac48, chưa cài, chờ Q-021. Giữ skill backend/write-tests/verify-app hiện có. TDD chưa chọn vì trùng và cần xử lý test-seams/codebase-design companion; accessibility chưa chọn vì script/agent ngoài gói và toolchain chưa kiểm.
 
-Đây là bước đã đọc và kiểm nguồn, chưa phải kiểm IDE/hiệu quả A/B hoặc “đủ production”. Không đổi lockfile, không thực thi lệnh mẫu npx. Ghi vấn đề allow-list/reference vào VB-002 ở [sổ nâng cấp](../../Starter-v1.6/note..md).
+Đây là bước đã đọc và kiểm nguồn, chưa phải kiểm IDE/hiệu quả A/B hoặc “đủ production”. Không đổi lockfile, không thực thi lệnh mẫu npx. Ghi vấn đề allow-list/reference vào VB-002 ở sổ nâng cấp ngoài repository, tại `D:\cun\Starter-v1.6\note..md` trên máy làm việc. Sổ này không nằm trong bản clone của CI; đây là tham chiếu vị trí local, không phải liên kết tài liệu được phân phối cùng repo.
 
 ## SA-005 · 25/12/2026 · Q-021 đã duyệt và cài
 

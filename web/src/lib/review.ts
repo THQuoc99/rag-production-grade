@@ -2,6 +2,10 @@ import type { SourceLocator } from "./citations";
 export type ReviewBlock = {
   block_id: string;
   block_type: string;
+  provenance?: {
+    method: string;
+    visual?: { provider: string; model: string; image_sha256: string; uncertainties: string[] };
+  };
   machine_text: string;
   text: string;
   irrelevant: boolean;

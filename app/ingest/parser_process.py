@@ -99,6 +99,7 @@ def parse_isolated(
     docx_ocr=False,
     docx_picture=None,
     ocr_profile="latin",
+    visual_image=False,
 ):
     from app.ingest.ocr_profile import validate
 
@@ -117,6 +118,7 @@ def parse_isolated(
                 bool(pdf_ocr),
                 bool(docx_ocr),
                 docx_picture is not None,
+                bool(visual_image),
             )
         )
         > 1
@@ -139,7 +141,13 @@ def parse_isolated(
             "pdf-page:" + str(pdf_page)
             if pdf_page is not None
             else (
-                "pdf-ocr" if pdf_ocr else "docx-ocr" if docx_ocr else picture_mode or ""
+                "image-visual"
+                if visual_image
+                else (
+                    "pdf-ocr"
+                    if pdf_ocr
+                    else "docx-ocr" if docx_ocr else picture_mode or ""
+                )
             )
         )
     )

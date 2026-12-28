@@ -21,10 +21,15 @@ from tests.integration.test_txt import Store
 
 PDF = os.environ.get("RAG_TEST_REVIEW_PDF") == "1"
 DOCX = os.environ.get("RAG_TEST_REVIEW_DOCX") == "1"
+VISUAL = os.environ.get("RAG_TEST_REVIEW_VISUAL") == "1"
 OUT = (
-    Path("artifacts/T-012/docx-pictures/ui-v2")
-    if DOCX
-    else Path("artifacts/T-013/image-workflow") / ("pdf-ui" if PDF else "image-ui")
+    Path("artifacts/T-014/gemini-ui")
+    if VISUAL
+    else (
+        Path("artifacts/T-012/docx-pictures/ui-v2")
+        if DOCX
+        else Path("artifacts/T-013/image-workflow") / ("pdf-ui" if PDF else "image-ui")
+    )
 )
 
 
@@ -91,6 +96,19 @@ def main():
         thread.start()
         stop = threading.Event()
         worker = TxtWorker(db, store, ocr_development=True)
+        if VISUAL:
+            if PDF or DOCX:
+                raise ValueError("Select only the image VLM trial")
+            from app.core.config import Settings
+            from app.providers.gemini_vision import GeminiVision
+
+            settings = Settings()
+            worker.visual_provider = GeminiVision(
+                settings.vlm_model,
+                settings.gemini_api_key,
+                keys=settings.gemini_api_keys,
+            )
+            worker.visual_tenants = frozenset(("ui-test",))
         worker_thread = threading.Thread(target=worker.run, args=(stop,), daemon=True)
         next_process = None
         try:
@@ -106,6 +124,18 @@ def main():
                     json={"credential": credential},
                 ).json()
                 image = Path("artifacts/T-013/runtime/synthetic-ocr.png").read_bytes()
+                if VISUAL:
+                    from io import BytesIO
+
+                    from PIL import Image, ImageDraw
+
+                    with Image.new("RGB", (240, 180), "white") as synthetic:
+                        ImageDraw.Draw(synthetic).ellipse(
+                            (50, 20, 190, 160), fill="blue"
+                        )
+                        content = BytesIO()
+                        synthetic.save(content, format="PNG")
+                        image = content.getvalue()
                 from tests.document_fixtures import image_pdf, picture_docx
 
                 source = (
@@ -190,6 +220,7 @@ def main():
                             "credential": credential,
                             "pdf": PDF,
                             "docx": DOCX,
+                            "visual": VISUAL,
                             "out": str(OUT),
                             "upload": str(upload_path),
                         }

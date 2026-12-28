@@ -1,6 +1,8 @@
 # MASTER IMPLEMENTATION SPECIFICATION
 # ENTERPRISE DOCUMENT INTELLIGENCE & RAG PIPELINE V2.0
 
+> Thay đổi yêu cầu 28/12/2026: Không tiếp nhận Word `.doc` cũ; người dùng tự lưu thành `.docx` trước khi tải lên. Bỏ yêu cầu chuyển đổi DOC/LibreOffice và các tiêu chí nghiệm thu phụ thuộc converter. Các mục legacy DOC bên dưới là lịch sử và không còn là yêu cầu triển khai; giữ yêu cầu DOCX, PDF, ảnh và các định dạng khác. Không suy ra cho phép xóa file gốc hoặc xử lý dữ liệu cũ.
+
 ## 01. ROLE AND OBJECTIVE
 
 Act as a Principal Software Architect, Senior AI Engineer, Senior Backend Engineer, Senior Frontend Engineer, RAG Engineer, MLOps Engineer, QA Engineer and Enterprise Security Engineer.

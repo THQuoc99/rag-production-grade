@@ -64,3 +64,7 @@ T-010 triển khai ngay bằng Pydantic/SQL/API hiện có, không cần depende
 [REQUIREMENTS](REQUIREMENTS.md) là ma trận phần còn thiếu; spec-audit.json trong artifacts/document-intelligence/20261225 chứa trích mục/bullet theo dòng để audit, không phải verifier tự chứng nhận. Cập nhật từng mục bằng bằng chứng hiện tại. Chỉ mục tiêu đầy đủ mới được đánh dấu complete; chưa đạt thì giữ active qua các lượt.
 
 Cấu hình runtime có thể khảo sát và khóa dependency bằng metadata/license/release chính thức. Không thay preferred candidates thành dependency bắt buộc. Các bước optional của Phase6 chỉ bật khi có nhu cầu và benchmark; ghi điều kiện, không tạo stub được công bố là hỗ trợ.
+**Thay đổi 28/12/2026:** Theo yêu cầu người dùng, không hỗ trợ nhập `.doc` cũ hoặc chuyển đổi sang DOCX. T-012 tiếp tục cho DOCX; T-013 tiếp tục ảnh/PDF/OCR, không còn phụ thuộc hồi quy LibreOffice. Các yêu cầu DOC/converter trước đây là lịch sử; giữ nguyên ID và phụ thuộc không liên quan. Kiểm thử cần xác nhận `.doc` bị từ chối kèm hướng dẫn lưu `.docx` và DOCX hợp lệ vẫn được tiếp nhận.
+# Checkpoint T-014 · 28/12/2026
+
+Người dùng duyệt thử chart Gemini và một luồng ảnh→VLM→review, chưa chuyển T-015. Đã có lát cắt PNG/JPEG một frame opt-in được kiểm bằng Gemini thật/UI thật trên hạ tầng tạm. Checkpoint độc lập đã triển khai; toàn T-014 Bị chặn do T-013 chưa hoàn tất, còn VLM vùng PDF/DOCX, local worker, durable retry/corpus và nghiệm thu; giữ phụ thuộc khác và ID. [Bằng chứng](T-014-image-review.md). Những checkpoint “chưa VLM thật” bên trên là lịch sử.

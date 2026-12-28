@@ -455,6 +455,37 @@
       "title": "ListNumbering",
       "type": "object"
     },
+    "PendingVisual": {
+      "additionalProperties": false,
+      "properties": {
+        "page": {
+          "maximum": 300,
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "state": {
+          "const": "waiting_for_vlm",
+          "default": "waiting_for_vlm",
+          "title": "State",
+          "type": "string"
+        },
+        "reason": {
+          "enum": [
+            "no_text_detected",
+            "text_unreadable"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "page",
+        "reason"
+      ],
+      "title": "PendingVisual",
+      "type": "object"
+    },
     "PictureReference": {
       "additionalProperties": false,
       "properties": {
@@ -595,10 +626,22 @@
           "enum": [
             "native",
             "converted",
-            "ocr"
+            "ocr",
+            "vlm"
           ],
           "title": "Method",
           "type": "string"
+        },
+        "visual": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VisualEvidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         },
         "model_hashes": {
           "anyOf": [
@@ -1415,6 +1458,48 @@
       ],
       "title": "TextStructure",
       "type": "object"
+    },
+    "VisualEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "enum": [
+            "local",
+            "gemini"
+          ],
+          "title": "Provider",
+          "type": "string"
+        },
+        "model": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Model",
+          "type": "string"
+        },
+        "image_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Image Sha256",
+          "type": "string"
+        },
+        "uncertainties": {
+          "items": {
+            "maxLength": 512,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 16,
+          "title": "Uncertainties",
+          "type": "array"
+        }
+      },
+      "required": [
+        "provider",
+        "model",
+        "image_sha256",
+        "uncertainties"
+      ],
+      "title": "VisualEvidence",
+      "type": "object"
     }
   },
   "additionalProperties": false,
@@ -1516,6 +1601,22 @@
         }
       ],
       "default": null
+    },
+    "pending_visual": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/PendingVisual"
+          },
+          "maxItems": 300,
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pending Visual"
     },
     "derived_assets": {
       "items": {

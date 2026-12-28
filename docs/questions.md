@@ -1,5 +1,7 @@
 # Sổ câu hỏi và quyết định dự án
 
+**Q-037 · CHỐT 28/12/2026:** Người dùng yêu cầu hỗ trợ nhiều Gemini key, tự chuyển khi key hết hạn. Thực hiện trong T-014, không task trùng/dependency mới. Danh sách tối đa16 mục, chuyển có giới hạn khi lỗi xác thực key, không đổi khi quota/safety/network. [Hợp đồng](document-intelligence/gemini-vision-trial.md).
+
 **Câu mở đầu** — Bạn đã có SPEC cơ bản của dự án chưa?
 
 - **A · Có SPEC.** Gửi file, đường dẫn trong repo hoặc dán nội dung. Mình khuyên dùng bản gần nhất, kể cả khi mới là bản nháp, để giữ các quyết định đã có.
@@ -11,6 +13,7 @@ Nếu người dùng đã đưa SPEC hoặc nói rõ chưa có, điền ngay Q-0
 
 | ID | Mức | Câu hỏi | Đề xuất và lý do | Lựa chọn khác và đánh đổi | Trạng thái | Quyết định và nguồn | Tác động |
 |---|---|---|---|---|---|---|---|
+| Q-035 | P1 | Cho phép thử riêng harness VLM với trần commit3GiB thay vì2GiB? | Giữ host physical floor256MiB, commit floor1GiB, CPU90s/wall120s; kill khi chạm giới hạn. | Giữ2GiB hoặc chuyển môi trường; 3GiB có thể paging/chậm. | CHỐT | Người dùng: “Cứ chạy thử đi, nếu thực sự k được thì kill.” Đã thử3GiB riêng invocation: lượt đầu kill theo host floor, lượt no-host sau có JSON nhưng đọc A=10 thay vì40. | Chỉ dev giả; không tăng mặc định parser hoặc đưa output sai vào index. |
 | Q-034 | P1 | Nghiệm thu riêng T-006 và T-007? | Ghi hoàn tất checkpoint kỹ thuật theo bằng chứng đã trình, giữ các giới hạn production/Master riêng. | Giữ chờ duyệt sẽ không phản ánh quyết định người dùng; gọi production-ready sẽ vượt phạm vi bằng chứng. | CHỐT | Người dùng 27/12/2026: “oke duyệt 2 task đó”, sau khi được giải thích rõ nội dung nghiệm thu T-006/T-007 và phân biệt với deploy/production. | T-006/T-007 Hoàn tất checkpoint kỹ thuật; không cấp quyền deploy, dùng dữ liệu thật, đóng T-012–018 hoặc bỏ các kiểm tra production còn thiếu. |
 | Q-033 | P1 | Khi nào tắt máy sau khi thực hiện Master? | Chỉ shutdown sau khi mọi task Master có bằng chứng và đủ điều kiện nghiệm thu; máy vẫn cần cho benchmark/kiểm cuối. | Tắt theo một checkpoint sẽ dừng các task còn mở và mất khả năng kiểm. | CHỐT | Người dùng 27/12/2026 yêu cầu thực hiện lần lượt đến khi hoàn thành rồi shutdown máy. | P25 bổ sung điều kiện cuối sau T-018; không đổi SPEC sản phẩm, task ID hoặc quyền deploy. Chưa đạt điều kiện nên không shutdown. |
 | Q-032 | P0 | Có bộ tài liệu doanh nghiệp đã ẩn danh và ground truth được phép dùng để nghiệm thu Master/T-018 không? | Cung cấp corpus và đáp án được phép ở máy nội bộ để đo cùng một tập cho extraction/review/retrieval; synthetic chỉ kiểm chức năng. | Tiếp tục dữ liệu giả giúp phát triển nhưng không thể kết luận ngưỡng chất lượng doanh nghiệp hoặc đóng T-018. | MỞ | Đã hỏi bất đồng bộ trong phiên trước; chưa có câu trả lời. | T-013 corpus và T-018 acceptance; không dùng dữ liệu thật khi chưa có quyền. |
@@ -112,3 +115,6 @@ CHỐT ngày25/12/2026, người dùng giao thực hiện prompt đính kèm, th
 ## Cuối mỗi lượt
 
 Ghi lại những ID đã chốt, điểm còn mâu thuẫn, câu cần hỏi tiếp và file bị ảnh hưởng. Đồng bộ `docs/spec.md`, `docs/project.md` và `docs/status.md`. Chỉ đưa quyết định kỹ thuật có ảnh hưởng lâu dài vào `docs/decisions/`. Quy trình đầy đủ ở `playbook/project-discovery.md`.
+## Q-036 · VLM local và API Gemini
+
+CHỐT 28/12/2026 theo yêu cầu người dùng: giữ cả local và API ngoài, ưu tiên Gemini. Được triển khai adapter/CLI thử dữ liệu giả; key chỉ cấu hình cục bộ, cần chọn model tài khoản hỗ trợ. Chưa gọi API thật, chưa cho phép tự gửi tài liệu doanh nghiệp. Đánh đổi: giảm RAM inference tại máy nhưng thêm chi phí, độ trễ và luồng dữ liệu ra nhà cung cấp. Output vẫn bắt buộc review trước RAG. Theo [hợp đồng thử](document-intelligence/gemini-vision-trial.md), tiếp T-014, không tạo task trùng.

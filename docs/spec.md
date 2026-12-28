@@ -1,5 +1,9 @@
 # SPEC làm việc · đối chiếu repo với RAG Documents v2
 
+**28/12 · T-014:** Người dùng duyệt chart có đáp án và một luồng ảnh→VLM→review, chưa T-015. Lát cắt dev chỉ PNG/JPEG một frame, tenant allowlist, giữ OCR, nguồn/hash/model và bắt người review trước index; không tự bật gọi API ngoài trên dữ liệu doanh nghiệp. [Bằng chứng hiện hành](document-intelligence/T-014-image-review.md).
+
+**Q-037 · 28/12:** Gemini hỗ trợ danh sách key dự phòng khi lỗi xác thực, giới hạn một lần/key/lượt; không chuyển theo quota/safety/network. Giữ local và single-key tương thích. [Hợp đồng](document-intelligence/gemini-vision-trial.md).
+
 **Checkpoint hybrid-v4 · 26/12/2026:** T-013 đã sửa late filled-paint che text trong luồng hybrid dev; targeted30/30 actual VI OCR/review/index/citation và preview trắng, không canary. Chỉ fallback bảo thủ, không geometry proof; default native chưa được guard. [Evidence](../artifacts/T-013/pdf-occlusion/verification.md). Q-030 giữ chốt; Q-029 đang chờ quyết định, không tải runtime VLM. Các checkpoint sau giữ lịch sử tại thời điểm ghi.
 
 **Checkpoint Q-030 · 26/12/2026**
@@ -105,4 +109,8 @@ Sau khi chốt phạm vi, đối chiếu REQ và AC với [kế hoạch](roadmap
 T-009 đã được nghiệm thu theo Q-023: Markdown AST và TXT UTF-8/UTF-16/Windows-1258, triển khai theo Q-021/Q-022 và ADR-006. TXT chọn encoding rõ khi không có BOM; nguồn mới NFC/LF, original bytes giữ nguyên, revision cũ không backfill. UI đọc capabilities và chỉ hiển thị văn bản đã escape. Phần DOC cần converter/sandbox riêng; DI-02 chưa hoàn tất khi chỉ có Markdown/TXT.
 
 
+
+# Cập nhật phạm vi VLM · 28/12/2026
+
+Theo yêu cầu người dùng: hỗ trợ cả local và API ngoài, ưu tiên thử Gemini. Giữ API 1.0, OCR riêng và bắt buộc người kiểm chứng mô tả trước RAG. Quyết định mới mở rộng giới hạn chỉ local của Q-025 cho thử nghiệm; chưa cho phép gửi tự động dữ liệu doanh nghiệp. [Hợp đồng thử và giới hạn triển khai](document-intelligence/gemini-vision-trial.md). Các checkpoint bên dưới giữ làm lịch sử.
 

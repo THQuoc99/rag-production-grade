@@ -26,7 +26,14 @@ def ids(job):
 
 class TxtWorker(Worker):
     def __init__(
-        self, db, store: ObjectStore, *, ocr_development=False, ocr_profile="latin"
+        self,
+        db,
+        store: ObjectStore,
+        *,
+        ocr_development=False,
+        ocr_profile="latin",
+        visual_provider=None,
+        visual_tenants=(),
     ):
         from app.core.errors import Problem
         from app.ingest.ocr_profile import validate
@@ -35,6 +42,10 @@ class TxtWorker(Worker):
         if ocr_profile != "latin" and not ocr_development:
             raise Problem(503, "ocr_profile_requires_development")
         self.ocr_profile = ocr_profile
+        if visual_provider is not None and (not ocr_development or not visual_tenants):
+            raise Problem(503, "visual_explicit_development_scope_required")
+        self.visual_provider = visual_provider
+        self.visual_tenants = frozenset(visual_tenants)
         check(db, worker=True)
         super().__init__(db, FeatureHash(384))
         self.store = store
@@ -121,7 +132,9 @@ class TxtWorker(Worker):
                         keep = s.one(
                             """SELECT 1 FROM doc_versions v JOIN jobs j
                             USING(tenant,kb_id,document_id,revision)
-                            WHERE v.quarantine=? AND j.state IN ('running','queued')""",
+                            WHERE v.quarantine=? AND (j.state IN ('running','queued')
+                            OR (j.state='failed' AND (substr(j.error,1,7)='gemini_'
+                            OR substr(j.error,1,7)='visual_' OR j.error='external_vision_not_allowed')))""",
                             (key,),
                         )
                     else:
@@ -178,7 +191,11 @@ class TxtWorker(Worker):
             version = s.one(
                 "SELECT quarantine FROM doc_versions WHERE " + VERSION, ids(job)
             )
-        if not again and version and job["operation"] == "index":
+        keep_visual = (
+            error.startswith(("gemini_", "visual_"))
+            or error == "external_vision_not_allowed"
+        )
+        if not again and version and job["operation"] == "index" and not keep_visual:
             self._discard(self.store.quarantine, version["quarantine"])
 
     def _discard(self, bucket, key):

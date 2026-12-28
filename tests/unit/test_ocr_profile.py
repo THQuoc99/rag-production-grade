@@ -1,6 +1,7 @@
 import hashlib
 import tempfile
 import unittest
+from importlib.util import find_spec
 from pathlib import Path
 from types import SimpleNamespace as NS
 from unittest.mock import patch
@@ -35,6 +36,7 @@ class OCRProfile(unittest.TestCase):
             TxtWorker(None, None, ocr_profile="vi")
         self.assertEqual(error.exception.code, "ocr_profile_requires_development")
 
+    @unittest.skipUnless(find_spec("pypdfium2"), "requires optional Q-026 PDFium visibility audit")
     def test_native_pdf_has_no_new_profile_or_model_load(self):
         raw = pdf(["NATIVE-777 retained text."])
         with patch(

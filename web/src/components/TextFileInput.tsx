@@ -31,7 +31,9 @@ export function TextFileInput({
           disabled={disabled}
           aria-describedby={hint}
           onChange={(e) => {
-            setExtension(e.target.files?.[0]?.name.split(".").at(-1)?.toLowerCase() || "");
+            const ext = e.target.files?.[0]?.name.split(".").at(-1)?.toLowerCase() || "";
+            setExtension(ext);
+            e.target.setCustomValidity(ext === "doc" ? "Tệp Word .doc cũ chưa được hỗ trợ. Hãy mở tệp và lưu thành .docx rồi tải lại." : "");
             setEncoding("auto");
           }}
         />
@@ -55,7 +57,9 @@ export function TextFileInput({
         </label>
       )}
       <small id={hint}>
-        {extension === "txt" && encodings.length > 1
+        {extension === "doc"
+          ? "Tệp Word .doc cũ chưa được hỗ trợ. Hãy mở tệp và lưu thành .docx rồi tải lại."
+          : extension === "txt" && encodings.length > 1
           ? "BOM nhận diện UTF-8 hoặc UTF-16. TXT không có BOM mặc định UTF-8; hãy chọn bảng mã nếu tệp dùng UTF-16 hoặc Windows-1258. Bản gốc được giữ nguyên."
           : extension === "md"
             ? "Markdown dùng UTF-8. Liên kết, HTML và mã trong tệp chỉ được hiển thị như văn bản."

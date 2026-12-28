@@ -1,13 +1,15 @@
+import hashlib
 from typing import Literal
 from urllib.parse import urlparse
-import hashlib
 
 from pydantic import Field, SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_prefix="RAG_", env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(
+        env_prefix="RAG_", env_file=".env", extra="ignore"
+    )
 
     database: SecretStr = SecretStr("sqlite:///.local/rag.db")
     embedder: Literal["hash", "ollama", "openai"] = "hash"
@@ -39,6 +41,10 @@ class Settings(BaseSettings):
     attempts: int = Field(3, ge=1, le=8)
     max_requests: int = Field(120, ge=1, le=1000000)
     log_level: Literal["INFO", "WARNING", "ERROR", "DEBUG"] = "INFO"
+    vlm_backend: Literal["local", "gemini"] = "gemini"
+    vlm_model: str = ""
+    gemini_api_key: SecretStr = SecretStr("")
+    gemini_api_keys: SecretStr = SecretStr("")
 
     @model_validator(mode="after")
     def check(self):
@@ -50,16 +56,33 @@ class Settings(BaseSettings):
             raise ValueError("lease_seconds must exceed the HTTP timeout")
         for endpoint in (self.embed_url, self.chat_url):
             url = urlparse(endpoint)
-            if (url.scheme not in ("http", "https") or not url.hostname or url.username
-                    or url.password or url.query or url.fragment):
-                raise ValueError("Provider URLs must contain a trusted HTTP(S) origin and optional path")
-            if url.scheme == "http" and url.hostname not in ("localhost", "127.0.0.1", "::1", "ollama",
-                                                           "host.docker.internal"):
+            if (
+                url.scheme not in ("http", "https")
+                or not url.hostname
+                or url.username
+                or url.password
+                or url.query
+                or url.fragment
+            ):
+                raise ValueError(
+                    "Provider URLs must contain a trusted HTTP(S) origin and optional path"
+                )
+            if url.scheme == "http" and url.hostname not in (
+                "localhost",
+                "127.0.0.1",
+                "::1",
+                "ollama",
+                "host.docker.internal",
+            ):
                 raise ValueError("Use HTTPS outside local development")
         return self
 
     @property
     def profile(self) -> str:
         name = "ngram-v1" if self.embedder == "hash" else self.embed_model
-        rls = self.pg_read_role and self.database.get_secret_value().startswith("postgres")
-        return hashlib.sha256(f"{self.embedder}:{name}:{self.dimensions}:{rls}".encode()).hexdigest()
+        rls = self.pg_read_role and self.database.get_secret_value().startswith(
+            "postgres"
+        )
+        return hashlib.sha256(
+            f"{self.embedder}:{name}:{self.dimensions}:{rls}".encode()
+        ).hexdigest()

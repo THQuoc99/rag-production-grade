@@ -8,14 +8,15 @@ import unicodedata
 from uuid import uuid4
 
 from pydantic import ValidationError
+
 from app.core.errors import Problem
 from app.db.review import enabled
-from app.ingest.txt import head
 from app.ingest.canonical import CanonicalDocument
-from app.ingest.text_decoding import MAX_TEXT
 from app.ingest.quality import assess, decide_review
-from app.services.document_quality import load_snapshot
+from app.ingest.text_decoding import MAX_TEXT
+from app.ingest.txt import head
 from app.review.policies import effective, lock_policy
+from app.services.document_quality import load_snapshot
 
 WHERE = "tenant=? AND kb_id=? AND document_id=? AND revision=?"
 
@@ -35,7 +36,16 @@ def machine_hash(doc):
 def audit(s, scope, actor, action, reason, revision=None, payload_hash=None):
     s.execute(
         "INSERT INTO review_audit VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-        (*scope, uuid4().hex, revision, actor, action, reason, payload_hash, time.time()),
+        (
+            *scope,
+            uuid4().hex,
+            revision,
+            actor,
+            action,
+            reason,
+            payload_hash,
+            time.time(),
+        ),
     )
 
 
@@ -47,7 +57,9 @@ def version_for(s, member, doc, rev, *, lock=False):
     v = s.one("SELECT * FROM doc_versions WHERE " + WHERE, scope)
     if not v:
         raise Problem(404, "version_not_found")
-    state = s.one("SELECT * FROM review_states WHERE " + WHERE + (s.lock if lock else ""), scope)
+    state = s.one(
+        "SELECT * FROM review_states WHERE " + WHERE + (s.lock if lock else ""), scope
+    )
     if not state:
         raise Problem(409, "review_not_ready")
     return scope, v, dict(state), h
@@ -112,7 +124,10 @@ def report_for(s, v, scope, payload):
     machine = load_snapshot(s, v, scope)
     doc = project(machine, payload)
     machine_sources = {}
-    for r in s.all("SELECT source_id,source_text,locator_json FROM source_units WHERE " + WHERE, scope):
+    for r in s.all(
+        "SELECT source_id,source_text,locator_json FROM source_units WHERE " + WHERE,
+        scope,
+    ):
         try:
             machine_sources[r["source_id"]] = {
                 "text": r["source_text"],
@@ -123,7 +138,9 @@ def report_for(s, v, scope, payload):
     base = assess(machine, sources=machine_sources)
     report = assess(doc)
     issues = [i.model_dump(mode="json") for i in report.issues]
-    issues.extend(i.model_dump(mode="json") for i in base.issues if i.severity == "CRITICAL")
+    issues.extend(
+        i.model_dump(mode="json") for i in base.issues if i.severity == "CRITICAL"
+    )
     for issue in issues:
         issue["resolution_status"] = (
             "resolved" if issue["issue_id"] in payload["resolved"] else "unresolved"
@@ -143,10 +160,13 @@ def view(s, member, doc, rev, cursor=0, limit=10):
         {
             "block_id": key,
             "block_type": orig[key].block_type,
+            "provenance": orig[key].provenance.model_dump(exclude_none=True),
             "machine_text": orig[key].text,
             "text": payload["changes"].get(key, {}).get("text", orig[key].text),
             "irrelevant": key not in edited,
-            "source_refs": [r.model_dump(exclude_none=True) for r in orig[key].source_refs],
+            "source_refs": [
+                r.model_dump(exclude_none=True) for r in orig[key].source_refs
+            ],
             "heading_path": edited.get(key, orig[key]).heading_path,
             "reading_order": n,
         }
@@ -157,7 +177,9 @@ def view(s, member, doc, rev, cursor=0, limit=10):
         + WHERE,
         scope,
     )
-    valid_active = bool(active and active["policy_token"] == token and not h["review_suspended"])
+    valid_active = bool(
+        active and active["policy_token"] == token and not h["review_suspended"]
+    )
     event = s.one(
         "SELECT state,error FROM review_events WHERE "
         + WHERE
@@ -181,7 +203,9 @@ def view(s, member, doc, rev, cursor=0, limit=10):
         "review_status": status,
         "suspended": bool(h["review_suspended"]),
         "availability_status": (
-            "suspended" if h["review_suspended"] else "ready" if valid_active else "not_ready"
+            "suspended"
+            if h["review_suspended"]
+            else "ready" if valid_active else "not_ready"
         ),
         "indexing_status": event["state"] if event else None,
         "indexing_error": event["error"] if event else None,
@@ -190,7 +214,8 @@ def view(s, member, doc, rev, cursor=0, limit=10):
         "issue_count": len(issues),
         "blocking_issues": sum(i["severity"] in {"ERROR", "CRITICAL"} for i in issues),
         "unresolved_issues": sum(
-            i["resolution_status"] == "unresolved" and i["severity"] != "INFO" for i in issues
+            i["resolution_status"] == "unresolved" and i["severity"] != "INFO"
+            for i in issues
         ),
         "unverified_machine_checks": report.unverified_checks,
         "block_order": payload["order"],
@@ -264,7 +289,9 @@ def save(s, member, doc, rev, body):
     project(machine, updated)
     # A correction creates a new content revision and invalidates old issue acknowledgements.
     updated["resolved"] = {}
-    return append(s, scope, state, updated, member["user_id"], body.reason, "correction")
+    return append(
+        s, scope, state, updated, member["user_id"], body.reason, "correction"
+    )
 
 
 def resolve(s, member, doc, rev, body):
@@ -278,12 +305,16 @@ def resolve(s, member, doc, rev, body):
             raise Problem(409, "stale_quality_issue")
         if known[key]["severity"] in {"ERROR", "CRITICAL"}:
             raise Problem(409, "blocking_issue_not_resolvable")
-        payload["resolved"][key] = {"actor": member["user_id"], "reason": body.reason, "at": time.time()}
+        payload["resolved"][key] = {
+            "actor": member["user_id"],
+            "reason": body.reason,
+            "at": time.time(),
+        }
     return append(s, scope, state, payload, member["user_id"], body.reason, "resolve")
 
 
 def approve(s, member, doc, rev, body):
-    scope, v, state, h = version_for(s, member, doc, rev, lock=True)
+    scope, v, state, _h = version_for(s, member, doc, rev, lock=True)
     check_expected(state, body.expected_revision)
     lock_policy(s, member["tenant"])
     token, _, _ = effective(s, v)
@@ -293,7 +324,9 @@ def approve(s, member, doc, rev, body):
     _, _, issues, _ = report_for(s, v, scope, payload)
     if any(i["severity"] in {"ERROR", "CRITICAL"} for i in issues):
         raise Problem(409, "blocking_quality_issues")
-    if any(i["severity"] != "INFO" and i["resolution_status"] != "resolved" for i in issues):
+    if any(
+        i["severity"] != "INFO" and i["resolution_status"] != "resolved" for i in issues
+    ):
         raise Problem(409, "review_incomplete")
     if state["review_status"] == "rejected":
         raise Problem(409, "review_rejected")
@@ -322,7 +355,11 @@ def approve(s, member, doc, rev, body):
         (cr, token, time.time(), *scope),
     )
     audit(s, scope, member["user_id"], "approve", body.reason, cr, phash)
-    return {"content_revision": cr, "review_status": "human_approved", "index_event_id": event}
+    return {
+        "content_revision": cr,
+        "review_status": "human_approved",
+        "index_event_id": event,
+    }
 
 
 def reject(s, member, doc, rev, body):
@@ -334,7 +371,8 @@ def reject(s, member, doc, rev, body):
     )
     if state["approved_revision"] == state["draft_revision"]:
         s.execute(
-            "UPDATE doc_heads SET review_suspended=1 WHERE tenant=? AND document_id=?", (scope[0], doc)
+            "UPDATE doc_heads SET review_suspended=1 WHERE tenant=? AND document_id=?",
+            (scope[0], doc),
         )
     audit(s, scope, member["user_id"], "reject", body.reason, state["draft_revision"])
     return {"content_revision": state["draft_revision"], "review_status": "rejected"}
@@ -392,13 +430,20 @@ def retry(s, member, doc, rev, body):
         "UPDATE review_events SET state='queued',owner=NULL,attempts=0,wake_at=?,error=NULL WHERE event_id=?",
         (time.time(), row["event_id"]),
     )
-    audit(s, scope, member["user_id"], "retry_index", body.reason, state["approved_revision"])
+    audit(
+        s,
+        scope,
+        member["user_id"],
+        "retry_index",
+        body.reason,
+        state["approved_revision"],
+    )
     return {"index_event_id": row["event_id"], "state": "queued"}
 
 
 def perform(s, member, doc, rev, key, action, body):
     # Authorize even idempotent replays after permission revocation.
-    scope, _, _, _ = version_for(s, member, doc, rev, lock=False)
+    _scope, _, _, _ = version_for(s, member, doc, rev, lock=False)
     if s.pg:
         s.execute(
             "SELECT pg_advisory_xact_lock(hashtextextended(?,0))",
@@ -424,6 +469,13 @@ def perform(s, member, doc, rev, key, action, body):
     response = functions[action](s, member, doc, rev, body)
     s.execute(
         "INSERT INTO review_actions VALUES (?,?,?,?,?,?)",
-        (member["tenant"], member["user_id"], key, fingerprint, encoded(response), time.time()),
+        (
+            member["tenant"],
+            member["user_id"],
+            key,
+            fingerprint,
+            encoded(response),
+            time.time(),
+        ),
     )
     return response

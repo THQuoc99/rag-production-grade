@@ -13,6 +13,7 @@ from tests.document_fixtures import cropped_pdf, duplicate_text_pdf, image_pdf, 
 
 
 class NativeRouting(unittest.TestCase):
+    @unittest.skipUnless(find_spec("pypdfium2"), "requires optional Q-026 PDFium visibility audit")
     def test_native_pdf_keeps_exact_reader_and_never_imports_ocr(self):
         raw = pdf(["NATIVE-777 retained text."])
         with patch(
@@ -220,7 +221,7 @@ class HybridRouting(unittest.TestCase):
                     result["routing"][0]["text_layer_risks"],
                     ["nondefault_text_rendering"],
                 )
-                self.assertEqual(result["reader"], "documents-pdf-hybrid-v9")
+                self.assertEqual(result["reader"], "documents-pdf-hybrid-v10")
                 self.assertTrue(
                     all(s["provenance"]["method"] == "ocr" for s in result["sources"])
                 )
