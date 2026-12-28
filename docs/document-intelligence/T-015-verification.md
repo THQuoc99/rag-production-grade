@@ -2,6 +2,8 @@
 
 **Trạng thái 28/12: triển khai xong phạm vi dev Q-038, Chờ duyệt.** Q-038 cho Gemini Embedding thử dữ liệu giả và giữ embedding cũ. Nhánh feature/T-015-approved-index từ1e9d15c, có phụ thuộc mã PR1 chưa merge. Draft PR vào dev theo quyền GitHub đã chốt; không push trực tiếp dev/main, không merge/deploy hoặc thay working changes phiên khác.
 
+**CI đã xác nhận xanh trên code/test checkpoint258e457:** [run52269983383](https://github.com/THQuoc99/rag-production-grade/actions/runs/52269983383), cả SQLite3.12/SQLite3.13/frontend/PostgreSQL đạt; push run52269973124 cũng xanh. Mỗi SQLite367ca:262đạt/105skip (optional engines/provider thiếu trong CI), không gọi105skip là đã kiểm. PostgreSQL21/21đạt gồm6TokenIndex trên restricted roles,19,101s; frontend production build đạt. Local có optional OCR đã kiểm364ca/358đạt/6skip trước ba ca cuối; final related52ca/48đạt/4skip và ca revoke SQLite sau sửa kỳ vọng đạt. Bản ghi tiếp theo chỉ thay tài liệu; kết quả HEAD mới theo PR checks. Các mô tả “cần CI xác nhận” bên dưới là lịch sử trước run xanh, giữ để truy vết lỗi.
+
 [Draft PR #2](https://github.com/THQuoc99/rag-production-grade/pull/2) vào dev; checkpoint code `65ddc7a`. Kết quả CI hiện hành ở [PR checks](https://github.com/THQuoc99/rag-production-grade/pull/2/checks). Run đầu52269515754: frontend/SQLite3.12/SQLite3.13 xanh, PostgreSQL chỉ lỗi expectation của ca revoke. RLS sau khi xóa grant cuối còn che review_tenants, trả409review_not_enabled; SQLite trả200/hits rỗng. Test đã sửa để kiểm chính xác từng backend và không có nội dung lọt ra; không sửa/nới RLS hoặc bỏ test. Cùng ca SQLite kiểm lại đạt, bản sửa cần CI PostgreSQL xác nhận. Đây là self-review, chưa independent approval.
 
 | Yêu cầu T-015 | Bằng chứng hiện có | Giới hạn/còn kiểm |
