@@ -70,9 +70,10 @@ def create_app(
     db: Database | None = None,
     *,
     store: ObjectStore | None = None,
-    ocr_development: bool = False
+    ocr_development: bool = False,
+    approved_runtimes=None,
 ) -> FastAPI:
-    if ocr_development and (db is None or store is None):
+    if (ocr_development or approved_runtimes) and (db is None or store is None):
         raise ValueError(
             "OCR development requires explicitly injected test infrastructure"
         )
@@ -91,6 +92,9 @@ def create_app(
         dependencies=[Depends(no_query)],
     )
     api.state.ocr_development = ocr_development
+    if approved_runtimes and (store is None or db is None):
+        raise ValueError("Approved embedding trial requires injected infrastructure")
+    api.state.approved_runtimes = dict(approved_runtimes or {})
     api.add_middleware(
         LimitBody,
         limit=4096,

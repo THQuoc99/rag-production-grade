@@ -6,6 +6,7 @@ from pathlib import Path
 
 from app.core.config import Settings
 from app.ingest.canonical import CanonicalDocument
+from app.ingest.chunk_contract import ApprovedChunk
 from app.main import create_app
 
 
@@ -37,6 +38,12 @@ def main():
     assert (
         canonical == CanonicalDocument.model_json_schema()
     ), "Run python -m scripts.export_documents_openapi"
+    chunk = json.loads(
+        (docs / "document-intelligence/chunk.schema.json").read_text(encoding="utf-8")
+    )
+    assert (
+        chunk == ApprovedChunk.model_json_schema()
+    ), "Regenerate approved chunk schema"
     for path, methods in schema["paths"].items():
         if path.startswith("/v1/"):
             for method in methods.values():

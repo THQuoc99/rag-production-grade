@@ -1,5 +1,7 @@
 # SPEC làm việc · đối chiếu repo với RAG Documents v2
 
+**T-015/Q-038 · 28/12:** Người dùng cho Gemini Embedding fake trial, giữ embedding cũ. Đã có profile token-aware riêng trên approved canonical, parent/source refs, schema strict, cache/model isolation và active SQL pointer/reindex có kiểm quyền. Chưa hoàn tất verify/production; xem [ADR-015](decisions/ADR-015-approved-token-index.md), [audit](document-intelligence/T-015-verification.md). Quyền mới cho T-015 đi độc lập theo contract hiện hành, không đóng upstream/Master hoặc gửi dữ liệu doanh nghiệp thật.
+
 **28/12 · T-014:** Người dùng duyệt chart có đáp án và một luồng ảnh→VLM→review, chưa T-015. Lát cắt dev chỉ PNG/JPEG một frame, tenant allowlist, giữ OCR, nguồn/hash/model và bắt người review trước index; không tự bật gọi API ngoài trên dữ liệu doanh nghiệp. [Bằng chứng hiện hành](document-intelligence/T-014-image-review.md).
 
 **Q-037 · 28/12:** Gemini hỗ trợ danh sách key dự phòng khi lỗi xác thực, giới hạn một lần/key/lượt; không chuyển theo quota/safety/network. Giữ local và single-key tương thích. [Hợp đồng](document-intelligence/gemini-vision-trial.md).

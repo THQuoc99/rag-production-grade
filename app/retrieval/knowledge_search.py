@@ -40,7 +40,9 @@ def locator_label(locator):
         "endnote": "Chú thích cuối",
     }.get(locator.get("role"), "")
     if role:
-        prefix = role + (" " + str(locator["note_id"]) if locator.get("note_id") else "")
+        prefix = role + (
+            " " + str(locator["note_id"]) if locator.get("note_id") else ""
+        )
         path = prefix + (" > " + path if path else "")
     if locator["kind"] == "page":
         return "Trang " + str(locator["page"])
@@ -72,7 +74,9 @@ def _cosine(a: list[float], raw) -> float:
     return sum(x * y for x, y in zip(a, vec))
 
 
-def _score_chunks(question: str, rows: list[dict], mode: str, top_k: int) -> list[dict]:
+def _score_chunks(
+    question: str, rows: list[dict], mode: str, top_k: int, *, query_vectors=None
+) -> list[dict]:
     q_terms = terms(question)
     q_norm = normalize(question).split()
     q_vec = FeatureHash(384).embed([question])[0] if mode != "lexical" else []
@@ -86,7 +90,18 @@ def _score_chunks(question: str, rows: list[dict], mode: str, top_k: int) -> lis
             lex_score = sum(1 for t in q_norm if t in body_norm) / max(len(q_norm), 1)
         dense_score = 0.0
         if mode != "lexical" and row["embedding"] is not None:
-            dense_score = max(0.0, _cosine(q_vec, row["embedding"]))
+            # sqlite3.Row membership tests values; keys() also supports PostgreSQL rows.
+            profile = row["profile"] if "profile" in row.keys() else ""  # noqa: SIM118
+            selected_vector = q_vec
+            if "/approved-v2/" in profile:
+                if not query_vectors or profile not in query_vectors:
+                    raise Problem(503, "embedding_profile_unavailable")
+                selected_vector = query_vectors[profile]
+                from app.review.index_validation import vector_values
+
+                if len(vector_values(row["embedding"])) != len(selected_vector):
+                    raise Problem(503, "embedding_profile_mismatch")
+            dense_score = max(0.0, _cosine(selected_vector, row["embedding"]))
         if mode == "lexical":
             score = lex_score
         elif mode == "dense":
@@ -99,11 +114,15 @@ def _score_chunks(question: str, rows: list[dict], mode: str, top_k: int) -> lis
             or (mode == "hybrid" and (lex_score > 0 or dense_score >= 0.22))
         ):
             scored.append((score, row))
-    scored.sort(key=lambda item: (-item[0], item[1]["document_id"], item[1]["position"]))
+    scored.sort(
+        key=lambda item: (-item[0], item[1]["document_id"], item[1]["position"])
+    )
     return [row for _, row in scored[:top_k]]
 
 
-def _internal_visible_versions(s: Session, member, *, kb_ids, domain_ids, target_date: str):
+def _internal_visible_versions(
+    s: Session, member, *, kb_ids, domain_ids, target_date: str
+):
     grant_rows = s.all(
         """SELECT kb_id, can_read, can_manage, can_history
            FROM kb_grants WHERE tenant=? AND user_id=?""",
@@ -117,7 +136,9 @@ def _internal_visible_versions(s: Session, member, *, kb_ids, domain_ids, target
                 raise Problem(403, "kb_forbidden")
         allowed_kbs = list(kb_ids)
     else:
-        allowed_kbs = [kb for kb, g in grants.items() if g["can_read"] or g["can_manage"]]
+        allowed_kbs = [
+            kb for kb, g in grants.items() if g["can_read"] or g["can_manage"]
+        ]
     if not allowed_kbs:
         return []
     placeholders = ",".join("?" for _ in allowed_kbs)
@@ -244,7 +265,9 @@ def internal_citation(s: Session, member, chunk_id: str, as_of=None) -> dict:
         not row
         or row["deleted"]
         or not row["object_key"]
-        or not (row["valid_from"] <= now and (not row["valid_to"] or now < row["valid_to"]))
+        or not (
+            row["valid_from"] <= now and (not row["valid_to"] or now < row["valid_to"])
+        )
     ):
         raise Problem(404, "citation_not_found")
     grant = s.one(
@@ -263,7 +286,13 @@ def internal_citation(s: Session, member, chunk_id: str, as_of=None) -> dict:
 
 
 def publish(
-    s: Session, member, doc: str, rev: int, site: str, display_title: str, confirmed: bool
+    s: Session,
+    member,
+    doc: str,
+    rev: int,
+    site: str,
+    display_title: str,
+    confirmed: bool,
 ) -> dict:
     if not confirmed:
         raise Problem(422, "confirmation_required")
@@ -311,7 +340,16 @@ def publish(
                          published_by=excluded.published_by,
                          published_at=excluded.published_at,
                          revoked_at=NULL""",
-        (member["tenant"], site, head["kb_id"], doc, rev, display_title, member["user_id"], now),
+        (
+            member["tenant"],
+            site,
+            head["kb_id"],
+            doc,
+            rev,
+            display_title,
+            member["user_id"],
+            now,
+        ),
     )
     if strict:
         from app.review.search import pin_publication
@@ -343,7 +381,9 @@ def unpublish(s: Session, member, doc: str, rev: int, site: str) -> None:
         raise Problem(404, "publication_not_found")
 
 
-def _extract_public_answer(question: str, hits: list[dict]) -> tuple[str, str, list[dict]]:
+def _extract_public_answer(
+    question: str, hits: list[dict]
+) -> tuple[str, str, list[dict]]:
     if not hits:
         return (
             "insufficient_evidence",
@@ -365,18 +405,24 @@ def _extract_public_answer(question: str, hits: list[dict]) -> tuple[str, str, l
     return ("answered", quote, [best])
 
 
-def public_chat(db: Database, site_slug: str, question: str, *, before_commit=None) -> dict:
+def public_chat(
+    db: Database, site_slug: str, question: str, *, before_commit=None, runtimes=None
+) -> dict:
     from app.review.search import enabled_for_site
 
     if enabled_for_site(db, site_slug):
         from app.review.search import public_chat as approved_chat
 
-        return approved_chat(db, site_slug, question, before_commit=before_commit)
+        return approved_chat(
+            db, site_slug, question, before_commit=before_commit, runtimes=runtimes
+        )
     now_date = today()
     with db.session() as s:
         if s.pg:
             s.execute("SELECT set_config('docs.site',?,true)", (site_slug,))
-        site = s.one("SELECT tenant FROM sites WHERE slug=? AND enabled=1", (site_slug,))
+        site = s.one(
+            "SELECT tenant FROM sites WHERE slug=? AND enabled=1", (site_slug,)
+        )
         if not site:
             raise Problem(404, "site_not_found")
         tenant = site["tenant"]
@@ -407,7 +453,9 @@ def public_chat(db: Database, site_slug: str, question: str, *, before_commit=No
         with db.session(write=True) as s:
             if s.pg:
                 s.execute("SELECT set_config('docs.site',?,true)", (site_slug,))
-            record_event(s, tenant=tenant, kb_id=default_kb, channel="public", status=status)
+            record_event(
+                s, tenant=tenant, kb_id=default_kb, channel="public", status=status
+            )
         return {"status": status, "answer": answer, "citations": [], "follow_up": None}
 
     expires = int(time.time()) + CITATION_TTL
@@ -425,7 +473,14 @@ def public_chat(db: Database, site_slug: str, question: str, *, before_commit=No
                      AND p.revoked_at IS NULL AND st.enabled=1 AND h.deleted=0
                      AND v.object_key IS NOT NULL
                      AND v.valid_from <= ? AND (v.valid_to IS NULL OR ? < v.valid_to)""",
-                (tenant, site_slug, item["document_id"], item["revision"], now_date, now_date),
+                (
+                    tenant,
+                    site_slug,
+                    item["document_id"],
+                    item["revision"],
+                    now_date,
+                    now_date,
+                ),
             )
             if not still_ok:
                 record_event(
@@ -471,7 +526,12 @@ def public_chat(db: Database, site_slug: str, question: str, *, before_commit=No
                     "quote": item["body"].strip(),
                 }
             )
-    return {"status": status, "answer": answer, "citations": citations, "follow_up": None}
+    return {
+        "status": status,
+        "answer": answer,
+        "citations": citations,
+        "follow_up": None,
+    }
 
 
 def public_citation(db: Database, site_slug: str, ref: str) -> dict:

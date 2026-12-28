@@ -441,6 +441,43 @@ def retry(s, member, doc, rev, body):
     return {"index_event_id": row["event_id"], "state": "queued"}
 
 
+def reindex(s, member, doc, rev, body):
+    scope, v, state, h = version_for(s, member, doc, rev, lock=True)
+    check_expected(state, body.expected_revision)
+    lock_policy(s, member["tenant"])
+    token, _, _ = effective(s, v)
+    if token != body.policy_token:
+        raise Problem(409, "stale_review_policy")
+    if (
+        h["review_suspended"]
+        or state["review_status"] != "human_approved"
+        or state["approved_revision"] != state["draft_revision"]
+        or state["approved_policy_token"] != token
+    ):
+        raise Problem(409, "approval_required")
+    row = s.one(
+        "SELECT event_id,state FROM review_events WHERE "
+        + WHERE
+        + " AND content_revision=? AND policy_token=?",
+        (*scope, state["approved_revision"], token),
+    )
+    if not row or row["state"] not in {"ready", "failed", "cancelled"}:
+        raise Problem(409, "reindex_not_available")
+    s.execute(
+        "UPDATE review_events SET state='queued',owner=NULL,attempts=0,wake_at=?,error=NULL WHERE event_id=?",
+        (time.time(), row["event_id"]),
+    )
+    audit(
+        s,
+        scope,
+        member["user_id"],
+        "reindex_approved",
+        body.reason,
+        state["approved_revision"],
+    )
+    return {"index_event_id": row["event_id"], "state": "queued"}
+
+
 def perform(s, member, doc, rev, key, action, body):
     # Authorize even idempotent replays after permission revocation.
     _scope, _, _, _ = version_for(s, member, doc, rev, lock=False)
@@ -465,6 +502,7 @@ def perform(s, member, doc, rev, key, action, body):
         "reject": reject,
         "suspend": suspend,
         "retry": retry,
+        "reindex": reindex,
     }
     response = functions[action](s, member, doc, rev, body)
     s.execute(

@@ -34,6 +34,9 @@ class TxtWorker(Worker):
         ocr_profile="latin",
         visual_provider=None,
         visual_tenants=(),
+        approved_runtime=None,
+        approved_tenants=(),
+        chunk_policy=None,
     ):
         from app.core.errors import Problem
         from app.ingest.ocr_profile import validate
@@ -46,6 +49,11 @@ class TxtWorker(Worker):
             raise Problem(503, "visual_explicit_development_scope_required")
         self.visual_provider = visual_provider
         self.visual_tenants = frozenset(visual_tenants)
+        if approved_runtime is not None and not approved_tenants:
+            raise Problem(503, "approved_runtime_scope_required")
+        self.approved_runtime = approved_runtime
+        self.approved_tenants = frozenset(approved_tenants)
+        self.chunk_policy = chunk_policy
         check(db, worker=True)
         super().__init__(db, FeatureHash(384))
         self.store = store

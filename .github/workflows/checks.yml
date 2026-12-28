@@ -75,7 +75,7 @@ jobs:
           psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE ROLE documents_api LOGIN NOBYPASSRLS PASSWORD 'documents_ephemeral'"
           psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE ROLE documents_worker LOGIN NOINHERIT NOBYPASSRLS PASSWORD 'worker_ephemeral'"
           psql "$OWNER_DSN" -v ON_ERROR_STOP=1 -c "CREATE DATABASE documents_test"
-          python -m unittest tests.integration.test_knowledge tests.integration.test_txt -v
+          python -m unittest tests.integration.test_knowledge tests.integration.test_txt tests.integration.test_token_index -v
         env:
           OWNER_DSN: postgresql://ci:ci_ephemeral@localhost:5432/rag
           TEST_DOCUMENTS_OWNER_DSN: postgresql://ci:ci_ephemeral@localhost:5432/documents_test

@@ -129,16 +129,12 @@ def axes(s, tenant, kb, doc, rev):
         current and pointer["content_revision"] == state["approved_revision"]
     )
     stage = (
-        "completed"
-        if indexed_approved
+        "indexing"
+        if event and event["state"] in {"queued", "running"}
         else (
-            "indexing"
-            if event and event["state"] in {"queued", "running"}
-            else (
-                "failed"
-                if event and event["state"] == "failed"
-                else "waiting_for_review"
-            )
+            "failed"
+            if event and event["state"] == "failed"
+            else "completed" if indexed_approved else "waiting_for_review"
         )
     )
     review = state["review_status"]

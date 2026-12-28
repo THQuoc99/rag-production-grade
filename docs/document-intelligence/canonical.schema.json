@@ -1510,6 +1510,19 @@
       "title": "Schema Version",
       "type": "string"
     },
+    "chunking_mode": {
+      "anyOf": [
+        {
+          "const": "token-aware-v1",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Chunking Mode"
+    },
     "tenant_id": {
       "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,95}$",
       "title": "Tenant Id",
