@@ -42,9 +42,9 @@ def main():
         raise Problem(413, "vision_image_size")
     image = args.image.read_bytes()
     mime = "image/png" if image.startswith(b"\x89PNG\r\n\x1a\n") else "image/jpeg"
-    draft = GeminiVision(settings.vlm_model, settings.gemini_api_key).describe(
-        image, mime, allow_external=True
-    )
+    draft = GeminiVision(
+        settings.vlm_model, settings.gemini_api_key, keys=settings.gemini_api_keys
+    ).describe(image, mime, allow_external=True)
     print(draft.model_dump_json(indent=2))
 
 

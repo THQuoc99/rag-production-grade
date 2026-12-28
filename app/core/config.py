@@ -44,6 +44,7 @@ class Settings(BaseSettings):
     vlm_backend: Literal["local", "gemini"] = "gemini"
     vlm_model: str = ""
     gemini_api_key: SecretStr = SecretStr("")
+    gemini_api_keys: SecretStr = SecretStr("")
 
     @model_validator(mode="after")
     def check(self):

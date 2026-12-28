@@ -1,5 +1,7 @@
 # Sổ câu hỏi và quyết định dự án
 
+**Q-037 · CHỐT 28/12/2026:** Người dùng yêu cầu hỗ trợ nhiều Gemini key, tự chuyển khi key hết hạn. Thực hiện trong T-014, không task trùng/dependency mới. Danh sách tối đa16 mục, chuyển có giới hạn khi lỗi xác thực key, không đổi khi quota/safety/network. [Hợp đồng](document-intelligence/gemini-vision-trial.md).
+
 **Câu mở đầu** — Bạn đã có SPEC cơ bản của dự án chưa?
 
 - **A · Có SPEC.** Gửi file, đường dẫn trong repo hoặc dán nội dung. Mình khuyên dùng bản gần nhất, kể cả khi mới là bản nháp, để giữ các quyết định đã có.

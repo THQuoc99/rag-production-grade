@@ -1,5 +1,19 @@
 # VLM hai backend · thử Gemini
 
+## Nhiều key dự phòng · Q-037
+
+Người dùng đã giao hỗ trợ key hết hạn thì đổi key ngày 28/12/2026. Có thể đặt danh sách CSV trong `.env`:
+
+```dotenv
+RAG_GEMINI_API_KEYS=key_thu_nhat,key_thu_hai,key_thu_ba
+```
+
+Hoặc JSON array trong một chuỗi dotenv: `RAG_GEMINI_API_KEYS='["key_thu_nhat","key_thu_hai"]'`. Danh sách có giá trị sẽ được ưu tiên hơn `RAG_GEMINI_API_KEY` cũ; biến số ít vẫn hoạt động khi không cấu hình danh sách. Tối đa 16 mục, loại trùng và giữ thứ tự. Key có khoảng trắng hoặc danh sách lỗi bị chặn, không in giá trị ra lỗi.
+
+Chỉ chuyển khi HTTP 401, hoặc HTTP 400/403 có reason cấu trúc `API_KEY_INVALID`/`API_KEY_EXPIRED`. Tối đa một lần mỗi key khác nhau trong một lượt; tất cả bị từ chối thì trả `gemini_keys_exhausted`, không tạo draft. Thành công sẽ ưu tiên key đó trong các lần gọi tiếp theo của cùng adapter; CLI mới khởi động lại từ đầu danh sách. Chưa có lưu trạng thái/chia sẻ giữa process và adapter không dùng đồng thời nhiều thread.
+
+Không đổi key cho lỗi nội dung/safety, output sai, network/timeout, model, quyền thông thường, 5xx hay 429. [Quota áp dụng theo project](https://aistudio.google.com/docs/rate-limits), nên nhiều key cùng project không tăng quota. Không tự chuyển project để vượt giới hạn. Timeout HTTP vẫn theo từng thao tác của mỗi request; chưa có deadline chung cho toàn danh sách. Không retry lại cùng key trong một lượt. Các mô tả “một request/không retry” bên dưới là checkpoint trước Q-037; nay mỗi lượt tối đa số key khác nhau đã cấu hình.
+
 ## Quyết định P25 · 28/12/2026
 
 Người dùng cho phép VLM API bên ngoài, ưu tiên thử Gemini; vẫn giữ local. Quyết định này mở rộng Q-025 cho thử nghiệm VLM, không cho phép gửi tự động tài liệu doanh nghiệp. Tiếp tục T-014 hiện có; không tạo task trùng. OCR vẫn dùng nhánh riêng. Model mô tả ảnh không thay OCR và không tự xác nhận số liệu.

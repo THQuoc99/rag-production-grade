@@ -1,4 +1,4 @@
-"""Explicit external vision calls. No automatic fallback or document retrieval."""
+"""Explicit vision calls with bounded auth-key failover; no backend fallback."""
 
 import base64
 import hashlib
@@ -17,12 +17,76 @@ from app.ingest.visual_description import (
 
 
 class GeminiVision:
-    def __init__(self, model: str, key: SecretStr, *, transport=None):
+    def __init__(
+        self,
+        model: str,
+        key: SecretStr,
+        *,
+        keys: SecretStr | None = None,
+        transport=None,
+    ):
         if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", model):
             raise Problem(503, "gemini_model_required")
-        if not key.get_secret_value().strip():
+        raw = keys.get_secret_value().strip() if keys else ""
+        if not raw and not key.get_secret_value():
             raise Problem(503, "gemini_key_required")
-        self.model, self._key, self._transport = model, key, transport
+        try:
+            values = (
+                (json.loads(raw) if raw.startswith("[") else raw.split(","))
+                if raw
+                else [key.get_secret_value()]
+            )
+            if not isinstance(values, list) or not 1 <= len(values) <= 16:
+                raise ValueError
+            if any(
+                not isinstance(v, str)
+                or not v
+                or any(c.isspace() for c in v)
+                or any(c in v for c in "\"'[],;")
+                for v in values
+            ):
+                raise ValueError
+        except (ValueError, TypeError):
+            raise Problem(503, "gemini_keys_invalid") from None
+        self._keys = tuple(SecretStr(v) for v in dict.fromkeys(values))
+        self._active = 0
+        self.model, self._transport = model, transport
+
+    def _request(self, client, url, body):
+        order = tuple(range(self._active, len(self._keys))) + tuple(range(self._active))
+        for index in order:
+            with client.stream(
+                "POST",
+                url,
+                json=body,
+                headers={"x-goog-api-key": self._keys[index].get_secret_value()},
+            ) as response:
+                raw = bytearray()
+                for chunk in response.iter_bytes():
+                    raw.extend(chunk)
+                    if len(raw) > 1024**2:
+                        raise Problem(502, "gemini_output_limit")
+                invalid_key = response.status_code == 401
+                if response.status_code in (400, 403):
+                    try:
+                        details = json.loads(raw).get("error", {}).get("details", [])
+                        invalid_key = any(
+                            isinstance(item, dict)
+                            and item.get("reason")
+                            in {"API_KEY_INVALID", "API_KEY_EXPIRED"}
+                            for item in details
+                        )
+                    except (ValueError, TypeError, AttributeError):
+                        invalid_key = False
+                if invalid_key:
+                    continue
+                if response.status_code == 429:
+                    raise Problem(503, "gemini_rate_limited")
+                if response.status_code != 200:
+                    raise Problem(503, "gemini_request_failed")
+                self._active = index
+                return raw
+        raise Problem(503, "gemini_keys_exhausted")
 
     def describe(self, image: bytes, mime: str, *, allow_external: bool = False):
         if allow_external is not True:
@@ -67,22 +131,8 @@ class GeminiVision:
                     follow_redirects=False,
                     trust_env=False,
                 ) as client,
-                client.stream(
-                    "POST",
-                    url,
-                    json=body,
-                    headers={"x-goog-api-key": self._key.get_secret_value()},
-                ) as response,
             ):
-                if response.status_code == 429:
-                    raise Problem(503, "gemini_rate_limited")
-                if response.status_code != 200:
-                    raise Problem(503, "gemini_request_failed")
-                raw = bytearray()
-                for chunk in response.iter_bytes():
-                    raw.extend(chunk)
-                    if len(raw) > 1024**2:
-                        raise Problem(502, "gemini_output_limit")
+                raw = self._request(client, url, body)
             data = json.loads(raw)
             if data.get("promptFeedback", {}).get("blockReason"):
                 raise Problem(422, "gemini_blocked")

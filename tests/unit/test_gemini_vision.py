@@ -27,6 +27,93 @@ def envelope(value=RESULT, finish="STOP"):
 
 
 class GeminiVisionTests(unittest.TestCase):
+    def test_expired_key_fails_over_and_reuses_successful_key(self):
+        calls = []
+
+        def handler(request):
+            key = request.headers["x-goog-api-key"]
+            calls.append(key)
+            if key == "expired":
+                return httpx.Response(
+                    400, json={"error": {"details": [{"reason": "API_KEY_INVALID"}]}}
+                )
+            return httpx.Response(200, json=envelope())
+
+        provider = GeminiVision(
+            "gemini-test",
+            SecretStr(""),
+            keys=SecretStr("expired,working"),
+            transport=httpx.MockTransport(handler),
+        )
+        provider.describe(IMAGE, "image/png", allow_external=True)
+        provider.describe(IMAGE, "image/png", allow_external=True)
+        self.assertEqual(calls, ["expired", "working", "working"])
+
+    def test_rotation_is_bounded_and_does_not_retry_quota_or_other_errors(self):
+        for status, payload, expected in (
+            (401, {}, 2),
+            (403, {"error": {"status": "PERMISSION_DENIED"}}, 1),
+            (400, {"error": {"status": "INVALID_ARGUMENT"}}, 1),
+            (429, {}, 1),
+            (500, {}, 1),
+        ):
+            calls = []
+
+            def handler(request, calls=calls, status=status, payload=payload):
+                calls.append(request)
+                return httpx.Response(status, json=payload)
+
+            provider = GeminiVision(
+                "gemini-test",
+                SecretStr(""),
+                keys=SecretStr("first,first,second"),
+                transport=httpx.MockTransport(handler),
+            )
+            with self.subTest(status=status), self.assertRaises(Problem):
+                provider.describe(IMAGE, "image/png", allow_external=True)
+            self.assertEqual(len(calls), expected)
+
+    def test_key_list_configuration_rejects_invalid_without_exposing_values(self):
+        for value in ('["secret", 1]', "a,,b", ",".join(str(i) for i in range(17))):
+            with self.subTest(case=len(value)), self.assertRaises(Problem) as caught:
+                GeminiVision("gemini-test", SecretStr(""), keys=SecretStr(value))
+            self.assertNotIn("secret", str(caught.exception))
+
+    def test_json_list_overrides_single_key_and_stops_on_transport_or_output_error(
+        self,
+    ):
+        for failure in ("network", "output"):
+            calls = []
+
+            def handler(request, calls=calls, failure=failure):
+                calls.append(request.headers["x-goog-api-key"])
+                if failure == "network":
+                    raise httpx.ReadTimeout(
+                        "private credentials must not escape", request=request
+                    )
+                return httpx.Response(200, json=envelope({"bad": "schema"}))
+
+            provider = GeminiVision(
+                "gemini-test",
+                SecretStr("legacy"),
+                keys=SecretStr('["primary", "backup"]'),
+                transport=httpx.MockTransport(handler),
+            )
+            with self.subTest(failure=failure), self.assertRaises(Problem):
+                provider.describe(IMAGE, "image/png", allow_external=True)
+            self.assertEqual(calls, ["primary"])
+
+    def test_all_keys_expired_returns_sanitized_error(self):
+        provider = GeminiVision(
+            "gemini-test",
+            SecretStr(""),
+            keys=SecretStr("one,two"),
+            transport=httpx.MockTransport(lambda _: httpx.Response(401)),
+        )
+        with self.assertRaises(Problem) as caught:
+            provider.describe(IMAGE, "image/png", allow_external=True)
+        self.assertEqual(caught.exception.code, "gemini_keys_exhausted")
+
     def provider(self, handler):
         return GeminiVision(
             "gemini-test",

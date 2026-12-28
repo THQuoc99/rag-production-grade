@@ -1,5 +1,7 @@
 # SPEC làm việc · đối chiếu repo với RAG Documents v2
 
+**Q-037 · 28/12:** Gemini hỗ trợ danh sách key dự phòng khi lỗi xác thực, giới hạn một lần/key/lượt; không chuyển theo quota/safety/network. Giữ local và single-key tương thích. [Hợp đồng](document-intelligence/gemini-vision-trial.md).
+
 **Checkpoint hybrid-v4 · 26/12/2026:** T-013 đã sửa late filled-paint che text trong luồng hybrid dev; targeted30/30 actual VI OCR/review/index/citation và preview trắng, không canary. Chỉ fallback bảo thủ, không geometry proof; default native chưa được guard. [Evidence](../artifacts/T-013/pdf-occlusion/verification.md). Q-030 giữ chốt; Q-029 đang chờ quyết định, không tải runtime VLM. Các checkpoint sau giữ lịch sử tại thời điểm ghi.
 
 **Checkpoint Q-030 · 26/12/2026**
