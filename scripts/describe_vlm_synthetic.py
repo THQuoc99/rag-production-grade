@@ -30,6 +30,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("image", type=Path)
     parser.add_argument("--synthetic", required=True, action="store_true")
+    parser.add_argument("--image-tokens", type=int, choices=(256, 1024), default=1024)
+    parser.add_argument("--projector-cpu", action="store_true")
     args = parser.parse_args()
     if args.image.is_symlink() or not args.image.is_file() or not 0 < args.image.stat().st_size <= 6*1024**2:
         raise ValueError("bounded local synthetic image required")
@@ -66,9 +68,9 @@ def main():
     command = ["--offline", "-m", str(ROOT / "models/vlm-q029/Qwen3VL-2B-Instruct-Q4_K_M.gguf"),
                "--mmproj", str(ROOT / "models/vlm-q029/mmproj-Qwen3VL-2B-Instruct-F16.gguf"),
                "--image", str(image_file), "-p", DESCRIPTION_PROMPT, "--json-schema-file", str(schema),
-               "--device", gpu[0], "--mmproj-device", gpu[0], "--gpu-layers", "99", "--fit", "off",
+               "--device", gpu[0], "--mmproj-device", "none" if args.projector_cpu else gpu[0], "--gpu-layers", "99", "--fit", "off",
                "--ctx-size", "2048", "--threads", "2", "--threads-batch", "2", "--batch-size", "128",
-               "--ubatch-size", "64", "--image-min-tokens", "1024", "--image-max-tokens", "1024",
+               "--ubatch-size", "64", "--image-min-tokens", "64" if args.image_tokens == 256 else "1024", "--image-max-tokens", str(args.image_tokens),
                "--predict", "256", "--temp", "0", "--seed", "42", "--no-warmup", "--no-host"]
     previous = runtime.VLM_JOB_MEMORY
     try:
@@ -76,7 +78,8 @@ def main():
         report = runtime.run(command, label, timeout=120)
     finally:
         runtime.VLM_JOB_MEMORY = previous
-    report.update(synthetic_only=True, admission=before, acceptance=False)
+    report.update(synthetic_only=True, admission=before, acceptance=False,
+                  image_tokens=args.image_tokens, projector_cpu=args.projector_cpu)
     report["draft_created"] = False
     try:
         draft = collect_draft(report, output / (label + "-stdout.txt"),

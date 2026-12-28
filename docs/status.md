@@ -1,5 +1,11 @@
 # Trạng thái để tiếp tục phiên sau
 
+**CMD mô tả ảnh:** Người dùng chạy description-1798443547125823900 ngoài VS Code: admission RAM~1872MiB, host_memory_floor sau5,937s khi còn~194MiB, draft_created=false. Chưa có mô tả. Bổ sung tùy chọn `--projector-cpu` và `--image-tokens 256` ở harness mô tả, giữ default1024/Job3GiB/host floor; help CLI và7test schema/output đạt. CPU projector chưa được xác nhận chạy thành công; không chạy song song với lệnh CMD của người dùng.
+
+**Chạy lại cấu hình cũ sau đóng Edge:** Người dùng xác nhận đóng Edge, đã kết thúc thêm tiến trình Edge nền. Run chart-smoke-1798441841987749100 dùng3GiB/no-host/64–256image tokens, qua admission nhưng dừng3,109s vì host_memory_floor lúc tải, chưa JSON. Không có model process sót, RAM sau~1623MiB. Không chạy lặp tiếp trong cùng điều kiện; đây không phải kết quả accuracy mới.
+
+**Bàn giao bc4c5a8:** CI run52244118347 xanh frontend/postgres/sqlite3.12/sqlite3.13; commit kiểm soát failed/stale description đã push. Lượt đo gần nhất RAM681.431.040byte, dưới admission VLM hiện hành; không chạy lại cùng điều kiện. VLM1024token và mô tả ảnh thật chưa có output, lặp điểm chặn tài nguyên sau các lượt thử3GiB/no-host và cleanup; cần thêm RAM khả dụng hoặc phương án runtime/model được thẩm định. Không đóng VS Code; không bỏ giới hạn kill hay tự đổi model. T-013/T-014 và Master còn mở, mục tiêu chưa hoàn tất.
+
 **VLM draft failure handling:** Harness mô tả nay chỉ nhận output thành công của đúng run ID; host kill/timeout/exit lỗi không tạo draft dù stdout có JSON hợp lệ; JSON sai hoặc model tự chèn verified cũng bị từ chối.11test schema/output/harness đạt. Đây là kiểm cơ chế bằng fixture giả, không phải mô tả thật được kiểm chứng. Chưa nối worker/UI result; chưa chạy lặp model trong điều kiện RAM tương tự lượt kill.
 
 **VLM mô tả ảnh:** Bổ sung schema bản nháp descriptions/observations/uncertainties kèm hash, bắt buộc needs_review/verified=false;3unit test đạt. Harness giả N01 chạy1024token/Job3GiB dừng5,875s khi host memory_floor, chưa có mô tả; không còn model process sau chạy. Không thử lại liên tiếp khi RAM chưa ổn định. Chưa nối worker/index/UI nội dung VLM thật; không gọi schema/test giả là đã hoàn tất tính năng.
