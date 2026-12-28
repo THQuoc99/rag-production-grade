@@ -96,6 +96,8 @@ def parse_isolated(
     image_frame=None,
     pdf_ocr=False,
     pdf_page=None,
+    pdf_ocr_inspect=False,
+    pdf_ocr_pages=None,
     docx_ocr=False,
     docx_picture=None,
     ocr_profile="latin",
@@ -110,12 +112,21 @@ def parse_isolated(
         raise Problem(422, "invalid_image_frame")
     if pdf_page is not None and (type(pdf_page) is not int or not 1 <= pdf_page <= 300):
         raise Problem(422, "invalid_pdf_page")
+    if pdf_ocr_pages is not None:
+        if (
+            not isinstance(pdf_ocr_pages, (list, tuple))
+            or not 1 <= len(pdf_ocr_pages) <= 8
+            or any(type(p) is not int or not 1 <= p <= 10000 for p in pdf_ocr_pages)
+        ):
+            raise Problem(422, "invalid_pdf_ocr_pages")
     if (
         sum(
             (
                 image_frame is not None,
                 pdf_page is not None,
                 bool(pdf_ocr),
+                bool(pdf_ocr_inspect),
+                pdf_ocr_pages is not None,
                 bool(docx_ocr),
                 docx_picture is not None,
                 bool(visual_image),
@@ -141,12 +152,20 @@ def parse_isolated(
             "pdf-page:" + str(pdf_page)
             if pdf_page is not None
             else (
-                "image-visual"
-                if visual_image
+                "pdf-ocr-inspect"
+                if pdf_ocr_inspect
                 else (
-                    "pdf-ocr"
-                    if pdf_ocr
-                    else "docx-ocr" if docx_ocr else picture_mode or ""
+                    "pdf-ocr-pages:" + ",".join(str(p) for p in pdf_ocr_pages)
+                    if pdf_ocr_pages is not None
+                    else (
+                        "image-visual"
+                        if visual_image
+                        else (
+                            "pdf-ocr"
+                            if pdf_ocr
+                            else "docx-ocr" if docx_ocr else picture_mode or ""
+                        )
+                    )
                 )
             )
         )

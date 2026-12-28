@@ -59,7 +59,82 @@ def render(page):
     )
 
 
-def extract(raw):
+def inspect_candidates(raw):
+    """Inspect a PDF and return native sources plus 1-indexed pages needing OCR."""
+    inspection = []
+    native = _pdf_sources(raw, allow_ocr=True, inspection=inspection)
+    candidates = [
+        p["page"]
+        for p in inspection
+        if not p["native_reliable"]
+        or p["images"]
+        or (p["painted"] and not p["native_text"].strip())
+    ]
+    reader = reader_profile(READER)
+    provenance = {
+        "method": "native",
+        "engine": "pypdf",
+        "engine_version": version("pypdf"),
+        "reader_version": reader,
+    }
+    if not candidates:
+        from app.ingest.document_formats import extract as native_extract
+
+        return {
+            "needs_ocr": False,
+            "native_result": native_extract("native.pdf", raw),
+            "candidate_pages": [],
+        }
+    return {
+        "needs_ocr": True,
+        "reader": reader,
+        "format": "pdf",
+        "provenance": provenance,
+        "native_sources": [asdict(s) | {"provenance": provenance} for s in native],
+        "candidate_pages": candidates,
+    }
+
+
+def merge_ocr_batches(inspected, batch_results):
+    """Merge native sources and bounded page-batch OCR results in deterministic page order."""
+    if not inspected.get("needs_ocr"):
+        return inspected["native_result"]
+    sources = list(inspected["native_sources"])
+    routes = []
+    pending_visual = []
+    seen_pages = set()
+    for batch in batch_results:
+        for source in batch.get("sources", []):
+            sources.append(source)
+        for route in batch.get("routing", []):
+            page = route.get("page")
+            if page not in seen_pages:
+                seen_pages.add(page)
+                routes.append(route)
+        for pv in batch.get("pending_visual", []):
+            pending_visual.append(pv)
+    routes.sort(key=lambda r: r.get("page", 0))
+    pending_visual.sort(key=lambda p: p.get("page", 0))
+    sources.sort(
+        key=lambda s: (s["locator"]["page"], s["locator"]["kind"] == "pdf_region")
+    )
+    if (
+        not sources
+        or len(sources) > 3000
+        or sum(len(s["text"]) for s in sources) > 1_000_000
+    ):
+        raise Problem(413, "pdf_ocr_output_limit")
+    return {
+        "reader": inspected["reader"],
+        "format": "pdf",
+        "provenance": inspected["provenance"],
+        "sources": sources,
+        "routing": routes,
+        **({"pending_visual": pending_visual} if pending_visual else {}),
+    }
+
+
+def extract(raw, page_numbers=None):
     inspection = []
     native = _pdf_sources(raw, allow_ocr=True, inspection=inspection)
     candidates = [
@@ -74,7 +149,14 @@ def extract(raw):
         from app.ingest.document_formats import extract as native_extract
 
         return native_extract("native.pdf", raw)
-    if len(candidates) > MAX_OCR_PAGES:
+    if page_numbers is not None:
+        wanted = set(page_numbers)
+        if not wanted or len(wanted) > MAX_OCR_PAGES:
+            raise Problem(413, "pdf_ocr_page_limit")
+        candidates = [p for p in candidates if p["page"] in wanted]
+        if not candidates:
+            return {"sources": [], "routing": [], "pending_visual": []}
+    elif len(candidates) > MAX_OCR_PAGES:
         raise Problem(413, "pdf_ocr_page_limit")
     if version("pypdfium2") != "5.16.0":
         raise Problem(503, "pdf_render_runtime_mismatch")
@@ -90,7 +172,11 @@ def extract(raw):
         "engine_version": version("pypdf"),
         "reader_version": reader,
     }
-    sources = [asdict(s) | {"provenance": provenance} for s in native]
+    sources = (
+        []
+        if page_numbers is not None
+        else [asdict(s) | {"provenance": provenance} for s in native]
+    )
     routes = []
     pending_visual = []
     total_pixels = 0
@@ -208,6 +294,12 @@ def extract(raw):
                         "text_layer_risks": info["text_layer_risks"],
                     }
                 )
+    if page_numbers is not None:
+        return {
+            "sources": sources,
+            "routing": routes,
+            **({"pending_visual": pending_visual} if pending_visual else {}),
+        }
     sources.sort(
         key=lambda s: (s["locator"]["page"], s["locator"]["kind"] == "pdf_region")
     )

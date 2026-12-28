@@ -71,6 +71,8 @@ function Inventory({ kb, name, picker }: { kb: string; name: string; picker: Rea
     [pages, setPages] = useState<string[]>([]);
   const [term, search] = useState("");
   const [mobileDetail, expand] = useState(!!ux.documentId);
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [bulkBusy, setBulkBusy] = useState(false);
   useEffect(() => {
     const id = setTimeout(() => search(query.trim()), 250);
     return () => clearTimeout(id);
@@ -86,6 +88,10 @@ function Inventory({ kb, name, picker }: { kb: string; name: string; picker: Rea
     tick,
   );
   const folders = useData<{ domain_id: string; name: string }[]>("kbs/" + kb + "/domains", tick);
+  const quotas = useData<{
+    limits: { max_active_jobs: number; max_documents: number; max_total_bytes: number };
+    usage: { active_jobs: number; documents: number; total_bytes: number };
+  }>(!demo ? "kbs/" + kb + "/quotas" : "", tick);
   const domains = demo
     ? ux.domains.filter((d) => d.kbId === kb)
     : folders.value?.map((d) => ({ id: d.domain_id, kbId: kb, name: d.name })) || [];
@@ -154,6 +160,41 @@ function Inventory({ kb, name, picker }: { kb: string; name: string; picker: Rea
     search("");
     setPages([]);
     expand(false);
+  }
+  function toggleSelect(docId: string) {
+    setSelectedIds((prev) =>
+      prev.includes(docId) ? prev.filter((id) => id !== docId) : [...prev, docId],
+    );
+  }
+  async function runBulk(bulkAction: "retry" | "cancel" | "delete") {
+    if (!selectedIds.length || bulkBusy || demo) return;
+    setBulkBusy(true);
+    try {
+      const { api, message } = await import("@/lib/api");
+      const res = await api<{
+        results: { document_id: string; status: string; code?: string }[];
+      }>(
+        "kbs/" + kb + "/documents/bulk",
+        {
+          method: "POST",
+          body: JSON.stringify({ action: bulkAction, document_ids: selectedIds }),
+        },
+        ux.session?.csrf_token,
+      );
+      const okCount = res.results.filter((r) => r.status === "ok").length;
+      const errCount = res.results.length - okCount;
+      notify(
+        `Thao tác hàng loạt (${bulkAction}): ${okCount} thành công` +
+          (errCount ? `, ${errCount} lỗi.` : "."),
+      );
+      setSelectedIds([]);
+      refresh((t) => t + 1);
+    } catch (err) {
+      const { message } = await import("@/lib/api");
+      notify(message(err));
+    } finally {
+      setBulkBusy(false);
+    }
   }
   function done(text: string, id?: string, targetKB?: string) {
     open(undefined);
@@ -318,28 +359,64 @@ function Inventory({ kb, name, picker }: { kb: string; name: string; picker: Rea
               <span>Bản mới</span>
               <span>Trạng thái</span>
             </div>
+            {!demo && quotas.value && (
+              <div className="spread">
+                <small>
+                  Hạn mức: {quotas.value.usage.documents}/{quotas.value.limits.max_documents} tài liệu ·{" "}
+                  {quotas.value.usage.active_jobs}/{quotas.value.limits.max_active_jobs} tiến trình chạy ·{" "}
+                  {(quotas.value.usage.total_bytes / (1024 * 1024)).toFixed(1)}/
+                  {(quotas.value.limits.max_total_bytes / (1024 * 1024)).toFixed(0)} MiB
+                </small>
+              </div>
+            )}
+            {!demo && selectedIds.length > 0 && (
+              <div className="row wrap notice" role="region" aria-label="Thao tác hàng loạt">
+                <small>Đã chọn {selectedIds.length} tài liệu</small>
+                <button disabled={bulkBusy} onClick={() => runBulk("retry")}>
+                  Thử lại
+                </button>
+                <button disabled={bulkBusy} onClick={() => runBulk("cancel")}>
+                  Hủy chạy
+                </button>
+                <button disabled={bulkBusy} onClick={() => runBulk("delete")}>
+                  Xóa
+                </button>
+                <button disabled={bulkBusy} onClick={() => setSelectedIds([])}>
+                  Bỏ chọn
+                </button>
+              </div>
+            )}
             {filtered.map((d) => (
-              <button
-                key={d.id}
-                className="line"
-                aria-pressed={d === selected}
-                onClick={() => selectDoc(d.id)}
-              >
-                <span className="row">
-                  <span className={"file " + d.format}>
-                    <FileText />
+              <div className="row" key={d.id}>
+                {!demo && (
+                  <input
+                    type="checkbox"
+                    aria-label={"Chọn " + d.title}
+                    checked={selectedIds.includes(d.id)}
+                    onChange={() => toggleSelect(d.id)}
+                  />
+                )}
+                <button
+                  className="line"
+                  aria-pressed={d === selected}
+                  onClick={() => selectDoc(d.id)}
+                >
+                  <span className="row">
+                    <span className={"file " + d.format}>
+                      <FileText />
+                    </span>
+                    <span>
+                      {d.title}
+                      <small>
+                        {d.format} · {label(d.domainId)}
+                      </small>
+                    </span>
                   </span>
-                  <span>
-                    {d.title}
-                    <small>
-                      {d.format} · {label(d.domainId)}
-                    </small>
-                  </span>
-                </span>
-                <span className="rev">v{d.versions[0].revision}</span>
-                <Badge state={d.versions[0].state} />
-                <ChevronRight />
-              </button>
+                  <span className="rev">v{d.versions[0].revision}</span>
+                  <Badge state={d.versions[0].state} />
+                  <ChevronRight />
+                </button>
+              </div>
             ))}
             <State
               source={list}

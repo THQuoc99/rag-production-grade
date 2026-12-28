@@ -158,6 +158,9 @@ def accept(
             (tenant, scope, meta.domain_id),
         ):
             raise Problem(404, "domain_not_found")
+        from app.ingest.orchestration import check_quota
+
+        check_quota(s, tenant, scope, len(data), is_new_doc=(doc is None))
         return scope, None
 
     with session() as (s, member):
@@ -245,6 +248,20 @@ def accept(
                 (tenant,kb_id,document_id,revision,job_id,operation,user_id,request_key,fingerprint,state,wake_at,created)
                 VALUES (?,?,?,?,?,'index',?,?,?,'queued',?,?)""",
                 (*ids, job, user, request_key, fingerprint, now, now),
+            )
+            from app.ingest.orchestration import ensure_checkpoint
+
+            ensure_checkpoint(
+                s,
+                {
+                    "tenant": tenant,
+                    "kb_id": scope,
+                    "document_id": document,
+                    "revision": rev,
+                    "job_id": job,
+                },
+                stage="queued",
+                started_at=now,
             )
         committed = True
         return {

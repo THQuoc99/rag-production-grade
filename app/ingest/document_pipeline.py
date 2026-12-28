@@ -121,26 +121,41 @@ class DocumentPipeline:
             with self.db.session() as s:
                 if not review_enabled(s, scope[0]):
                     raise Problem(409, "visual_review_required")
-        parsed = parse_isolated(
-            version["filename"],
-            raw,
-            lambda: w.renew(job),
-            encoding=dict(version).get("text_encoding") or "auto",
-            ocr_profile=(
-                getattr(w, "ocr_profile", "latin")
-                if getattr(w, "ocr_development", False)
-                else "latin"
-            ),
-            pdf_ocr=bool(
-                getattr(w, "ocr_development", False)
-                and version["filename"].lower().endswith(".pdf")
-            ),
-            docx_ocr=bool(
-                getattr(w, "ocr_development", False)
-                and version["filename"].lower().endswith((".docx", ".doc"))
-            ),
-            visual_image=visual,
+        from app.ingest.orchestration import update_checkpoint
+
+        if not update_checkpoint(self.db, job, stage="inspecting"):
+            self._raise_if_cancelled(job)
+            return
+        use_pdf_ocr = bool(
+            getattr(w, "ocr_development", False)
+            and version["filename"].lower().endswith(".pdf")
         )
+        ocr_prof = (
+            getattr(w, "ocr_profile", "latin")
+            if getattr(w, "ocr_development", False)
+            else "latin"
+        )
+        if use_pdf_ocr:
+            parsed = self._extract_pdf_with_checkpoints(
+                job, version, raw, ocr_prof
+            )
+            if parsed is None:
+                self._raise_if_cancelled(job)
+                return
+        else:
+            parsed = parse_isolated(
+                version["filename"],
+                raw,
+                lambda: w.renew(job),
+                encoding=dict(version).get("text_encoding") or "auto",
+                ocr_profile=ocr_prof,
+                pdf_ocr=False,
+                docx_ocr=bool(
+                    getattr(w, "ocr_development", False)
+                    and version["filename"].lower().endswith((".docx", ".doc"))
+                ),
+                visual_image=visual,
+            )
         if visual:
             if not w.renew(job):
                 return
@@ -182,11 +197,22 @@ class DocumentPipeline:
         ):
             raise Problem(409, "ocr_review_required")
         if requires_review:
+            if not update_checkpoint(self.db, job, stage="waiting_for_review"):
+                self._raise_if_cancelled(job)
+                return
             from app.review.capture import capture
 
             return capture(w, job, version, raw, canonical, derived)
         parsed = canonical.reader_payload()
+        if not update_checkpoint(self.db, job, stage="chunking"):
+            self._raise_if_cancelled(job)
+            return
         parts = chunks(parsed, version["title"], scope)
+        if not update_checkpoint(
+            self.db, job, stage="embedding", total_units=len(parts), completed_units=0
+        ):
+            self._raise_if_cancelled(job)
+            return
         vectors = {}
         pending = {}
         with self.db.session() as s:
@@ -214,7 +240,17 @@ class DocumentPipeline:
                 raise Problem(422, "embedding_count_mismatch")
             for (key, _), vector in zip(batch, encoded, strict=True):
                 vectors[key] = new_vectors[key] = unit(vector, 384)
-        if not w.renew(job):
+            if not update_checkpoint(
+                self.db,
+                job,
+                stage="embedding",
+                total_units=len(parts),
+                completed_units=min(len(parts), (offset + len(batch))),
+            ):
+                self._raise_if_cancelled(job)
+                return
+        if not w.renew(job) or not update_checkpoint(self.db, job, stage="indexing"):
+            self._raise_if_cancelled(job)
             return
         key = (
             f"{w.prefix}{scope[0]}/kb/{scope[1]}/documents/{scope[2]}/revisions/{scope[3]}/"
@@ -250,6 +286,96 @@ class DocumentPipeline:
             w._discard(w.store.originals, key)
             if derived_key:
                 w._discard(w.store.originals, derived_key)
+
+    def _raise_if_cancelled(self, job):
+        from app.ingest.orchestration import is_cancelled
+
+        with self.db.session() as s:
+            if is_cancelled(s, job["job_id"]):
+                raise Problem(409, "cancelled_by_user")
+
+    def _extract_pdf_with_checkpoints(self, job, version, raw, ocr_profile):
+        from app.db.orchestration import installed as orch_installed
+        from app.ingest.orchestration import (
+            init_page_checkpoints,
+            load_page_checkpoints,
+            save_page_batch_result,
+            update_checkpoint,
+        )
+        from app.ingest.pdf_ocr import MAX_OCR_PAGES, merge_ocr_batches
+
+        with self.db.session() as s:
+            has_orch = orch_installed(s)
+        if not has_orch:
+            return parse_isolated(
+                version["filename"],
+                raw,
+                lambda: self.w.renew(job),
+                encoding="auto",
+                ocr_profile=ocr_profile,
+                pdf_ocr=True,
+            )
+        inspected, page_rows = load_page_checkpoints(self.db, job)
+        if inspected is None:
+            inspected = parse_isolated(
+                version["filename"],
+                raw,
+                lambda: self.w.renew(job),
+                encoding="auto",
+                ocr_profile=ocr_profile,
+                pdf_ocr_inspect=True,
+            )
+            if not inspected.get("needs_ocr"):
+                return inspected["native_result"]
+            init_page_checkpoints(
+                self.db, job, inspected["candidate_pages"], inspected=inspected
+            )
+            inspected, page_rows = load_page_checkpoints(self.db, job)
+        if not inspected.get("needs_ocr"):
+            return inspected["native_result"]
+        pending_pages = [
+            page
+            for page in inspected["candidate_pages"]
+            if page_rows.get(page, {}).get("status") != "completed"
+        ]
+        if not update_checkpoint(
+            self.db,
+            job,
+            stage="extracting_pages",
+            total_units=len(inspected["candidate_pages"]),
+            completed_units=len(inspected["candidate_pages"]) - len(pending_pages),
+        ):
+            return None
+        idx = 0
+        batch_size = MAX_OCR_PAGES
+        while idx < len(pending_pages):
+            batch = pending_pages[idx : idx + batch_size]
+            try:
+                batch_result = parse_isolated(
+                    version["filename"],
+                    raw,
+                    lambda: self.w.renew(job),
+                    encoding="auto",
+                    ocr_profile=ocr_profile,
+                    pdf_ocr_pages=batch,
+                )
+            except Problem as error:
+                if error.code == "pdf_render_pixel_limit" and len(batch) > 1:
+                    batch_size = max(1, len(batch) // 2)
+                    continue
+                save_page_batch_result(self.db, job, batch, error=error.code)
+                raise
+            if not save_page_batch_result(self.db, job, batch, batch_result):
+                return None
+            idx += len(batch)
+            batch_size = MAX_OCR_PAGES
+        _, final_rows = load_page_checkpoints(self.db, job)
+        batch_results = [
+            json.loads(final_rows[p]["source_json"])
+            for p in inspected["candidate_pages"]
+            if final_rows.get(p, {}).get("source_json")
+        ]
+        return merge_ocr_batches(inspected, batch_results)
 
     def promote(
         self,
