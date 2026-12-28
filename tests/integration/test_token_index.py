@@ -218,8 +218,13 @@ class TokenIndex(ReviewWorkflow):
         search = await self.client.post(
             "/v1/search", headers=self.csrf, json={"question": "Beta delivery"}
         )
-        self.assertEqual(search.status_code, 200, search.text)
-        self.assertEqual(search.json()["hits"], [], search.text)
+        if self.owner.pg:
+            # RLS also hides review_tenants after the last grant is revoked.
+            self.assertEqual(search.status_code, 409, search.text)
+            self.assertEqual(search.json(), {"error": "review_not_enabled"})
+        else:
+            self.assertEqual(search.status_code, 200, search.text)
+            self.assertEqual(search.json()["hits"], [], search.text)
 
     async def test_reindex_configuration_switch_is_atomic_and_idempotent(self):
         await self.configure_runtime()

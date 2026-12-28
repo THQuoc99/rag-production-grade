@@ -2,13 +2,15 @@
 
 **Trạng thái 28/12: triển khai xong phạm vi dev Q-038, Chờ duyệt.** Q-038 cho Gemini Embedding thử dữ liệu giả và giữ embedding cũ. Nhánh feature/T-015-approved-index từ1e9d15c, có phụ thuộc mã PR1 chưa merge. Draft PR vào dev theo quyền GitHub đã chốt; không push trực tiếp dev/main, không merge/deploy hoặc thay working changes phiên khác.
 
+[Draft PR #2](https://github.com/THQuoc99/rag-production-grade/pull/2) vào dev; checkpoint code `65ddc7a`. Kết quả CI hiện hành ở [PR checks](https://github.com/THQuoc99/rag-production-grade/pull/2/checks). Run đầu52269515754: frontend/SQLite3.12/SQLite3.13 xanh, PostgreSQL chỉ lỗi expectation của ca revoke. RLS sau khi xóa grant cuối còn che review_tenants, trả409review_not_enabled; SQLite trả200/hits rỗng. Test đã sửa để kiểm chính xác từng backend và không có nội dung lọt ra; không sửa/nới RLS hoặc bỏ test. Cùng ca SQLite kiểm lại đạt, bản sửa cần CI PostgreSQL xác nhận. Đây là self-review, chưa independent approval.
+
 | Yêu cầu T-015 | Bằng chứng hiện có | Giới hạn/còn kiểm |
 |---|---|---|
 | Model/tokenizer thực, prefix và token budget | Gemini Embedding2/countTokens thật19token khớp usage, batch2×768; metadata name/version2/input8192. Adapter kiểm metadata/profile/usage/dims; unit chống bad counts/truncation | Pilot không là chất lượng corpus enterprise |
 | Approved-only canonical/strict schema | build_plan không parse binary; load_snapshot + approved_context/policy guards; ApprovedChunk/SourceSlice/ParentChunk strict, hashes/spans/refs; zero API calls trước approval | Schema export/check và hồi quy local đạt |
 | Structure/parent/table/code/formula/visual | Unit Unicode coverage, section merge, table headers/row refs, Python AST/line strategy, atomic reference giữ nguồn/sparse; parent budget/dedup | Không claim AST cho mọi ngôn ngữ hoặc extraction các format upstream chưa hoàn tất |
 | Embedding batching/cache/dim/model isolation | <=32/8192token batches, profile768riêng; integration giữ active FeatureHash384, correction chỉ1newvector và reuse phần khác | Pool/per-operation guard mới chưa performance/load rộng |
-| Dense/sparse staging/active pointer | SQL fault injection RED count-only vẫn ready; GREEN validate payload/source/offset/vector giữ old head, rollback failed rows | PG chưa xác minh local cho lần thay đổi này |
+| Dense/sparse staging/active pointer | SQL fault injection RED count-only vẫn ready; GREEN validate payload/source/offset/vector giữ old head, rollback failed rows | PG dùng CI restricted roles, không có DSN local; xem PR checks |
 | Retry/reindex/config invalidation | Endpoint quyền/revision/policy/confirmed/reason/idempotency; test build fail giữ active, explicit retry switch profile và old citation404 | Không tự migration/reindex dữ liệu thật |
 | Retrieval/citation/context/ACL | Test thu hồi grant trong count query trả no hits; parent public quote khớp citation; public shared2048budget/dedup; reader/cross-tenant/unapproved reindex bị từ chối | Related API/review/visual52ca không lỗi; CI nhánh mới ghi riêng |
 | API1/data/workflow/verify | API1 OpenAPI15paths/schema/check_repo đạt ngoài sandbox; không dependency/skill/lockfile mới; local full và evaluation đạt | Chưa review độc lập; CI được chạy trên draft PR |
